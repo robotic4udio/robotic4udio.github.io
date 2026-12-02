@@ -1,0 +1,82 @@
+<p class="modelled-on">Modelled on PPG Wave</p>
+<p class="modelled">PPG and Wave are trademarks of their respective owners. They are used only to identify the instrument studied; Robotic Audio is not affiliated with, sponsored or endorsed by them.</p>
+<p class="lead">Wave Scanner is a hybrid wavetable synth: two oscillators read 8-bit waves on their own sample clocks into an analog four-pole filter, and a sweep through the table steps from wave to wave. This page lists its front panel and its EDIT page value by value.</p>
+
+<h2 id="what-it-is">What It Is</h2>
+<p>The original is an early-1980s hybrid synth: digital wavetable oscillators of coarse resolution, read without smoothing, feeding analog filters and amplifiers. Scanning through a table gives its stepped, glassy, vocal timbres.</p>
+<p>Tesseract computes two wavetable oscillators a voice, each reading 8-bit waves on its own sample clock with no smoothing between samples, through a DAC of 8 or 12 bits, into a four-pole analog filter. Oscillator A scans its table a whole wave at a time, so a sweep steps rather than glides. Oscillator B plays one wave at its own interval. The pitch is crystal-exact: no drift.</p>
+<p>The eight tables are Tesseract's own: Harmonic Sweep, Pulse Sweep, Formant Vox, Organ Bars, Sync Sweep, Bell Partials, Digital Bits and Resonant Sweep. Each has 64 waves; the last four of every table are triangle, pulse, square and saw. A third envelope (attack and decay) scans the waves and can bend the pitch. The layer's filter envelope is the filter's contour and its amp envelope the VCA. What the classic synths share is on <a href="analog-models.html">The Analog Models</a>.</p>
+<figure><img src="images/scanner-edit.jpg" alt="Wave Scanner's EDIT page: the knob panel and keyboard, the path of wavetable, envelope 3 and LFO, four-pole filter; the WAVES section with its wavetable and DAC menus"><figcaption>Wave Scanner's page for Glass Wave Bells: THE PANEL and its path (WAVETABLE Bell Partials, ENV 3 / LFO, 4-POLE), the WAVES section with WAVETABLE and DAC.</figcaption></figure>
+
+<h2 id="controls">Its Controls</h2>
+<dl class="params">
+<dt>FREQ</dt><dd>The four-pole's cutoff, 20 Hz to 20 kHz (the layer's Position).</dd>
+<dt>RES</dt><dd>Its resonance (the layer's Shape).</dd>
+<dt>ENV</dt><dd>The filter envelope into the cutoff, up to six octaves either way. <span class="range">−100–100 %</span></dd>
+<dt>KEY</dt><dd>The filter following the keys. <span class="range">0–100 %, 67 % by default</span></dd>
+<dt>DRIVE</dt><dd>The DACs' mix into the four-pole, a quarter to four times.</dd>
+<dt>GLIDE</dt><dd>The portamento, about 2 ms to 2 s.</dd>
+<dt>OCT, SEMI, FINE</dt><dd>The layer's tuning.</dd>
+<dt>Waves</dt><dd>Where oscillator A scans its table.</dd>
+<dt>Env Waves</dt><dd>The third envelope scanning the waves.</dd>
+<dt>Osc B</dt><dd>Oscillator B's level (its own wave, not scanning).</dd>
+<dt>Noise</dt><dd>The noise.</dd>
+<dt>Detune</dt><dd>Oscillator B against A.</dd>
+<dt>LFO Waves</dt><dd>The LFO scanning the waves.</dd>
+<dt>UNISON, DETUNE, SPREAD</dt><dd>Whole voices stacked on a key, spread and panned.</dd>
+</dl>
+
+<h2 id="edit-page">Its EDIT Page</h2>
+<p>The frame is described on <a href="analog-models.html#edit-page">The Analog Models</a>. Wave Scanner has three sections.</p>
+<h3 id="edit-waves">WAVES</h3>
+<dl class="params">
+<dt>Wavetable</dt><dd>The table both oscillators read: one of the eight above. <span class="range">Harmonic Sweep by default</span></dd>
+<dt>Osc B Wave</dt><dd>Oscillator B's wave. <span class="range">0–63, 63 (saw) by default</span></dd>
+<dt>Osc B Semi</dt><dd>Oscillator B against A. <span class="range">−24 to +24 st, −12 st by default</span></dd>
+<dt>DAC</dt><dd>8-bit or 12-bit: at 8 bits quiet levels are coarser and grittier. <span class="range">12-bit by default</span></dd>
+<dt>Key Waves</dt><dd>The keys scanning the table: 100 % covers the whole table over five octaves up from C3. <span class="range">−100–100 %</span></dd>
+</dl>
+<p>The section also holds Waves, Osc B, Detune and Noise.</p>
+<h3 id="edit-modulation">MODULATION</h3>
+<dl class="params">
+<dt>Env 3 Attack</dt><dd>The third envelope's attack. <span class="range">1 ms–5 s</span></dd>
+<dt>Env 3 Decay</dt><dd>Its decay. <span class="range">10 ms–10 s, 0.6 s by default</span></dd>
+<dt>Env 3 Pitch</dt><dd>The third envelope into the oscillators' pitch. <span class="range">−12 to +12 st</span></dd>
+<dt>LFO Rate</dt><dd>The LFO, a triangle, into the waves and the pitch. <span class="range">0.05–20 Hz, 4 Hz by default</span></dd>
+<dt>LFO Delay</dt><dd>The LFO fading in after each key. <span class="range">0–5 s</span></dd>
+<dt>LFO Pitch</dt><dd>The LFO's vibrato. <span class="range">0–100 ct</span></dd>
+</dl>
+<p>The section also holds Env Waves and LFO Waves.</p>
+<h3 id="edit-filter">FILTER</h3>
+<dl class="params">
+<dt>Headroom</dt><dd>The four-pole's signal scale: below 1 the DACs' mix overdrives it sooner. <span class="range">0.3–2 x, 0.7 by default</span></dd>
+<dt>Bass Makeup</dt><dd>The input fed round the resonance loop: the bass kept as resonance rises. <span class="range">0–100 %, 50 % by default</span></dd>
+</dl>
+<p>The section also holds Cutoff, Resonance, Env and Drive.</p>
+<h3 id="edit-snapshots">Snapshots</h3>
+<p><strong>SNAPSHOTS</strong>: As Built, Eight-Bit, Scanning Envelope, Keys Scan, Vibrato.</p>
+
+<h2 id="how-it-differs">How It Differs</h2>
+<p>Wave Scanner is the only classic synth whose oscillators are digital tables. It steps from wave to wave, keeps the grit of its low-resolution DAC and passes through an analog filter; for your own tables, use the <a href="wavetable.html">Wavetable</a> engine. Like <a href="dco-poly.html">DCO Poly</a> it never drifts. Choose it for glassy bells, stepped choir pads, formant sweeps and gritty digital leads.</p>
+<p>Loading your own tables, the original's wave-editing keys and its sequencer are not modelled.</p>
+
+<h2 id="starting-points">Starting Points and Presets</h2>
+<h3 id="engine-menu">In the Engine Menu</h3>
+<p>The engine menu's <strong>Wave Scanner</strong> submenu starts with <strong>Wave Scanner (as set)</strong>, which chooses the engine and keeps its settings as they are, then lists its starting points under these headings:</p>
+<table>
+  <thead><tr><th>Category</th><th>Starting points</th></tr></thead>
+  <tbody>
+    <tr><td>Bell</td><td>Scanning Bells</td></tr>
+    <tr><td>Pad</td><td>Digital Pad, Vox Sweep</td></tr>
+    <tr><td>Bass</td><td>Wave Bass</td></tr>
+    <tr><td>Lead</td><td>Eight-Bit Lead, Sync Scan</td></tr>
+  </tbody>
+</table>
+<p>Factory presets (category Analog): Glass Wave Bells, Stepped Choir Pad, Formant Sweep Pad, Stepped Wave Bass, Crunch Wave Lead. Their macros are Cutoff, Resonance, Scan Time and Vibrato.</p>
+
+<h2 id="tips">Tips</h2>
+<ul>
+<li>Raise Env Waves with a short Env 3 Decay for a bell or pluck whose timbre steps down through the table.</li>
+<li>Key Waves gives each register its own wave: low notes and high notes read different parts of the table.</li>
+<li>Formant Vox swept slowly by LFO Waves gives a stepped, vocal pad.</li>
+</ul>

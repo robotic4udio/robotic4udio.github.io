@@ -1,0 +1,40 @@
+<p class="modelled-on">Modelled on Yamaha YM2149</p>
+<p class="modelled">Yamaha and YM2149 are trademarks of Yamaha Corporation. They are used only to identify the chip studied; Robotic Audio is not affiliated with, sponsored or endorsed by Yamaha.</p>
+<p class="lead">The YM2149 chip type plays the other model of the <a href="chip-ay-3-8910.html">AY-3-8910</a>: the same square tones, noise and buzzing hardware envelope, with finer envelope steps. The controls shared by every chip are on <a href="chip.html">The Chip Engine</a>.</p>
+
+<h2 id="what-it-is">What It Is</h2>
+<p>The YM2149 was a compatible version of the AY-3-8910, fitted to 16-bit home computers of the mid-1980s, among others. It plays the same three square channels, noise and envelope. Its envelope moves in 32 levels a ramp where the AY's moves in 16, and its converter's 32 levels are 1.5 dB apart, the lowest silent. The buzzer bass, the sound most associated with it, comes out smoother.</p>
+<p>In Tesseract the YM2149 shares the AY's channel and controls; the chip type sets the model.</p>
+<p>See the <a href="chip.html#what-it-is">Chip engine's picture</a> and <a href="chip.html#edit-page">its EDIT CHIP page</a>.</p>
+
+<h2 id="controls">Its Controls</h2>
+<p>As on the AY: Position is <strong>Noise</strong> (the noise's pitch, high to low; all the way down, the channel's own), Shape is <strong>Env Rate</strong> (the free envelope up to 64 times faster). The <strong>AY CHANNEL</strong> card has the same controls, described one by one on the <a href="chip-ay-3-8910.html#controls">AY-3-8910 page</a>:</p>
+<ul>
+<li><strong>MIXER</strong>: Tone, Noise, Tone+Noise, None.</li>
+<li><strong>ENVELOPE</strong>: Off, Fall, Rise, Saw Down, Triangle, Fall Hold, Saw Up, Rise Hold, Triangle Up.</li>
+<li><strong>RATE</strong>: Buzzer (the envelope at the note's own pitch) or Free (at Env Rate).</li>
+<li><strong>Env Rate</strong>: 0.1–50 Hz; <strong>Noise</strong>: 1–31.</li>
+</ul>
+<p>The macros' fourth lane is <strong>MIXER</strong>.</p>
+
+<h2 id="edit-page">Its EDIT Page</h2>
+<p>The YM2149 has no filter of its own. Its character is in the envelope: choose a repeating shape (Saw Down, Saw Up, Triangle, Triangle Up) with RATE Buzzer and MIXER None for the buzzer bass, or MIXER Tone with the buzzer for the square tone shaped by the envelope at its own pitch.</p>
+
+<h2 id="how-it-differs">How It Differs</h2>
+<p>Choose the YM2149 over the <a href="chip-ay-3-8910.html">AY-3-8910</a> when the buzzer and envelope fades should be smoother; the AY's 16 steps are coarser and grittier. Against the <a href="chip-sid-6581.html">SID</a>, whose saw and filter make a different kind of bass, the buzzer is an envelope played as a wave, with no filter of its own.</p>
+
+<h2 id="starting-points">Starting Points and Presets</h2>
+<p>The YM2149 group of the starting points (7), each + AMP ENV:</p>
+<ul>
+<li>YM Octave Bass (an octave drawn in the ARP macro).</li>
+<li>YM Sync Buzz (the tone with the Saw Up buzzer).</li>
+<li>YM Triangle Buzz (the Triangle envelope as the buzzer, mixer None).</li>
+<li>YM Buzz Bass, YM Buzz Lead, YM Buzz Arp, YM Buzz Kick (the Saw Down buzzer).</li>
+</ul>
+<p>No factory preset of the Chip category uses the YM2149.</p>
+
+<h2 id="tips">Tips</h2>
+<ul>
+<li>Switch YM Buzz Bass's Chip Type to AY-3-8910 to hear the coarser steps of the other model.</li>
+<li>Raise Shape (Env Rate) on a Free envelope for a tremolo; on the buzzer it does nothing, since the note's pitch sets the rate.</li>
+</ul>

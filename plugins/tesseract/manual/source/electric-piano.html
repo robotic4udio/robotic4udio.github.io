@@ -1,0 +1,43 @@
+<p class="modelled-on">Modelled on Fender Rhodes</p>
+
+<p class="modelled">Fender is a trademark of Fender Musical Instruments Corporation; Rhodes of its owner. They are used only to identify the instrument studied; Robotic Audio is not affiliated with, sponsored or endorsed by either of them.</p>
+<p class="lead">The Electric Piano engine is a simple tine piano: a struck fork and its pickup, played as an oscillator with two knobs. This page covers what it computes, its controls and its starting points.</p>
+
+
+<figure><img src="images/eng-electric-piano.jpg" alt="The ENGINE card with Electric Piano chosen"><figcaption>Electric Piano on the ENGINE card, playing Pastel Freeway: its display and knobs.</figcaption></figure>
+<h2 id="what-it-is">What It Is</h2>
+<p>The engine plays the tine electric piano in a compact form: a hammer strikes a tine coupled to a tone bar, and a pickup reads it. It has no EDIT page and no voicing; it is played like any oscillator, through the layer's amp envelope, filters and effects.</p>
+<p>Choose <strong>Electric Piano</strong> in the <strong>Physical</strong> group of the engine menu; its submenu holds its starting points (see <a href="physical-models.html#engine-menu">Choosing a Model</a>).</p>
+
+<h2 id="controls">Its Controls</h2>
+<dl class="params">
+  <dt>Tone</dt><dd>The tine's ring against the bar's, up to 12 dB either way: up is brighter and more bell-like. 50 % is the engine's own. This is the layer's Position. <span class="range">0–100 %</span></dd>
+  <dt>Knock</dt><dd>The hammer's thump at the start of each note. This is the layer's Shape. <span class="range">0–100 %</span></dd>
+  <dt>Oct, Semi, Fine</dt><dd>The layer's tuning.</dd>
+  <dt>Drive</dt><dd>The layer's per-note drive, with its type in the card's title. See <a href="oscillator.html">The ENGINE Card</a>.</dd>
+</dl>
+<p>Tone and Knock are read as each note strikes: moving them, by hand or from the matrix, changes the next note, not one already sounding. Unison, Detune and Spread are greyed: one piano plays each note.</p>
+<p>The engine plays through the layer's amp envelope like any oscillator; its starting points set the amp envelope to a ringing decay (see <a href="envelopes.html">Envelopes and the Low-Pass Gate</a>).</p>
+
+<h2 id="how-it-differs">How It Differs</h2>
+<p>The <a href="tine-piano.html">Tine Piano</a> is the instrument: velocity, pickup, damper and each key's set-up behave as on the real one, and every voicing value can be edited and modulated. Electric Piano is light and plain, useful as one layer among others or as a cross-modulation source (see <a href="cross-modulation.html">Cross-Modulation and Series Routing</a>). For reed pianos and the clavi, see <a href="electric-keys.html">Electric Keys</a>; for an FM electric piano, <a href="fm.html">FM</a>.</p>
+
+<h2 id="starting-points">Starting Points and Presets</h2>
+<h3 id="engine-menu">In the Engine Menu</h3>
+<p>The engine menu's <strong>Electric Piano</strong> submenu starts with <strong>Electric Piano (as set)</strong>, which chooses the engine and keeps its settings as they are, then lists its starting points under these headings:</p>
+<table>
+  <thead><tr><th>Category</th><th>Starting points</th></tr></thead>
+  <tbody>
+    <tr><td>Keys</td><td>Classic E-Piano, Warm E-Piano, Bright E-Piano, Bell E-Piano</td></tr>
+    <tr><td>Mellow</td><td>Soft Ballad E-Piano</td></tr>
+    <tr><td>Percussive</td><td>Knocking E-Piano</td></tr>
+  </tbody>
+</table>
+<p>Each sets Tone and Knock and the amp envelope's decay. For the electric piano presets of the factory set, see the <a href="tine-piano.html#starting-points">Tine Piano's</a>.</p>
+
+<h2 id="tips">Tips</h2>
+<ul>
+  <li>Tone up and Knock low give a bell-like piano; Tone down a warm, round one.</li>
+  <li>Since it is light, stack it under another layer (a pad, a Tine Piano) for extra attack, or under a filter with a slow envelope for a soft pad.</li>
+  <li>The amp envelope shapes its length: a longer release lets notes ring on after the key comes up.</li>
+</ul>

@@ -1,0 +1,41 @@
+<p class="lead">Two cards on the MOD page shape a patch as a whole: MORPH blends the four layers' levels from a pad with a layer in each corner, and MACROS gives eight knobs that drive whatever is routed to them. Both are host parameters, so a DAW can automate them.</p>
+
+<h2 id="morph">MORPH</h2>
+<p>The morph pad is a square with a layer in each corner: <strong>A</strong> top left, <strong>B</strong> top right, <strong>C</strong> bottom left, <strong>D</strong> bottom right. The dot's place sets how much of each layer is heard. Moving it fades between the layers, so four different sounds become one sound you travel through.</p>
+<p>The blend keeps the loudness even (equal power): with the dot in a corner only that layer plays; at an edge's middle the two layers there share it; at the centre all four play at half their level (−6 dB) each. The morph only scales the layers' levels: each layer still sounds through its own filters, envelopes and effects, and a layer switched off stays off.</p>
+
+<h3 id="morph-controls">The Controls</h3>
+<dl class="params">
+  <dt>Cube</dt><dd>In the card's title: Morph on or off. Off, the layers play at their own levels and the pad does nothing. Off by default.</dd>
+  <dt>Pad</dt><dd>Drag the dot between the four layers. Its two coordinates are the host parameters Morph X and Morph Y. <span class="range">0–100 % each, default 50 %</span></dd>
+  <dt>Corner bars</dt><dd>Beside each corner, LAYER A to LAYER D with a bar showing that layer's share as it plays, motion and modulation included. The dot itself shows where the knobs put it; the bars show where the sound is.</dd>
+  <dt>Motion</dt><dd>How the dot moves by itself while notes play, round where it is: Still, Circle, Figure 8 or Drift (a slow wander).</dd>
+  <dt>Rate</dt><dd>How fast the motion goes round. <span class="range">0.01–8 Hz, default 0.2 Hz</span></dd>
+  <dt>Depth</dt><dd>How far the motion moves the dot. <span class="range">0–100 %, default 30 %</span></dd>
+</dl>
+
+<h3 id="morph-modulation">Morph and the Matrix</h3>
+<p>Morph X and Morph Y are destinations in the matrix: route an envelope, an LFO, a macro or the mod wheel to them and the blend moves with it, on top of the pad and its motion (<a href="matrix.html">The Matrix and Right-Click Routing</a>). They are also sources: the dot's place can drive anything else, a filter that opens as the blend moves towards a bright corner, for instance.</p>
+
+<h3 id="morph-ideas">Ideas</h3>
+<ul>
+  <li>Four versions of one sound, from soft to hard, with Velocity routed to Morph X and Y: harder playing moves towards the hard corner.</li>
+  <li>A pad in A, a texture in B, a choir in C and a bowed object in D, with Motion on Drift at a slow Rate: a sound that never repeats.</li>
+  <li>The mod wheel on Morph Y, with an attack in the top corners and a sustain in the bottom ones.</li>
+</ul>
+
+<h2 id="macros">MACROS</h2>
+<p>The MACROS card holds eight knobs, Macro 1 to Macro 8, in two rows. A macro does nothing by itself: it moves whatever is routed from it. Each knob shows its name, and its value while you turn it.</p>
+<ul>
+  <li><strong>Routing</strong>: right-click any knob that can be modulated (on a layer, the GLOBAL page, an EDIT page, an effect's editor or a modulator slot) and pick a Macro in the menu; or choose a Macro as the Source in a MATRIX row. The route's amount sets how far the macro moves it, from the knob's own value, so a macro at 0 changes nothing.</li>
+  <li><strong>One macro, many things</strong>: route the same macro to several destinations, each with its own amount and direction: one knob that opens the filter, adds drive and widens the reverb at once.</li>
+  <li><strong>Renaming</strong>: right-click a macro's knob, type a name and press Rename. Names are saved with the preset.</li>
+  <li><strong>Automation</strong>: macros are host parameters. Automate a macro in your DAW to automate everything routed to it, including settings that are not host parameters themselves (modulator slot fields, EDIT page values, effect controls).</li>
+  <li><strong>Curves</strong>: to give a macro a response of its own, use a modulator slot of type Macro Curve with the macro as its input, and route the slot instead (<a href="modulators.html#macro-curve">Macro Curve</a>).</li>
+</ul>
+
+<h3 id="factory-macros">Macros in the Factory Presets</h3>
+<p>Factory presets that play a modelled instrument come with four named macros for it, each starting at 0, so the preset plays as designed until you turn them. A piano's are Hardness, Lid (closing it), Halo and Distance; a choir's Vowel, Breath, Singers and Looseness; the classic synths' Cutoff, Resonance and two of the model's own, such as Drift, Growl, Wobble or Width. Turn them to explore a preset before opening its EDIT page.</p>
+
+<h2 id="performance">Playing with Them</h2>
+<p>Morph and macros are the controls to put under a hardware controller. In your host, map a controller's knobs to Macro 1–8 and Morph X/Y; or, within Tesseract, use the matrix's CC A and CC B, learned from your controller (<a href="matrix.html#midi-learn">MIDI LEARN</a>), as sources routed like any other.</p>

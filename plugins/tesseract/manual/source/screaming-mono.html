@@ -1,0 +1,84 @@
+<p class="modelled-on">Modelled on Korg MS-20</p>
+<p class="modelled">Korg and MS-20 are trademarks of Korg Inc. They are used only to identify the instrument studied; Robotic Audio is not affiliated with, sponsored or endorsed by Korg Inc.</p>
+<p class="lead">Screaming Mono is two VCOs and their ring modulator into a high-pass and a low-pass whose resonance is clipped by diodes, with a modulation generator and a few patch-panel routings. This page lists its front panel and its EDIT page value by value.</p>
+
+<h2 id="what-it-is">What It Is</h2>
+<p>The original is a compact late-1970s semi-modular mono synth with two filters in series, a high-pass then a low-pass, whose resonance screams rather than sings. A patch panel beside the keys lets its modulation generator, envelopes and sample and hold be routed by hand.</p>
+<p>Tesseract computes two VCOs and their ring modulator into a Sallen-Key high-pass then a Sallen-Key low-pass. Both filters' feedback is clipped by diodes, so past three quarters of its resonance the low-pass screams, and at the top it sings, held in check by the diodes. The MG (the modulation generator) wobbles the pitch, and <strong>Patch</strong> offers four routings from the panel.</p>
+<p>The original's external signal processor (following an input's pitch and level) is not modelled: a layer has no audio input to follow. The layer's filter envelope is the filter contour and the amp envelope the VCA. What every classic synth shares is on <a href="analog-models.html">The Analog Models</a>.</p>
+<figure><img src="images/scream-edit.jpg" alt="Screaming Mono's EDIT page: the knob panel and keyboard, the path of two VCOs, high- and low-pass filters, MG and patch, drift; the OSCILLATORS section"><figcaption>Screaming Mono's page for Screamer: THE PANEL and its path (VCO 1 / 2, HP + LP, MG / PATCH, DRIFT), the OSCILLATORS section.</figcaption></figure>
+
+<h2 id="controls">Its Controls</h2>
+<dl class="params">
+<dt>FREQ</dt><dd>The low-pass cutoff, 20 Hz to 20 kHz (the layer's Position).</dd>
+<dt>RES</dt><dd>The low-pass's peak (the layer's Shape): past three quarters it screams.</dd>
+<dt>ENV</dt><dd>The filter envelope into the low-pass cutoff, up to six octaves either way. <span class="range">−100–100 %</span></dd>
+<dt>KEY</dt><dd>The filters following the keys. <span class="range">0–100 %, 67 % by default</span></dd>
+<dt>DRIVE</dt><dd>The mixer's level into the filters, a quarter to four times.</dd>
+<dt>GLIDE</dt><dd>The portamento, about 2 ms to 2 s.</dd>
+<dt>OCT, SEMI, FINE</dt><dd>The layer's tuning.</dd>
+<dt>VCO 1, VCO 2</dt><dd>The two VCOs' levels.</dd>
+<dt>Ring</dt><dd>VCO 1 times VCO 2.</dd>
+<dt>Noise</dt><dd>The noise.</dd>
+<dt>Pitch</dt><dd>VCO 2 against VCO 1. <span class="range">±50 ct</span></dd>
+<dt>MG</dt><dd>The MG into the pitch.</dd>
+<dt>UNISON, DETUNE, SPREAD</dt><dd>Whole voices stacked on a key, spread and panned.</dd>
+</dl>
+
+<h2 id="edit-page">Its EDIT Page</h2>
+<p>The frame is described on <a href="analog-models.html#edit-page">The Analog Models</a>. Screaming Mono has four sections.</p>
+<h3 id="edit-oscillators">OSCILLATORS</h3>
+<dl class="params">
+<dt>VCO 1 Wave</dt><dd>Triangle, Saw, Pulse (its width below) or Noise. <span class="range">Saw by default</span></dd>
+<dt>VCO 1 Width</dt><dd>VCO 1's pulse width. <span class="range">5–50 %</span></dd>
+<dt>VCO 2 Wave</dt><dd>Saw, Square or Narrow Pulse.</dd>
+<dt>VCO 2 Tune</dt><dd>VCO 2's pitch against VCO 1; the front's Pitch spreads it ±50 ct. <span class="range">−12 to +12 st</span></dd>
+</dl>
+<p>The section also holds VCO 1, VCO 2, Ring and Pitch.</p>
+<h3 id="edit-filters">FILTERS</h3>
+<dl class="params">
+<dt>HP Cutoff</dt><dd>The Sallen-Key high-pass before the low-pass. <span class="range">20 Hz–4 kHz</span></dd>
+<dt>HP Peak</dt><dd>The high-pass's peak; it screams too. <span class="range">0–100 %</span></dd>
+<dt>Diodes</dt><dd>The feedback's clipping diodes' knee: lower is harder and grittier. <span class="range">0.3–2 x, 0.8 by default</span></dd>
+</dl>
+<p>The section also holds LP Cutoff, LP Peak, Env and Drive.</p>
+<h3 id="edit-modulation">MODULATION</h3>
+<dl class="params">
+<dt>MG Shape</dt><dd>The MG's wave: a falling saw at 0, a triangle at 50 %, a rising saw at 100 %. <span class="range">0–100 %, 50 % by default</span></dd>
+<dt>MG Rate</dt><dd>The MG's rate. <span class="range">0.1–40 Hz, 4.5 Hz by default</span></dd>
+<dt>Patch</dt><dd>A cable on the patch panel: None, MG to Cutoff, EG to Pitch, S&amp;H to Cutoff.</dd>
+<dt>Patch Amount</dt><dd>The patched signal's level: up to 3 octaves into the cutoff, 12 st into the pitch. <span class="range">0–100 %, 50 % by default</span></dd>
+</dl>
+<p>The section also holds MG and Glide.</p>
+<h3 id="edit-drift">DRIFT</h3>
+<dl class="params">
+<dt>Drift</dt><dd>Each VCO's slow wander. <span class="range">0–20 ct, 3 ct by default</span></dd>
+<dt>Reset</dt><dd>The sawtooth core's reset time (<a href="analog-models.html#drift-and-slop">Drift, Temperature and Trims</a>). <span class="range">0–10 µs, 4 µs by default</span></dd>
+<dt>HF Trim</dt><dd>How much of the reset's flattening is made up. <span class="range">0–100 %, 85 % by default</span></dd>
+</dl>
+<h3 id="edit-snapshots">Snapshots</h3>
+<p><strong>SNAPSHOTS</strong>: As Built, Screaming HP, Hard Diodes, Wobble (MG to Cutoff), Random Cutoff (S&amp;H to Cutoff).</p>
+
+<h2 id="how-it-differs">How It Differs</h2>
+<p>Screaming Mono is the classic synth with two resonant filters in series and a peak that distorts rather than sings cleanly. Its sound is harsher than <a href="ladder-mono.html">Ladder Mono</a>'s ladder and more aggressive than <a href="acid-line.html">Acid Line</a>'s diode ladder. Choose it for screaming leads, growling basses, ring clangs and filtered noise.</p>
+
+<h2 id="starting-points">Starting Points and Presets</h2>
+<h3 id="engine-menu">In the Engine Menu</h3>
+<p>The engine menu's <strong>Screaming Mono</strong> submenu starts with <strong>Screaming Mono (as set)</strong>, which chooses the engine and keeps its settings as they are, then lists its starting points under these headings:</p>
+<table>
+  <thead><tr><th>Category</th><th>Starting points</th></tr></thead>
+  <tbody>
+    <tr><td>Lead</td><td>Scream Lead</td></tr>
+    <tr><td>Bass</td><td>Peak Bass, Wobble Mono</td></tr>
+    <tr><td>Bell</td><td>Ring Clang</td></tr>
+    <tr><td>Effect</td><td>Noise Sweep</td></tr>
+  </tbody>
+</table>
+<p>Factory presets (category Analog): Screamer, Peak Growl Bass, Ring Clangs, Patch Wobble, Diode Wind. Their macros are Cutoff, Peak, HP Cutoff and Diodes.</p>
+
+<h2 id="tips">Tips</h2>
+<ul>
+<li>Raise RES past three quarters and lower Diodes for a harder scream.</li>
+<li>Set VCO 1 Wave to Noise and raise HP Peak and RES for whistling, wind-like sweeps.</li>
+<li>Patch MG to Cutoff with a slow MG Rate for a wobble bass.</li>
+</ul>

@@ -1,0 +1,45 @@
+<p class="lead">A preset holds the whole sound: all four layers with their engines, samples and EDIT voicings, the modulation, the PLAY chains, the effects and the mix. This page covers the preset menu, saving, folders, tags and searching.</p>
+
+<h2 id="the-preset-menu">The Preset Keys</h2>
+<p>The header shows the preset's name in a field, with its category dimmed beside it: a click opens the <a href="browser.html">browser</a> at it, among the presets. Choosing, stepping and saving happen at the top of the browser, in a row of keys over the list:</p>
+<dl class="params">
+<dt>‹ and ›</dt><dd>The previous and next preset as the browser lists them now: in the category, folder or search shown, the presets only, wrapping at the ends. Each loads at once, as a double-click would.</dd>
+<dt>Name</dt><dd>The current preset; a click finds it in the list again.</dd>
+<dt>...</dt><dd>The preset's actions: favourite, Save As New..., Move To, Category, Delete and Open Presets Folder. The same menu opens when you right-click the name in the header.</dd>
+<dt>SAVE</dt><dd>Saves the sound: see <a href="#saving">Saving</a>.</dd>
+</dl>
+<p>The actions menu holds:</p>
+<dl class="params">
+<dt>Search Presets...</dt><dd>First in the menu: a search field over every preset, by name, tag and engine, typos forgiven. <kbd>Return</kbd> loads the best match.</dd>
+<dt>Factory</dt><dd>Tesseract's own presets, in folders by category.</dd>
+<dt>User</dt><dd>The presets you have saved, in your folders.</dd>
+<dt>Generated (to review)</dt><dd>Presets made for you to listen to and keep or delete, such as those the AI saved.</dd>
+<dt>Save As...</dt><dd>Saves the sound under a new name.</dd>
+<dt>Move "<em>name</em>" To</dt><dd>For a preset of your own: moves it into another folder, or a <strong>New Folder...</strong>.</dd>
+<dt>Delete "<em>name</em>"...</dt><dd>Deletes a preset of your own, after asking.</dd>
+<dt>Open Presets Folder</dt><dd>Shows your presets folder in the Finder or Explorer. Presets copied into it appear in the menu.</dd>
+</dl>
+<p>The browser holds the presets themselves, in Factory, User, Categories, Engines, Favourites and Recent, with its search and tags. A preset file dropped on the window loads too.</p>
+
+<h2 id="saving">Saving</h2>
+<p><strong>SAVE</strong> at the top of the browser suggests the current preset's name and the place it will be saved: a preset of your own stays in its folder; a factory preset is saved into your User folder named after its category (its Category starts there too). Change the name to save a new preset. It also shows the preset's tags: the character words Tesseract suggests for the sound (dark, plucky, evolving, wide...) and any words of your own. With the AI connected, <strong>ASK THE AI</strong> suggests tags from the sound's settings. A preset saved under its own name again overwrites it, after asking. Saving keeps a preset in the folder it came from.</p>
+<p>What is not saved in a preset: the look, the zoom, the browser's state and the undo history. Sessions in your host keep everything, the preset's name included.</p>
+
+<h2 id="tags">Tags</h2>
+<p>Every preset is described by tags Tesseract works out from its settings and by character words:</p>
+<ul>
+<li><strong>Kind</strong>: the category's top folder, the engines' groups (Synthesis, Samples, Physical, Analog, Chip, Tal), Layered, Mono or Poly, MPE, Arp, Chords, Sequenced, Synced, Multi.</li>
+<li><strong>Engines</strong> and <strong>Effects</strong>: those the preset plays.</li>
+<li><strong>Character</strong>: words from a fixed vocabulary (dark, bright, warm, evolving, plucky, aggressive, cinematic, lo-fi, soft, airy, glassy, metallic, gritty, clean, punchy, thick, wide, hollow, vintage, wobbly, sparkly, ambient, percussive, smooth).</li>
+<li><strong>Yours</strong>: words you add.</li>
+</ul>
+<p>Right-click a preset in the browser and choose <strong>Tags...</strong> to change its character words and your own, factory presets included.</p>
+
+<h2 id="searching-presets">Searching</h2>
+<p>The browser's search and the menu's <strong>Search Presets...</strong> work the same way: every word typed must match a name, a tag, an engine or an effect. Names count most, then tags, then engines. Search by sound as well as by name: <code>dark pad</code>, <code>choir</code>, <code>pluck mono</code>, <code>acid</code>. See <a href="browser.html#searching">The Browser</a>.</p>
+
+<h2 id="parts-of-a-preset">Parts of a Preset</h2>
+<p>A layer can be taken from any preset without loading the rest: open the preset in the browser, and drag one of its layers onto a layer tab. See <a href="browser.html#using-and-dropping">Using and Dropping</a>. Several parts of the window have presets of their own: each engine's starting points (the bar under the ENGINE card's title), FM operators, effects, the players on the PLAY page, Tal code. A Multi's parts are whole presets. See <a href="multi.html">Multis</a>.</p>
+
+<h2 id="host-programs">Host Programs</h2>
+<p>Hosts that list a plugin's programs see Tesseract's factory presets as its programs, in their original order.</p>

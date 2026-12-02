@@ -1,0 +1,152 @@
+<p class="lead">The FM engine is a four-operator frequency modulation synth inside a layer. This page covers its controls on the layer page, the FM page where every operator is edited, the algorithms, Chaos and through-zero FM, and the starting points and presets made with it.</p>
+
+<h2 id="what-it-is">What It Is</h2>
+<p>An operator is an oscillator with its own envelope. In FM, one operator (the modulator) moves the phase of another (the carrier) at audio rate. The carrier is what you hear; the modulator adds harmonics to it. How many, and how bright, depends on the modulator's level and its frequency against the carrier's.</p>
+<ul>
+<li>Whole-number ratios (1, 2, 3...) give harmonic, in-tune tones: electric pianos, basses, brass.</li>
+<li>Ratios off the whole numbers give inharmonic tones: bells, gongs, metal.</li>
+<li>A modulator whose level falls fast gives a bright attack that mellows: the bark of an FM bass, the strike of an electric piano.</li>
+</ul>
+<p>The engine has four operators. The algorithm decides which modulate which and which are heard.</p>
+<p>Choose <strong>FM</strong> from the engine menu's <strong>Synthesis</strong> group.</p>
+<figure><img src="images/fm-layer.jpg" alt="An FM layer: the algorithm menu and EDIT FM in the ENGINE card's title, Index and Feedback knobs"><figcaption>FM Electric Piano on the SYNTH page: the algorithm menu and EDIT FM in the ENGINE card's title.</figcaption></figure>
+
+<h2 id="controls">Its Controls</h2>
+<p>On the layer page, the ENGINE card shows:</p>
+<dl class="params">
+<dt>FM ALGORITHM</dt><dd>The menu in the card's title: how the four operators are joined.</dd>
+<dt>EDIT FM</dt><dd>Opens the FM page over the layer page, with every operator in full.</dd>
+<dt>INDEX</dt><dd>The layer's Position: how far the modulators move what they modulate, the FM's brightness and growl. It scales every modulator at once, so one knob sweeps the whole sound. Route an envelope or LFO to it for the classic FM sweep. <span class="range">0–100 %</span></dd>
+<dt>FEEDBACK</dt><dd>The layer's Shape: operator 1 modulating itself, from a sine through a saw-like buzz to a snarl, noise at the very top. <span class="range">0–100 %</span></dd>
+</dl>
+<p>Unison, Detune, Spread, the tuning and the drive work as on any <a href="oscillator.html">ENGINE card</a>: each unison copy is a full set of four operators.</p>
+
+<h3 id="modulation">On the Matrix</h3>
+<p>Besides the layer's Position (Index) and Shape (Feedback), each FM layer adds destinations to <a href="matrix.html">the matrix</a>, in the group of its layer's FM:</p>
+<ul>
+<li><strong>Op 1 Level</strong> to <strong>Op 4 Level</strong>: each operator's level.</li>
+<li><strong>Op 1 Pitch</strong> to <strong>Op 4 Pitch</strong>: each operator's pitch, ±24 st.</li>
+<li><strong>Chaos</strong> and <strong>Loop Shift</strong>.</li>
+</ul>
+<p>Index, Feedback and each operator's Level take right-click routes on the FM page as well.</p>
+
+<h2 id="edit-page">Its EDIT Page: the FM Page</h2>
+<p><strong>EDIT FM</strong> opens the FM page over the layer page. <strong>DONE</strong> takes you back. The starting points' bar is in the page's title. The page has the <strong>ALGORITHM</strong> card on the left and a card for each operator.</p>
+<figure><img src="images/fm-page.jpg" alt="The FM page: the ALGORITHM card with its diagram and four operator cards, each with its wave, envelope and knobs"><figcaption>The FM page for FM Electric Piano: the algorithm (5: Two Stacks) drawn at the left, then the four operators, each with its wave, TRIG, FIXED and TZ, its envelope and its knobs.</figcaption></figure>
+
+
+<h3 id="algorithm-card">The ALGORITHM Card</h3>
+<dl class="params">
+<dt>Algorithm</dt><dd>The menu and its diagram: which operators modulate which (dark blocks) and which are heard (lit blocks).</dd>
+<dt>INDEX</dt><dd>The same control as on the layer page (the layer's Position).</dd>
+<dt>FEEDBACK</dt><dd>The same control as on the layer page (the layer's Shape): operator 1's feedback.</dd>
+<dt>KEY SCALE</dt><dd>The Index follows the note from C3. Up: less Index on higher notes, which tames the top. Down: more. <span class="range">−100 to +100 %</span></dd>
+<dt>TONE</dt><dd>A low-pass on what modulates each operator, so high ratios fall away first: darker FM. At 100 % nothing is filtered. <span class="range">0–100 %</span></dd>
+<dt>TABLE POS</dt><dd>Where in the wavetable operators playing the <strong>Table</strong> wave read. <span class="range">0–100 %</span></dd>
+<dt>Table</dt><dd>The wavetable those operators read: the layer's own Table, as the <a href="wavetable.html">Wavetable</a> engine has it.</dd>
+<dt>INVERT</dt><dd>Modulators push the phase the other way, which changes the colour at even ratios.</dd>
+<dt>CHAOS, LOOP SHIFT, Cross Pair</dt><dd>See <a href="#chaos">Chaos and Through-Zero FM</a> below.</dd>
+</dl>
+
+<h3 id="algorithms">The Algorithms</h3>
+<p>Operator 1 always has the feedback, and operator 4 is heard in every algorithm.</p>
+<table>
+<thead><tr><th>Algorithm</th><th>Routing</th></tr></thead>
+<tbody>
+<tr><td>1: Stack</td><td>1 into 2 into 3 into 4; 4 heard. One long chain: the gnarliest.</td></tr>
+<tr><td>2: Pair Into Stack</td><td>1 and 2 together into 3, 3 into 4; 4 heard.</td></tr>
+<tr><td>3: Branch Into Carrier</td><td>2 into 3; 1 and 3 together into 4; 4 heard.</td></tr>
+<tr><td>4: Stack And One</td><td>1 into 2; 2 and 3 together into 4; 4 heard.</td></tr>
+<tr><td>5: Two Stacks</td><td>1 into 2 and 3 into 4; 2 and 4 heard: two FM pairs layered.</td></tr>
+<tr><td>6: One Into Three</td><td>1 into each of 2, 3 and 4; all three heard.</td></tr>
+<tr><td>7: Stack And Two</td><td>1 into 2; 2, 3 and 4 heard.</td></tr>
+<tr><td>8: Additive</td><td>No modulation; all four heard, side by side.</td></tr>
+<tr><td>9: Diamond</td><td>1 into 2 and into 3; 2 and 3 together into 4; 4 heard.</td></tr>
+<tr><td>10: Stack Into Two</td><td>1 into 2; 2 into 3 and into 4; 3 and 4 heard.</td></tr>
+<tr><td>11: Stack Beside One</td><td>1 into 2 into 3; 3 and 4 heard.</td></tr>
+<tr><td>12: Three Into One</td><td>1, 2 and 3 together into 4; 4 heard.</td></tr>
+</tbody>
+</table>
+<p>The diagram shows the routing exactly. Each operator card's title says what it is in the algorithm chosen: <strong>OUT</strong> for a carrier, <strong>MOD</strong> for a modulator, and <strong>+ FB</strong> on operator 1.</p>
+
+<h3 id="operator-cards">The Operator Cards</h3>
+<p>Each of the four cards, <strong>OP 1</strong> to <strong>OP 4</strong>, has a wave menu, three keys, a drawing of its envelope and its knobs.</p>
+<dl class="params">
+<dt>Wave</dt><dd>What the operator plays. <strong>Sine</strong> is pure FM. The bent sines (<strong>Half Sine</strong>, <strong>Abs Sine</strong>, <strong>Quarter Sine</strong>, <strong>Alt Sine</strong>, <strong>Camel Sine</strong>) add harmonics of their own and are gnarlier as modulators. <strong>Square</strong> and <strong>Saw</strong> are harsh. <strong>Table</strong> plays the layer's wavetable at Table Pos. <strong>Noise</strong> is white whatever the pitch. Under <strong>Bit Sines</strong>, <strong>Sine 4 Bit</strong> and <strong>Sine 8 Bit</strong> are stepped sines. Under <strong>Saws</strong> and <strong>Squares</strong>, the numbered waves keep that many harmonics (3 to 64), and <strong>D</strong> keeps every one. Under <strong>More</strong>: <strong>Triangle</strong> and <strong>Noise Looped</strong>, a dark noise that repeats in time with the pitch.</dd>
+<dt>TRIG</dt><dd>The operator plays its Attack, Decay and Release whatever the key does: a hit the same length however short the note. Off, it holds at Sustain while the key is down.</dd>
+<dt>FIXED</dt><dd>The operator plays at its own frequency, set by Hz, whatever the note: metallic, clangy, or a formant that stays put.</dd>
+<dt>TZ</dt><dd>Through-zero FM for this operator (see <a href="#chaos">below</a>).</dd>
+<dt>RATIO</dt><dd>The operator's frequency as a multiple of the note: 0.5, then 1 to 48. Whole numbers stay in tune; a modulator at 1 or 2 growls, higher ones buzz and ring.</dd>
+<dt>FINE</dt><dd>Added to the ratio. Off the whole numbers the sound turns inharmonic, bell-like or clangy. <span class="range">+0 to +1</span></dd>
+<dt>HZ</dt><dd>The operator's frequency while FIXED is on; greyed otherwise. <span class="range">0.001 Hz–20 kHz</span></dd>
+<dt>LEVEL</dt><dd>On a modulator, how much it moves its target (brightness); on a carrier, how loud it is. <span class="range">0–100 %</span></dd>
+<dt>A, D, S, R</dt><dd>The operator's envelope. <strong>A</strong>: how long it takes to rise to its Peak (0–5 s). <strong>D</strong>: how long it then takes to fall to Sustain (0–10 s); on a modulator this is the bark of a bass or a pluck. <strong>S</strong>: the level held while the key is down. <strong>R</strong>: how long it takes to fall silent after the note (0–10 s); at 0 it holds, and the layer's amp envelope ends the note.</dd>
+<dt>PEAK</dt><dd>How far the Attack rises. Under full, a first hit is softer than the operator's Level. <span class="range">0–100 %</span></dd>
+<dt>VEL T</dt><dd>Harder notes make this operator's envelope times shorter (above 0) or longer (below). <span class="range">−100 to +100 %</span></dd>
+<dt>VEL</dt><dd>How far velocity moves this operator's level. Above 0, harder notes play it louder; on a modulator, brighter. <span class="range">−100 to +100 %</span></dd>
+<dt>FB</dt><dd>The operator's output moving its own phase: from a sine towards a saw, then noise. <span class="range">0–100 %</span></dd>
+<dt>LOOP</dt><dd>While the key is held, the envelope starts again this often. At 0 it plays once. A looped modulator is a rhythmic wobble built into the operator. <span class="range">0–10 s</span></dd>
+<dt>PHASE</dt><dd>Where in its cycle a note starts the operator. <span class="range">0–100 %</span></dd>
+<dt>START</dt><dd>The level the Attack rises from. <span class="range">0–100 %</span></dd>
+<dt>PAN</dt><dd>Where this operator sits between left and right. Only a carrier's pan is heard. <span class="range">−100 to +100 %</span></dd>
+</dl>
+<p>The envelope drawing on each card has an expand button that opens <strong>OP 1 ENVELOPE</strong> (or the operator chosen) large, for fine editing; the other operators are a tab away. The shrink button goes back to the four cards.</p>
+
+<h3 id="chaos">Chaos and Through-Zero FM</h3>
+<p>Four controls take FM beyond the classic sound. All are off by default.</p>
+<dl class="params">
+<dt>CHAOS</dt><dd>The two operators named by Cross Pair modulate each other, each through the Loop Shift: a rough edge at low settings, then screaming metal, then chaos. It is bounded: it cannot run away. While it is up, the operators run at four times the rate. <span class="range">0–100 %</span></dd>
+<dt>LOOP SHIFT</dt><dd>A frequency shifter inside the Chaos loop: the crossed signal moved off the harmonics, for beating, metallic and alien tones. <span class="range">−2 to +2 kHz</span></dd>
+<dt>Cross Pair</dt><dd>Which two operators feed each other with Chaos: <strong>1 &lt;&gt; 2</strong> (the top of most stacks), <strong>2 &lt;&gt; 3</strong>, <strong>3 &lt;&gt; 4</strong> (often the carrier and its modulator), <strong>1 &lt;&gt; 4</strong>, <strong>1 &lt;&gt; 3</strong> or <strong>2 &lt;&gt; 4</strong>.</dd>
+<dt>TZ</dt><dd>On each operator card: through-zero FM. What modulates the operator moves its frequency, linearly and both ways, rather than its phase. Past 0 Hz the operator runs backwards. Deep modulation then stays at the note's pitch, hard and symmetric.</dd>
+</dl>
+<p>Chaos and Loop Shift are matrix destinations and take right-click routes on the FM page. An LFO on Chaos makes a growl that breaks up and settles in time.</p>
+
+<h2 id="how-it-differs">How It Differs</h2>
+<p>FM makes its brightness from operators moving each other, so a few knobs give sounds that are hard to reach by filtering: the hard, clean attacks of electric pianos and basses, bells and gongs from ratios off the whole numbers, and growls that tear at a high Index. The Index, not a filter, is its brightness. For chaos in one oscillator without operators, see <a href="chaos.html">Chaos</a>; for drawn partials, <a href="additive.html">Additive</a>. Choose FM for keys, bells, slap and growl basses, brass and metallic percussion.</p>
+
+<h2 id="starting-points">Starting Points and Presets</h2>
+<p>The starting points' bar sits over the ENGINE card's display and in the FM page's title. A starting point sets only this layer's FM: the algorithm, the operators, Key Scale, Tone, Invert, Table Pos, Chaos, Index and Feedback. The filters, effects and other layers stay. Those marked <strong>+ AMP ENV</strong> set the layer's amp envelope too. Save your own from the bar's menu.</p>
+<p><strong>Init</strong> is at the top of the menu: algorithm 1, Index and Feedback at 0, every ratio 1, operator 4 alone at full and every envelope flat. It plays a pure sine at the note; raise the modulators' Levels from there.</p>
+<table>
+<thead><tr><th>Category</th><th>Starting points</th></tr></thead>
+<tbody>
+<tr><td>Keys</td><td>FM E-Piano, Bright E-Piano, FM Clavi</td></tr>
+<tr><td>Bells &amp; Mallets</td><td>Tubular Bell, Glass Bell, FM Marimba</td></tr>
+<tr><td>Bass</td><td>FM Bass, Slap Bass, Sub Growl</td></tr>
+<tr><td>Brass &amp; Leads</td><td>FM Brass, Buzz Lead</td></tr>
+<tr><td>Plucks</td><td>Harp Pluck, Koto</td></tr>
+<tr><td>Pads &amp; Textures</td><td>Evolving Pad, FM Organ</td></tr>
+<tr><td>Metallic &amp; FX</td><td>Gong, Clang, Noise Hit</td></tr>
+<tr><td>Percussion</td><td>FM Kick, Punch Kick, Boom 808, Dirt Kick, FM Tom, FM Snare, Noise Snare, FM Clap, Rimshot, Closed Hat, Open Hat, FM Ride, FM Cowbell, Woodblock, Clave, Zap, Laser</td></tr>
+<tr><td>Neuro</td><td>Reese FM, Neuro Tear, Hollow Neuro, Metal Snarl, Rolling Neuro, Bit Neuro</td></tr>
+<tr><td>Growl</td><td>Growl Bass, Vowel Growl, Talking Bass, Yawn Growl, Screech, and a bright stacked lead</td></tr>
+<tr><td>Wobble</td><td>Wobble 1-8, Wobble 1-16, Triplet Wobble</td></tr>
+<tr><td>Dirty FM</td><td>Crushed Bass, Fuzz Stack, Rust Noise, Square Grind</td></tr>
+</tbody>
+</table>
+<h3 id="percussion-starting-points">Percussion</h3>
+<p>Every Percussion starting point sets the amp envelope and dies by itself. The kicks, the tom, Zap and Laser follow the key: play the kicks around C1 to C2 and the tom around C3. The snares, clap, rimshot, hats, ride, cowbell, woodblock and clave play at fixed frequencies, so they sound the same on any key. On the hats, Index is the sizzle.</p>
+<h3 id="moving-starting-points">Neuro, Growl, Wobble and Dirty FM</h3>
+<p>These are sustained basses made to be moved. Each sits at a middle Index, so the knob goes both ways: down for a round tone, up for a tearing one. Route the mod wheel, an LFO or a macro to Position (Index) and play. The Wobble ones loop a modulator's envelope every eighth, sixteenth or eighth-note triplet at 120 BPM; the loop is set in seconds, so it does not follow the song's tempo.</p>
+
+<h3 id="presets">Presets</h3>
+<p>The <strong>FM</strong> category of the factory presets holds FM Electric Piano, FM Glass Bells, FM Slap Bass, FM Brass Section and Evolving FM Pad, each a starting point on layer A with a room, and <strong>FM Drum Kit</strong>: four layers split by key, a kick up to C#2, a snare on D2 to E2, a closed hat on F2 to A2 and an open hat from A#2. The <strong>Neuro</strong> category wires the Index to be played:</p>
+<ul>
+<li><strong>Neuro Wheel</strong>: the mod wheel on Index, Macro 1 on Feedback.</li>
+<li><strong>Growl Wobble</strong>: an LFO at 1/8 and the mod wheel on Index.</li>
+<li><strong>Reese Drift</strong>: two unison copies, a slow free LFO and the mod wheel on Index.</li>
+<li><strong>Talking Growl</strong>: an LFO at 1/8T and Macro 1 on Index.</li>
+<li><strong>Screech Lead</strong>: the mod wheel on Index, aftertouch on Feedback.</li>
+<li><strong>Crushed Wheel</strong>: the mod wheel on Index.</li>
+</ul>
+<p>FM layers also play in the <strong>Ensemble Layers</strong> preset Cinematic Pulse Layers, and in the <strong>Analog</strong> category's FM Bongo Gate, Marimba Ping and Vactrol Rain, where the layer's low-pass gate shapes an FM starting point.</p>
+
+<h2 id="tips">Tips</h2>
+<ul>
+<li>Start from Init and raise one modulator's Level with its ratio at 1, then 2, then 3: you hear each ratio's harmonic family.</li>
+<li>A short Decay and low Sustain on a modulator, with the carrier held, gives a bright attack that settles: the shape of most FM keys and basses.</li>
+<li>Key Scale slightly up keeps bright patches from turning harsh at the top of the keyboard.</li>
+<li>For a tuned growl that stays in key at extreme modulation, turn on <strong>TZ</strong> on the carrier.</li>
+<li>To modulate one layer by another, rather than operators within a layer, see <a href="cross-modulation.html">Cross-Modulation and Series Routing</a>.</li>
+</ul>

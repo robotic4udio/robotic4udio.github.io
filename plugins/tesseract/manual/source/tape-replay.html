@@ -1,0 +1,91 @@
+<p class="modelled-on">Modelled on Streetly Electronics Mellotron M400</p>
+<p class="modelled">Mellotron and Streetly Electronics are trademarks of their respective owners. They are used only to identify the instrument studied; Robotic Audio is not affiliated with, sponsored or endorsed by them.</p>
+<p class="lead">Tape Replay is a tape-replay keyboard modelled as its mechanism: a strip of tape for every key, pressed onto a replay head by a pad and pulled past it by a capstan. Its tapes are recorded from Tesseract's own sounds or from the layer's sample map; nothing is copied from an original machine.</p>
+
+<h2 id="what-it-is">What It Is</h2>
+<p>Tape-replay keyboards of the 1960s and 1970s held a strip of recorded tape under every key. A key pressed the strip against a head while a capstan pulled it along; at the strip's end the note stopped, and a spring wound it back. Their flutes, strings and choirs, with the wobble and wear of the mechanism, are a sound of their own.</p>
+<p>In Tesseract each key has its own strip of tape, 8 seconds long, with three tracks side by side. Pressing a key brings a pressure pad down on the tape and a pinch roller grips it against the turning capstan. Holding the key plays the strip; at its end the tape stops, and the note with it. Let go, a spring winds the strip back. A key played again before it has wound all the way back starts where its strip has reached.</p>
+<ul>
+<li>The frame has 35 strips, G2 to F5. Keys outside that range fold in by octaves.</li>
+<li>The tape starts from rest and comes up to speed through the roller's grip: each note starts with a small scoop in pitch and a bloom as the pad closes. <strong>Velocity</strong> is how fast the key lever moves, so how fast the pad comes down. It never sets the level; the factory presets have velocity off.</li>
+<li>One capstan turns for every key on the layer. <strong>OCT</strong> and <strong>SEMI</strong> move the key (its strip); <strong>FINE</strong> and the pitch bend change the motor's speed, moving every note together. Per-note pitch (MPE bends, the matrix's Pitch) doesn't reach it.</li>
+<li>The capstan's run-out, the pinch rollers' run-out and the flywheel's belt give flutter and wow. Each key runs at a slightly different speed of its own.</li>
+<li><strong>UNISON</strong> is hidden: one strip a key. The amp envelope is off in every starting point and preset; the strip's end and the pad's lift end a note.</li>
+</ul>
+<h3 id="tapes">Recording the Tapes</h3>
+<p>A track is recorded the first time it is wanted: each key's note is played through Tesseract's own sound for that source, held for the strip's length, and recorded through a model of tape saturation onto the strip. This happens in the background; until it is done the layer is silent, and the drawing shows a progress bar under <strong>RECORDING THE TAPES</strong>. Only the track the station reads is recorded; switching to another track records that one.</p>
+<p>The sources, chosen per track on the EDIT page: <strong>Sample Map</strong> (the layer's own samples, each key's zone at velocity 100), <strong>Strings</strong>, <strong>Cellos</strong>, <strong>Flutes</strong>, <strong>Choir</strong>, <strong>Boys Choir</strong>, <strong>Clarinet</strong>, <strong>Oboe</strong>, <strong>Brass</strong>, <strong>String Machine</strong> and <strong>Vibes</strong>.</p>
+<div class="note"><p>Sample Map tapes are recorded again whenever the map changes. A map that is still loading waits. With no samples on the layer, the Strings are recorded in their place until you drop samples on it (<a href="sample-map.html">The Sample Map Editor</a>).</p></div>
+<figure><img src="images/tape-replay-edit.jpg" alt="The Tape Replay EDIT page: the tape frame over the keyboard, the three tracks, capstan, pad, return spring and preamp below; the TRACKS section with its three sources"><figcaption>The TAPE REPLAY page for Tape Flutes: THE TAPE FRAME (station 2: strings, flutes, choir), the tracks, capstan, pad, return and preamp, and TRACKS naming each track's source.</figcaption></figure>
+
+<h2 id="controls">Its Controls</h2>
+<dl class="params">
+<dt>Track</dt><dd>In the ENGINE card's title: the station, which of the strips' three tracks the heads read. <span class="range">1, 2, 3</span></dd>
+<dt>TONE</dt><dd>The replay amplifier's tone control, an RC treble cut from dark (1.5 kHz) to open (16 kHz). (The layer's Position.)</dd>
+<dt>PRESSURE</dt><dd>The pressure pads' springs. Firmer pads close faster on the head (less scoop, a quicker bloom) and sit closer (brighter). (The layer's Shape.)</dd>
+<dt>WEAR</dt><dd>The tapes and pads worn: more spacing at the head (duller), dropouts and more flutter. <span class="range">0–100 %, 20 % by default</span></dd>
+<dt>OCT, SEMI, FINE</dt><dd>The key and the motor's speed (see above).</dd>
+</dl>
+
+<h2 id="edit-page">Its EDIT Page</h2>
+<p>Press <strong>EDIT</strong> on the layer for the machine's voicing, in the frame shared with the other modelled engines (<a href="physical-models.html#edit-page">the EDIT page</a>). The drawing shows the frame from the front, each strip drawn as far out as it is and winding back after key up, and the mechanism from the side.</p>
+<h3 id="edit-tracks">TRACKS</h3>
+<dl class="params">
+<dt>Track 1, Track 2, Track 3</dt><dd>The source each track was recorded from (the list above). <span class="range">Strings, Flutes and Choir by default</span></dd>
+</dl>
+<h3 id="edit-transport">TRANSPORT</h3>
+<dl class="params">
+<dt>Capstan</dt><dd>Its diameter, which sets the once-round flutter's rate.</dd>
+<dt>Flutter</dt><dd>The capstan's run-out.</dd>
+<dt>Wow</dt><dd>The flywheel's belt: a slow speed error about once a second.</dd>
+<dt>Drift</dt><dd>The motor's slow wander.</dd>
+<dt>Pinch Rollers</dt><dd>Each key's roller's run-out.</dd>
+<dt>Key Spread</dt><dd>Each key's own speed, fixed per key. <span class="range">0–25 ct</span></dd>
+</dl>
+<h3 id="edit-pads">PADS</h3>
+<dl class="params">
+<dt>Pad Time</dt><dd>How long a pad takes to press the tape onto the head at a firm, quick key: the attack's bloom.</dd>
+<dt>Lift</dt><dd>How far the tape rests off the head before the pad presses it.</dd>
+<dt>Contact</dt><dd>The spacing left with the pad down: the top end.</dd>
+<dt>Grip</dt><dd>How long the tape takes to reach the capstan's speed: the onset's pitch scoop.</dd>
+</dl>
+<p>The section also holds Pressure.</p>
+<h3 id="edit-return">RETURN</h3>
+<dl class="params">
+<dt>Return</dt><dd>How long the spring takes to wind a whole strip back. <span class="range">0.2–4 s</span></dd>
+</dl>
+<h3 id="edit-heads">HEADS &amp; AMP</h3>
+<dl class="params">
+<dt>Hiss</dt><dd>The tape's hiss off a running strip. <span class="range">−90 to −40 dB</span></dd>
+<dt>Preamp</dt><dd>The replay preamp's drive. <span class="range">−12 to +18 dB</span></dd>
+<dt>Dropouts</dt><dd>How often a worn tape lifts off the head for a moment, with Wear.</dd>
+</dl>
+<p>The section also holds Wear and Tone.</p>
+<h3 id="edit-curves">Curves and Snapshots</h3>
+<p><strong>ACROSS THE KEYS</strong> has the Level and Tuning curves. <strong>SNAPSHOTS</strong>: As Built, Fresh Service, Tired Machine, Soft Pads, Quick Return, Slow Return, Hot Preamp.</p>
+
+<h2 id="how-it-differs">How It Differs</h2>
+<p>Tape Replay plays recordings, not a model of an instrument's sound: each track holds another engine's note, or your own samples, shaped by the mechanism. Notes stop at the strip's end, 8 seconds in, and a key replayed early starts part-way. The <a href="sampler.html">Sampler</a> plays the same samples without the tape and its limits. Choose Tape Replay for flutes, choirs and strings with the wobble, scoop and wear of a tape machine.</p>
+
+<h2 id="starting-points">Starting Points and Presets</h2>
+<h3 id="engine-menu">In the Engine Menu</h3>
+<p>The engine menu's <strong>Tape Replay</strong> submenu starts with <strong>Tape Replay (as set)</strong>, which chooses the engine and keeps its settings as they are, then lists its starting points under these headings:</p>
+<table>
+  <thead><tr><th>Category</th><th>Starting points</th></tr></thead>
+  <tbody>
+    <tr><td>Strings</td><td>Tape Strings, Tape Cellos, String Machine Tape</td></tr>
+    <tr><td>Woodwinds</td><td>Tape Flutes, Tape Clarinet, Tape Oboe</td></tr>
+    <tr><td>Choir</td><td>Tape Choir, Tape Boys Choir</td></tr>
+    <tr><td>Brass</td><td>Tape Brass</td></tr>
+    <tr><td>Mallets</td><td>Tape Vibes</td></tr>
+    <tr><td>Character</td><td>Worn Tapes, Soft Pads, Sample Map Tapes (the layer's own map on track 1)</td></tr>
+  </tbody>
+</table>
+<p>Factory presets (category Analog, a reverb in layer A's rack): Tape Flutes, Tape Choir, Tape Strings 3-Track, Worn Tape Cellos, Tape Brass.</p>
+
+<h2 id="tips">Tips</h2>
+<ul>
+<li>Put three sources on the three tracks and switch Track while playing to change sound; only the track read is recorded, so the first switch to a new track waits for its tapes.</li>
+<li>Drop your own samples on the layer and choose Sample Map for a track to hear them through the mechanism.</li>
+<li>Raise WEAR for an older machine; the Fresh Service snapshot takes the flutter, wow and dropouts down.</li>
+</ul>

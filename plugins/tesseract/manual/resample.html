@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Resampling · Tesseract User Manual</title>
+<link rel="stylesheet" href="manual.css">
+</head>
+<body>
+<header class="topbar">
+  <button class="menu" aria-label="Contents">☰</button>
+  <a class="brand" href="index.html"><svg class="mark" viewBox="0 0 153.33 100" aria-hidden="true"><defs><linearGradient id="ra-mark" x1="0" y1="0" x2="1" y2="0.09"><stop offset="0" style="stop-color:var(--mark-from,#ff3b0a)"/><stop offset="1" style="stop-color:var(--mark-to,#ffb23e)"/></linearGradient></defs><path fill="url(#ra-mark)" fill-rule="evenodd" d="M0 50L0 0L34.55 0C71.85 0 71.3 -0.02 75.69 1.48C81.41 3.43 85.99 6.97 89.8 12.36C90.88 13.89 93.34 17.33 95.28 20C101.56 28.67 124.77 60.64 126.25 62.64C127.04 63.71 128.99 66.4 130.6 68.61C132.21 70.83 137.98 78.74 143.43 86.2C148.88 93.66 153.33 99.82 153.33 99.89C153.33 99.95 133.18 99.97 108.54 99.93L63.75 99.86L61.1 98.56C56.36 96.24 56.3 96.18 31.86 70.02C23.41 60.97 23.19 60.62 23.19 55.97C23.19 53.06 23.24 52.81 24.12 51.03C25.71 47.79 28.53 45.52 32.09 44.59C33.47 44.23 36.3 44.17 50.13 44.16C68.18 44.16 68.75 44.11 71.97 42.49C74.42 41.25 76.87 38.73 78.15 36.11C82.26 27.75 77.44 17.6 68.47 15.7C66.84 15.35 62.45 15.29 40.9 15.28L15.28 15.28L15.28 57.64L15.28 100L7.64 100L0 100L0 50ZM123.89 85.97C123.89 85.86 116.91 76.19 108.75 65C106.82 62.36 103.07 57.17 97.4 49.31C95.31 46.4 93.31 43.66 92.96 43.2L92.32 42.38L91.43 44.04C88.58 49.37 83.12 54.37 77.63 56.65C72.85 58.64 72.42 58.7 60 58.87C51.79 58.99 48.59 59.12 48.15 59.37C46.04 60.58 46.1 61.85 48.4 64.4C53.32 69.86 67.88 84.71 68.7 85.1C69.22 85.34 69.94 85.66 70.31 85.81C70.99 86.08 123.89 86.24 123.89 85.97Z"/></svg><span class="words"><span class="ra">ROBOTIC AUDIO</span><span class="product">Tesseract</span></span><span class="doc">User Manual</span></a>
+  <div class="search"><input id="search" type="search" placeholder="Search the manual" autocomplete="off" spellcheck="false" aria-label="Search the manual"><kbd>/</kbd><div class="results" hidden></div></div>
+</header>
+<div class="layout">
+<nav class="sidebar" aria-label="Contents"><ol class="chapters"><li class="chapter"><button class="chapter-title" aria-expanded="false"><span class="num">1</span>Introduction</button><ol class="pages"><li><a href="index.html">Welcome to Tesseract</a></li><li><a href="conventions.html">About This Manual</a></li></ol></li><li class="chapter"><button class="chapter-title" aria-expanded="false"><span class="num">2</span>Getting Started</button><ol class="pages"><li><a href="install.html">Installing Tesseract</a></li><li><a href="licence.html">Licence, Trial and Updates</a></li><li><a href="first-sound.html">A First Sound</a></li><li><a href="signal-flow.html">How Tesseract Makes Sound</a></li></ol></li><li class="chapter"><button class="chapter-title" aria-expanded="false"><span class="num">3</span>The Window</button><ol class="pages"><li><a href="window-overview.html">The Window and Its Pages</a></li><li><a href="header-menu.html">The Header and Its Menu</a></li><li><a href="looks.html">Looks and Zoom</a></li><li><a href="controls.html">Controls, Typed Values and Tooltips</a></li><li><a href="browser.html">The Browser</a></li><li><a href="presets.html">Presets and Searching</a></li><li><a href="undo.html">Undo</a></li></ol></li><li class="chapter open"><button class="chapter-title" aria-expanded="true"><span class="num">4</span>SYNTH</button><ol class="pages"><li><a href="layers.html">The Four Layers</a></li><li><a href="engines.html">Choosing an Engine</a></li><li><a href="oscillator.html">The ENGINE Card</a></li><li><a href="sample-map.html">The Sample Map Editor</a></li><li><a href="sampler-playback.html">Slices, Loops and Scrub</a></li><li><a href="auto-sampler.html">Auto-Sampling and One-Shot Instruments</a></li><li><a href="filters.html">Filters</a></li><li><a href="envelopes.html">Envelopes and the Low-Pass Gate</a></li><li><a href="layer-mix.html">MIX, RANGE and OUTPUT</a></li><li><a href="cross-modulation.html">Cross-Modulation and Series Routing</a></li><li class="active"><a href="resample.html">Resampling</a><ol class="sections"><li><a href="#opening">Opening RESAMPLE</a></li><li><a href="#source">SOURCE</a></li><li><a href="#notes">NOTES</a></li><li><a href="#length">LENGTH</a></li><li><a href="#target">TARGET</a></li><li><a href="#render">RENDER</a></li><li><a href="#what-the-layer-becomes">What the Target Layer Becomes</a></li><li><a href="#limits">Limits</a></li><li><a href="#uses">Uses</a></li></ol></li></ol></li><li class="chapter"><button class="chapter-title" aria-expanded="false"><span class="num">5</span>Synthesis</button><ol class="pages"><li><a href="synthesis-engines.html">The Synthesis Engines</a></li><li><a href="additive.html">Additive</a></li><li><a href="chaos.html">Chaos</a></li><li><a href="drum-machine.html">Drum Machine</a></li><li><a href="fm.html">FM</a></li><li><a href="formant.html">Formant</a></li><li><a href="noise.html">Noise</a></li><li><a href="phase-dist.html">Phase Dist</a></li><li><a href="spectral.html">Spectral</a></li><li><a href="speech.html">Speech</a></li><li><a href="supersaw.html">Supersaw</a></li><li><a href="virtual-analog.html">Virtual Analog</a></li><li><a href="wavetable.html">Wavetable</a></li></ol></li><li class="chapter"><button class="chapter-title" aria-expanded="false"><span class="num">6</span>Samples</button><ol class="pages"><li><a href="granular.html">Granular</a></li><li><a href="sampler.html">Sampler</a></li></ol></li><li class="chapter"><button class="chapter-title" aria-expanded="false"><span class="num">7</span>Physical</button><ol class="pages"><li><a href="physical-models.html">Physical Models and EDIT Pages</a></li><li><a href="brass.html">Brass</a></li><li><a href="choir.html">Choir</a></li><li><a href="drum-model.html">Drum Model</a></li><li><a href="electric-keys.html">Electric Keys</a></li><li><a href="electric-piano.html">Electric Piano</a></li><li><a href="free-reeds.html">Free Reeds</a></li><li><a href="harp.html">Harp &amp; Dulcimer</a></li><li><a href="mallets.html">Mallets</a></li><li><a href="objects.html">Objects</a></li><li><a href="organ.html">Organ</a></li><li><a href="percussion.html">Percussion</a></li><li><a href="physical-string.html">Physical String</a></li><li><a href="piano.html">Piano</a></li><li><a href="plucked.html">Plucked</a></li><li><a href="tine-piano.html">Tine Piano</a></li><li><a href="strings.html">Strings</a></li><li><a href="woodwinds.html">Woodwinds</a></li></ol></li><li class="chapter"><button class="chapter-title" aria-expanded="false"><span class="num">8</span>Analog</button><ol class="pages"><li><a href="analog-models.html">The Analog Models</a></li><li><a href="acid-line.html">Acid Line</a></li><li><a href="dco-poly.html">DCO Poly</a></li><li><a href="divide-down-poly.html">Divide-Down Poly</a></li><li><a href="dual-layer-poly.html">Dual Layer Poly</a></li><li><a href="duo-mono.html">Duo Mono</a></li><li><a href="ladder-mono.html">Ladder Mono</a></li><li><a href="modular.html">Modular</a></li><li><a href="pedal-bass.html">Pedal Bass</a></li><li><a href="poly-mod.html">Poly Mod</a></li><li><a href="screaming-mono.html">Screaming Mono</a></li><li><a href="semi-modular.html">Semi-Modular</a></li><li><a href="stack-poly.html">Stack Poly</a></li><li><a href="state-variable.html">State Variable</a></li><li><a href="twin-poly-8.html">Twin Poly 8</a></li><li><a href="wave-scanner.html">Wave Scanner</a></li><li><a href="string-ensemble.html">String Ensemble</a></li><li><a href="tape-replay.html">Tape Replay</a></li><li><a href="theremin.html">Theremin</a></li><li><a href="ondes-martenot.html">Ondes Martenot</a></li></ol></li><li class="chapter"><button class="chapter-title" aria-expanded="false"><span class="num">9</span>Chip</button><ol class="pages"><li><a href="chip.html">The Chip Engine</a></li><li><a href="chip-sid-6581.html">SID 6581</a></li><li><a href="chip-sid-8580.html">SID 8580</a></li><li><a href="chip-nes-2a03.html">NES 2A03</a></li><li><a href="chip-game-boy.html">Game Boy</a></li><li><a href="chip-ay-3-8910.html">AY-3-8910</a></li><li><a href="chip-ym2149.html">YM2149</a></li><li><a href="chip-pokey.html">POKEY</a></li><li><a href="chip-paula.html">Paula (Amiga)</a></li><li><a href="chip-ym2612.html">YM2612 (FM)</a></li></ol></li><li class="chapter"><button class="chapter-title" aria-expanded="false"><span class="num">10</span>Tal</button><ol class="pages"><li><a href="tal-engine.html">Tal</a></li></ol></li><li class="chapter"><button class="chapter-title" aria-expanded="false"><span class="num">11</span>GLOBAL</button><ol class="pages"><li><a href="global.html">The GLOBAL Page</a></li><li><a href="voices.html">Voices, Trigger and Glide</a></li></ol></li><li class="chapter"><button class="chapter-title" aria-expanded="false"><span class="num">12</span>MOD</button><ol class="pages"><li><a href="modulators.html">Modulators</a></li><li><a href="matrix.html">The Matrix and Right-Click Routing</a></li><li><a href="morph-macros.html">Morph and Macros</a></li></ol></li><li class="chapter"><button class="chapter-title" aria-expanded="false"><span class="num">13</span>MIX</button><ol class="pages"><li><a href="mix-page.html">The MIX Page</a></li><li><a href="effects.html">Inserts, Auxes and Effect Editors</a></li><li><a href="effect-list.html">The Effects</a></li></ol></li><li class="chapter"><button class="chapter-title" aria-expanded="false"><span class="num">14</span>PLAY</button><ol class="pages"><li><a href="play-page.html">The PLAY Page</a></li><li><a href="players.html">Players</a></li><li><a href="ensemble-player.html">The Ensemble Player</a></li><li><a href="mpe.html">MIDI, MPE and Keyswitches</a></li></ol></li><li class="chapter"><button class="chapter-title" aria-expanded="false"><span class="num">15</span>MULTI</button><ol class="pages"><li><a href="multi.html">Multis</a></li></ol></li><li class="chapter"><button class="chapter-title" aria-expanded="false"><span class="num">16</span>The AI</button><ol class="pages"><li><a href="ai-chat.html">Talking to the AI</a></li><li><a href="mcp.html">Your Own AI App (MCP)</a></li></ol></li><li class="chapter"><button class="chapter-title" aria-expanded="false"><span class="num">17</span>Reference</button><ol class="pages"><li><a href="cpu.html">CPU and Memory</a></li><li><a href="shortcuts.html">Keys and Mouse</a></li><li><a href="specifications.html">Specifications</a></li><li><a href="glossary.html">Glossary</a></li><li><a href="tal-reference.html">Tal Reference</a></li><li><a href="trademarks.html">Trademarks</a></li></ol></li></ol></nav>
+<main>
+<article>
+<div class="crumbs"><a href="index.html">Tesseract Manual</a><span>›</span>SYNTH</div>
+<h1>Resampling</h1>
+<p class="lead">RESAMPLE renders a layer as it sounds, or the whole patch, into samples that a layer plays again: a freeze of an expensive sound, a multisample of a patch, or a source for Granular or Additive. This page covers the RESAMPLE page and what it does to the layer it fills.</p>
+
+<h2 id="opening">Opening RESAMPLE</h2>
+<p>Click <strong>RESAMPLE</strong> in the OUTPUT card's title on the SYNTH page. The page, titled <strong>RESAMPLE / RENDER INTO SAMPLES</strong>, opens over the layer's page, set to render that layer into itself (a freeze), unless Whole Patch was chosen last time. <strong>DONE</strong> takes you back; a render carries on meanwhile.</p>
+<figure><img src="images/resample.jpg" alt="The RESAMPLE page: SOURCE, NOTES, LENGTH and TARGET cards and the RENDER card"><figcaption>The RESAMPLE page, set to render layer A as a multisample from C1 to C5 in 3-semitone steps into a Sampler layer.</figcaption></figure>
+
+<p>A copy of the synth renders the takes in the background: what plays now is not touched, and you can keep playing while it works. The settings are kept with the session, not with presets.</p>
+
+<h2 id="source">SOURCE</h2>
+<dl class="params">
+  <dt>Source</dt><dd>What is rendered: Layer A, B, C or D as it sounds (its engine, filters, envelopes), or the Whole Patch. A layer is rendered alone: the other layers off, except one that cross-modulates it (kept, but silent) and those feeding it in series. The whole patch is rendered as it plays, every layer, the global stage and the morph included.</dd>
+  <dt>Effects</dt><dd>On: a layer's own inserts are in the takes; for the whole patch, the auxes and the master rack too. Off: dry.</dd>
+  <dt>Replace</dt><dd>On: what the takes now hold stops playing itself (the source layer, or for the whole patch the other layers, the global stage and morph; effects already in the takes switched off), so the patch sounds as before, now from samples.</dd>
+  <dt>Tempo</dt><dd>The tempo that synced LFOs and effects follow while rendering. <span class="range">20–300 BPM, default 120</span></dd>
+</dl>
+
+<h2 id="notes">NOTES</h2>
+<p>A strip of keys under the card shows the notes rendered, bright, and the keys each covers.</p>
+<dl class="params">
+  <dt>Notes</dt><dd>Single Note, or Multisample: a root every Step keys from Low to High, each played over the keys around it. Default Multisample.</dd>
+  <dt>Note</dt><dd>With Single Note: the one note rendered; it plays over every key. <span class="range">default C3</span></dd>
+  <dt>Low</dt><dd>The lowest root rendered. <span class="range">default C1</span></dd>
+  <dt>High</dt><dd>The highest key a root may sit on. <span class="range">default C5</span></dd>
+  <dt>Step</dt><dd>Keys between roots: 1 every key, 3 a minor third, 12 an octave. Fewer roots render faster, each stretched further. <span class="range">1–24 st, default 3</span></dd>
+  <dt>Velocities</dt><dd>One layer of takes, or two: a soft layer under the loud one, for engines whose sound changes with velocity.</dd>
+  <dt>Velocity</dt><dd>The velocity the notes are played at (with two, the loud layer's). <span class="range">1–127, default 100</span></dd>
+  <dt>Soft</dt><dd>The soft layer's velocity, with two velocities. <span class="range">1–127, default 50</span></dd>
+</dl>
+
+<h2 id="length">LENGTH</h2>
+<dl class="params">
+  <dt>Hold</dt><dd>How long each note is held before it is let go. <span class="range">0.05–30 s, default 2 s</span></dd>
+  <dt>Tail</dt><dd>After the note is let go: Until Silence (until the sound, effect tails too, stays below −80 dB, at most 30 s) or Set Time.</dd>
+  <dt>Tail Time</dt><dd>How long the tail is rendered with Set Time. <span class="range">0–30 s</span></dd>
+  <dt>Playback</dt><dd>For the Sampler. One Shot plays each take out whatever the key does: hits, plucks. Loop loops the held part while the key is down and plays the tail when it is let go: pads, strings, organs.</dd>
+</dl>
+
+<h2 id="target">TARGET</h2>
+<p>The card says how many takes the settings make and about how much sound there is to render.</p>
+<dl class="params">
+  <dt>Layer</dt><dd>The layer the takes go to. It is set to play them as rendered (below).</dd>
+  <dt>Engine</dt><dd>Sampler plays the takes; Granular makes grains of them; Additive resynthesises the middle note's take into partials.</dd>
+  <dt>Format</dt><dd>FLAC or WAV, both 24 bit, kept in your Samples folder under Resampled.</dd>
+</dl>
+<p>A field the other settings don't use shows <em>-</em> and is greyed: Note with Multisample, Low, High and Step with Single Note, Soft with one velocity, Tail Time with Until Silence, Playback for Granular and Additive.</p>
+
+<h2 id="render">RENDER</h2>
+<ol class="steps">
+  <li>Set SOURCE, NOTES, LENGTH and TARGET.</li>
+  <li>Click <strong>RENDER</strong>. The status line and progress bar follow it; the key reads <strong>CANCEL</strong> meanwhile. CANCEL stops it, keeping nothing; closing the plugin mid-render deletes what was half made.</li>
+  <li>When it finishes, the takes are put into the target layer. The overview draws each take's outline low to high, the held part lit and a line where it was let go.</li>
+  <li>Drag the takes out (<strong>DRAG OUT 12 TAKES</strong>) into your DAW or the Finder, or click <strong>SHOW</strong> to open their folder.</li>
+</ol>
+<p>The files go into Samples / Resampled / <em>patch source date time</em>, one file a note and velocity. A take that would peak over full scale is brought down and its zone's gain gives the level back.</p>
+
+<h2 id="what-the-layer-becomes">What the Target Layer Becomes</h2>
+<p>The target layer is made neutral so it plays the takes as they were rendered: Filter 1 and Filter 2 off, drive 0, level 0 dB, pan centre, tuning 0, full key and velocity ranges, no cross-modulation, its output to the mix, an amp envelope with a 0.5 ms attack and full sustain.</p>
+<ul>
+  <li><strong>Sampler</strong>: each root over the keys halfway to its neighbours, each velocity over its half. One Shot takes play out (the layer rings out past the key). Loop builds a sustain loop in the middle of each take's held part (on zero crossings, crossfaded) and a release group that plays the take's tail when the key is let go.</li>
+  <li><strong>Granular</strong>: Scan set on the middle of the held part, the level raised to match the takes.</li>
+  <li><strong>Additive</strong>: the loudest take of the middle root analysed into partials (<a href="additive.html">Additive and Resynthesis</a>), the level matched.</li>
+</ul>
+<p>With Replace on, a source layer other than the target is switched off; the target's own inserts are switched off when their sound is in the takes, else the source's inserts are copied onto it, and its sends are the source's.</p>
+
+<h2 id="limits">Limits</h2>
+<ul>
+  <li>Each note is rendered from the start, as if the song were stopped: synced LFOs start from the first beat for every note, and the PLAY page's note effects (arpeggios, chords) are left out.</li>
+  <li>A loop's join is found on zero crossings in the held part; a sound that keeps evolving may pulse slightly at the loop. Pick a longer Hold, or use One Shot.</li>
+  <li>The release tail always starts where the render let the note go; a note released earlier hands over to it smoothly rather than releasing from where it is.</li>
+  <li>Modulation the matrix sends to the target layer (its Level, Position and so on) still moves it after the render; remove those routes if the takes should play untouched.</li>
+</ul>
+
+<h2 id="uses">Uses</h2>
+<ul>
+  <li><strong>Freeze</strong> a heavy layer (a physical model with many voices, a long Tal program) into a Sampler layer that costs little to play.</li>
+  <li><strong>Layer on layer</strong>: render Whole Patch into one layer, then use the other three to build on it.</li>
+  <li><strong>New material</strong>: render a bowed or sung note, then choose Granular or Additive to take it apart.</li>
+  <li>To sample an instrument outside Tesseract, use the <a href="auto-sampler.html">auto-sampler</a>.</li>
+</ul>
+
+<nav class="pager"><a class="prev" href="cross-modulation.html"><span>Previous</span>Cross-Modulation and Series Routing</a><a class="next" href="synthesis-engines.html"><span>Next</span>The Synthesis Engines</a></nav>
+</article>
+<footer>Tesseract 0.1.0 User Manual · Robotic Audio</footer>
+</main>
+<aside class="onpage"><div class="label">On this page</div><ol><li class="l2"><a href="#opening">Opening RESAMPLE</a></li><li class="l2"><a href="#source">SOURCE</a></li><li class="l2"><a href="#notes">NOTES</a></li><li class="l2"><a href="#length">LENGTH</a></li><li class="l2"><a href="#target">TARGET</a></li><li class="l2"><a href="#render">RENDER</a></li><li class="l2"><a href="#what-the-layer-becomes">What the Target Layer Becomes</a></li><li class="l2"><a href="#limits">Limits</a></li><li class="l2"><a href="#uses">Uses</a></li></ol></aside>
+</div>
+<script src="search-index.js"></script>
+<script src="manual.js"></script>
+</body>
+</html>

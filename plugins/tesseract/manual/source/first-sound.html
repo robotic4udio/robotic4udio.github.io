@@ -1,0 +1,31 @@
+<p class="lead">A walk through the essentials: loading Tesseract, choosing presets, building a sound of two layers and saving it. Each step links to the page that covers it in full.</p>
+
+<h2 id="load-tesseract">Load Tesseract</h2>
+<ol class="steps">
+<li>In your host, put Tesseract on an instrument (MIDI) track. In the standalone application, choose your audio and MIDI devices in its options; the keyboard strip under the window plays it with the mouse.</li>
+<li>Play a few notes. The Default preset is one Virtual Analog layer, a sawtooth through an open filter.</li>
+</ol>
+
+<h2 id="choose-a-preset">Choose a Preset</h2>
+<ol class="steps">
+<li>Click the preset name in the header: the browser opens at it, among the presets. Click a preset there to hear it, double-click it to load it, or step through them with the arrows at the browser's top.</li>
+<li>For a wider view, open the browser with the folder at the left of the page tabs. Its <strong>Presets</strong> list can be searched by name, tag and character ("warm pad", "pluck", "choir"); a click auditions a preset, a double-click loads it. See <a href="browser.html">The Browser</a> and <a href="presets.html">Presets and Searching</a>.</li>
+<li>Any change to a preset marks its name with an asterisk until you save it. <kbd>Cmd</kbd>+<kbd>Z</kbd> undoes changes and preset loads alike. See <a href="undo.html">Undo</a>.</li>
+</ol>
+
+<h2 id="build-a-sound">Build a Sound of Two Layers</h2>
+<ol class="steps">
+<li>Load <strong>Default</strong> from the browser. On the <strong>SYNTH</strong> page, layer A's tab is selected, and its cards fill the page.</li>
+<li>Open the engine menu in the <strong>ENGINE</strong> card's title and choose an engine, for example <strong>Synthesis › Supersaw</strong>. The display shows the new waveform. The arrows and the name under the title step through that engine's starting points, sounds for the oscillator alone. See <a href="engines.html">Choosing an Engine</a>.</li>
+<li>Turn <strong>CUTOFF</strong> in the <strong>FILTER</strong> card down and <strong>ENV</strong> up: the filter envelope now opens the filter on each note. Drag the points of the <strong>FILTER ENVELOPE</strong> graph to shape it. See <a href="filters.html">Filters</a>.</li>
+<li>Click the cube at the left of layer B's tab to switch it on, then click the tab to show its page. Choose a different engine for it, for example <strong>Physical › Choir</strong>.</li>
+<li>Balance the two with each tab's level bar, or with <strong>LEVEL</strong> in each layer's <strong>MIX</strong> card. Use <strong>RANGE</strong> to put a layer on part of the keyboard only.</li>
+<li>Open the <strong>MOD</strong> page and right-click any knob on the SYNTH page (Cutoff, Position, Level...) to route a modulator or a macro to it. See <a href="matrix.html">The Matrix and Right-Click Routing</a>.</li>
+<li>On the <strong>MIX</strong> page, raise a layer's <strong>Send B</strong> to put it in Aux B's reverb.</li>
+</ol>
+
+<h2 id="save-it">Save It</h2>
+<p>Click <strong>SAVE</strong> at the top of the browser, name the preset and choose a category. It is saved in your presets folder and appears under User in the preset menu and the browser. See <a href="presets.html">Presets and Searching</a>.</p>
+
+<h2 id="describe-it-instead">Describe It Instead</h2>
+<p>With the AI connected (<strong>Menu › AI › API Connection...</strong>), the <strong>&gt;_</strong> button in the header opens a chat: describe a sound ("a breathy flute over a slow string pad, the strings only below C3") and the AI sets up the layers, listens to the result and refines it. Every change it makes is one undo step. See <a href="ai-chat.html">Talking to the AI</a>.</p>

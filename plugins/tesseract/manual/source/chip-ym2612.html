@@ -1,0 +1,61 @@
+<p class="modelled-on">Modelled on Yamaha YM2612</p>
+<p class="modelled">Yamaha and YM2612 are trademarks of Yamaha Corporation. They are used only to identify the chip studied; Robotic Audio is not affiliated with, sponsored or endorsed by Yamaha.</p>
+<p class="lead">The YM2612 (FM) chip type plays the FM chip of a late-1980s 16-bit games console: four sine operators in eight algorithms, operator 1's feedback, the chip's four-rate envelopes and its LFO, with the grit of its converter. The controls shared by every chip are on <a href="chip.html">The Chip Engine</a>.</p>
+
+<h2 id="what-it-is">What It Is</h2>
+<p>The YM2612 had six FM channels, each four operators joined in one of eight algorithms. Its basses, brass and metallic leads are bright and punchy, with a slightly gritty edge from its 9-bit converter.</p>
+<p>Tesseract computes each operator as the chip did: a sine read from a log-sine table, the envelope and level added in that log domain, then turned back into a 13-bit value; the modulator moves the carrier's phase; the envelope runs on the chip's four rates over a 96 dB range. The channel's sum goes out through the 9-bit converter, whose ladder adds a little crossover distortion near zero when <strong>CHIP LIMITS</strong> is on.</p>
+<p>See the <a href="chip.html#what-it-is">Chip engine's picture</a> and <a href="chip.html#edit-page">its EDIT CHIP page</a>.</p>
+
+<h2 id="controls">Its Controls</h2>
+<p>On the YM2612, the layer's Position is <strong>Brightness</strong> and its Shape <strong>Feedback</strong>:</p>
+<dl class="params">
+<dt>Brightness (Position)</dt><dd>The modulators quieter or louder; at 50 % as set. Turned up, the sound gets brighter and harsher; an envelope on it in the matrix is an FM sweep.</dd>
+<dt>Feedback (Shape)</dt><dd>Operator 1's feedback, added to the channel's FEEDBACK.</dd>
+</dl>
+<p>The <strong>YM2612 CHANNEL</strong> card:</p>
+<dl class="params">
+<dt>ALGORITHM</dt><dd>How the four operators connect: which modulate which and which are heard. Few carriers give one bright, complex tone (basses, brass); many give an organ of simpler tones. The algorithm is drawn on the page. <span class="range">1 Stack, 2 Pair &gt; 3 &gt; 4, 3 Branch, 4 Branch 2, 5 Two Pairs, 6 One to Three, 7 Pair + 2, 8 Four Sines</span></dd>
+<dt>Feedback</dt><dd>Operator 1 modulates itself: from a pure sine through a saw-like buzz to noise at 7. <span class="range">0–7</span></dd>
+<dt>Vibrato</dt><dd>How far the chip's LFO wobbles the pitch, up to 80 cents. Set the FM LFO in the MACHINE card to hear it. <span class="range">0–7</span></dd>
+<dt>Tremolo</dt><dd>How far the LFO moves the level of operators with AM on, up to 11.8 dB. <span class="range">0–3</span></dd>
+<dt>OPERATORS</dt><dd>Opens the OPERATORS tab on the right.</dd>
+</dl>
+<p>The macros' fourth lane is <strong>ALGORITHM</strong>: the algorithm step by step.</p>
+
+<h2 id="edit-page">Its EDIT Page</h2>
+<p>The right-hand card's second tab, <strong>OPERATORS</strong>, has a card for each operator, titled <strong>Op 1</strong> to <strong>Op 4</strong> with <strong>Out</strong> for a carrier (heard) or <strong>Mod</strong> for a modulator in the current algorithm:</p>
+<dl class="params">
+<dt>Multiple</dt><dd>The operator's frequency as a multiple of the note's (x0.5 is a half). Whole numbers keep it harmonic. <span class="range">x0.5, x1 – x15</span></dd>
+<dt>Detune</dt><dd>A few cents up or down, more for high notes: two operators shimmer against each other. <span class="range">−3 to +3</span></dd>
+<dt>Level</dt><dd>The operator's total level, in 0.75 dB steps down from full. On a modulator, how bright; on a carrier, how loud. <span class="range">0 dB to −95.3 dB</span></dd>
+<dt>Attack</dt><dd>How fast the operator rises. <span class="range">0 (never) – 31 (at once)</span></dd>
+<dt>Decay 1</dt><dd>How fast it falls to the Sustain level. <span class="range">0–31</span></dd>
+<dt>Sustain</dt><dd>The level Decay 1 falls to, in 3 dB steps. <span class="range">0 (full) – 15 (silence)</span></dd>
+<dt>Decay 2</dt><dd>How fast it keeps falling while the key is held; 0 holds the Sustain level. <span class="range">0–31</span></dd>
+<dt>Release</dt><dd>How fast it fades after the key is let go. <span class="range">0–15</span></dd>
+<dt>Key Scale</dt><dd>How much faster the envelope runs on higher notes, as acoustic sounds do. <span class="range">0–3</span></dd>
+<dt>AM</dt><dd>The LFO's tremolo moves this operator's level (Tremolo sets how far).</dd>
+</dl>
+<p><strong>FM LFO</strong> in the MACHINE card sets the LFO's rate for every YM2612 layer: Off, or 3.98, 5.56, 6.02, 6.37, 6.88, 9.63, 48.1 or 72.2 Hz (<a href="chip.html#machine">MACHINE</a>).</p>
+
+<h2 id="how-it-differs">How It Differs</h2>
+<p>The <a href="fm.html">FM engine</a> is a free FM synthesizer of its own; the YM2612 is one chip's FM, its four sines, fixed algorithms, stepped rates and converter grit. Choose it for the punchy basses, brass and bells of 16-bit game music. It is the only chip type with FM; the other chips' tones are squares, waves or samples (<a href="chip.html#instruments">the chip types</a>).</p>
+
+<h2 id="starting-points">Starting Points and Presets</h2>
+<p>The YM2612 (FM) group of the starting points (18), each + AMP ENV:</p>
+<ul>
+<li>Basses: FM Synth Bass, FM Fat Bass, FM Slap Bass, FM Wood Bass, FM Growl Bass.</li>
+<li>Leads and brass: FM Saw Lead, FM Horn, FM 16-Bit Brass, FM Bell Lead, FM Flute Lead, FM Square Lead.</li>
+<li>Arpeggios and bells: FM Major Arp, FM Crystal Chimes (a chord drawn in the ARP macro).</li>
+<li>Drums and hits: FM Kick, FM Snare, FM Tom, FM Cowbell, FM Metal Clang.</li>
+</ul>
+<p>Factory preset: Chip YM2612 Bass (FM Fat Bass, played mono).</p>
+
+<h2 id="tips">Tips</h2>
+<ul>
+<li>Route an envelope to Brightness in the matrix for the classic FM bass whose brightness falls after the attack.</li>
+<li>Raise Feedback (or Shape) on a stacked algorithm for growl; at 7 operator 1 turns to noise, useful for snares and hats.</li>
+<li>Set Sustain to 15 and Decay 1 short on the carriers for plucks and drums; Decay 2 at 0 holds a sustained sound.</li>
+<li>Turn the FM LFO on and Vibrato up for the chip's own vibrato.</li>
+</ul>

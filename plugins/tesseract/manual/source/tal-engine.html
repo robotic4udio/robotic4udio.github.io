@@ -1,0 +1,141 @@
+<p class="lead">The Tal engine plays code. Tal is Robotic Audio's own audio language: a few lines describe an oscillator, a filter, an envelope, and every voice of the layer runs its own copy at the note's pitch. This page covers the engine on the layer page, the EDIT TAL page, its knobs, starting points and presets, the AI beside the code, and enough of the language to start writing.</p>
+
+<h2 id="how-tal-works">How the Tal Engine Works</h2>
+<p>A Tal layer holds a piece of code, kept with the preset. Each note starts a copy of that code on its voice and feeds it the note: its pitch, its gate (on while the key is held), its velocity and its expression. Whatever the code writes to <code>out</code> is the layer's sound. It then goes through the layer's drive, filters, amp envelope and effects like any engine.</p>
+<p>The code's <code>param</code> lines are its controls. The first eight number params become the layer's eight knobs, so a Tal layer is played and automated like any other.</p>
+<p>A new Tal layer starts with the <strong>Subtractive Saw</strong> code.</p>
+
+<h2 id="on-the-layer-page">On the Layer Page</h2>
+<p>Choose <strong>Tal</strong> from the engine menu (with Chip, after the groups). The ENGINE card then shows:</p>
+<figure><img src="images/tal-layer.jpg" alt="A Tal layer: its code in the ENGINE display and its named knobs Decay, Bright and Pick"><figcaption>Tal Karplus Harp: the layer's code in the display, its three knobs named by the code, EDIT TAL in the card's title.</figcaption></figure>
+
+<ul>
+<li>The code at a glance: its most telling lines, with params lit, and under them <strong>COMPILES</strong> with the number of params and objects (and <strong>POST</strong> when the code has a post line). If the code does not compile, its error shows instead; if a voice was stopped, <strong>STOPPED</strong>. Double-click it to open EDIT TAL.</li>
+<li><strong>EDIT TAL</strong> in the card's title.</li>
+<li>The starting points' bar over the code.</li>
+<li>Eight knobs: Position, Shape and Knob 3 in the first row, Knobs 4 to 8 with Drive in the second.</li>
+</ul>
+<p>Each knob takes the name, unit and range of the code's param it plays, and its tooltip is the param's description. Knobs the code does not use are greyed. A <code>parmenu</code> shows as a menu in its knob's place and a <code>partoggle</code> as a named switch, as on the EDIT TAL page.</p>
+<p>The layer's tab shows the code in small, brightening with the layer's sound.</p>
+
+<h2 id="edit-tal">The EDIT TAL Page</h2>
+<p><strong>EDIT TAL</strong> opens the code in full over the layer page; <strong>DONE</strong> returns. Its title holds the starting points' bar, <strong>EXAMPLES</strong>, <strong>&gt;_</strong> (when the AI is available) and DONE. Below are two cards.</p>
+<figure><img src="images/tal-page.jpg" alt="The EDIT TAL page: the code with each line's share of the time at the right, and the KNOBS card with Decay, Bright and Pick"><figcaption>EDIT TAL for Tal Karplus Harp: the code (its three params become the first three knobs), each line's share of the time at the right, the KNOBS below; &gt;_, EXAMPLES and DONE in the title.</figcaption></figure>
+
+<h3 id="code">CODE</h3>
+<p>A code editor with line numbers, made for Tal:</p>
+<ul>
+<li><strong>Completion</strong> of object names, arguments and choices as you type.</li>
+<li><strong>Hover help</strong> on any object.</li>
+<li><strong>Errors</strong> shown on their lines.</li>
+<li><strong>Each line's share</strong> of the time the code takes, and values probed from the first voice as it plays.</li>
+</ul>
+<p>The code compiles once typing has rested for a moment. Code that does not compile is refused: its errors show, and the last good code goes on playing, so you can edit while a note sounds. An edit to a number swaps in at once. An edit that adds or removes objects while the layer sounds dips the voices briefly, without a click.</p>
+<p>The status line under the code shows the cost: <strong>A VOICE: x % OF A CORE</strong>, what one voice of this code takes, measured as it plays. Multiply by the notes you hold for the layer's share.</p>
+<p><kbd>Cmd</kbd>+<kbd>Z</kbd> in the editor undoes your typing first, then steps back through the plugin's own history (see <a href="undo.html">Undo</a>). Code changed elsewhere, by a preset or the AI, shows when you are not typing.</p>
+<h3 id="knobs">KNOBS</h3>
+<p>All eight knobs, named after the code's params, with any menus and toggles in their places. Every knob takes right-click routes to the matrix.</p>
+<h3 id="examples">EXAMPLES</h3>
+<p><strong>EXAMPLES</strong> offers the starting points, then Tal's own synth examples that read the voice. Choosing one replaces the code and sets the knobs to its params' defaults.</p>
+
+<h2 id="knob-values">Knobs, Presets and the Host</h2>
+<ul>
+<li>Knob 1 and 2 are the layer's Position and Shape; Knobs 3 to 8 are parameters of their own. All eight are matrix destinations (Knobs 3 to 8 in the layer's Knobs group of <a href="matrix.html">the matrix</a>).</li>
+<li>Each knob moves along its param's range and taper. The host sees each as 0–100 %; the plugin shows the param's own units.</li>
+<li>When you edit the code, a param that was there before keeps its value (matched by name); a new one starts at its default. A preset or session loads its code and its knob values together.</li>
+<li>Menu choices are saved by name, so a list that changes keeps the choice.</li>
+<li>Only the first eight number params are knobs. More can be written, but stay at their defaults.</li>
+</ul>
+
+<h2 id="the-voice">What the Code Receives and Sends</h2>
+<table>
+<thead><tr><th>Name</th><th>What it is</th></tr></thead>
+<tbody>
+<tr><td><code>voice.freq</code></td><td>The note's frequency in Hz, with the layer's Oct, Semi and Fine, the matrix's Pitch and the bends in it.</td></tr>
+<tr><td><code>voice.note</code></td><td>The note number.</td></tr>
+<tr><td><code>voice.gate</code></td><td>1 while the key is held, 0 after: feed it to an envelope.</td></tr>
+<tr><td><code>voice.velocity</code></td><td>The note's velocity, 0 to 1, through the layer's velocity curve.</td></tr>
+<tr><td><code>voice.pressure</code></td><td>The note's own pressure (MPE), else the channel's aftertouch.</td></tr>
+<tr><td><code>voice.slide</code></td><td>The note's slide (CC 74 in MPE).</td></tr>
+<tr><td><code>voice.bend</code></td><td>The pitch bend.</td></tr>
+<tr><td><code>song.rate</code>, <code>song.tempo</code></td><td>The sample rate and the song's tempo.</td></tr>
+<tr><td><code>out</code></td><td>The voice's sound. With <code>out2</code> as well, <code>out</code> plays left and <code>out2</code> right.</td></tr>
+<tr><td><code>out.mod</code></td><td>Up to four modulation outputs per voice, which appear in the matrix as the sources <strong>Tal Out 1</strong> to <strong>Tal Out 4</strong>.</td></tr>
+</tbody>
+</table>
+<p>A layer's code makes sound only. It takes no audio in (<code>in</code> is silence) and cannot send notes: code with <code>out.note</code> is refused, with a message on its line. Notes generated by Tal come from a Tal player in the PLAY page's main chain (see <a href="players.html">Players</a>). <code>voices</code> lines and logic sections are ignored: the layer's voices are Tesseract's own (see <a href="voices.html">Voices, Trigger and Glide</a>).</p>
+<p>A <code>post</code> line plays once on the layer's summed sound, before its effects: the place for a reverb or a delay, which would otherwise run once in every voice.</p>
+
+<h2 id="writing-tal">Writing Tal</h2>
+<p>A Tal line gives a name a value: <code>name = expression</code>. Names can be used before they are given. Values carry units: <code>300ms</code>, <code>2k</code> (Hz), <code>-6dB</code>, <code>1/8</code> (a note value at the song's tempo). <code>&gt;&gt;</code> pipes a sound into the next object, so a chain reads left to right. <code>//</code> starts a comment.</p>
+<p>A param line declares a knob: its default, its range in brackets, its unit and a description that becomes the knob's tooltip:</p>
+<pre><code>param cutoff = 700 [60, 12k] "Hz" "the ladder's cutoff at rest"</code></pre>
+<p>The smallest useful voice, a saw with an envelope:</p>
+<pre><code>env = adsr (voice.gate, a: 3ms, d: 600ms, s: 0.8, r: 250ms)
+out = osc.saw (voice.freq) * env * voice.velocity</code></pre>
+<p>The <strong>Subtractive Saw</strong> starting point adds a second saw, a ladder filter and a filter envelope, with six knobs:</p>
+<pre><code>param cutoff = 700 [60, 12k] "Hz" "the ladder's cutoff at rest"
+param res = 0.35 [0, 0.95] "" "the ladder's resonance"
+param sweep = 3 [0, 6] "oct" "how far the envelope opens the ladder"
+param decay = 400 [20, 3000] "ms" "the filter envelope's decay"
+param detune = 0.15 [0, 1] "" "the second saw's detune (up to 20 cents)"
+param punch = 0.6 [0, 1] "" "how much velocity opens the filter"
+f = voice.freq
+fenv = adsr (voice.gate, a: 2ms, d: decay, s: 0.25, r: 300ms)
+aenv = adsr (voice.gate, a: 3ms, d: 600ms, s: 0.8, r: 250ms)
+open = fenv * sweep * (1 - punch + punch * voice.velocity)
+x = (osc.saw (f) + osc.saw (f * (1 + detune * 0.0116))) * 0.55
+y = x &gt;&gt; ladder (clamp (cutoff * 2 ^ open, 20, 18000), res)
+out = y * aenv * (0.5 + 0.5 * voice.velocity)</code></pre>
+<p>Two-operator FM, from the <strong>FM Pair</strong> starting point: a modulator's output added to the carrier's frequency.</p>
+<pre><code>param index = 2.5 [0, 10] "" "how hard the modulator drives the carrier"
+param ratio = 2 [0.5, 8] "" "the modulator's frequency against the note"
+menv = adsr (voice.gate, a: 1ms, d: 600ms, s: 0.15, r: 200ms)
+mod = osc.sine (voice.freq * ratio) * voice.freq * index * menv
+out = osc.sine (voice.freq + mod) * adsr (voice.gate, a: 2ms, d: 1500ms, s: 0.3, r: 400ms) * 0.8</code></pre>
+<p>A feedback loop, from <strong>Karplus Pluck</strong>: <code>history (y)</code> is <code>y</code> a sample ago, so a burst of noise circulates through a delay tuned to the note.</p>
+<pre><code>burst = noise () * adsr (voice.gate, a: 0ms, d: 4ms, s: 0, r: 1ms)
+d = history (y) &gt;&gt; delay (1000 / voice.freq, max: 60)
+y = burst + d * 0.996
+out = y &gt;&gt; onepole.hp (25)</code></pre>
+<p>Expression: the <strong>Pressure Drone</strong> opens its filter with the note's own pressure, smoothed: <code>p = voice.pressure &gt;&gt; smooth (80ms)</code>.</p>
+<p>Menus and switches: <code>parmenu</code> declares a menu (its own list, or one of the suite's: scales, keys, note values, filters...) and <code>partoggle</code> a switch; both take a knob's place.</p>
+<p>Every object, its arguments and the language's rules are in the <a href="tal-reference.html">Tal Reference</a>.</p>
+
+<h2 id="guard">When Code Goes Wrong</h2>
+<p>A voice whose code produces an invalid value or goes past +24 dB is stopped and stays silent until its next note or an edit: the display reads <strong>STOPPED: BLEW UP</strong>. A voice whose code takes more than 90 % of a core is stopped the same way: <strong>STOPPED: TOO SLOW</strong>. Nothing else is affected.</p>
+<p>A Tal layer ends a note once its code has been silent for a quarter of a second after the key is let go, so a code with its own release rings out fully.</p>
+<div class="note"><p>Each voice runs its own copy of the code, up to 32. Heavy objects, a reverb above all, cost their memory and time in every voice: put them in a <code>post</code> line.</p></div>
+
+<h2 id="talk">&gt;_ Talking About the Code</h2>
+<p><strong>&gt;_</strong> on the EDIT TAL page opens a chat beside the code, titled <strong>TALK: TAL</strong>. The AI writes and changes this layer's code with you, sets its knobs, and listens to the result: it renders the code alone, before the layer's drive, filters, envelope and effects. Each change it makes is an undo step. If the layer is not playing Tal, the AI switches it first. See <a href="ai-chat.html">Talking to the AI</a>.</p>
+
+<h2 id="starting-points">Starting Points</h2>
+<p>Each starting point replaces the code, sets the knobs to its params' defaults and, as every one carries its own envelope on <code>voice.gate</code>, opens the layer's amp envelope wide (<strong>+ AMP ENV</strong>).</p>
+<table>
+<thead><tr><th>Starting point</th><th>Category</th><th>What it is</th></tr></thead>
+<tbody>
+<tr><td>Subtractive Saw</td><td>Classic</td><td>Two saws a hair apart into a ladder, opened by its own envelope.</td></tr>
+<tr><td>FM Pair</td><td>Classic</td><td>Two-operator FM, its brightness dying faster than the tone.</td></tr>
+<tr><td>Supersaw</td><td>Classic</td><td>Seven-saw unison in stereo under a low-pass.</td></tr>
+<tr><td>Karplus Pluck</td><td>Physical</td><td>A noise burst into a tuned feedback delay with damping: a plucked string.</td></tr>
+<tr><td>Wavefolder</td><td>Shaped</td><td>A sine driven into a folder by its envelope: brass and bells.</td></tr>
+<tr><td>Phase Distortion</td><td>Shaped</td><td>A cosine bending towards a saw, or a resonant peak swept by its envelope.</td></tr>
+<tr><td>Sync Lead</td><td>Leads</td><td>A synced saw swept by the envelope, with glide and vibrato (pressure deepens it).</td></tr>
+<tr><td>Noise Percussion</td><td>Percussion</td><td>A hat or a snare from noise and filters; higher keys brighter.</td></tr>
+<tr><td>Formant Voice</td><td>Voices</td><td>A buzz through three formant filters between the vowels a, e, i, o, u.</td></tr>
+<tr><td>Bytebeat</td><td>Digital</td><td>A byte counter at the note's rate through bytebeat arithmetic: chiptune grit.</td></tr>
+<tr><td>Pressure Drone</td><td>Expressive</td><td>A thick drone the note's pressure opens and swells; slide adds bite.</td></tr>
+</tbody>
+</table>
+
+<h2 id="presets">Presets</h2>
+<p>The <strong>Tal</strong> category of the factory presets: <strong>Tal Karplus Harp</strong> (the Karplus pluck over a slow supersaw pad), <strong>Tal Bytebeat Lead</strong>, <strong>Tal Pressure Drone</strong> (MPE on: press into the keys), <strong>Tal Sync Lead</strong> (one voice, gliding), <strong>Tal FM Bells</strong> and <strong>Tal Folded Bass</strong>.</p>
+
+<h2 id="tips">Tips</h2>
+<ul>
+<li>Open a starting point and read it: each is short and every line does one thing.</li>
+<li>Give every param a description: it becomes the knob's tooltip, and the AI reads it too.</li>
+<li>Keep the voice's own envelope in the code and the layer's amp envelope wide, as the starting points do, or use the layer's envelope and leave the code's out: not both shaping the note.</li>
+<li>Watch the cost line while you work; a sample-by-sample feedback loop costs more than a filter.</li>
+</ul>

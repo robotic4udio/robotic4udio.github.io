@@ -1,0 +1,47 @@
+<p class="lead">Tesseract's figures in one place.</p>
+
+<h2 id="instrument">Instrument</h2>
+<table><tbody>
+<tr><td>Layers</td><td>4 per patch (A–D), each with its own engine</td></tr>
+<tr><td>Engines</td><td>52, in five groups: Synthesis, Samples, Physical, Analog, Chip and Tal</td></tr>
+<tr><td>Polyphony</td><td>1–32 voices (16 to start); a voice plays every layer of its note</td></tr>
+<tr><td>Unison</td><td>Up to 7 copies per oscillator; up to 16 players or singers on the modelled ensembles</td></tr>
+<tr><td>Filters</td><td>2 per layer in series and a global filter; 43 types, 19 of them the analogue models' own</td></tr>
+<tr><td>Envelopes</td><td>Amp and filter per layer (0.5 ms – 20 s a stage), a low-pass gate per layer, global amp and filter envelopes</td></tr>
+<tr><td>Pitch</td><td>±3 octaves, ±12 semitones, ±100 cents per layer; pitch bend up to ±24 semitones</td></tr>
+<tr><td>Multi</td><td>Up to 8 parts, each a whole patch with its own MIDI channel, key and velocity range</td></tr>
+</tbody></table>
+
+<h2 id="modulation-specs">Modulation</h2>
+<table><tbody>
+<tr><td>Modulator slots</td><td>16, any type, per voice or global</td></tr>
+<tr><td>Matrix</td><td>32 routes, each with a source, a via, a destination, an amount, an offset and smoothing</td></tr>
+<tr><td>Macros</td><td>8</td></tr>
+<tr><td>Morph</td><td>An XY pad blending the four layers, with its own motion</td></tr>
+<tr><td>MIDI sources</td><td>Velocity, note, mod wheel, aftertouch, pitch bend, two learnable controllers (CC A, CC B), random per note; MPE</td></tr>
+<tr><td>Destinations</td><td>Every layer control, every value of a model's EDIT page, the players' knobs, every effect parameter</td></tr>
+</tbody></table>
+
+<h2 id="playing-specs">Playing</h2>
+<table><tbody>
+<tr><td>Note players</td><td>A shared chain of 3 and a chain of 4 for each layer</td></tr>
+<tr><td>MPE</td><td>MPE controllers, with per-note pitch bend; see <a href="mpe.html">MIDI, MPE and Keyswitches</a></td></tr>
+</tbody></table>
+
+<h2 id="mix-specs">Mix and Effects</h2>
+<table><tbody>
+<tr><td>Inserts</td><td>3 per layer, 2 per aux, 4 on the master</td></tr>
+<tr><td>Auxes</td><td>2 (A starts with a delay, B with a reverb), each with sends from every layer and to the other aux</td></tr>
+<tr><td>Effects</td><td>The suite's rack effects, Tal code among them; see <a href="effect-list.html">The Effects</a></td></tr>
+</tbody></table>
+
+<h2 id="technical">Technical</h2>
+<table><tbody>
+<tr><td>Formats</td><td>AU, VST3 and standalone; macOS, Windows, Linux</td></tr>
+<tr><td>Outputs</td><td>Stereo</td></tr>
+<tr><td>Inputs</td><td>An optional stereo sidechain, for the Granular engine's live input and effects keyed from it</td></tr>
+<tr><td>Latency</td><td>None reported to the host</td></tr>
+<tr><td>CPU when silent</td><td>Nothing: layers, voices and effects rest once silent</td></tr>
+<tr><td>Factory presets</td><td>Over 1,800, plus each engine's starting points</td></tr>
+<tr><td>Undo</td><td>The last 100 changes</td></tr>
+</tbody></table>

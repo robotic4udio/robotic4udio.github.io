@@ -1,0 +1,98 @@
+<p class="modelled-on">Modelled on Roland Jupiter-8</p>
+<p class="modelled">Roland and Jupiter-8 are trademarks of Roland Corporation. They are used only to identify the instrument studied; Robotic Audio is not affiliated with, sponsored or endorsed by Roland Corporation.</p>
+<p class="lead">Twin Poly 8 is a two-VCO polysynth with cross-modulation and sync, a non-resonant high-pass and a four-pole OTA filter at 24 or 12 dB an octave. This page lists its front panel and its EDIT page value by value.</p>
+
+<h2 id="what-it-is">What It Is</h2>
+<p>The original is an early-1980s eight-voice flagship polysynth: two VCOs a voice with cross-modulation and sync, a high-pass and a switchable four-pole filter, two envelopes, an LFO and an arpeggiator. It is known for wide brass, glassy bells and sync leads.</p>
+<p>In Tesseract, VCO 2 can cross-modulate VCO 1's pitch and be hard-synced to it, and can drop seven octaves to act as a modulator. A non-resonant high-pass sits before the four-pole OTA filter, which switches between 24 and 12 dB an octave. The layer's filter envelope is the first envelope and the amp envelope the second (the VCA), as on the original's two. The arpeggiator is the PLAY page's (<a href="players.html#arpeggiator">Players</a>), and dual and split sounds are Tesseract's layers: put Twin Poly 8 on a second layer.</p>
+<p>What every classic synth shares is on <a href="analog-models.html">The Analog Models</a>.</p>
+<figure><img src="images/twin-edit.jpg" alt="Twin Poly 8's EDIT page: the slider panel and keyboard, the path of two VCOs, sync and cross-mod, filter, LFO and drift; the OSCILLATORS section"><figcaption>Twin Poly 8's page for Twin Brass Stack: THE PANEL and its path (VCO 1 / 2, SYNC / X-MOD, HPF &gt; VCF, LFO, DRIFT), the OSCILLATORS section.</figcaption></figure>
+
+<h2 id="controls">Its Controls</h2>
+<dl class="params">
+<dt>FREQ</dt><dd>The four-pole's cutoff, 20 Hz to 20 kHz (the layer's Position).</dd>
+<dt>RES</dt><dd>Its resonance (the layer's Shape); at the top it oscillates.</dd>
+<dt>ENV</dt><dd>The filter envelope into the cutoff, up to six octaves either way. <span class="range">−100–100 %</span></dd>
+<dt>KEY</dt><dd>The filter following the keys. <span class="range">0–100 %, 67 % by default</span></dd>
+<dt>DRIVE</dt><dd>The mixer's level into the filter, a quarter to four times.</dd>
+<dt>GLIDE</dt><dd>The portamento, about 2 ms to 2 s.</dd>
+<dt>OCT, SEMI, FINE</dt><dd>The layer's tuning.</dd>
+<dt>VCO 1, VCO 2</dt><dd>The two VCOs' levels.</dd>
+<dt>Cross Mod</dt><dd>VCO 2 into VCO 1's pitch.</dd>
+<dt>Noise</dt><dd>The noise.</dd>
+<dt>Detune</dt><dd>VCO 2 against VCO 1.</dd>
+<dt>LFO</dt><dd>The LFO's vibrato, into the VCOs chosen by Mod Dest.</dd>
+<dt>UNISON, DETUNE, SPREAD</dt><dd>Whole voices stacked on a key, spread and panned.</dd>
+</dl>
+
+<h2 id="edit-page">Its EDIT Page</h2>
+<p>The frame is described on <a href="analog-models.html#edit-page">The Analog Models</a>. Twin Poly 8 has five sections.</p>
+<h3 id="edit-oscillators">OSCILLATORS</h3>
+<dl class="params">
+<dt>VCO 1 Range, VCO 2 Range</dt><dd>Each VCO's footage: 64', 32', 16', 8', 4', 2'. <span class="range">8' by default</span></dd>
+<dt>VCO 1 Wave</dt><dd>Triangle, Saw, Pulse (its width and PWM) or Square. <span class="range">Saw by default</span></dd>
+<dt>VCO 2 Wave</dt><dd>Sine, Saw, Pulse, or Noise in its place. <span class="range">Saw by default</span></dd>
+<dt>VCO 2 Low</dt><dd>VCO 2 seven octaves down, a modulator for the cross-mod. <span class="range">Off, On</span></dd>
+<dt>VCO 2 Tune</dt><dd>VCO 2 against VCO 1; Detune spreads it further. <span class="range">−12 to +12 st</span></dd>
+</dl>
+<p>The section also holds VCO 1, VCO 2 and Detune.</p>
+<h3 id="edit-modulation">MODULATION</h3>
+<dl class="params">
+<dt>Sync</dt><dd>VCO 2 synced to VCO 1: its wave restarts with VCO 1's. <span class="range">Off, On</span></dd>
+<dt>Pulse Width</dt><dd>The pulses' width; 50 % is a square. <span class="range">5–50 %, 35 % by default</span></dd>
+<dt>PWM</dt><dd>How far the width moves. <span class="range">0–100 %</span></dd>
+<dt>PWM Source</dt><dd>What moves it: LFO or Envelope (the filter envelope).</dd>
+<dt>Env Pitch</dt><dd>The filter envelope into the VCOs' pitch, at its peak. <span class="range">−12 to +12 st</span></dd>
+<dt>Mod Dest</dt><dd>Which VCOs Env Pitch and the vibrato reach: VCO 1, VCO 2 or Both. <span class="range">Both by default</span></dd>
+</dl>
+<p>The section also holds Cross Mod.</p>
+<h3 id="edit-filter">FILTER</h3>
+<dl class="params">
+<dt>HPF</dt><dd>The non-resonant 6 dB high-pass before the filter. <span class="range">20 Hz–1 kHz</span></dd>
+<dt>Slope</dt><dd>24 dB, or 12 dB tapped at the filter's second stage.</dd>
+<dt>Headroom</dt><dd>The OTAs' signal scale: below 1 the mixer overdrives the filter sooner. <span class="range">0.5–2 x</span></dd>
+</dl>
+<p>The section also holds Cutoff, Resonance, Env and Drive.</p>
+<h3 id="edit-lfo">LFO</h3>
+<dl class="params">
+<dt>LFO Wave</dt><dd>Sine, Saw, Square, Random.</dd>
+<dt>LFO Rate</dt><dd>The LFO's rate, free-running for every note together. <span class="range">0.1–30 Hz, 5 Hz by default</span></dd>
+<dt>LFO Delay</dt><dd>How long after each new key it fades in. <span class="range">0–3 s</span></dd>
+<dt>LFO VCF</dt><dd>The LFO into the cutoff. <span class="range">0–3 oct</span></dd>
+</dl>
+<p>The section also holds Vibrato (the front's LFO) and Glide.</p>
+<h3 id="edit-drift">DRIFT</h3>
+<dl class="params">
+<dt>Drift</dt><dd>Each VCO's slow wander. <span class="range">0–20 ct, 2.5 ct by default</span></dd>
+<dt>Reset</dt><dd>The sawtooth core's reset time (<a href="analog-models.html#drift-and-slop">Drift, Temperature and Trims</a>). <span class="range">0–10 µs, 3 µs by default</span></dd>
+<dt>HF Trim</dt><dd>How much of the reset's flattening is made up. <span class="range">0–100 %, 85 % by default</span></dd>
+</dl>
+<h3 id="edit-snapshots">Snapshots</h3>
+<p><strong>SNAPSHOTS</strong>: As Built, Sync Sweep, Cross-Mod Bells, 12 dB Brass, PWM Strings.</p>
+
+<h2 id="how-it-differs">How It Differs</h2>
+<p>Twin Poly 8 brings cross-modulation and sync together with a filter whose slope switches and an LFO with a delay. <a href="poly-mod.html">Poly Mod</a> modulates from the filter envelope and oscillator B instead, and its voices stray more; <a href="stack-poly.html">Stack Poly</a> sweeps VCO 2 with the envelope and offers a two-pole. Choose Twin Poly 8 for wide brass and strings, cross-mod bells, sync leads and arpeggiated plucks.</p>
+
+<h2 id="starting-points">Starting Points and Presets</h2>
+<h3 id="engine-menu">In the Engine Menu</h3>
+<p>The engine menu's <strong>Twin Poly 8</strong> submenu starts with <strong>Twin Poly 8 (as set)</strong>, which chooses the engine and keeps its settings as they are, then lists its starting points under these headings:</p>
+<table>
+  <thead><tr><th>Category</th><th>Starting points</th></tr></thead>
+  <tbody>
+    <tr><td>Brass</td><td>Twin Brass</td></tr>
+    <tr><td>Lead</td><td>Twin Sync Lead</td></tr>
+    <tr><td>Bell</td><td>Cross-Mod Bell</td></tr>
+    <tr><td>Strings</td><td>Twin PWM Strings</td></tr>
+    <tr><td>Bass</td><td>Twin Bass</td></tr>
+    <tr><td>Pad</td><td>12 dB Pad</td></tr>
+    <tr><td>Keys</td><td>Arp Pluck</td></tr>
+  </tbody>
+</table>
+<p>Factory presets (category Analog): Twin Brass Stack, Sync Scream (mono), Glass Cross Bells, Polar Strings, Arpeggio Pluck (with the PLAY page's arpeggiator). Their macros are Cutoff, Resonance, Width and Env Pitch.</p>
+
+<h2 id="tips">Tips</h2>
+<ul>
+<li>For the sync sweep, switch Sync on, set Mod Dest to VCO 2 and raise Env Pitch.</li>
+<li>For bells, set VCO 2 to Sine at 4' and raise Cross Mod.</li>
+<li>Slope 12 dB keeps more of the upper harmonics for brighter brass.</li>
+</ul>

@@ -1,0 +1,183 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>FM · Tesseract User Manual</title>
+<link rel="stylesheet" href="manual.css">
+</head>
+<body>
+<header class="topbar">
+  <button class="menu" aria-label="Contents">☰</button>
+  <a class="brand" href="index.html"><svg class="mark" viewBox="0 0 153.33 100" aria-hidden="true"><defs><linearGradient id="ra-mark" x1="0" y1="0" x2="1" y2="0.09"><stop offset="0" style="stop-color:var(--mark-from,#ff3b0a)"/><stop offset="1" style="stop-color:var(--mark-to,#ffb23e)"/></linearGradient></defs><path fill="url(#ra-mark)" fill-rule="evenodd" d="M0 50L0 0L34.55 0C71.85 0 71.3 -0.02 75.69 1.48C81.41 3.43 85.99 6.97 89.8 12.36C90.88 13.89 93.34 17.33 95.28 20C101.56 28.67 124.77 60.64 126.25 62.64C127.04 63.71 128.99 66.4 130.6 68.61C132.21 70.83 137.98 78.74 143.43 86.2C148.88 93.66 153.33 99.82 153.33 99.89C153.33 99.95 133.18 99.97 108.54 99.93L63.75 99.86L61.1 98.56C56.36 96.24 56.3 96.18 31.86 70.02C23.41 60.97 23.19 60.62 23.19 55.97C23.19 53.06 23.24 52.81 24.12 51.03C25.71 47.79 28.53 45.52 32.09 44.59C33.47 44.23 36.3 44.17 50.13 44.16C68.18 44.16 68.75 44.11 71.97 42.49C74.42 41.25 76.87 38.73 78.15 36.11C82.26 27.75 77.44 17.6 68.47 15.7C66.84 15.35 62.45 15.29 40.9 15.28L15.28 15.28L15.28 57.64L15.28 100L7.64 100L0 100L0 50ZM123.89 85.97C123.89 85.86 116.91 76.19 108.75 65C106.82 62.36 103.07 57.17 97.4 49.31C95.31 46.4 93.31 43.66 92.96 43.2L92.32 42.38L91.43 44.04C88.58 49.37 83.12 54.37 77.63 56.65C72.85 58.64 72.42 58.7 60 58.87C51.79 58.99 48.59 59.12 48.15 59.37C46.04 60.58 46.1 61.85 48.4 64.4C53.32 69.86 67.88 84.71 68.7 85.1C69.22 85.34 69.94 85.66 70.31 85.81C70.99 86.08 123.89 86.24 123.89 85.97Z"/></svg><span class="words"><span class="ra">ROBOTIC AUDIO</span><span class="product">Tesseract</span></span><span class="doc">User Manual</span></a>
+  <div class="search"><input id="search" type="search" placeholder="Search the manual" autocomplete="off" spellcheck="false" aria-label="Search the manual"><kbd>/</kbd><div class="results" hidden></div></div>
+</header>
+<div class="layout">
+<nav class="sidebar" aria-label="Contents"><ol class="chapters"><li class="chapter"><button class="chapter-title" aria-expanded="false"><span class="num">1</span>Introduction</button><ol class="pages"><li><a href="index.html">Welcome to Tesseract</a></li><li><a href="conventions.html">About This Manual</a></li></ol></li><li class="chapter"><button class="chapter-title" aria-expanded="false"><span class="num">2</span>Getting Started</button><ol class="pages"><li><a href="install.html">Installing Tesseract</a></li><li><a href="licence.html">Licence, Trial and Updates</a></li><li><a href="first-sound.html">A First Sound</a></li><li><a href="signal-flow.html">How Tesseract Makes Sound</a></li></ol></li><li class="chapter"><button class="chapter-title" aria-expanded="false"><span class="num">3</span>The Window</button><ol class="pages"><li><a href="window-overview.html">The Window and Its Pages</a></li><li><a href="header-menu.html">The Header and Its Menu</a></li><li><a href="looks.html">Looks and Zoom</a></li><li><a href="controls.html">Controls, Typed Values and Tooltips</a></li><li><a href="browser.html">The Browser</a></li><li><a href="presets.html">Presets and Searching</a></li><li><a href="undo.html">Undo</a></li></ol></li><li class="chapter"><button class="chapter-title" aria-expanded="false"><span class="num">4</span>SYNTH</button><ol class="pages"><li><a href="layers.html">The Four Layers</a></li><li><a href="engines.html">Choosing an Engine</a></li><li><a href="oscillator.html">The ENGINE Card</a></li><li><a href="sample-map.html">The Sample Map Editor</a></li><li><a href="sampler-playback.html">Slices, Loops and Scrub</a></li><li><a href="auto-sampler.html">Auto-Sampling and One-Shot Instruments</a></li><li><a href="filters.html">Filters</a></li><li><a href="envelopes.html">Envelopes and the Low-Pass Gate</a></li><li><a href="layer-mix.html">MIX, RANGE and OUTPUT</a></li><li><a href="cross-modulation.html">Cross-Modulation and Series Routing</a></li><li><a href="resample.html">Resampling</a></li></ol></li><li class="chapter open"><button class="chapter-title" aria-expanded="true"><span class="num">5</span>Synthesis</button><ol class="pages"><li><a href="synthesis-engines.html">The Synthesis Engines</a></li><li><a href="additive.html">Additive</a></li><li><a href="chaos.html">Chaos</a></li><li><a href="drum-machine.html">Drum Machine</a></li><li class="active"><a href="fm.html">FM</a><ol class="sections"><li><a href="#what-it-is">What It Is</a></li><li><a href="#controls">Its Controls</a></li><li><a href="#edit-page">Its EDIT Page: the FM Page</a></li><li><a href="#how-it-differs">How It Differs</a></li><li><a href="#starting-points">Starting Points and Presets</a></li><li><a href="#tips">Tips</a></li></ol></li><li><a href="formant.html">Formant</a></li><li><a href="noise.html">Noise</a></li><li><a href="phase-dist.html">Phase Dist</a></li><li><a href="spectral.html">Spectral</a></li><li><a href="speech.html">Speech</a></li><li><a href="supersaw.html">Supersaw</a></li><li><a href="virtual-analog.html">Virtual Analog</a></li><li><a href="wavetable.html">Wavetable</a></li></ol></li><li class="chapter"><button class="chapter-title" aria-expanded="false"><span class="num">6</span>Samples</button><ol class="pages"><li><a href="granular.html">Granular</a></li><li><a href="sampler.html">Sampler</a></li></ol></li><li class="chapter"><button class="chapter-title" aria-expanded="false"><span class="num">7</span>Physical</button><ol class="pages"><li><a href="physical-models.html">Physical Models and EDIT Pages</a></li><li><a href="brass.html">Brass</a></li><li><a href="choir.html">Choir</a></li><li><a href="drum-model.html">Drum Model</a></li><li><a href="electric-keys.html">Electric Keys</a></li><li><a href="electric-piano.html">Electric Piano</a></li><li><a href="free-reeds.html">Free Reeds</a></li><li><a href="harp.html">Harp &amp; Dulcimer</a></li><li><a href="mallets.html">Mallets</a></li><li><a href="objects.html">Objects</a></li><li><a href="organ.html">Organ</a></li><li><a href="percussion.html">Percussion</a></li><li><a href="physical-string.html">Physical String</a></li><li><a href="piano.html">Piano</a></li><li><a href="plucked.html">Plucked</a></li><li><a href="tine-piano.html">Tine Piano</a></li><li><a href="strings.html">Strings</a></li><li><a href="woodwinds.html">Woodwinds</a></li></ol></li><li class="chapter"><button class="chapter-title" aria-expanded="false"><span class="num">8</span>Analog</button><ol class="pages"><li><a href="analog-models.html">The Analog Models</a></li><li><a href="acid-line.html">Acid Line</a></li><li><a href="dco-poly.html">DCO Poly</a></li><li><a href="divide-down-poly.html">Divide-Down Poly</a></li><li><a href="dual-layer-poly.html">Dual Layer Poly</a></li><li><a href="duo-mono.html">Duo Mono</a></li><li><a href="ladder-mono.html">Ladder Mono</a></li><li><a href="modular.html">Modular</a></li><li><a href="pedal-bass.html">Pedal Bass</a></li><li><a href="poly-mod.html">Poly Mod</a></li><li><a href="screaming-mono.html">Screaming Mono</a></li><li><a href="semi-modular.html">Semi-Modular</a></li><li><a href="stack-poly.html">Stack Poly</a></li><li><a href="state-variable.html">State Variable</a></li><li><a href="twin-poly-8.html">Twin Poly 8</a></li><li><a href="wave-scanner.html">Wave Scanner</a></li><li><a href="string-ensemble.html">String Ensemble</a></li><li><a href="tape-replay.html">Tape Replay</a></li><li><a href="theremin.html">Theremin</a></li><li><a href="ondes-martenot.html">Ondes Martenot</a></li></ol></li><li class="chapter"><button class="chapter-title" aria-expanded="false"><span class="num">9</span>Chip</button><ol class="pages"><li><a href="chip.html">The Chip Engine</a></li><li><a href="chip-sid-6581.html">SID 6581</a></li><li><a href="chip-sid-8580.html">SID 8580</a></li><li><a href="chip-nes-2a03.html">NES 2A03</a></li><li><a href="chip-game-boy.html">Game Boy</a></li><li><a href="chip-ay-3-8910.html">AY-3-8910</a></li><li><a href="chip-ym2149.html">YM2149</a></li><li><a href="chip-pokey.html">POKEY</a></li><li><a href="chip-paula.html">Paula (Amiga)</a></li><li><a href="chip-ym2612.html">YM2612 (FM)</a></li></ol></li><li class="chapter"><button class="chapter-title" aria-expanded="false"><span class="num">10</span>Tal</button><ol class="pages"><li><a href="tal-engine.html">Tal</a></li></ol></li><li class="chapter"><button class="chapter-title" aria-expanded="false"><span class="num">11</span>GLOBAL</button><ol class="pages"><li><a href="global.html">The GLOBAL Page</a></li><li><a href="voices.html">Voices, Trigger and Glide</a></li></ol></li><li class="chapter"><button class="chapter-title" aria-expanded="false"><span class="num">12</span>MOD</button><ol class="pages"><li><a href="modulators.html">Modulators</a></li><li><a href="matrix.html">The Matrix and Right-Click Routing</a></li><li><a href="morph-macros.html">Morph and Macros</a></li></ol></li><li class="chapter"><button class="chapter-title" aria-expanded="false"><span class="num">13</span>MIX</button><ol class="pages"><li><a href="mix-page.html">The MIX Page</a></li><li><a href="effects.html">Inserts, Auxes and Effect Editors</a></li><li><a href="effect-list.html">The Effects</a></li></ol></li><li class="chapter"><button class="chapter-title" aria-expanded="false"><span class="num">14</span>PLAY</button><ol class="pages"><li><a href="play-page.html">The PLAY Page</a></li><li><a href="players.html">Players</a></li><li><a href="ensemble-player.html">The Ensemble Player</a></li><li><a href="mpe.html">MIDI, MPE and Keyswitches</a></li></ol></li><li class="chapter"><button class="chapter-title" aria-expanded="false"><span class="num">15</span>MULTI</button><ol class="pages"><li><a href="multi.html">Multis</a></li></ol></li><li class="chapter"><button class="chapter-title" aria-expanded="false"><span class="num">16</span>The AI</button><ol class="pages"><li><a href="ai-chat.html">Talking to the AI</a></li><li><a href="mcp.html">Your Own AI App (MCP)</a></li></ol></li><li class="chapter"><button class="chapter-title" aria-expanded="false"><span class="num">17</span>Reference</button><ol class="pages"><li><a href="cpu.html">CPU and Memory</a></li><li><a href="shortcuts.html">Keys and Mouse</a></li><li><a href="specifications.html">Specifications</a></li><li><a href="glossary.html">Glossary</a></li><li><a href="tal-reference.html">Tal Reference</a></li><li><a href="trademarks.html">Trademarks</a></li></ol></li></ol></nav>
+<main>
+<article>
+<div class="crumbs"><a href="index.html">Tesseract Manual</a><span>›</span>Synthesis</div>
+<h1>FM</h1>
+<p class="lead">The FM engine is a four-operator frequency modulation synth inside a layer. This page covers its controls on the layer page, the FM page where every operator is edited, the algorithms, Chaos and through-zero FM, and the starting points and presets made with it.</p>
+
+<h2 id="what-it-is">What It Is</h2>
+<p>An operator is an oscillator with its own envelope. In FM, one operator (the modulator) moves the phase of another (the carrier) at audio rate. The carrier is what you hear; the modulator adds harmonics to it. How many, and how bright, depends on the modulator's level and its frequency against the carrier's.</p>
+<ul>
+<li>Whole-number ratios (1, 2, 3…) give harmonic, in-tune tones: electric pianos, basses, brass.</li>
+<li>Ratios off the whole numbers give inharmonic tones: bells, gongs, metal.</li>
+<li>A modulator whose level falls fast gives a bright attack that mellows: the bark of an FM bass, the strike of an electric piano.</li>
+</ul>
+<p>The engine has four operators. The algorithm decides which modulate which and which are heard.</p>
+<p>Choose <strong>FM</strong> from the engine menu's <strong>Synthesis</strong> group.</p>
+<figure><img src="images/fm-layer.jpg" alt="An FM layer: the algorithm menu and EDIT FM in the ENGINE card's title, Index and Feedback knobs"><figcaption>FM Electric Piano on the SYNTH page: the algorithm menu and EDIT FM in the ENGINE card's title.</figcaption></figure>
+
+<h2 id="controls">Its Controls</h2>
+<p>On the layer page, the ENGINE card shows:</p>
+<dl class="params">
+<dt>FM ALGORITHM</dt><dd>The menu in the card's title: how the four operators are joined.</dd>
+<dt>EDIT FM</dt><dd>Opens the FM page over the layer page, with every operator in full.</dd>
+<dt>INDEX</dt><dd>The layer's Position: how far the modulators move what they modulate, the FM's brightness and growl. It scales every modulator at once, so one knob sweeps the whole sound. Route an envelope or LFO to it for the classic FM sweep. <span class="range">0–100 %</span></dd>
+<dt>FEEDBACK</dt><dd>The layer's Shape: operator 1 modulating itself, from a sine through a saw-like buzz to a snarl, noise at the very top. <span class="range">0–100 %</span></dd>
+</dl>
+<p>Unison, Detune, Spread, the tuning and the drive work as on any <a href="oscillator.html">ENGINE card</a>: each unison copy is a full set of four operators.</p>
+
+<h3 id="modulation">On the Matrix</h3>
+<p>Besides the layer's Position (Index) and Shape (Feedback), each FM layer adds destinations to <a href="matrix.html">the matrix</a>, in the group of its layer's FM:</p>
+<ul>
+<li><strong>Op 1 Level</strong> to <strong>Op 4 Level</strong>: each operator's level.</li>
+<li><strong>Op 1 Pitch</strong> to <strong>Op 4 Pitch</strong>: each operator's pitch, ±24 st.</li>
+<li><strong>Chaos</strong> and <strong>Loop Shift</strong>.</li>
+</ul>
+<p>Index, Feedback and each operator's Level take right-click routes on the FM page as well.</p>
+
+<h2 id="edit-page">Its EDIT Page: the FM Page</h2>
+<p><strong>EDIT FM</strong> opens the FM page over the layer page. <strong>DONE</strong> takes you back. The starting points' bar is in the page's title. The page has the <strong>ALGORITHM</strong> card on the left and a card for each operator.</p>
+<figure><img src="images/fm-page.jpg" alt="The FM page: the ALGORITHM card with its diagram and four operator cards, each with its wave, envelope and knobs"><figcaption>The FM page for FM Electric Piano: the algorithm (5: Two Stacks) drawn at the left, then the four operators, each with its wave, TRIG, FIXED and TZ, its envelope and its knobs.</figcaption></figure>
+
+
+<h3 id="algorithm-card">The ALGORITHM Card</h3>
+<dl class="params">
+<dt>Algorithm</dt><dd>The menu and its diagram: which operators modulate which (dark blocks) and which are heard (lit blocks).</dd>
+<dt>INDEX</dt><dd>The same control as on the layer page (the layer's Position).</dd>
+<dt>FEEDBACK</dt><dd>The same control as on the layer page (the layer's Shape): operator 1's feedback.</dd>
+<dt>KEY SCALE</dt><dd>The Index follows the note from C3. Up: less Index on higher notes, which tames the top. Down: more. <span class="range">−100 to +100 %</span></dd>
+<dt>TONE</dt><dd>A low-pass on what modulates each operator, so high ratios fall away first: darker FM. At 100 % nothing is filtered. <span class="range">0–100 %</span></dd>
+<dt>TABLE POS</dt><dd>Where in the wavetable operators playing the <strong>Table</strong> wave read. <span class="range">0–100 %</span></dd>
+<dt>Table</dt><dd>The wavetable those operators read: the layer's own Table, as the <a href="wavetable.html">Wavetable</a> engine has it.</dd>
+<dt>INVERT</dt><dd>Modulators push the phase the other way, which changes the colour at even ratios.</dd>
+<dt>CHAOS, LOOP SHIFT, Cross Pair</dt><dd>See <a href="#chaos">Chaos and Through-Zero FM</a> below.</dd>
+</dl>
+
+<h3 id="algorithms">The Algorithms</h3>
+<p>Operator 1 always has the feedback, and operator 4 is heard in every algorithm.</p>
+<table>
+<thead><tr><th>Algorithm</th><th>Routing</th></tr></thead>
+<tbody>
+<tr><td>1: Stack</td><td>1 into 2 into 3 into 4; 4 heard. One long chain: the gnarliest.</td></tr>
+<tr><td>2: Pair Into Stack</td><td>1 and 2 together into 3, 3 into 4; 4 heard.</td></tr>
+<tr><td>3: Branch Into Carrier</td><td>2 into 3; 1 and 3 together into 4; 4 heard.</td></tr>
+<tr><td>4: Stack And One</td><td>1 into 2; 2 and 3 together into 4; 4 heard.</td></tr>
+<tr><td>5: Two Stacks</td><td>1 into 2 and 3 into 4; 2 and 4 heard: two FM pairs layered.</td></tr>
+<tr><td>6: One Into Three</td><td>1 into each of 2, 3 and 4; all three heard.</td></tr>
+<tr><td>7: Stack And Two</td><td>1 into 2; 2, 3 and 4 heard.</td></tr>
+<tr><td>8: Additive</td><td>No modulation; all four heard, side by side.</td></tr>
+<tr><td>9: Diamond</td><td>1 into 2 and into 3; 2 and 3 together into 4; 4 heard.</td></tr>
+<tr><td>10: Stack Into Two</td><td>1 into 2; 2 into 3 and into 4; 3 and 4 heard.</td></tr>
+<tr><td>11: Stack Beside One</td><td>1 into 2 into 3; 3 and 4 heard.</td></tr>
+<tr><td>12: Three Into One</td><td>1, 2 and 3 together into 4; 4 heard.</td></tr>
+</tbody>
+</table>
+<p>The diagram shows the routing exactly. Each operator card's title says what it is in the algorithm chosen: <strong>OUT</strong> for a carrier, <strong>MOD</strong> for a modulator, and <strong>+ FB</strong> on operator 1.</p>
+
+<h3 id="operator-cards">The Operator Cards</h3>
+<p>Each of the four cards, <strong>OP 1</strong> to <strong>OP 4</strong>, has a wave menu, three keys, a drawing of its envelope and its knobs.</p>
+<dl class="params">
+<dt>Wave</dt><dd>What the operator plays. <strong>Sine</strong> is pure FM. The bent sines (<strong>Half Sine</strong>, <strong>Abs Sine</strong>, <strong>Quarter Sine</strong>, <strong>Alt Sine</strong>, <strong>Camel Sine</strong>) add harmonics of their own and are gnarlier as modulators. <strong>Square</strong> and <strong>Saw</strong> are harsh. <strong>Table</strong> plays the layer's wavetable at Table Pos. <strong>Noise</strong> is white whatever the pitch. Under <strong>Bit Sines</strong>, <strong>Sine 4 Bit</strong> and <strong>Sine 8 Bit</strong> are stepped sines. Under <strong>Saws</strong> and <strong>Squares</strong>, the numbered waves keep that many harmonics (3 to 64), and <strong>D</strong> keeps every one. Under <strong>More</strong>: <strong>Triangle</strong> and <strong>Noise Looped</strong>, a dark noise that repeats in time with the pitch.</dd>
+<dt>TRIG</dt><dd>The operator plays its Attack, Decay and Release whatever the key does: a hit the same length however short the note. Off, it holds at Sustain while the key is down.</dd>
+<dt>FIXED</dt><dd>The operator plays at its own frequency, set by Hz, whatever the note: metallic, clangy, or a formant that stays put.</dd>
+<dt>TZ</dt><dd>Through-zero FM for this operator (see <a href="#chaos">below</a>).</dd>
+<dt>RATIO</dt><dd>The operator's frequency as a multiple of the note: 0.5, then 1 to 48. Whole numbers stay in tune; a modulator at 1 or 2 growls, higher ones buzz and ring.</dd>
+<dt>FINE</dt><dd>Added to the ratio. Off the whole numbers the sound turns inharmonic, bell-like or clangy. <span class="range">+0 to +1</span></dd>
+<dt>HZ</dt><dd>The operator's frequency while FIXED is on; greyed otherwise. <span class="range">0.001 Hz–20 kHz</span></dd>
+<dt>LEVEL</dt><dd>On a modulator, how much it moves its target (brightness); on a carrier, how loud it is. <span class="range">0–100 %</span></dd>
+<dt>A, D, S, R</dt><dd>The operator's envelope. <strong>A</strong>: how long it takes to rise to its Peak (0–5 s). <strong>D</strong>: how long it then takes to fall to Sustain (0–10 s); on a modulator this is the bark of a bass or a pluck. <strong>S</strong>: the level held while the key is down. <strong>R</strong>: how long it takes to fall silent after the note (0–10 s); at 0 it holds, and the layer's amp envelope ends the note.</dd>
+<dt>PEAK</dt><dd>How far the Attack rises. Under full, a first hit is softer than the operator's Level. <span class="range">0–100 %</span></dd>
+<dt>VEL T</dt><dd>Harder notes make this operator's envelope times shorter (above 0) or longer (below). <span class="range">−100 to +100 %</span></dd>
+<dt>VEL</dt><dd>How far velocity moves this operator's level. Above 0, harder notes play it louder; on a modulator, brighter. <span class="range">−100 to +100 %</span></dd>
+<dt>FB</dt><dd>The operator's output moving its own phase: from a sine towards a saw, then noise. <span class="range">0–100 %</span></dd>
+<dt>LOOP</dt><dd>While the key is held, the envelope starts again this often. At 0 it plays once. A looped modulator is a rhythmic wobble built into the operator. <span class="range">0–10 s</span></dd>
+<dt>PHASE</dt><dd>Where in its cycle a note starts the operator. <span class="range">0–100 %</span></dd>
+<dt>START</dt><dd>The level the Attack rises from. <span class="range">0–100 %</span></dd>
+<dt>PAN</dt><dd>Where this operator sits between left and right. Only a carrier's pan is heard. <span class="range">−100 to +100 %</span></dd>
+</dl>
+<p>The envelope drawing on each card has an expand button that opens <strong>OP 1 ENVELOPE</strong> (or the operator chosen) large, for fine editing; the other operators are a tab away. The shrink button goes back to the four cards.</p>
+
+<h3 id="chaos">Chaos and Through-Zero FM</h3>
+<p>Four controls take FM beyond the classic sound. All are off by default.</p>
+<dl class="params">
+<dt>CHAOS</dt><dd>The two operators named by Cross Pair modulate each other, each through the Loop Shift: a rough edge at low settings, then screaming metal, then chaos. It is bounded: it cannot run away. While it is up, the operators run at four times the rate. <span class="range">0–100 %</span></dd>
+<dt>LOOP SHIFT</dt><dd>A frequency shifter inside the Chaos loop: the crossed signal moved off the harmonics, for beating, metallic and alien tones. <span class="range">−2 to +2 kHz</span></dd>
+<dt>Cross Pair</dt><dd>Which two operators feed each other with Chaos: <strong>1 &lt;&gt; 2</strong> (the top of most stacks), <strong>2 &lt;&gt; 3</strong>, <strong>3 &lt;&gt; 4</strong> (often the carrier and its modulator), <strong>1 &lt;&gt; 4</strong>, <strong>1 &lt;&gt; 3</strong> or <strong>2 &lt;&gt; 4</strong>.</dd>
+<dt>TZ</dt><dd>On each operator card: through-zero FM. What modulates the operator moves its frequency, linearly and both ways, rather than its phase. Past 0 Hz the operator runs backwards. Deep modulation then stays at the note's pitch, hard and symmetric.</dd>
+</dl>
+<p>Chaos and Loop Shift are matrix destinations and take right-click routes on the FM page. An LFO on Chaos makes a growl that breaks up and settles in time.</p>
+
+<h2 id="how-it-differs">How It Differs</h2>
+<p>FM makes its brightness from operators moving each other, so a few knobs give sounds that are hard to reach by filtering: the hard, clean attacks of electric pianos and basses, bells and gongs from ratios off the whole numbers, and growls that tear at a high Index. The Index, not a filter, is its brightness. For chaos in one oscillator without operators, see <a href="chaos.html">Chaos</a>; for drawn partials, <a href="additive.html">Additive</a>. Choose FM for keys, bells, slap and growl basses, brass and metallic percussion.</p>
+
+<h2 id="starting-points">Starting Points and Presets</h2>
+<p>The starting points' bar sits over the ENGINE card's display and in the FM page's title. A starting point sets only this layer's FM: the algorithm, the operators, Key Scale, Tone, Invert, Table Pos, Chaos, Index and Feedback. The filters, effects and other layers stay. Those marked <strong>+ AMP ENV</strong> set the layer's amp envelope too. Save your own from the bar's menu.</p>
+<p><strong>Init</strong> is at the top of the menu: algorithm 1, Index and Feedback at 0, every ratio 1, operator 4 alone at full and every envelope flat. It plays a pure sine at the note; raise the modulators' Levels from there.</p>
+<table>
+<thead><tr><th>Category</th><th>Starting points</th></tr></thead>
+<tbody>
+<tr><td>Keys</td><td>FM E-Piano, Bright E-Piano, FM Clavi</td></tr>
+<tr><td>Bells &amp; Mallets</td><td>Tubular Bell, Glass Bell, FM Marimba</td></tr>
+<tr><td>Bass</td><td>FM Bass, Slap Bass, Sub Growl</td></tr>
+<tr><td>Brass &amp; Leads</td><td>FM Brass, Buzz Lead</td></tr>
+<tr><td>Plucks</td><td>Harp Pluck, Koto</td></tr>
+<tr><td>Pads &amp; Textures</td><td>Evolving Pad, FM Organ</td></tr>
+<tr><td>Metallic &amp; FX</td><td>Gong, Clang, Noise Hit</td></tr>
+<tr><td>Percussion</td><td>FM Kick, Punch Kick, Boom 808, Dirt Kick, FM Tom, FM Snare, Noise Snare, FM Clap, Rimshot, Closed Hat, Open Hat, FM Ride, FM Cowbell, Woodblock, Clave, Zap, Laser</td></tr>
+<tr><td>Neuro</td><td>Reese FM, Neuro Tear, Hollow Neuro, Metal Snarl, Rolling Neuro, Bit Neuro</td></tr>
+<tr><td>Growl</td><td>Growl Bass, Vowel Growl, Talking Bass, Yawn Growl, Screech, and a bright stacked lead</td></tr>
+<tr><td>Wobble</td><td>Wobble 1-8, Wobble 1-16, Triplet Wobble</td></tr>
+<tr><td>Dirty FM</td><td>Crushed Bass, Fuzz Stack, Rust Noise, Square Grind</td></tr>
+</tbody>
+</table>
+<h3 id="percussion-starting-points">Percussion</h3>
+<p>Every Percussion starting point sets the amp envelope and dies by itself. The kicks, the tom, Zap and Laser follow the key: play the kicks around C1 to C2 and the tom around C3. The snares, clap, rimshot, hats, ride, cowbell, woodblock and clave play at fixed frequencies, so they sound the same on any key. On the hats, Index is the sizzle.</p>
+<h3 id="moving-starting-points">Neuro, Growl, Wobble and Dirty FM</h3>
+<p>These are sustained basses made to be moved. Each sits at a middle Index, so the knob goes both ways: down for a round tone, up for a tearing one. Route the mod wheel, an LFO or a macro to Position (Index) and play. The Wobble ones loop a modulator's envelope every eighth, sixteenth or eighth-note triplet at 120 BPM; the loop is set in seconds, so it does not follow the song's tempo.</p>
+
+<h3 id="presets">Presets</h3>
+<p>The <strong>FM</strong> category of the factory presets holds FM Electric Piano, FM Glass Bells, FM Slap Bass, FM Brass Section and Evolving FM Pad, each a starting point on layer A with a room, and <strong>FM Drum Kit</strong>: four layers split by key, a kick up to C#2, a snare on D2 to E2, a closed hat on F2 to A2 and an open hat from A#2. The <strong>Neuro</strong> category wires the Index to be played:</p>
+<ul>
+<li><strong>Neuro Wheel</strong>: the mod wheel on Index, Macro 1 on Feedback.</li>
+<li><strong>Growl Wobble</strong>: an LFO at 1/8 and the mod wheel on Index.</li>
+<li><strong>Reese Drift</strong>: two unison copies, a slow free LFO and the mod wheel on Index.</li>
+<li><strong>Talking Growl</strong>: an LFO at 1/8T and Macro 1 on Index.</li>
+<li><strong>Screech Lead</strong>: the mod wheel on Index, aftertouch on Feedback.</li>
+<li><strong>Crushed Wheel</strong>: the mod wheel on Index.</li>
+</ul>
+<p>FM layers also play in the <strong>Ensemble Layers</strong> preset Cinematic Pulse Layers, and in the <strong>Analog</strong> category's FM Bongo Gate, Marimba Ping and Vactrol Rain, where the layer's low-pass gate shapes an FM starting point.</p>
+
+<h2 id="tips">Tips</h2>
+<ul>
+<li>Start from Init and raise one modulator's Level with its ratio at 1, then 2, then 3: you hear each ratio's harmonic family.</li>
+<li>A short Decay and low Sustain on a modulator, with the carrier held, gives a bright attack that settles: the shape of most FM keys and basses.</li>
+<li>Key Scale slightly up keeps bright patches from turning harsh at the top of the keyboard.</li>
+<li>For a tuned growl that stays in key at extreme modulation, turn on <strong>TZ</strong> on the carrier.</li>
+<li>To modulate one layer by another, rather than operators within a layer, see <a href="cross-modulation.html">Cross-Modulation and Series Routing</a>.</li>
+</ul>
+
+<nav class="pager"><a class="prev" href="drum-machine.html"><span>Previous</span>Drum Machine</a><a class="next" href="formant.html"><span>Next</span>Formant</a></nav>
+</article>
+<footer>Tesseract 0.1.0 User Manual · Robotic Audio</footer>
+</main>
+<aside class="onpage"><div class="label">On this page</div><ol><li class="l2"><a href="#what-it-is">What It Is</a></li><li class="l2"><a href="#controls">Its Controls</a></li><li class="l3"><a href="#modulation">On the Matrix</a></li><li class="l2"><a href="#edit-page">Its EDIT Page: the FM Page</a></li><li class="l3"><a href="#algorithm-card">The ALGORITHM Card</a></li><li class="l3"><a href="#algorithms">The Algorithms</a></li><li class="l3"><a href="#operator-cards">The Operator Cards</a></li><li class="l3"><a href="#chaos">Chaos and Through-Zero FM</a></li><li class="l2"><a href="#how-it-differs">How It Differs</a></li><li class="l2"><a href="#starting-points">Starting Points and Presets</a></li><li class="l3"><a href="#percussion-starting-points">Percussion</a></li><li class="l3"><a href="#moving-starting-points">Neuro, Growl, Wobble and Dirty FM</a></li><li class="l3"><a href="#presets">Presets</a></li><li class="l2"><a href="#tips">Tips</a></li></ol></aside>
+</div>
+<script src="search-index.js"></script>
+<script src="manual.js"></script>
+</body>
+</html>

@@ -1,0 +1,98 @@
+<p class="lead">The Ondes Martenot is a heterodyne instrument played from a keyboard or a ring on a wire, its volume from a pressure key, its tone from six timbre switches and four loudspeakers. Tesseract models its circuits, its diffusers and the player's hands.</p>
+
+<h2 id="what-it-is">What It Is</h2>
+<p>The ondes Martenot, from the late 1920s, makes its tone from two radio-frequency oscillators like the theremin, but is played from a keyboard or by sliding a ring along a wire in front of it. The left hand presses a key in a drawer to set the volume and chooses timbres with switches. It is heard in orchestral works and film scores.</p>
+<p>In Tesseract the two-oscillator beat is set close to a pure sine. The pitch comes from the keys (each note at once) or from the ring on its wire (one note slides to the next). A pressure key in the drawer, its graphite pressed under the finger, sets the volume. Six timbre switches shape the wave, and the sound plays through one of four loudspeakers, the diffusers.</p>
+<ul>
+<li>It is a monophonic instrument. Its presets play Voices 1: a note played while one still sounds glides there (with the ring); from silence the note starts at once. Played polyphonically, each voice is an instrument of its own.</li>
+<li>The pressure key is the layer's <strong>Expression</strong>, chosen per layer on the PLAY page's MPE card (<a href="play-page.html#mpe">The PLAY Page</a>). With Velocity, the note's velocity sets it; Aftertouch, Slide, CC A and Dynamics move it while the note is held, per note with MPE. The mod wheel adds vibrato, unless it is the Expression.</li>
+<li>Pitch bend, MPE per-note pitch and the matrix's Pitch all reach the keys and the ring.</li>
+<li><strong>UNISON</strong> is hidden. The amp envelope is off in every starting point and preset: the pressure key let go ends a note.</li>
+</ul>
+<p>Choose <strong>Analog › Ondes Martenot</strong> from the layer's engine menu. Its sibling is the <a href="theremin.html">Theremin</a>; the other analog engines are on <a href="analog-models.html">The Analog Models</a>.</p>
+<figure><img src="images/ondes-edit.jpg" alt="The Ondes Martenot's EDIT page: its keyboard and ring, the timbre switches and touche, the oscillators and four diffusers; the TIMBRES section"><figcaption>The ONDES MARTENOT page for Ondes Palme: THE INSTRUMENT (timbre switches, touche, keyboard and ring, the oscillators, the PRINCIPAL, RESONANCE, METALLIQUE and PALME diffusers) and the TIMBRES section.</figcaption></figure>
+
+<h2 id="controls">Its Controls</h2>
+<dl class="params">
+<dt>Play</dt><dd>In the ENGINE card's title. <strong>Keys</strong>: each note at once, with the hand's lateral vibrato. <strong>Ring</strong>: the ribbon, one note sliding to the next.</dd>
+<dt>Diffuser</dt><dd>In the title too: the loudspeaker. <strong>Principal</strong>: a cone. <strong>Resonance</strong>: springs driven by the coil. <strong>Metallique</strong>: a gong in place of the cone. <strong>Palme</strong>: strings tuned to the scale, ringing in sympathy.</dd>
+<dt>RESONANCE</dt><dd>How much the diffuser's springs, gong or strings sound against its cone. (The layer's Position.)</dd>
+<dt>TONE</dt><dd>The amplifier's tone control, dark to open: 600 Hz to 16 kHz. (The layer's Shape.)</dd>
+<dt>GLIDE</dt><dd>How long the ring takes to slide between notes (the ring only).</dd>
+<dt>VIBRATO</dt><dd>The hand's lateral vibrato on a key or the ring, up to 60 cents. The mod wheel adds to it.</dd>
+<dt>OCT, SEMI, FINE</dt><dd>The layer's tuning.</dd>
+</dl>
+<h3 id="timbres">The Timbre Switches</h3>
+<p>Six switches, three by two. Any number can be on; they are summed.</p>
+<table>
+<thead><tr><th>Switch</th><th>Timbre</th></tr></thead>
+<tbody>
+<tr><td><strong>O</strong></td><td>Onde: the oscillator's own wave, near a sine.</td></tr>
+<tr><td><strong>C</strong></td><td>Creux: hollow, the wave clipped by two diodes (odd harmonics).</td></tr>
+<tr><td><strong>G</strong></td><td>Gros: big, a transistor driven lopsided (every harmonic).</td></tr>
+<tr><td><strong>N</strong></td><td>Nasillard: nasal, the Gros through a tuned circuit.</td></tr>
+<tr><td><strong>8</strong></td><td>Octaviant: a full-wave rectifier, the octave above.</td></tr>
+<tr><td><strong>S</strong></td><td>Souffle: breath, noise rung at the note.</td></tr>
+</tbody>
+</table>
+
+<h2 id="edit-page">Its EDIT Page</h2>
+<p>Press <strong>EDIT</strong> on the layer, in the frame shared with the other modelled engines (<a href="physical-models.html#edit-page">the EDIT page</a>). The drawing shows the console: the keyboard, the ring's wire with the ring where it is, the drawer with the pressure key pressed as deep as it is and the six switches, and the four diffusers with the one playing lit.</p>
+<h3 id="edit-oscillator">OSCILLATOR</h3>
+<dl class="params">
+<dt>Oscillator Mix</dt><dd>The fixed oscillator's share at the detector: low, the pure sine; up, a cusped, brighter wave.</dd>
+<dt>Lock</dt><dd>How strongly the oscillators pull each other: the lowest notes' skew. <span class="range">0–10 Hz</span></dd>
+</dl>
+<h3 id="edit-timbres">TIMBRES</h3>
+<dl class="params">
+<dt>Nasal</dt><dd>The Nasillard's tuned circuit. <span class="range">600–3000 Hz</span></dd>
+<dt>Nasal Q</dt><dd>Its resonance.</dd>
+<dt>Breath Q</dt><dd>How closely the Souffle's noise rings at the note.</dd>
+</dl>
+<p>The section also holds Tone.</p>
+<h3 id="edit-touche">TOUCHE</h3>
+<dl class="params">
+<dt>Touche Time</dt><dd>How fast the pressure key goes down under a quick finger; slower fingers are slower.</dd>
+<dt>Graphite</dt><dd>The graphite's resistance against the load; up, a softer start to the press.</dd>
+</dl>
+<h3 id="edit-hands">HANDS</h3>
+<dl class="params">
+<dt>Vibrato Rate</dt><dd>The hand's vibrato rate. <span class="range">3–8 Hz</span></dd>
+</dl>
+<p>The section also holds Glide and Vibrato.</p>
+<h3 id="edit-diffusers">DIFFUSERS</h3>
+<dl class="params">
+<dt>Spring Tank</dt><dd>The Resonance diffuser's springs.</dd>
+<dt>Spring Decay</dt><dd>How long they ring. <span class="range">1–8 s</span></dd>
+<dt>Gong Size, Gong Decay</dt><dd>The Metallique's gong; size 1 is about 30 cm across.</dd>
+<dt>Palme Ring</dt><dd>How long the Palme's strings ring.</dd>
+<dt>Palme Root</dt><dd>The Palme's lowest string; the others run a chromatic octave up from it.</dd>
+<dt>Cone</dt><dd>The Principal's cone resonance in its box. <span class="range">40–200 Hz</span></dd>
+</dl>
+<p>The section also holds Resonance.</p>
+<h3 id="edit-curves">Curves and Snapshots</h3>
+<p><strong>ACROSS THE KEYS</strong> has the Level curve. <strong>SNAPSHOTS</strong>: As Built, Pure Onde, Bright Oscillator, Soft Touche, Long Palme, Big Gong, Short Springs.</p>
+
+<h2 id="how-it-differs">How It Differs</h2>
+<p>The Ondes Martenot can play from the keys, each note at once, where the <a href="theremin.html">Theremin</a> always glides; with Play on Ring it slides between notes as the theremin does. Its timbre switches and diffusers give it a range of tones the theremin lacks. Only one diffuser plays a layer at a time; for two, use two layers. Choose it for singing melodies, metallic and ringing tones, and breathy lines.</p>
+
+<h2 id="starting-points">Starting Points and Presets</h2>
+<h3 id="engine-menu">In the Engine Menu</h3>
+<p>The engine menu's <strong>Ondes Martenot</strong> submenu starts with <strong>Ondes Martenot (as set)</strong>, which chooses the engine and keeps its settings as they are, then lists its starting points under these headings:</p>
+<table>
+  <thead><tr><th>Category</th><th>Starting points</th></tr></thead>
+  <tbody>
+    <tr><td>Keys</td><td>Ondes Keys</td></tr>
+    <tr><td>Ring</td><td>Ondes Ring</td></tr>
+    <tr><td>Diffusers</td><td>Ondes Palme, Ondes Metallique, Ondes Resonance</td></tr>
+    <tr><td>Timbres</td><td>Nasillard, Creux, Gros Octaviant, Onde and Souffle</td></tr>
+  </tbody>
+</table>
+<p>Factory presets (category Analog, a reverb in layer A's rack): Ondes Palme, Ondes Metallique, Ondes Ring Springs, Ondes Nasillard.</p>
+
+<h2 id="tips">Tips</h2>
+<ul>
+<li>Combine O with a little S for a pure tone with breath; add 8 for an octave above.</li>
+<li>The Palme diffuser rings in sympathy with the scale: set Palme Root to the key of the piece.</li>
+<li>Set Expression to Aftertouch to shape each note with the pressure key while it is held.</li>
+</ul>

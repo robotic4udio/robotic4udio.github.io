@@ -1,0 +1,48 @@
+<p class="lead">Physical String is a struck string in its simplest form: one string, two knobs and the layer's unison. This page covers what it computes, its controls and its starting points.</p>
+
+
+<figure><img src="images/eng-physical-string.jpg" alt="The ENGINE card with Physical String chosen"><figcaption>Physical String on the ENGINE card: its display and knobs.</figcaption></figure>
+<h2 id="what-it-is">What It Is</h2>
+<p><strong>Physical String</strong> is a single delay loop as long as the string, with the losses and the tuning of a real string, set ringing by a short strike. The strike passes through a comb for the place it lands on, so a string struck near its end keeps all its harmonics and one struck towards the middle loses the even ones. Each trip round the loop takes a little of its highs, so the tone darkens as it rings.</p>
+<p>While the key is held the string falls by about 20 dB a second; at key up it is damped, falling about 300 dB a second, and the amp envelope's release finishes the note. The strike is the same at every velocity. There is no body, no bow, no pickup and no instrument menu: the sound is the bare string.</p>
+<p>It is the oldest of the physical engines and the lightest. For modelled guitars, lutes and zithers use <a href="plucked.html">Plucked</a>; for harps and dulcimers with their soundboxes and sympathetic strings, <a href="harp.html">Harp &amp; Dulcimer</a>. Choose it from the Physical group of the engine menu; see <a href="physical-models.html">Physical Models and EDIT Pages</a>.</p>
+
+<h2 id="controls">Its Controls</h2>
+<p>The ENGINE card shows the layer's usual knobs, with the first two named for the string. See <a href="oscillator.html">The ENGINE Card</a> for the rest.</p>
+<dl class="params">
+  <dt>Strike</dt><dd>Where the string is struck (the layer's Position): near its end is bright and full, towards the middle hollow. Only the start of each note hears it. <span class="range">0–100 %</span></dd>
+  <dt>Highs</dt><dd>How much of its brightness the string keeps as it rings (the layer's Shape): low values dull it within a few trips round the loop, high values let it ring bright. <span class="range">0–100 %</span></dd>
+  <dt>Oct, Semi, Fine</dt><dd>The layer's tuning.</dd>
+  <dt>Unison, Detune, Spread</dt><dd>Several strings a note, each its own loop, tuned apart by Detune and spread across the stereo field by Spread. The starting points use one.</dd>
+</dl>
+<p>Strike and Highs take modulation like any Position and Shape: an LFO on Highs, or velocity on Strike through the <a href="matrix.html">matrix</a>, gives each note its own colour. The amp envelope stays in use, so it can cut a note shorter than the string would ring; see <a href="envelopes.html#amp-envelope">The Amp Envelope</a>.</p>
+
+<h2 id="edit-page">Its EDIT Page</h2>
+<p>Physical String has no EDIT page: Strike, Highs and the unison are all it has.</p>
+
+<h2 id="how-it-differs">How It Differs</h2>
+<ul>
+  <li><a href="plucked.html">Plucked</a> models the string's two directions of motion, its stiffness, paired courses, the plucker's width, a body or pickup and a palm mute, with fifteen instruments and an EDIT page. Choose it when the instrument should be recognisable.</li>
+  <li><a href="harp.html">Harp &amp; Dulcimer</a> models a finger or hammer in contact with the string, a soundbox and every other string ringing along. It costs far more.</li>
+  <li>Physical String is the bare, cheap string: a plucked texture for an arpeggio, a struck tone under a pad, a source for filters and effects. Many voices of it cost little.</li>
+</ul>
+
+<h2 id="starting-points">Starting Points and Presets</h2>
+<h3 id="engine-menu">In the Engine Menu</h3>
+<p>The engine menu's <strong>Physical String</strong> submenu starts with <strong>Physical String (as set)</strong>, which chooses the engine and keeps its settings as they are, then lists its starting points under these headings:</p>
+<p>The Physical String submenu of the engine menu lists these. The Plucked ones set the amp envelope out of the string's way (full sustain, a short release); the Muted ones set a short decay, so the note stops on its own.</p>
+<table>
+  <thead><tr><th>Category</th><th>Starting points</th></tr></thead>
+  <tbody>
+    <tr><td>Plucked</td><td>Plucked String, Bright Pick, Hollow Middle, Soft Harp, Dulcimer</td></tr>
+    <tr><td>Muted</td><td>Muted Thump, Dark Nylon</td></tr>
+  </tbody>
+</table>
+<p>No factory preset is built on Physical String.</p>
+
+<h2 id="tips">Tips</h2>
+<ul>
+  <li>Strike at 50 % with Highs low gives a hollow, dark pluck, close to a muted nylon string; Strike near 0 with Highs high gives a bright metal pick.</li>
+  <li>Through a filter with its own envelope, the string becomes a plucked bass; through a resonant comb or the effects, a texture. See <a href="filters.html">Filters</a>.</li>
+  <li>For a held, ringing tone set the amp envelope's sustain to full: the string's own fall then shapes the note.</li>
+</ul>

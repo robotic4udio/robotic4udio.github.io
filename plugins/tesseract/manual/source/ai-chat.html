@@ -1,0 +1,80 @@
+<p class="lead">Tesseract has an AI you talk to in plain words. It sets the layers, engines, filters, modulation, players and effects to make the sound you describe, listens to the result and changes it with you. This page explains where its chats are, what it can reach, how to set it up and how to undo or keep what it did.</p>
+
+<h2 id="setup">Setting It Up</h2>
+<p>The AI works with your own keys, kept on this computer and shared by every Robotic Audio plugin. Open <strong>Menu › AI › API Connection...</strong>. The panel has a section for each service:</p>
+<dl class="params">
+  <dt>SETTINGS</dt><dd>The key for the AI that talks with you and changes the sound (the section's title names its provider). The <strong>&gt;_</strong> chats need this key. Under it, the <strong>CLAUDE MODEL</strong> menu chooses which of the AI's models answers, for every Robotic Audio plugin.</dd>
+  <dt>SOUNDS</dt><dd>The key for the service that makes sounds from words: samples for the Sampler and Granular layers, and the sample map's <strong>&gt;_</strong>.</dd>
+  <dt>SOUNDS FOUND</dt><dd>The key for an online library of sounds people have recorded and shared, which the AI can search for a sample. Its own settings choose previews or originals, which licences are shown, and where fetched sounds are kept.</dd>
+</dl>
+<p>Each section has a key field (hidden as you type), <strong>SAVE &amp; TEST</strong> (keeps the key in the macOS Keychain and checks it; the line under it says whether the key works), <strong>FORGET</strong> (removes it, for every Robotic Audio plugin) and <strong>GET A KEY</strong> (opens the service's page where you make one). Each service bills its own use to your account with it.</p>
+<p>To use an AI app you already have instead of a key, see <a href="mcp.html">Your Own AI App (MCP)</a>.</p>
+
+<h2 id="where">Where the Chats Are</h2>
+<p>A chat opens from a <strong>&gt;_</strong> key. Its title says what it is about: <strong>&gt;_ TALK: TESSERACT</strong> for the whole patch, or the part it is opened on.</p>
+<table>
+  <thead><tr><th>Where</th><th>What the AI works on</th></tr></thead>
+  <tbody>
+    <tr><td>The header's <strong>&gt;_</strong></td><td>The whole patch: <strong>&gt;_ TALK: TESSERACT</strong>. Shown while a key that works in Tesseract is set.</td></tr>
+    <tr><td><strong>EDIT TAL</strong>'s <strong>&gt;_</strong></td><td>One Tal layer's code and knobs. See <a href="tal-engine.html">Tal</a>.</td></tr>
+    <tr><td>A Tal effect's <strong>&gt;_</strong></td><td>That insert's code and params, in a chat docked beside the code (<strong>TALK: TAL</strong>). See <a href="effects.html#editor-body">Effect Editors</a>.</td></tr>
+    <tr><td>A script modulator's <strong>&gt;_</strong> on the MOD page</td><td>That modulator's script, its knobs and the curve it draws. See <a href="modulators.html">Modulators</a>.</td></tr>
+    <tr><td>The <strong>&gt;_</strong> of Event Horizon, CyberPump, Crossfire or Scorch in an insert</td><td>That plugin's own sound, in its editor's header.</td></tr>
+    <tr><td><strong>EDIT MAP</strong>'s <strong>&gt;_</strong></td><td>A layer's sample map made from words. Shown only while the SOUNDS key works. See <a href="#map-from-words">A Sample Map from Words</a>.</td></tr>
+  </tbody>
+</table>
+
+<h2 id="talking">Talking</h2>
+<ol class="steps">
+  <li>Click the header's <strong>&gt;_</strong>. The chat opens over the window.</li>
+  <li>Type what you want in the field at the bottom, for example "a warm electric piano with a gentle chorus, and a soft pad underneath that swells in", and press <kbd>Return</kbd> or <strong>SEND</strong>.</li>
+  <li>The AI answers. Each change it makes shows as a quiet line, and "working on it..." while it works. You hear every change as it happens.</li>
+  <li>Say what to change next: "darker", "slower attack on the pad", "a dotted-eighth delay on the piano only". The conversation keeps its context.</li>
+</ol>
+<figure><img src="images/ai.jpg" alt="The AI's chat open over the SYNTH page, titled TALK: TESSERACT, with FREESOUND, NEW CHAT, UNDO and ESC"><figcaption>The chat about the whole patch, opened with &gt;_ in the header.</figcaption></figure>
+
+<dl class="params">
+  <dt>SEND / STOP</dt><dd>Sends your words. While the AI works, the key reads <strong>STOP</strong>: it stops after the step it is on.</dd>
+  <dt>NEW CHAT</dt><dd>Starts a conversation from scratch. The sound stays as it is.</dd>
+  <dt>UNDO</dt><dd>Puts the sound back as it was before the AI's last answer, and tells the AI.</dd>
+  <dt>SAVE AS PRESET</dt><dd>The AI names the sound, and the save dialog shows the name for you to change before saving. See <a href="presets.html">Presets and Searching</a>.</dd>
+  <dt>Close</dt><dd><kbd>Esc</kbd> closes the chat. The conversation is kept, and what is running carries on: open it again to go on.</dd>
+</dl>
+<p>The title row also shows what the conversation has used so far. In a chat docked beside code, the keys are shorter: <strong>NEW</strong> and <strong>SAVE</strong>.</p>
+
+<h3 id="attachments">Pictures and Documents</h3>
+<p>Drop a picture (PNG, JPEG, GIF) or a document (a PDF, a text file) on the chat, or paste one with <kbd>Cmd</kbd>+<kbd>V</kbd> in the field. It waits above the field and goes with your next words: a photo of a synth's panel, a sketch of an envelope, a page of notes about a sound. Click one to take it off. Up to five go with one message.</p>
+
+<h2 id="reach">What the AI Can Change</h2>
+<p>From the whole-patch chat, the AI reaches every part of Tesseract that shapes the sound:</p>
+<ul>
+  <li>Each layer: on or off, its engine, an engine's starting point by name, every oscillator, filter, envelope, drive, mix, range and output setting, and its cross-modulation and series routing. See <a href="layers.html">The Four Layers</a>.</li>
+  <li>The physical models' EDIT pages (their voicings and ensembles), the Additive engine's spectra, a Tal layer's code and knobs, and a Modular layer's patch.</li>
+  <li>The global stage, the modulator slots (types, settings, drawn shapes, scripts), the macros, the morph cube and the matrix, effect settings included. See <a href="matrix.html">The Matrix and Right-Click Routing</a>.</li>
+  <li>The PLAY page's note-effect chains and their players. See <a href="players.html">Players</a>.</li>
+  <li>Every effect rack: the layers' inserts, the auxes and the master. See <a href="effects.html">Inserts, Auxes and Effect Editors</a>.</li>
+  <li>Resampling: a layer or the whole patch rendered into a new sample layer. See <a href="resample.html">Resampling</a>.</li>
+  <li>A Tektonic preset opened as the whole patch or into layers.</li>
+  <li>Samples: with the SOUNDS key it makes a sample from words, and with the SOUNDS FOUND key it searches the online library; the sound goes into the first layer that is on and plays the Sampler or Granular engine (else an Additive layer, which resynthesises it, or a Chip layer that plays samples). Ask it to set the layer's engine first.</li>
+</ul>
+<p>It sees only what matters to the sound as it is now: a layer that is off, or an engine's controls the layer does not play, are left out until you ask for them.</p>
+
+<h3 id="listening">Listening</h3>
+<p>The AI can listen to the patch: it renders a held low note, a held high note and short notes in a copy of Tesseract, out of your hearing, and reads what they sound like. It does this when it wants to check a change, and when you ask "how does it sound?" or "compare it with before".</p>
+
+<h3 id="good-requests">Getting Good Results</h3>
+<ul>
+  <li>Describe the sound and its use: "a plucked bass for a slow house track, round, with a short decay".</li>
+  <li>Name what to keep: "keep layer A as it is, change only the pad".</li>
+  <li>Ask for one change at a time once the sound is close.</li>
+  <li>Ask it to set up controls for playing: "put the brightness on the mod wheel and the reverb size on macro 1".</li>
+</ul>
+
+<h2 id="undo-ai">Undoing the AI's Changes</h2>
+<p>Each change the AI makes is a step in Tesseract's undo history, named after what it changed: <strong>AI: parameters</strong>, <strong>AI: effects</strong>, <strong>AI: matrix</strong> and so on. Press <kbd>Cmd</kbd>+<kbd>Z</kbd> to take steps back one by one, or use the chat's <strong>UNDO</strong> to go back to before its whole last answer (itself a step, <strong>AI: undo</strong>). See <a href="undo.html">Undo</a>.</p>
+
+<h2 id="map-from-words">A Sample Map from Words</h2>
+<p>On a Sampler or Granular layer, open <strong>EDIT MAP</strong> and click its <strong>&gt;_</strong>. Describe the sound, for example "a cello's long note" or "a felt piano's soft notes across the keys". By default it makes one sample and puts it on every key, rooted where its pitch measures. Ask for more and the AI plans a whole map, an instrument across the keys with velocity layers and round robins, and makes each sound. This needs the SOUNDS key. See <a href="sample-map.html">The Sample Map Editor</a>.</p>
+
+<h2 id="code-chats">Chats About Code</h2>
+<p>The <strong>&gt;_</strong> keys on EDIT TAL, a Tal effect and a script modulator open a chat about that code alone. The AI writes or changes the code with you, sets its knobs by name, and listens to the result (a script modulator's: reads the curve it draws). Code that does not compile is never kept: the AI is told the error and the code before stays. The Tal reference is read only when the AI needs it.</p>

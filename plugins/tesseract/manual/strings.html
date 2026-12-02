@@ -1,0 +1,403 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Strings · Tesseract User Manual</title>
+<link rel="stylesheet" href="manual.css">
+</head>
+<body>
+<header class="topbar">
+  <button class="menu" aria-label="Contents">☰</button>
+  <a class="brand" href="index.html"><svg class="mark" viewBox="0 0 153.33 100" aria-hidden="true"><defs><linearGradient id="ra-mark" x1="0" y1="0" x2="1" y2="0.09"><stop offset="0" style="stop-color:var(--mark-from,#ff3b0a)"/><stop offset="1" style="stop-color:var(--mark-to,#ffb23e)"/></linearGradient></defs><path fill="url(#ra-mark)" fill-rule="evenodd" d="M0 50L0 0L34.55 0C71.85 0 71.3 -0.02 75.69 1.48C81.41 3.43 85.99 6.97 89.8 12.36C90.88 13.89 93.34 17.33 95.28 20C101.56 28.67 124.77 60.64 126.25 62.64C127.04 63.71 128.99 66.4 130.6 68.61C132.21 70.83 137.98 78.74 143.43 86.2C148.88 93.66 153.33 99.82 153.33 99.89C153.33 99.95 133.18 99.97 108.54 99.93L63.75 99.86L61.1 98.56C56.36 96.24 56.3 96.18 31.86 70.02C23.41 60.97 23.19 60.62 23.19 55.97C23.19 53.06 23.24 52.81 24.12 51.03C25.71 47.79 28.53 45.52 32.09 44.59C33.47 44.23 36.3 44.17 50.13 44.16C68.18 44.16 68.75 44.11 71.97 42.49C74.42 41.25 76.87 38.73 78.15 36.11C82.26 27.75 77.44 17.6 68.47 15.7C66.84 15.35 62.45 15.29 40.9 15.28L15.28 15.28L15.28 57.64L15.28 100L7.64 100L0 100L0 50ZM123.89 85.97C123.89 85.86 116.91 76.19 108.75 65C106.82 62.36 103.07 57.17 97.4 49.31C95.31 46.4 93.31 43.66 92.96 43.2L92.32 42.38L91.43 44.04C88.58 49.37 83.12 54.37 77.63 56.65C72.85 58.64 72.42 58.7 60 58.87C51.79 58.99 48.59 59.12 48.15 59.37C46.04 60.58 46.1 61.85 48.4 64.4C53.32 69.86 67.88 84.71 68.7 85.1C69.22 85.34 69.94 85.66 70.31 85.81C70.99 86.08 123.89 86.24 123.89 85.97Z"/></svg><span class="words"><span class="ra">ROBOTIC AUDIO</span><span class="product">Tesseract</span></span><span class="doc">User Manual</span></a>
+  <div class="search"><input id="search" type="search" placeholder="Search the manual" autocomplete="off" spellcheck="false" aria-label="Search the manual"><kbd>/</kbd><div class="results" hidden></div></div>
+</header>
+<div class="layout">
+<nav class="sidebar" aria-label="Contents"><ol class="chapters"><li class="chapter"><button class="chapter-title" aria-expanded="false"><span class="num">1</span>Introduction</button><ol class="pages"><li><a href="index.html">Welcome to Tesseract</a></li><li><a href="conventions.html">About This Manual</a></li></ol></li><li class="chapter"><button class="chapter-title" aria-expanded="false"><span class="num">2</span>Getting Started</button><ol class="pages"><li><a href="install.html">Installing Tesseract</a></li><li><a href="licence.html">Licence, Trial and Updates</a></li><li><a href="first-sound.html">A First Sound</a></li><li><a href="signal-flow.html">How Tesseract Makes Sound</a></li></ol></li><li class="chapter"><button class="chapter-title" aria-expanded="false"><span class="num">3</span>The Window</button><ol class="pages"><li><a href="window-overview.html">The Window and Its Pages</a></li><li><a href="header-menu.html">The Header and Its Menu</a></li><li><a href="looks.html">Looks and Zoom</a></li><li><a href="controls.html">Controls, Typed Values and Tooltips</a></li><li><a href="browser.html">The Browser</a></li><li><a href="presets.html">Presets and Searching</a></li><li><a href="undo.html">Undo</a></li></ol></li><li class="chapter"><button class="chapter-title" aria-expanded="false"><span class="num">4</span>SYNTH</button><ol class="pages"><li><a href="layers.html">The Four Layers</a></li><li><a href="engines.html">Choosing an Engine</a></li><li><a href="oscillator.html">The ENGINE Card</a></li><li><a href="sample-map.html">The Sample Map Editor</a></li><li><a href="sampler-playback.html">Slices, Loops and Scrub</a></li><li><a href="auto-sampler.html">Auto-Sampling and One-Shot Instruments</a></li><li><a href="filters.html">Filters</a></li><li><a href="envelopes.html">Envelopes and the Low-Pass Gate</a></li><li><a href="layer-mix.html">MIX, RANGE and OUTPUT</a></li><li><a href="cross-modulation.html">Cross-Modulation and Series Routing</a></li><li><a href="resample.html">Resampling</a></li></ol></li><li class="chapter"><button class="chapter-title" aria-expanded="false"><span class="num">5</span>Synthesis</button><ol class="pages"><li><a href="synthesis-engines.html">The Synthesis Engines</a></li><li><a href="additive.html">Additive</a></li><li><a href="chaos.html">Chaos</a></li><li><a href="drum-machine.html">Drum Machine</a></li><li><a href="fm.html">FM</a></li><li><a href="formant.html">Formant</a></li><li><a href="noise.html">Noise</a></li><li><a href="phase-dist.html">Phase Dist</a></li><li><a href="spectral.html">Spectral</a></li><li><a href="speech.html">Speech</a></li><li><a href="supersaw.html">Supersaw</a></li><li><a href="virtual-analog.html">Virtual Analog</a></li><li><a href="wavetable.html">Wavetable</a></li></ol></li><li class="chapter"><button class="chapter-title" aria-expanded="false"><span class="num">6</span>Samples</button><ol class="pages"><li><a href="granular.html">Granular</a></li><li><a href="sampler.html">Sampler</a></li></ol></li><li class="chapter open"><button class="chapter-title" aria-expanded="true"><span class="num">7</span>Physical</button><ol class="pages"><li><a href="physical-models.html">Physical Models and EDIT Pages</a></li><li><a href="brass.html">Brass</a></li><li><a href="choir.html">Choir</a></li><li><a href="drum-model.html">Drum Model</a></li><li><a href="electric-keys.html">Electric Keys</a></li><li><a href="electric-piano.html">Electric Piano</a></li><li><a href="free-reeds.html">Free Reeds</a></li><li><a href="harp.html">Harp &amp; Dulcimer</a></li><li><a href="mallets.html">Mallets</a></li><li><a href="objects.html">Objects</a></li><li><a href="organ.html">Organ</a></li><li><a href="percussion.html">Percussion</a></li><li><a href="physical-string.html">Physical String</a></li><li><a href="piano.html">Piano</a></li><li><a href="plucked.html">Plucked</a></li><li><a href="tine-piano.html">Tine Piano</a></li><li class="active"><a href="strings.html">Strings</a><ol class="sections"><li><a href="#what-it-is">What It Is</a></li><li><a href="#controls">Its Controls</a></li><li><a href="#edit-page">Its EDIT Page</a></li><li><a href="#instruments">Its Instruments</a></li><li><a href="#strings-violin">Violin</a></li><li><a href="#strings-viola">Viola</a></li><li><a href="#strings-cello">Cello</a></li><li><a href="#strings-double-bass">Double Bass</a></li><li><a href="#strings-erhu">Erhu</a></li><li><a href="#strings-sarangi">Sarangi</a></li><li><a href="#how-it-differs">How It Differs</a></li><li><a href="#starting-points">Starting Points and Presets</a></li><li><a href="#tips">Tips</a></li></ol></li><li><a href="woodwinds.html">Woodwinds</a></li></ol></li><li class="chapter"><button class="chapter-title" aria-expanded="false"><span class="num">8</span>Analog</button><ol class="pages"><li><a href="analog-models.html">The Analog Models</a></li><li><a href="acid-line.html">Acid Line</a></li><li><a href="dco-poly.html">DCO Poly</a></li><li><a href="divide-down-poly.html">Divide-Down Poly</a></li><li><a href="dual-layer-poly.html">Dual Layer Poly</a></li><li><a href="duo-mono.html">Duo Mono</a></li><li><a href="ladder-mono.html">Ladder Mono</a></li><li><a href="modular.html">Modular</a></li><li><a href="pedal-bass.html">Pedal Bass</a></li><li><a href="poly-mod.html">Poly Mod</a></li><li><a href="screaming-mono.html">Screaming Mono</a></li><li><a href="semi-modular.html">Semi-Modular</a></li><li><a href="stack-poly.html">Stack Poly</a></li><li><a href="state-variable.html">State Variable</a></li><li><a href="twin-poly-8.html">Twin Poly 8</a></li><li><a href="wave-scanner.html">Wave Scanner</a></li><li><a href="string-ensemble.html">String Ensemble</a></li><li><a href="tape-replay.html">Tape Replay</a></li><li><a href="theremin.html">Theremin</a></li><li><a href="ondes-martenot.html">Ondes Martenot</a></li></ol></li><li class="chapter"><button class="chapter-title" aria-expanded="false"><span class="num">9</span>Chip</button><ol class="pages"><li><a href="chip.html">The Chip Engine</a></li><li><a href="chip-sid-6581.html">SID 6581</a></li><li><a href="chip-sid-8580.html">SID 8580</a></li><li><a href="chip-nes-2a03.html">NES 2A03</a></li><li><a href="chip-game-boy.html">Game Boy</a></li><li><a href="chip-ay-3-8910.html">AY-3-8910</a></li><li><a href="chip-ym2149.html">YM2149</a></li><li><a href="chip-pokey.html">POKEY</a></li><li><a href="chip-paula.html">Paula (Amiga)</a></li><li><a href="chip-ym2612.html">YM2612 (FM)</a></li></ol></li><li class="chapter"><button class="chapter-title" aria-expanded="false"><span class="num">10</span>Tal</button><ol class="pages"><li><a href="tal-engine.html">Tal</a></li></ol></li><li class="chapter"><button class="chapter-title" aria-expanded="false"><span class="num">11</span>GLOBAL</button><ol class="pages"><li><a href="global.html">The GLOBAL Page</a></li><li><a href="voices.html">Voices, Trigger and Glide</a></li></ol></li><li class="chapter"><button class="chapter-title" aria-expanded="false"><span class="num">12</span>MOD</button><ol class="pages"><li><a href="modulators.html">Modulators</a></li><li><a href="matrix.html">The Matrix and Right-Click Routing</a></li><li><a href="morph-macros.html">Morph and Macros</a></li></ol></li><li class="chapter"><button class="chapter-title" aria-expanded="false"><span class="num">13</span>MIX</button><ol class="pages"><li><a href="mix-page.html">The MIX Page</a></li><li><a href="effects.html">Inserts, Auxes and Effect Editors</a></li><li><a href="effect-list.html">The Effects</a></li></ol></li><li class="chapter"><button class="chapter-title" aria-expanded="false"><span class="num">14</span>PLAY</button><ol class="pages"><li><a href="play-page.html">The PLAY Page</a></li><li><a href="players.html">Players</a></li><li><a href="ensemble-player.html">The Ensemble Player</a></li><li><a href="mpe.html">MIDI, MPE and Keyswitches</a></li></ol></li><li class="chapter"><button class="chapter-title" aria-expanded="false"><span class="num">15</span>MULTI</button><ol class="pages"><li><a href="multi.html">Multis</a></li></ol></li><li class="chapter"><button class="chapter-title" aria-expanded="false"><span class="num">16</span>The AI</button><ol class="pages"><li><a href="ai-chat.html">Talking to the AI</a></li><li><a href="mcp.html">Your Own AI App (MCP)</a></li></ol></li><li class="chapter"><button class="chapter-title" aria-expanded="false"><span class="num">17</span>Reference</button><ol class="pages"><li><a href="cpu.html">CPU and Memory</a></li><li><a href="shortcuts.html">Keys and Mouse</a></li><li><a href="specifications.html">Specifications</a></li><li><a href="glossary.html">Glossary</a></li><li><a href="tal-reference.html">Tal Reference</a></li><li><a href="trademarks.html">Trademarks</a></li></ol></li></ol></nav>
+<main>
+<article>
+<div class="crumbs"><a href="index.html">Tesseract Manual</a><span>›</span>Physical</div>
+<h1>Strings</h1>
+<p class="lead">The Strings engine models bowed string instruments: a string driven by a bow's friction, the instrument's body, and the open strings that ring with it. The same engine plucks the string as pizzicato. This page covers what all six of its instruments share: the controls, the playing, the EDIT page and sections, then each instrument in a section of its own.</p>
+
+<h2 id="what-it-is">What It Is</h2>
+<p><strong>Strings</strong> plays a violin, viola, cello, double bass, erhu or sarangi, chosen in its <strong>Bowed</strong> menu. Each note is a string set moving by a bow: the hair grips the string, lets it slip, and grips it again, so the tone, the attack and the noise come from how the bow is drawn. The string drives the instrument's body, which gives each instrument its own colour.</p>
+<p>A Strings layer plays two articulations: <strong>Arco</strong> (bowed) and <strong>Pizzicato</strong> (plucked by a finger). Several players can play each note as a section. Choose the engine from the Physical group of the engine menu; see <a href="physical-models.html#engine-menu">Physical Models and EDIT Pages</a>.</p>
+<p>The body is one for the whole layer, after the notes. A Strings layer used as a cross-modulation source or sent in series into another layer gives the bare string, without its body; see <a href="cross-modulation.html">Cross-Modulation and Series Routing</a>.</p>
+<figure><img src="images/strings-edit.jpg" alt="The Strings EDIT page: a violin lying across with its four strings and the bow, the vibrato trace above; the BOW section's twelve knobs"><figcaption>The STRINGS page for Solo Violin: THE INSTRUMENT (scroll, strings, body, bridge and bow; PLAYER / VIBRATO above) and the BOW section.</figcaption></figure>
+
+<h2 id="controls">Its Controls</h2>
+<p>The ENGINE card's title row holds three menus after the engine menu, and <strong>EDIT</strong> at its end.</p>
+<dl class="params">
+  <dt>Bowed</dt><dd>The instrument: Violin, Viola, Cello, Double Bass, Erhu or Sarangi. Each has its own strings, body and open strings; see <a href="#instruments">Its Instruments</a>.</dd>
+  <dt>Articulation</dt><dd>Arco or Pizzicato. Each note plays the articulation set as it starts; a ringing note keeps its own. The knobs below change with it.</dd>
+  <dt>Expression</dt><dd>What sets the dynamics while a note is held: Velocity alone, Mod Wheel, Aftertouch, CC A, Slide or Dynamics. With a controller chosen, it sets the bow's speed and force through the note. See <a href="#expression">Velocity and Expression</a>.</dd>
+  <dt>EDIT</dt><dd>Opens the Strings' EDIT page. A double-click on the display opens it too.</dd>
+</dl>
+
+<h3 id="arco-knobs">Arco</h3>
+<dl class="params">
+  <dt>Bow At</dt><dd>Where the bow meets the string: over the fingerboard (soft, round) to near the bridge (glassy). Far towards the bridge gives sul ponticello; far over the fingerboard, with light pressure, gives flautando. This is the layer's Position. <span class="range">0–100 %</span></dd>
+  <dt>Pressure</dt><dd>The bow's force on the string: light (airy) to heavy (dense, gritty). Loud notes press harder and sound brighter. This is the layer's Shape. <span class="range">0–100 %</span></dd>
+  <dt>Ring</dt><dd>The open strings ringing in sympathy with the notes that share their harmonics. At 0 they are silent. <span class="range">0–100 %</span></dd>
+  <dt>Bite</dt><dd>The bow's attack: a soft start to a biting one. More bite presses the bow before it moves, giving a consonant that releases into the note. <span class="range">0–100 %</span></dd>
+  <dt>Vibrato</dt><dd>The vibrato's depth. Its rate and delay are on the EDIT page. <span class="range">0–100 %</span></dd>
+  <dt>Glide</dt><dd>How long a slurred note takes to arrive: the finger sliding to its new place. <span class="range">0–100 %</span></dd>
+  <dt>Oct, Semi, Fine</dt><dd>The layer's tuning, as on every engine. See <a href="oscillator.html">The ENGINE Card</a>.</dd>
+  <dt>Players, Tuning, Seating</dt><dd>The section: how many players play each note (1–8), how far apart their pitches are, and how wide they sit. See <a href="#section">Sections</a>.</dd>
+</dl>
+
+<h3 id="pizzicato-knobs">Pizzicato</h3>
+<p>With <strong>Pizzicato</strong> chosen, the first two knobs change their meaning and the bow's knobs give way to the finger's.</p>
+<dl class="params">
+  <dt>Pluck At</dt><dd>Where the finger plucks: over the fingerboard (round, warm) to near the bridge (bright, thin). The plucking point follows the stopped string, so high notes on a string are plucked nearer its middle. <span class="range">0–100 %</span></dd>
+  <dt>Finger</dt><dd>The finger's softness: soft flesh (round, dark) to a hard tip (bright, twangy). <span class="range">0–100 %</span></dd>
+  <dt>Ring</dt><dd>The open strings, as for arco. <span class="range">0–100 %</span></dd>
+  <dt>Mute</dt><dd>A finger resting on the string: from a free ring to short, dull plucks. <span class="range">0–100 %</span></dd>
+  <dt>Snap</dt><dd>The snap pizzicato: pulled hard, the string slaps the fingerboard, a crack and then the note. <span class="range">0–100 %</span></dd>
+  <dt>Vibrato</dt><dd>A little vibrato on the ring. <span class="range">0–100 %</span></dd>
+  <dt>Damper</dt><dd>Key up, the player stops the string: 0 lets it ring on, higher values stop it sooner, up to a quick stop. <span class="range">0–100 %</span></dd>
+</dl>
+<p>Pizzicato notes ring past the amp envelope's release and end when the string has rung out, held or not.</p>
+
+<h3 id="expression">Velocity and Expression</h3>
+<p>Velocity sets the bow stroke. A soft note takes about a quarter of a second to come up to speed; a hard one about 70 ms. The cello's stroke is a third longer than the violin's and the double bass's about half as long again; Bite shortens it a little. After the attack, the bow follows the Expression controller within about 20 ms, so a mod wheel, breath controller (through CC A) or aftertouch shapes a held note's loudness and brightness.</p>
+<p>For pizzicato, velocity sets the pluck's strength over about 24 dB; a snap pulls harder.</p>
+<p><strong>Dynamics</strong> takes the drawn swell of the Ensemble player; see <a href="ensemble-player.html">The Ensemble Player</a>. <strong>CC A</strong> is learned on the MOD page's matrix; see <a href="matrix.html">The Matrix and Right-Click Routing</a>.</p>
+
+<h3 id="slurs">Slurs and Bow Changes</h3>
+<p>Set the layer to one voice to play legato: a note played while the last is still held slurs to it, the finger sliding over the Glide time. See <a href="voices.html">Voices, Trigger and Glide</a>.</p>
+<p>A new stroke on a ringing string at the same note turns the bow round without a stop. A new note after a detached one fades the old note out over a few milliseconds before the bow starts again.</p>
+<p>A pizzicato note plucked again while it rings is touched by the finger first, then plucked. Arco after pizzicato fades the pluck first.</p>
+
+<h3 id="keyswitches">Keyswitches and CC 32</h3>
+<p>The articulation can be switched live from MIDI, on any channel:</p>
+<table>
+  <thead><tr><th>Message</th><th>Articulation</th></tr></thead>
+  <tbody>
+    <tr><td>Key C0 (MIDI note 12)</td><td>Arco</td></tr>
+    <tr><td>Key C#0 (MIDI note 13)</td><td>Pizzicato</td></tr>
+    <tr><td>CC 32, values 56–59</td><td>Pizzicato</td></tr>
+    <tr><td>CC 32, any other value</td><td>Arco</td></tr>
+  </tbody>
+</table>
+<p>The keyswitches lie below every bowed instrument's range and play no note: they are taken out while a layer plays Strings. They act in time, through the PLAY page's chains. A switch from MIDI applies to every Strings layer until a layer's <strong>Articulation</strong> menu changes again (by hand, a preset or the host). The menu shows its own setting, not the one MIDI chose. See <a href="mpe.html#keyswitches">MIDI, MPE and Keyswitches</a>.</p>
+
+<h3 id="section">Sections</h3>
+<p>With <strong>Players</strong> above 1, each note is played by a section of up to eight players, each their own bowed string into the layer's one body. Each player bows at a slightly different place and pressure, with their own rosin noise, bite, vibrato depth, rate and delay, and drifts a little around their own pitch. <strong>Tuning</strong> sets how far apart they play: 30 % is about 6 cents, a good section's. Sections work for arco and pizzicato alike, and for every instrument: a cello section, an erhu section. The first player is the lead: at one player the layer plays the instrument as built.</p>
+<p>Each bowed player costs about as much as another voice; a pizzicato player much less. See <a href="cpu.html">CPU and Memory</a>.</p>
+
+<h2 id="edit-page">Its EDIT Page</h2>
+<p>The STRINGS page shows the instrument lying across: scroll, neck and fingerboard, the body with its sound holes, bridge, tailpiece and strings, with the bow crossing them where Bow At puts it (for pizzicato, the finger over the end of the fingerboard). The erhu is drawn as a spike fiddle with its hexagonal skin box, the sarangi as its block with its sympathetic strings. While a note plays, the string it is played on vibrates from the stopping finger to the bridge and the bow's hair lights. Click a part of the drawing to open its section. The page's frame, snapshots, curves and the ENSEMBLE card are described on <a href="physical-models.html#edit-page">Physical Models and EDIT Pages</a>.</p>
+<p>Most values scale the chosen instrument's own: 1.00 x is the instrument as built.</p>
+
+<h3 id="edit-string">STRING</h3>
+<dl class="params">
+  <dt>Open Ring</dt><dd>The layer's Ring knob: the open strings in sympathy.</dd>
+  <dt>Ring</dt><dd>How long a string rings at its fundamental. <span class="range">0.25–4.00 x</span></dd>
+  <dt>High Ring</dt><dd>How long its partials near 4 kHz ring: higher is brighter and more singing. <span class="range">0.25–4.00 x</span></dd>
+  <dt>Lifted</dt><dd>How long a bowed note rings on once the bow is lifted. <span class="range">0.10–2.00 s, 0.40 s as built</span></dd>
+</dl>
+
+<h3 id="edit-bow">BOW</h3>
+<dl class="params">
+  <dt>Bow At, Pressure, Bite</dt><dd>The layer's knobs, as on the layer page.</dd>
+  <dt>Noise</dt><dd>The rosin's noise on the hair while the string slips. <span class="range">0–100 %</span></dd>
+  <dt>Hair</dt><dd>The hair's width on the string: wider gives rounder slips and softer highs. <span class="range">0.25–3.00 x</span></dd>
+  <dt>Grip</dt><dd>The rosin's grip while the hair sticks. <span class="range">0.40–1.40, 0.80 as built</span></dd>
+  <dt>Slide</dt><dd>The friction left while the hair slips; lower gives a cleaner motion. <span class="range">0.10–0.70, 0.30 as built</span></dd>
+  <dt>Slip Curve</dt><dd>How quickly the friction falls as the hair slips. <span class="range">0.010–0.200, 0.050 as built</span></dd>
+  <dt>Rosin</dt><dd>How much of the rosin's grit rides on the slip at full Noise. <span class="range">0.00–2.00, 0.80 as built</span></dd>
+  <dt>Stroke</dt><dd>How long the bow takes to come up to speed and force. <span class="range">0.25–4.00 x</span></dd>
+  <dt>Bow Speed</dt><dd>How fast the bow is drawn: faster is louder, with a lighter touch for the same force. <span class="range">0.25–2.00 x</span></dd>
+  <dt>Arm</dt><dd>The arm's slow drift in the bow's speed and force. <span class="range">0.00–4.00 x</span></dd>
+</dl>
+
+<h3 id="edit-pizzicato">PIZZICATO</h3>
+<dl class="params">
+  <dt>Snap, Mute, Damper</dt><dd>The layer's pizzicato knobs.</dd>
+  <dt>Pluck Ring</dt><dd>How long a plucked string rings. <span class="range">0.25–4.00 x</span></dd>
+  <dt>Pluck Highs</dt><dd>How long its highs ring. <span class="range">0.25–4.00 x</span></dd>
+  <dt>Flesh</dt><dd>How much of the finger meets the string: more gives rounder, softer plucks. <span class="range">0.25–3.00 x</span></dd>
+</dl>
+
+<h3 id="edit-player">PLAYER</h3>
+<dl class="params">
+  <dt>Vibrato</dt><dd>The layer's vibrato depth.</dd>
+  <dt>Rate</dt><dd>The vibrato's speed. <span class="range">3–8 Hz</span></dd>
+  <dt>Delay</dt><dd>How long a note is held before its vibrato blooms. <span class="range">0–2 s</span></dd>
+  <dt>Glide</dt><dd>The layer's slur length.</dd>
+  <dt>Vib Width</dt><dd>The vibrato's width in pitch at full depth. <span class="range">0.0–4.0 %, 1.4 % (about 24 cents) as built</span></dd>
+  <dt>Bloom</dt><dd>How long the vibrato takes to bloom after its delay. <span class="range">0.05–1.50 s, 0.30 s as built</span></dd>
+</dl>
+
+<h3 id="edit-ensemble">ENSEMBLE</h3>
+<p><strong>Players</strong>, <strong>Intonation</strong> and <strong>Seating</strong> (the layer's Unison, Detune and Spread), then Looseness (30 % as built), Vibrato Sync, Variation (40 %) and the Seating layout. See <a href="physical-models.html#ensemble">Physical Models and EDIT Pages</a>.</p>
+
+<h3 id="edit-curves">Curves and Snapshots</h3>
+<p>ACROSS THE KEYS has three curves: <strong>LEVEL</strong> (each note's loudness, −12 to +12 dB), <strong>RING</strong> (how long each note rings, −2 to +2 octaves) and <strong>TUNE</strong> (each note a little sharp or flat, the player's intonation, −30 to +30 cents). See <a href="physical-models.html#across-the-keys">Across the Keys</a>.</p>
+<p><strong>SNAPSHOTS</strong> offers As Built, Old Gut Strings (shorter, darker rings, a wider hair, less rosin), Bright Steel (longer, brighter rings, a narrower hair), Heavy Rosin (more grit and grip) and Romantic Player (a wider, slower-blooming vibrato, a livelier arm and a slower stroke).</p>
+
+<h2 id="instruments">Its Instruments</h2>
+<p>The <strong>Bowed</strong> menu's instruments, each with a section of its own below:</p>
+<table>
+  <thead><tr><th>Instrument</th><th>Open strings</th><th>Character</th></tr></thead>
+  <tbody>
+    <tr><td><a href="#strings-violin">Violin</a></td><td>G3 D4 A4 E5</td><td>The soprano of the family: bright, agile, the quickest to speak.</td></tr>
+    <tr><td><a href="#strings-viola">Viola</a></td><td>C3 G3 D4 A4</td><td>A fifth below the violin: darker and fuller, a little veiled.</td></tr>
+    <tr><td><a href="#strings-cello">Cello</a></td><td>C2 G2 D3 A3</td><td>Warm and singing over a wide range, from bass lines to tenor melodies.</td></tr>
+    <tr><td><a href="#strings-double-bass">Double Bass</a></td><td>E1 A1 D2 G2</td><td>The foundation: deep and slow to speak, plucked as often as bowed.</td></tr>
+    <tr><td><a href="#strings-erhu">Erhu</a></td><td>D4 A4</td><td>A two-string spike fiddle with a skin-covered box: nasal, vocal, sliding.</td></tr>
+    <tr><td><a href="#strings-sarangi">Sarangi</a></td><td>C3 G3 C4 G4</td><td>Gut strings stopped by the cuticle over a skin belly: bright, singing, with ringing open strings.</td></tr>
+  </tbody>
+</table>
+
+<h2 id="strings-violin">Violin</h2>
+<p>The Violin is the Strings engine's soprano: four strings over a small, bright body, bowed or plucked.html">Strings</a>.</p>
+
+<h3 id="strings-violin-what-it-is">What It Is</h3>
+<p>The violin is the smallest and highest of the orchestral bowed strings, tuned in fifths from G3 to E5. Its body is a hollow box of spruce and maple whose lowest resonance, the air in it, lies near 275 Hz, with the wood's first strong resonances a little above. Those resonances give the violin its bright, carrying voice and its quick response.</p>
+<p>Tesseract bows a string with a violin's losses, then sends it through a body built from the violin's low resonances and a dense band of higher ones, each instrument levelled per third octave to its own tone. Its four open strings, G3, D4, A4 and E5, ring in sympathy when Ring is up. A note is played on the highest open string below it.</p>
+<p>The EDIT page shows it lying across, as in <a href="#what-it-is">the engine's picture</a>.</p>
+
+<h3 id="strings-violin-controls">Its Controls</h3>
+<p>Every control works as described under <a href="#controls">Its Controls</a> above. On the violin:</p>
+<ul>
+  <li><strong>Bow At</strong> covers the whole palette: about 45 % plays an ordinary tone and 90 % sul ponticello. Far over the fingerboard (low values) notes can fall into the string's second mode, an octave up, so Violin Flautando bows at 40 % with light Pressure and more Noise instead.</li>
+  <li>The stroke is the engine's shortest: a hard note speaks in about 70 ms, a soft one in about a quarter of a second.</li>
+  <li><strong>Ring</strong> brings out the open strings: notes on G, D, A and E and their octaves bloom.</li>
+  <li>In pizzicato, the finger is a fingertip of ordinary width (Flesh 1.00 x), and a plucked violin string rings for a short time: high notes on a string are plucked nearer its middle, so they sound rounder.</li>
+</ul>
+
+<h3 id="strings-violin-edit-page">Its EDIT Page</h3>
+<p>All its values are the engine's, described under <a href="#edit-page">Its EDIT Page</a> above. For the violin the ones that matter most are <strong>Hair</strong> (the hair's width on the string: narrower gives a cleaner, brighter tone, wider a rounder one), <strong>High Ring</strong> (the singing top) and, on PLAYER, <strong>Vib Width</strong> and <strong>Bloom</strong>, which set how a soloist's vibrato opens. The snapshot Romantic Player gives a wider, slower-blooming vibrato.</p>
+
+<h3 id="strings-violin-how-it-differs">How It Differs</h3>
+<p>The <a href="#strings-viola">Viola</a> sits a fifth lower with a larger, darker body; choose it for inner voices and a veiled tone. The <a href="#strings-erhu">Erhu</a> shares the violin's register but has no fingerboard and a skin for a body: nasal, sliding, with a shorter ring. Choose the violin for melodies, high lines and the top of a section.</p>
+
+<h3 id="strings-violin-starting-points">Starting Points and Presets</h3>
+<p>Starting points (Strings › Violin): Violin, Violin Legato, Violin Marcato (more Bite and Pressure), Violin Sul Ponticello, Violin Flautando, Violin Senza Vibrato, Violin Pizzicato, Violin Pizz Muted and Violin Snap Pizz.</p>
+<p>Presets: Solo Violin, Legato Violin, Sul Ponticello, Flautando, Mod Wheel Violin (the bow on the mod wheel), String Section, Violin Section (eight violins on the left side), Pizzicato Violin and Muted Pizzicato, all in Strings. Pizzicato Section and Pizz Ostinato put the violins at the top of a pizzicato section; Strings Ostinato and Pizzicato Waltz play a violin over it.</p>
+
+<h3 id="strings-violin-tips">Tips</h3>
+<ul>
+  <li>For a soloist, play one voice and overlap notes for slurs; set Glide low for clean shifts and higher for audible portamento.</li>
+  <li>Violin Section with Players at 8 and Seating's Left Side layout places the firsts as they sit in an orchestra; a second layer with Seating at its other side gives the seconds.</li>
+  <li>For tremolo, retrigger short notes fast with Bite low: each new stroke at the same pitch turns the bow round without a stop.</li>
+</ul>
+
+<h2 id="strings-viola">Viola</h2>
+<p>The Viola is the Strings engine's alto: a fifth below the violin, with a larger, darker body.html">Strings</a>.</p>
+
+<h3 id="strings-viola-what-it-is">What It Is</h3>
+<p>The viola is tuned C3, G3, D4, A4, a fifth below the violin. Its body is larger than a violin's but small for its range, which gives it its covered, slightly nasal tone and the fuller C string at the bottom. In an orchestra it plays the inner voices, and its tone blends rather than leads.</p>
+<p>Tesseract plays it with the violin's string and bow and a body whose low resonances lie a little lower, near 230 Hz, fuller under 250 Hz and a little darker above 1 kHz. Its hair is slightly narrower against the string than the violin's, its strings ring a little longer, and its open strings C3, G3, D4 and A4 ring with Ring.</p>
+<p>The EDIT page shows it as the violin's drawing does; see <a href="#what-it-is">the engine's picture</a>.</p>
+
+<h3 id="strings-viola-controls">Its Controls</h3>
+<p>Every control works as described under <a href="#controls">Its Controls</a> above. On the viola:</p>
+<ul>
+  <li><strong>Bow At</strong> sits higher than on the violin. At about a seventh of the string the viola's two lowest notes jump to the string's third mode; its starting point and preset bow at 70 %, nearer the bridge, where every note speaks cleanly.</li>
+  <li>For flautando, Viola Flautando bows at 60 % with light Pressure and more Noise rather than far over the fingerboard, where notes fall into the second mode.</li>
+  <li>Its stroke is a little longer than the violin's.</li>
+  <li>In pizzicato the finger is a little softer than on the violin (Flesh as built is slightly wider), and the strings ring longer.</li>
+</ul>
+
+<h3 id="strings-viola-edit-page">Its EDIT Page</h3>
+<p>Its values are the engine's; see <a href="#edit-page">Strings</a>. <strong>Ring</strong> and <strong>High Ring</strong> on STRING set how much the dark C string sings, and the snapshot Old Gut Strings suits its covered tone.</p>
+
+<h3 id="strings-viola-how-it-differs">How It Differs</h3>
+<p>The <a href="#strings-violin">Violin</a> is brighter and quicker; the <a href="#strings-cello">Cello</a> an octave lower and warmer. Choose the viola for harmony lines between them, for a darker solo voice in the alto range, and to fill the middle of a section.</p>
+
+<h3 id="strings-viola-starting-points">Starting Points and Presets</h3>
+<p>Starting points (Strings › Viola): Viola, Viola Flautando and Viola Pizzicato.</p>
+<p>Presets: Viola and Pizzicato Viola (Strings). Pizzicato Section, Pizz Ostinato, Strings Ostinato and Pizzicato Waltz give the violas the middle of the keyboard, from C3 to D5.</p>
+
+<h3 id="strings-viola-tips">Tips</h3>
+<ul>
+  <li>If a low note squeals or speaks an octave or a twelfth high, move Bow At towards the bridge or lower Pressure.</li>
+  <li>The viola's level varies more from note to note than the violin's, as the body's resonances fall on some notes and not others. The LEVEL curve under ACROSS THE KEYS evens out a note that stands out.</li>
+  <li>Two Viola layers an octave apart with Players at 4 give a warm divisi middle under a violin melody.</li>
+</ul>
+
+<h2 id="strings-cello">Cello</h2>
+<p>The Cello is the Strings engine's tenor and bass voice: an octave below the viola, warm and singing.html">Strings</a>.</p>
+
+<h3 id="strings-cello-what-it-is">What It Is</h3>
+<p>The cello is tuned C2, G2, D3, A3 and is played upright between the knees. Its range runs from deep bass lines to tenor melodies high on the A string, and its large body gives it a warm, rich tone with a strong low end.</p>
+<p>Tesseract bows a longer-ringing string through a body whose low resonances lie at under half the violin's, near 115 Hz, with resonances more closely spaced above them. Its hair is narrower against its longer string, and its open strings C2, G2, D3 and A3 ring with Ring.</p>
+<p>The EDIT page shows it lying across; see <a href="#what-it-is">the engine's picture</a>.</p>
+
+<h3 id="strings-cello-controls">Its Controls</h3>
+<p>Every control works as described under <a href="#controls">Its Controls</a> above. On the cello:</p>
+<ul>
+  <li>The stroke is a third longer than the violin's: a soft note swells in more slowly, a hard one speaks in about 0.1 s.</li>
+  <li><strong>Bow At</strong> at about 45 % plays an ordinary tone; 90 % gives sul ponticello.</li>
+  <li><strong>Ring</strong> brings out the low open strings: C, G and D notes leave a deep sympathetic ring.</li>
+  <li>In pizzicato the finger is softer and wider than a violinist's (Flesh 1.3 times as built), and the strings ring for over a second at the bottom: plucked cello is round and resonant.</li>
+</ul>
+
+<h3 id="strings-cello-edit-page">Its EDIT Page</h3>
+<p>Its values are the engine's; see <a href="#edit-page">Strings</a>. <strong>Stroke</strong> on BOW changes how long the bow takes to speak, and <strong>Vib Width</strong> and <strong>Rate</strong> on PLAYER suit the cello a little wider and slower than the violin's (its starting points use 5.0–5.2 Hz).</p>
+
+<h3 id="strings-cello-how-it-differs">How It Differs</h3>
+<p>The <a href="#strings-viola">Viola</a> is an octave higher and more veiled; the <a href="#strings-double-bass">Double Bass</a> an octave lower and much slower to speak. Choose the cello for bass lines that must sing, for tenor melodies, and as the core of low strings.</p>
+
+<h3 id="strings-cello-starting-points">Starting Points and Presets</h3>
+<p>Starting points (Strings › Cello): Cello, Cello Legato, Cello Sul Ponticello, Cello Pizzicato and Cello Snap Pizz.</p>
+<p>Presets: Solo Cello, Low Strings (six cellos with four double basses an octave down), Pizzicato Cello and Snap Pizzicato, all in Strings, and MPE Cello in Play, which plays each note's bow by its own pressure. The cellos play from C2 to D4 in Pizzicato Section, Pizz Ostinato, Strings Ostinato and Pizzicato Waltz.</p>
+
+<h3 id="strings-cello-tips">Tips</h3>
+<ul>
+  <li>MPE Cello on an MPE controller lets each finger's pressure draw its own bow: press into a note to swell it.</li>
+  <li>For a lyrical solo, play Cello Legato with one voice and let Glide carry the finger between notes a third or more apart.</li>
+  <li>Snap pizzicato on the cello is the loudest crack of the family; Cello Snap Pizz sets Snap high. Turn Snap down for a softer slap.</li>
+</ul>
+
+<h2 id="strings-double-bass">Double Bass</h2>
+<p>The Double Bass is the Strings engine's lowest instrument: deep, slow to speak, plucked as often as bowed.html">Strings</a>.</p>
+
+<h3 id="strings-double-bass-what-it-is">What It Is</h3>
+<p>The double bass is tuned in fourths, E1, A1, D2, G2, and sounds an octave below where its part is written. It is the foundation of the orchestra's strings, bowed (arco) for sustained lines and plucked (pizzicato) for walking bass in jazz and pulses in orchestral music.</p>
+<p>Tesseract bows a long, slowly ringing string through the largest body of the family, its low resonances near 75 Hz, about a quarter of the violin's, with dense resonances above. Its open strings E1, A1, D2 and G2 ring with Ring. The bow's slow push on the bridge, which would leave a thump below hearing, is filtered out.</p>
+<p>The EDIT page shows it lying across, as on <a href="#what-it-is">the engine's picture</a>.</p>
+
+<h3 id="strings-double-bass-controls">Its Controls</h3>
+<p>Every control works as described under <a href="#controls">Its Controls</a> above. On the double bass:</p>
+<ul>
+  <li>The stroke is about half as long again as the cello's: a bowed note swells in, and its pitch takes about a quarter of a second to settle, wandering a little meanwhile. Play ahead of the beat.</li>
+  <li>Velocity and <strong>Bite</strong> shorten the stroke: Double Bass Marcato sets Bite high for a firm start.</li>
+  <li>Its vibrato is narrow and slow in the starting points (Vibrato about 25 %, 4.8 Hz).</li>
+  <li>In pizzicato the finger is broad and soft (Flesh about 2.5 times a violinist's): a bassist plucks with the side of the finger. A plucked bass note rings for seconds, and <strong>Damper</strong> sets how firmly the player stops it at key up.</li>
+</ul>
+
+<h3 id="strings-double-bass-edit-page">Its EDIT Page</h3>
+<p>Its values are the engine's; see <a href="#edit-page">Strings</a>. For pizzicato, <strong>Pluck Ring</strong> and <strong>Flesh</strong> on PIZZICATO set how long and round the note is, and <strong>Mute</strong> how dead: Double Bass Muted Pizz rests a finger on the string for a short, dull thud.</p>
+
+<h3 id="strings-double-bass-how-it-differs">How It Differs</h3>
+<p>The <a href="#strings-cello">Cello</a> is an octave higher and speaks far quicker; choose it when a bass line must be agile. Choose the double bass for the lowest octave of a section, sustained pedal notes, and walking or orchestral pizzicato. For a plucked electric bass, see <a href="plucked.html#plucked-bass-guitar">Bass Guitar</a> on the Plucked engine.</p>
+
+<h3 id="strings-double-bass-starting-points">Starting Points and Presets</h3>
+<p>Starting points (Strings › Double Bass): Double Bass, Double Bass Marcato, Double Bass Pizzicato, Jazz Bass Pizz (plucked further along, a little snap, a light damper so notes ring on, the open strings ringing) and Double Bass Muted Pizz.</p>
+<p>Presets: Double Bass Arco, Pizzicato Bass and Jazz Bass Pizz (Strings). Low Strings puts four double basses an octave under its cellos; Pizzicato Section, Pizz Ostinato, Strings Ostinato and Pizzicato Waltz give the bass the keys below C3.</p>
+
+<h3 id="strings-double-bass-tips">Tips</h3>
+<ul>
+  <li>For a bowed bass line, use more Bite or higher velocities: soft notes swell in too slowly to sit on the beat.</li>
+  <li>An octave layer of double bass under cellos (as in Low Strings) adds weight without blurring the line; keep its Players lower than the cellos'.</li>
+  <li>For a walking bass, Jazz Bass Pizz with velocity varied note to note sounds most like a player.</li>
+</ul>
+
+<h2 id="strings-erhu">Erhu</h2>
+<p>The Erhu is a two-string spike fiddle whose body is a skin stretched over a small box.html">Strings</a>.</p>
+
+<h3 id="strings-erhu-what-it-is">What It Is</h3>
+<p>The erhu is a Chinese bowed instrument with two strings tuned a fifth apart, D4 and A4, run up a long neck with no fingerboard. The bow's hair passes between the two strings. Its sound box is small and hexagonal, closed at the front by snakeskin, and the skin, not wood, is what radiates: the tone is nasal and vocal, close to a singing voice. With no fingerboard, the finger presses the string in the air, so players slide between notes and use a wide vibrato.</p>
+<p>Tesseract bows the same kind of string as the violin's, with the same friction, but its losses are those of a string stopped in the air: the note rings shorter and its highs die quickly. In place of a violin's wooden resonances its body has the box's air near 300 Hz and the skin's modes, strongest near 520 Hz and 1450 Hz, with little sound below 400 Hz. Its two open strings ring with Ring. The EDIT page draws it as a spike fiddle with its hexagonal skin box.</p>
+
+<h3 id="strings-erhu-controls">Its Controls</h3>
+<p>Every control works as described under <a href="#controls">Its Controls</a> above. On the erhu:</p>
+<ul>
+  <li><strong>Glide</strong> matters most: the erhu's starting points set it from 45 % to 75 %, so slurred notes slide audibly along the string. Play one voice and overlap notes.</li>
+  <li><strong>Vibrato</strong> is wider than a violin's: the starting points set Vib Width on the EDIT page to 2.0–2.5 % against the engine's 1.4 %.</li>
+  <li><strong>Ring</strong> rings the two open strings, D4 and A4 (each sounding twice, as a pair).</li>
+  <li><strong>Bow At</strong> and <strong>Pressure</strong> act as on the violin; its starting points bow at 30–40 %.</li>
+  <li>Pizzicato works too: the plucked string rings very briefly.</li>
+</ul>
+
+<h3 id="strings-erhu-edit-page">Its EDIT Page</h3>
+<p>Its values are the engine's; see <a href="#edit-page">Strings</a>. <strong>Vib Width</strong> and <strong>Bloom</strong> on PLAYER shape its vibrato (Erhu Lament: 2.4 % and 0.40 s), and <strong>Stroke</strong> on BOW its attack (Soft Erhu slows it to 1.40 x). <strong>Ring</strong> and <strong>High Ring</strong> on STRING lengthen its short ring if it sounds too dry.</p>
+
+<h3 id="strings-erhu-how-it-differs">How It Differs</h3>
+<p>The <a href="#strings-violin">Violin</a> covers the same register with a wooden body: brighter, more even, a longer ring. The <a href="#strings-sarangi">Sarangi</a> is another fiddle from outside the orchestra, lower and brighter, with ringing sympathetic strings. Choose the erhu for a sliding, singing melody with a nasal edge.</p>
+
+<h3 id="strings-erhu-starting-points">Starting Points and Presets</h3>
+<p>Starting points (Strings › World): Erhu, Erhu Slides (a longer Glide and wider vibrato) and Soft Erhu (lighter, with a slower stroke).</p>
+<p>Preset: Erhu Lament (World category): one voice, a wide vibrato, long slides, a hall.</p>
+
+<h3 id="strings-erhu-tips">Tips</h3>
+<ul>
+  <li>Slide into a note from a third or fourth below with overlapping notes: the slide passes through the pitches between, as a finger on the string does.</li>
+  <li>An erhu section (Players at 4–6, Tuning around 30 %) makes a broad, nasal unison for film cues.</li>
+  <li>The erhu's highs are soft; for a brighter, more cutting tone, a gentle high shelf in the layer's effects brightens it.</li>
+</ul>
+
+<h2 id="strings-sarangi">Sarangi</h2>
+<p>The Sarangi is a bowed instrument of gut strings stopped by the fingernails' cuticles over a skin belly, with ringing open strings.html">Strings</a>.</p>
+
+<h3 id="strings-sarangi-what-it-is">What It Is</h3>
+<p>The sarangi is a North Indian fiddle carved from one block of wood, its hollow belly covered with goatskin. It has three gut playing strings and dozens of sympathetic strings beneath them. The player stops the strings not with the fingertips but by sliding the cuticles against their side, which gives soft, gliding stops and makes the sarangi the instrument closest to the voice in Hindustani music.</p>
+<p>Tesseract bows a gut string with the engine's friction through a body of skin modes (near 280, 520, 950 and 1700 Hz, the third the strongest) rising to a bright band between 1 and 2.5 kHz. Its open strings sound Sa and Pa in two octaves, C3, G3, C4 and G4: they stand in for the instrument's many sympathetic strings and ring with Ring. The EDIT page draws its block with its sympathetic strings.</p>
+
+<h3 id="strings-sarangi-controls">Its Controls</h3>
+<p>Every control works as described under <a href="#controls">Its Controls</a> above. On the sarangi:</p>
+<ul>
+  <li><strong>Ring</strong> is its sympathetic strings. Notes on C and G and their octaves leave them ringing; Sarangi Alap sets Ring to 60 %.</li>
+  <li><strong>Glide</strong> is high in its starting point (60 %): the cuticle slides from note to note. Play one voice and overlap notes.</li>
+  <li><strong>Vibrato</strong> is a little wider than a violin's (Vib Width 1.8 % in its starting point and preset).</li>
+  <li>Pizzicato plucks the gut string; it rings about a second at the bottom.</li>
+</ul>
+
+<h3 id="strings-sarangi-edit-page">Its EDIT Page</h3>
+<p>Its values are the engine's; see <a href="#edit-page">Strings</a>. <strong>Open Ring</strong> on STRING is the Ring knob; <strong>Vib Width</strong> and <strong>Bloom</strong> on PLAYER shape its vibrato; <strong>Noise</strong> on BOW the rosin's grain on its gut strings.</p>
+
+<h3 id="strings-sarangi-how-it-differs">How It Differs</h3>
+<p>The <a href="#strings-erhu">Erhu</a> sits higher, has two strings and a short ring. The <a href="#strings-viola">Viola</a> shares its range with a wooden body and no ringing Sa and Pa. For the sitar's sympathetic strings tuned to a raga, see <a href="plucked.html#plucked-sitar">Sitar</a>. Choose the sarangi for slow, vocal lines over a drone on C.</p>
+
+<h3 id="strings-sarangi-starting-points">Starting Points and Presets</h3>
+<p>Starting point (Strings › World): Sarangi.</p>
+<p>Preset: Sarangi Alap (World category): one voice, legato, its open strings ringing, in a hall.</p>
+
+<h3 id="strings-sarangi-tips">Tips</h3>
+<ul>
+  <li>Its open strings are tuned to C and G: play in C (or with C as the tonic) to hear them answer, and return to Sa often.</li>
+  <li>Pair it with a <a href="plucked.html#plucked-tanpura">Tanpura</a> drone on another layer for an alap's setting.</li>
+  <li>Its many sympathetic strings are four open strings here; a short, bright reverb adds the shimmer of the rest.</li>
+</ul>
+
+<h2 id="how-it-differs">How It Differs</h2>
+<ul>
+  <li>Strings is a bowed model: each note is a continuous gesture whose bow can swell, fade and slur. For a string machine's pad, choose <a href="string-ensemble.html">String Ensemble</a>; for plucked guitars and lutes, <a href="plucked.html">Plucked</a>.</li>
+  <li>Its pizzicato is the same string plucked by a finger, with the instrument's own body and open strings, so arco and pizzicato of one instrument match.</li>
+</ul>
+<h3 id="limits">Limits</h3>
+<ul>
+  <li>The double bass speaks slowly: its pitch takes about a quarter of a second to settle.</li>
+  <li>The body is one fixed response per instrument and is mono.</li>
+  <li>Notes are uneven in level from one to the next, as on a real instrument.</li>
+</ul>
+
+<h2 id="starting-points">Starting Points and Presets</h2>
+<h3 id="engine-menu">In the Engine Menu</h3>
+<p>The engine menu's <strong>Strings</strong> submenu starts with <strong>Strings (as set)</strong>, which chooses the engine and keeps its settings as they are, then lists its starting points under these headings:</p>
+<p>The Strings submenu of the engine menu lists its starting points by instrument; each sets the instrument, its playing and the amp envelope out of the bow's way. Each instrument's section lists its own.</p>
+<table>
+  <thead><tr><th>Category</th><th>Starting points</th></tr></thead>
+  <tbody>
+    <tr><td>Violin</td><td>Violin, Violin Legato, Violin Marcato, Violin Sul Ponticello, Violin Flautando, Violin Senza Vibrato, Violin Pizzicato, Violin Pizz Muted, Violin Snap Pizz</td></tr>
+    <tr><td>Viola</td><td>Viola, Viola Flautando, Viola Pizzicato</td></tr>
+    <tr><td>Cello</td><td>Cello, Cello Legato, Cello Sul Ponticello, Cello Pizzicato, Cello Snap Pizz</td></tr>
+    <tr><td>Double Bass</td><td>Double Bass, Double Bass Marcato, Double Bass Pizzicato, Jazz Bass Pizz, Double Bass Muted Pizz</td></tr>
+    <tr><td>World</td><td>Erhu, Erhu Slides, Soft Erhu, Sarangi</td></tr>
+  </tbody>
+</table>
+<p>The Strings category of presets holds Solo Violin, Legato Violin, Sul Ponticello, Flautando, Mod Wheel Violin, Viola, Solo Cello, Double Bass Arco, String Section, Violin Section (eight violins on the left side), Low Strings (six cellos, with four double basses an octave down in the back row), and the pizzicato presets Pizzicato Violin, Pizzicato Viola, Pizzicato Cello, Pizzicato Bass, Jazz Bass Pizz, Snap Pizzicato, Muted Pizzicato, Pizzicato Section (bass, cello, viola and violins split across the keys) and Pizz Ostinato (the section through an arpeggiator). MPE Cello, in the Play category, plays a cello by aftertouch. Erhu Lament and Sarangi Alap are in the World category. Strings Ostinato and Pizzicato Waltz (Ensemble, as Multis) and their Layers versions (Ensemble Layers) arrange the pizzicato section and a violin from chords; see <a href="ensemble-player.html#presets">The Ensemble Player</a>.</p>
+
+<h2 id="tips">Tips</h2>
+<ul>
+  <li>For a line that sings, play one voice and overlap the notes: each slurs to the next. Detached notes start a new stroke.</li>
+  <li>Put the bow on a controller (Expression at Mod Wheel, or Aftertouch with MPE on) and play long notes with swells: the tone brightens as the bow presses, as a player's does.</li>
+  <li>A section with Players at 8 and Tuning near 30 % sounds like a real desk of players; more Tuning makes it loose, less makes it a doubled soloist.</li>
+  <li>Switch arco and pizzicato inside a phrase with the keyswitches C0 and C#0, or with CC 32 from a host's articulation map.</li>
+</ul>
+
+<nav class="pager"><a class="prev" href="tine-piano.html"><span>Previous</span>Tine Piano</a><a class="next" href="woodwinds.html"><span>Next</span>Woodwinds</a></nav>
+</article>
+<footer>Tesseract 0.1.0 User Manual · Robotic Audio</footer>
+</main>
+<aside class="onpage"><div class="label">On this page</div><ol><li class="l2"><a href="#what-it-is">What It Is</a></li><li class="l2"><a href="#controls">Its Controls</a></li><li class="l3"><a href="#arco-knobs">Arco</a></li><li class="l3"><a href="#pizzicato-knobs">Pizzicato</a></li><li class="l3"><a href="#expression">Velocity and Expression</a></li><li class="l3"><a href="#slurs">Slurs and Bow Changes</a></li><li class="l3"><a href="#keyswitches">Keyswitches and CC 32</a></li><li class="l3"><a href="#section">Sections</a></li><li class="l2"><a href="#edit-page">Its EDIT Page</a></li><li class="l3"><a href="#edit-string">STRING</a></li><li class="l3"><a href="#edit-bow">BOW</a></li><li class="l3"><a href="#edit-pizzicato">PIZZICATO</a></li><li class="l3"><a href="#edit-player">PLAYER</a></li><li class="l3"><a href="#edit-ensemble">ENSEMBLE</a></li><li class="l3"><a href="#edit-curves">Curves and Snapshots</a></li><li class="l2"><a href="#instruments">Its Instruments</a></li><li class="l2"><a href="#strings-violin">Violin</a></li><li class="l3"><a href="#strings-violin-what-it-is">What It Is</a></li><li class="l3"><a href="#strings-violin-controls">Its Controls</a></li><li class="l3"><a href="#strings-violin-edit-page">Its EDIT Page</a></li><li class="l3"><a href="#strings-violin-how-it-differs">How It Differs</a></li><li class="l3"><a href="#strings-violin-starting-points">Starting Points and Presets</a></li><li class="l3"><a href="#strings-violin-tips">Tips</a></li><li class="l2"><a href="#strings-viola">Viola</a></li><li class="l3"><a href="#strings-viola-what-it-is">What It Is</a></li><li class="l3"><a href="#strings-viola-controls">Its Controls</a></li><li class="l3"><a href="#strings-viola-edit-page">Its EDIT Page</a></li><li class="l3"><a href="#strings-viola-how-it-differs">How It Differs</a></li><li class="l3"><a href="#strings-viola-starting-points">Starting Points and Presets</a></li><li class="l3"><a href="#strings-viola-tips">Tips</a></li><li class="l2"><a href="#strings-cello">Cello</a></li><li class="l3"><a href="#strings-cello-what-it-is">What It Is</a></li><li class="l3"><a href="#strings-cello-controls">Its Controls</a></li><li class="l3"><a href="#strings-cello-edit-page">Its EDIT Page</a></li><li class="l3"><a href="#strings-cello-how-it-differs">How It Differs</a></li><li class="l3"><a href="#strings-cello-starting-points">Starting Points and Presets</a></li><li class="l3"><a href="#strings-cello-tips">Tips</a></li><li class="l2"><a href="#strings-double-bass">Double Bass</a></li><li class="l3"><a href="#strings-double-bass-what-it-is">What It Is</a></li><li class="l3"><a href="#strings-double-bass-controls">Its Controls</a></li><li class="l3"><a href="#strings-double-bass-edit-page">Its EDIT Page</a></li><li class="l3"><a href="#strings-double-bass-how-it-differs">How It Differs</a></li><li class="l3"><a href="#strings-double-bass-starting-points">Starting Points and Presets</a></li><li class="l3"><a href="#strings-double-bass-tips">Tips</a></li><li class="l2"><a href="#strings-erhu">Erhu</a></li><li class="l3"><a href="#strings-erhu-what-it-is">What It Is</a></li><li class="l3"><a href="#strings-erhu-controls">Its Controls</a></li><li class="l3"><a href="#strings-erhu-edit-page">Its EDIT Page</a></li><li class="l3"><a href="#strings-erhu-how-it-differs">How It Differs</a></li><li class="l3"><a href="#strings-erhu-starting-points">Starting Points and Presets</a></li><li class="l3"><a href="#strings-erhu-tips">Tips</a></li><li class="l2"><a href="#strings-sarangi">Sarangi</a></li><li class="l3"><a href="#strings-sarangi-what-it-is">What It Is</a></li><li class="l3"><a href="#strings-sarangi-controls">Its Controls</a></li><li class="l3"><a href="#strings-sarangi-edit-page">Its EDIT Page</a></li><li class="l3"><a href="#strings-sarangi-how-it-differs">How It Differs</a></li><li class="l3"><a href="#strings-sarangi-starting-points">Starting Points and Presets</a></li><li class="l3"><a href="#strings-sarangi-tips">Tips</a></li><li class="l2"><a href="#how-it-differs">How It Differs</a></li><li class="l3"><a href="#limits">Limits</a></li><li class="l2"><a href="#starting-points">Starting Points and Presets</a></li><li class="l3"><a href="#engine-menu">In the Engine Menu</a></li><li class="l2"><a href="#tips">Tips</a></li></ol></aside>
+</div>
+<script src="search-index.js"></script>
+<script src="manual.js"></script>
+</body>
+</html>

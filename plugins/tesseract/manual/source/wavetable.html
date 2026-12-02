@@ -1,0 +1,60 @@
+<p class="lead">The Wavetable engine reads a table of single-cycle waves at the note's pitch. <strong>Position</strong> moves through the table's frames, and the <strong>Warp</strong> menu and knob bend the wave as it is read. This page covers the tables, Position, the warps, the starting points and their uses.</p>
+
+
+<figure><img src="images/eng-wavetable.jpg" alt="The ENGINE card with Wavetable chosen"><figcaption>Wavetable on the ENGINE card, playing Deep Floor Sine: its display and knobs.</figcaption></figure>
+<h2 id="what-it-is">What It Is</h2>
+<p>A wavetable is a row of single cycles, each a slightly different wave. The engine plays one cycle over and over at the note's pitch; Position chooses which cycle, morphing smoothly between neighbouring frames. Moving Position while a note sounds, by hand or from a modulator, is what makes a wavetable sound evolve.</p>
+<p>Every table is built inside the plugin, so there are no files to install. Each one is band-limited for every octave, so high notes never alias.</p>
+<p>Choose <strong>Wavetable</strong> from the engine menu's <strong>Synthesis</strong> group. The engine shares the <a href="oscillator.html">ENGINE card</a> with the other oscillator engines: its unison, octave, tuning and drive are described there. This page covers what is the Wavetable's own.</p>
+
+<h2 id="controls">Its Controls</h2>
+<h3 id="tables">The Tables</h3>
+<p>The <strong>Table</strong> menu in the ENGINE card's title picks the table. It holds 113 factory tables of 32 frames each, grouped by category:</p>
+<p>Classic, Analog, Harmonic, Vocal, Digital, FM, Fold &amp; Shape, Sync, Bass, Texture and Evolving, then <strong>Random</strong> in a group of its own.</p>
+<p><strong>RND</strong> makes a new random table and switches the Table menu to <strong>Random</strong>. Each press gives a different one. The table is kept with the preset, so a random table you like comes back with the sound.</p>
+<p>The display shows the table as a stack of frames, front to back, with the frame being played lit. The same Table menu feeds the <a href="granular.html">Granular</a> engine while its sample map is empty, and the <a href="fm.html">FM</a> engine's operators that play the Table wave.</p>
+
+<h3 id="position">Position</h3>
+<p><strong>Position</strong> chooses where in the table the wave is read, from the first frame (0 %) to the last (100 %), crossfading between frames in between. It is a matrix destination like every layer's Position: route an envelope, an LFO or a macro to it from <a href="matrix.html">the matrix</a>, or right-click the knob.</p>
+
+<h3 id="warp">Warp</h3>
+<p>The <strong>Warp</strong> menu, beside the starting points' bar over the display, chooses how the wave is bent. The layer's Shape knob is labelled <strong>Warp</strong> on this engine and sets how far. At 0 % every warp leaves the wave as drawn.</p>
+<dl class="params">
+<dt>Off</dt><dd>The table as drawn; the Warp knob does nothing.</dd>
+<dt>Bend</dt><dd>The cycle's time leaned towards its start (under 50 %) or its end (over 50 %), squeezing one half of the wave and stretching the other.</dd>
+<dt>Sync</dt><dd>Hard sync: the cycle read up to eight times as fast and restarted at the note's period. The classic sync sweep.</dd>
+<dt>Mirror</dt><dd>The wave blended with itself read forwards then backwards: symmetric and hollow.</dd>
+<dt>Squeeze</dt><dd>The first half of the cycle squeezed into its start: pulse-width modulation on any table.</dd>
+<dt>Fold</dt><dd>The wave folded back on itself as it is driven up: brighter and more metallic as the knob rises.</dd>
+<dt>Quantize</dt><dd>The cycle read in fewer and fewer steps, down to four: crushed and stepped.</dd>
+<dt>Self-FM</dt><dd>The table moves its own phase: from a gentle edge to a snarl.</dd>
+<dt>Formant</dt><dd>Sync under a window: a formant peak that moves without the hard edge of plain sync. Good for vocal sweeps.</dd>
+</dl>
+<p>The Warp knob is a matrix destination too. An LFO on Warp with <strong>Sync</strong> or <strong>Formant</strong> chosen gives a moving, talking edge; an envelope on it gives a sync or fold sweep at each note.</p>
+
+<h2 id="edit-page">Its EDIT Page</h2>
+<p>The Wavetable has no EDIT page: the table, Position and Warp are all on the ENGINE card.</p>
+
+<h2 id="how-it-differs">How It Differs</h2>
+<p>The Wavetable's sound comes from its tables: one engine covers analog shapes, vocal and digital timbres, and evolving textures, each moved by Position and bent by Warp. For a single analog shape with drift, <a href="virtual-analog.html">Virtual Analog</a> is simpler; for a spectrum you draw partial by partial, see <a href="additive.html">Additive</a>; for a table made of a recorded sound's own moments, <a href="spectral.html">Spectral</a> frozen and scanned.</p>
+
+<h2 id="starting-points">Starting Points and Presets</h2>
+<p>The bar over the ENGINE card's display offers starting points for the engine. Each sets Position, the Warp amount and menu, the table and the unison on this layer only; the filters, effects and other layers stay as they are. Those marked <strong>+ AMP ENV</strong> set the layer's amp envelope too.</p>
+<table>
+<thead><tr><th>Category</th><th>Starting points</th></tr></thead>
+<tbody>
+<tr><td>Bass</td><td>Fat Saw Bass, Neuro Bass (Fold), Rubber Bass, Sub Stack</td></tr>
+<tr><td>Leads</td><td>Sync Lead (Sync), Squeeze Lead (Squeeze), Talking Lead (Formant)</td></tr>
+<tr><td>Keys</td><td>Glass Keys, Table Organ, Bell Pluck (all + AMP ENV)</td></tr>
+<tr><td>Pads</td><td>Bloom Pad, Vowel Pad, Table Strings, Glass Rise Pad (all + AMP ENV)</td></tr>
+<tr><td>Evolving</td><td>Mirrored Hollow (Mirror), Shimmer Texture, Crushed Steps (Quantize)</td></tr>
+</tbody>
+</table>
+<p>Save your own from the bar's menu; they are offered on every layer. No factory preset uses the Wavetable engine yet.</p>
+
+<h2 id="tips">Tips</h2>
+<ul>
+<li>For a moving pad, route a slow LFO or the layer's filter envelope to Position, and keep two or three unison copies with a little Detune.</li>
+<li>Warp works on top of Position, so the same table gives many sounds: try <strong>Fold</strong> or <strong>Squeeze</strong> on a table from the Classic group.</li>
+<li>For hard sync from another layer, rather than inside one table, use <a href="cross-modulation.html">cross-modulation</a>.</li>
+</ul>

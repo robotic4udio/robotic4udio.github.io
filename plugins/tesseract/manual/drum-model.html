@@ -1,0 +1,1189 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Drum Model · Tesseract User Manual</title>
+<link rel="stylesheet" href="manual.css">
+</head>
+<body>
+<header class="topbar">
+  <button class="menu" aria-label="Contents">☰</button>
+  <a class="brand" href="index.html"><svg class="mark" viewBox="0 0 153.33 100" aria-hidden="true"><defs><linearGradient id="ra-mark" x1="0" y1="0" x2="1" y2="0.09"><stop offset="0" style="stop-color:var(--mark-from,#ff3b0a)"/><stop offset="1" style="stop-color:var(--mark-to,#ffb23e)"/></linearGradient></defs><path fill="url(#ra-mark)" fill-rule="evenodd" d="M0 50L0 0L34.55 0C71.85 0 71.3 -0.02 75.69 1.48C81.41 3.43 85.99 6.97 89.8 12.36C90.88 13.89 93.34 17.33 95.28 20C101.56 28.67 124.77 60.64 126.25 62.64C127.04 63.71 128.99 66.4 130.6 68.61C132.21 70.83 137.98 78.74 143.43 86.2C148.88 93.66 153.33 99.82 153.33 99.89C153.33 99.95 133.18 99.97 108.54 99.93L63.75 99.86L61.1 98.56C56.36 96.24 56.3 96.18 31.86 70.02C23.41 60.97 23.19 60.62 23.19 55.97C23.19 53.06 23.24 52.81 24.12 51.03C25.71 47.79 28.53 45.52 32.09 44.59C33.47 44.23 36.3 44.17 50.13 44.16C68.18 44.16 68.75 44.11 71.97 42.49C74.42 41.25 76.87 38.73 78.15 36.11C82.26 27.75 77.44 17.6 68.47 15.7C66.84 15.35 62.45 15.29 40.9 15.28L15.28 15.28L15.28 57.64L15.28 100L7.64 100L0 100L0 50ZM123.89 85.97C123.89 85.86 116.91 76.19 108.75 65C106.82 62.36 103.07 57.17 97.4 49.31C95.31 46.4 93.31 43.66 92.96 43.2L92.32 42.38L91.43 44.04C88.58 49.37 83.12 54.37 77.63 56.65C72.85 58.64 72.42 58.7 60 58.87C51.79 58.99 48.59 59.12 48.15 59.37C46.04 60.58 46.1 61.85 48.4 64.4C53.32 69.86 67.88 84.71 68.7 85.1C69.22 85.34 69.94 85.66 70.31 85.81C70.99 86.08 123.89 86.24 123.89 85.97Z"/></svg><span class="words"><span class="ra">ROBOTIC AUDIO</span><span class="product">Tesseract</span></span><span class="doc">User Manual</span></a>
+  <div class="search"><input id="search" type="search" placeholder="Search the manual" autocomplete="off" spellcheck="false" aria-label="Search the manual"><kbd>/</kbd><div class="results" hidden></div></div>
+</header>
+<div class="layout">
+<nav class="sidebar" aria-label="Contents"><ol class="chapters"><li class="chapter"><button class="chapter-title" aria-expanded="false"><span class="num">1</span>Introduction</button><ol class="pages"><li><a href="index.html">Welcome to Tesseract</a></li><li><a href="conventions.html">About This Manual</a></li></ol></li><li class="chapter"><button class="chapter-title" aria-expanded="false"><span class="num">2</span>Getting Started</button><ol class="pages"><li><a href="install.html">Installing Tesseract</a></li><li><a href="licence.html">Licence, Trial and Updates</a></li><li><a href="first-sound.html">A First Sound</a></li><li><a href="signal-flow.html">How Tesseract Makes Sound</a></li></ol></li><li class="chapter"><button class="chapter-title" aria-expanded="false"><span class="num">3</span>The Window</button><ol class="pages"><li><a href="window-overview.html">The Window and Its Pages</a></li><li><a href="header-menu.html">The Header and Its Menu</a></li><li><a href="looks.html">Looks and Zoom</a></li><li><a href="controls.html">Controls, Typed Values and Tooltips</a></li><li><a href="browser.html">The Browser</a></li><li><a href="presets.html">Presets and Searching</a></li><li><a href="undo.html">Undo</a></li></ol></li><li class="chapter"><button class="chapter-title" aria-expanded="false"><span class="num">4</span>SYNTH</button><ol class="pages"><li><a href="layers.html">The Four Layers</a></li><li><a href="engines.html">Choosing an Engine</a></li><li><a href="oscillator.html">The ENGINE Card</a></li><li><a href="sample-map.html">The Sample Map Editor</a></li><li><a href="sampler-playback.html">Slices, Loops and Scrub</a></li><li><a href="auto-sampler.html">Auto-Sampling and One-Shot Instruments</a></li><li><a href="filters.html">Filters</a></li><li><a href="envelopes.html">Envelopes and the Low-Pass Gate</a></li><li><a href="layer-mix.html">MIX, RANGE and OUTPUT</a></li><li><a href="cross-modulation.html">Cross-Modulation and Series Routing</a></li><li><a href="resample.html">Resampling</a></li></ol></li><li class="chapter"><button class="chapter-title" aria-expanded="false"><span class="num">5</span>Synthesis</button><ol class="pages"><li><a href="synthesis-engines.html">The Synthesis Engines</a></li><li><a href="additive.html">Additive</a></li><li><a href="chaos.html">Chaos</a></li><li><a href="drum-machine.html">Drum Machine</a></li><li><a href="fm.html">FM</a></li><li><a href="formant.html">Formant</a></li><li><a href="noise.html">Noise</a></li><li><a href="phase-dist.html">Phase Dist</a></li><li><a href="spectral.html">Spectral</a></li><li><a href="speech.html">Speech</a></li><li><a href="supersaw.html">Supersaw</a></li><li><a href="virtual-analog.html">Virtual Analog</a></li><li><a href="wavetable.html">Wavetable</a></li></ol></li><li class="chapter"><button class="chapter-title" aria-expanded="false"><span class="num">6</span>Samples</button><ol class="pages"><li><a href="granular.html">Granular</a></li><li><a href="sampler.html">Sampler</a></li></ol></li><li class="chapter open"><button class="chapter-title" aria-expanded="true"><span class="num">7</span>Physical</button><ol class="pages"><li><a href="physical-models.html">Physical Models and EDIT Pages</a></li><li><a href="brass.html">Brass</a></li><li><a href="choir.html">Choir</a></li><li class="active"><a href="drum-model.html">Drum Model</a><ol class="sections"><li><a href="#what-it-is">What It Is</a></li><li><a href="#controls">Its Controls</a></li><li><a href="#edit-page">Its EDIT Page</a></li><li><a href="#how-it-differs">How It Differs</a></li><li><a href="#instruments">Its Instruments</a></li><li><a href="#drum-model-kick">Kick</a></li><li><a href="#drum-model-tom">Tom</a></li><li><a href="#drum-model-floor-tom">Floor Tom</a></li><li><a href="#drum-model-snare">Snare</a></li><li><a href="#drum-model-timpani">Timpani</a></li><li><a href="#drum-model-tabla">Tabla</a></li><li><a href="#drum-model-frame-drum">Frame Drum</a></li><li><a href="#drum-model-marimba">Marimba</a></li><li><a href="#drum-model-vibraphone">Vibraphone</a></li><li><a href="#drum-model-glockenspiel">Glockenspiel</a></li><li><a href="#drum-model-xylophone">Xylophone</a></li><li><a href="#drum-model-wood-block">Wood Block</a></li><li><a href="#drum-model-log-drum">Log Drum</a></li><li><a href="#drum-model-cowbell">Cowbell</a></li><li><a href="#drum-model-triangle">Triangle</a></li><li><a href="#drum-model-metal-plate">Metal Plate</a></li><li><a href="#drum-model-gong">Gong</a></li><li><a href="#drum-model-crash">Crash</a></li><li><a href="#drum-model-ride">Ride</a></li><li><a href="#drum-model-hi-hat-closed">Hi-Hat Closed</a></li><li><a href="#drum-model-hi-hat-open">Hi-Hat Open</a></li><li><a href="#drum-model-hi-hat-pedal">Hi-Hat Pedal</a></li><li><a href="#drum-model-maracas">Maracas</a></li><li><a href="#drum-model-cabasa">Cabasa</a></li><li><a href="#drum-model-sleigh-bells">Sleigh Bells</a></li><li><a href="#drum-model-tambourine">Tambourine</a></li><li><a href="#drum-model-cuica">Cuica</a></li><li><a href="#drum-model-berimbau">Berimbau</a></li><li><a href="#drum-model-coil-spring">Coil Spring</a></li><li><a href="#starting-points">Starting Points and Presets</a></li><li><a href="#tips">Tips</a></li></ol></li><li><a href="electric-keys.html">Electric Keys</a></li><li><a href="electric-piano.html">Electric Piano</a></li><li><a href="free-reeds.html">Free Reeds</a></li><li><a href="harp.html">Harp &amp; Dulcimer</a></li><li><a href="mallets.html">Mallets</a></li><li><a href="objects.html">Objects</a></li><li><a href="organ.html">Organ</a></li><li><a href="percussion.html">Percussion</a></li><li><a href="physical-string.html">Physical String</a></li><li><a href="piano.html">Piano</a></li><li><a href="plucked.html">Plucked</a></li><li><a href="tine-piano.html">Tine Piano</a></li><li><a href="strings.html">Strings</a></li><li><a href="woodwinds.html">Woodwinds</a></li></ol></li><li class="chapter"><button class="chapter-title" aria-expanded="false"><span class="num">8</span>Analog</button><ol class="pages"><li><a href="analog-models.html">The Analog Models</a></li><li><a href="acid-line.html">Acid Line</a></li><li><a href="dco-poly.html">DCO Poly</a></li><li><a href="divide-down-poly.html">Divide-Down Poly</a></li><li><a href="dual-layer-poly.html">Dual Layer Poly</a></li><li><a href="duo-mono.html">Duo Mono</a></li><li><a href="ladder-mono.html">Ladder Mono</a></li><li><a href="modular.html">Modular</a></li><li><a href="pedal-bass.html">Pedal Bass</a></li><li><a href="poly-mod.html">Poly Mod</a></li><li><a href="screaming-mono.html">Screaming Mono</a></li><li><a href="semi-modular.html">Semi-Modular</a></li><li><a href="stack-poly.html">Stack Poly</a></li><li><a href="state-variable.html">State Variable</a></li><li><a href="twin-poly-8.html">Twin Poly 8</a></li><li><a href="wave-scanner.html">Wave Scanner</a></li><li><a href="string-ensemble.html">String Ensemble</a></li><li><a href="tape-replay.html">Tape Replay</a></li><li><a href="theremin.html">Theremin</a></li><li><a href="ondes-martenot.html">Ondes Martenot</a></li></ol></li><li class="chapter"><button class="chapter-title" aria-expanded="false"><span class="num">9</span>Chip</button><ol class="pages"><li><a href="chip.html">The Chip Engine</a></li><li><a href="chip-sid-6581.html">SID 6581</a></li><li><a href="chip-sid-8580.html">SID 8580</a></li><li><a href="chip-nes-2a03.html">NES 2A03</a></li><li><a href="chip-game-boy.html">Game Boy</a></li><li><a href="chip-ay-3-8910.html">AY-3-8910</a></li><li><a href="chip-ym2149.html">YM2149</a></li><li><a href="chip-pokey.html">POKEY</a></li><li><a href="chip-paula.html">Paula (Amiga)</a></li><li><a href="chip-ym2612.html">YM2612 (FM)</a></li></ol></li><li class="chapter"><button class="chapter-title" aria-expanded="false"><span class="num">10</span>Tal</button><ol class="pages"><li><a href="tal-engine.html">Tal</a></li></ol></li><li class="chapter"><button class="chapter-title" aria-expanded="false"><span class="num">11</span>GLOBAL</button><ol class="pages"><li><a href="global.html">The GLOBAL Page</a></li><li><a href="voices.html">Voices, Trigger and Glide</a></li></ol></li><li class="chapter"><button class="chapter-title" aria-expanded="false"><span class="num">12</span>MOD</button><ol class="pages"><li><a href="modulators.html">Modulators</a></li><li><a href="matrix.html">The Matrix and Right-Click Routing</a></li><li><a href="morph-macros.html">Morph and Macros</a></li></ol></li><li class="chapter"><button class="chapter-title" aria-expanded="false"><span class="num">13</span>MIX</button><ol class="pages"><li><a href="mix-page.html">The MIX Page</a></li><li><a href="effects.html">Inserts, Auxes and Effect Editors</a></li><li><a href="effect-list.html">The Effects</a></li></ol></li><li class="chapter"><button class="chapter-title" aria-expanded="false"><span class="num">14</span>PLAY</button><ol class="pages"><li><a href="play-page.html">The PLAY Page</a></li><li><a href="players.html">Players</a></li><li><a href="ensemble-player.html">The Ensemble Player</a></li><li><a href="mpe.html">MIDI, MPE and Keyswitches</a></li></ol></li><li class="chapter"><button class="chapter-title" aria-expanded="false"><span class="num">15</span>MULTI</button><ol class="pages"><li><a href="multi.html">Multis</a></li></ol></li><li class="chapter"><button class="chapter-title" aria-expanded="false"><span class="num">16</span>The AI</button><ol class="pages"><li><a href="ai-chat.html">Talking to the AI</a></li><li><a href="mcp.html">Your Own AI App (MCP)</a></li></ol></li><li class="chapter"><button class="chapter-title" aria-expanded="false"><span class="num">17</span>Reference</button><ol class="pages"><li><a href="cpu.html">CPU and Memory</a></li><li><a href="shortcuts.html">Keys and Mouse</a></li><li><a href="specifications.html">Specifications</a></li><li><a href="glossary.html">Glossary</a></li><li><a href="tal-reference.html">Tal Reference</a></li><li><a href="trademarks.html">Trademarks</a></li></ol></li></ol></nav>
+<main>
+<article>
+<div class="crumbs"><a href="index.html">Tesseract Manual</a><span>›</span>Physical</div>
+<h1>Drum Model</h1>
+<p class="lead">The Drum Model engine plays one struck object on a layer: a drum, a bar, a plate, a cymbal, a shaker, a rubbed drum, a bowed string with a gourd or a coil spring, each computed from the way it vibrates. This page covers what the engine computes, its controls, its EDIT page and how its 29 models differ, then each model of its menu in a section of its own.</p>
+
+<h2 id="what-it-is">What It Is</h2>
+<p>A <strong>Drum Model</strong> is an object struck and left to ring. Its vibration is computed mode by mode, up to 64 resonances at the object's own frequencies: a round membrane's, a free bar's, a plate's, a cymbal's dense spread. A beater strikes it at a place you choose, and each mode sounds as much as that place moves it. The sound is heard through a microphone.</p>
+<p>The models fall into families that work differently:</p>
+<ul>
+  <li><strong>Membranes</strong> (Kick, Tom, Floor Tom, Snare, Timpani, Tabla, Frame Drum): a round head whose pitch is bent up by a hard hit and sags back as it rings.</li>
+  <li><strong>Bars and blocks</strong> (Marimba, Vibraphone, Glockenspiel, Xylophone, Wood Block, Log Drum): a bar's tuned or free modes, from wood to metal.</li>
+  <li><strong>Metal</strong> (Cowbell, Triangle, Metal Plate, Gong) and <strong>cymbals</strong> (Crash, Ride, the three hi-hats): many inharmonic modes; the larger ones pass their energy up into a shimmer.</li>
+  <li><strong>Shakers</strong> (Maracas, Cabasa, Sleigh Bells, Tambourine): beads or jingles colliding at random inside a shell.</li>
+  <li>Three of their own: the <strong>Cuica</strong>, a membrane rubbed by a stick; the <strong>Berimbau</strong>, a stiff steel string with a gourd and a buzzing coin; and the <strong>Coil Spring</strong>, a long spring that chirps and boings under its wire's ring.</li>
+</ul>
+<p>A drum layer behaves like a struck instrument. <strong>C3</strong> plays the model as built; other keys tune it up or down, so a tom or a kick can be played as a melody. Each note rings out by itself however short the key, and the voice ends once it is silent. There is no damper. Velocity strikes harder: a harder hit is also a harder beater and bends the pitch further.</p>
+<p>Choose <strong>Drum Model</strong> from the <strong>Physical</strong> group of the engine menu (see <a href="physical-models.html#engine-menu">Physical Models and EDIT Pages</a>). A new layer plays Tom. For drum machine voices made from their circuits, see <a href="drum-machine.html">Drum Machine</a>; for orchestral percussion with rolls and articulations, see <a href="percussion.html">Percussion</a>.</p>
+
+<h2 id="controls">Its Controls</h2>
+<p>Two menus sit in the ENGINE card's title row, with <strong>EDIT</strong> at its right end. The knobs take each model's own names: the names below are the knobs' roles, and each model's section lists what it calls them.</p>
+<dl class="params">
+  <dt>Drum Model</dt><dd>What is struck: one of the 29 models (see <a href="#instruments">Its Instruments</a>).</dd>
+  <dt>Exciter</dt><dd>What strikes it:
+    <strong>Stick</strong> (a short, hard contact with a click),
+    <strong>Mallet</strong> (a longer, soft contact),
+    <strong>Beater</strong> (between the two, with a knock),
+    <strong>Hand</strong> (the longest contact, with a slap),
+    <strong>Brush</strong> (bristles swept across it for up to a quarter of a second),
+    <strong>Rim</strong> (a rim shot: a crack at the very edge, whatever Position says) or
+    <strong>Flam</strong> (two strikes a few tens of milliseconds apart, the first softer).
+    The shakers and the Cuica ignore it. Struck softly, metal and cymbals reach only their lowest modes; Tesseract makes up their level for a mallet, hand, beater or brush.</dd>
+  <dt>Position</dt><dd>Where it is struck, from the centre to the edge (the layer's Position). Most models call it Position; the shakers call it Tuning. <span class="range">0–100 %</span></dd>
+  <dt>Hardness</dt><dd>The beater's hardness, soft to hard (the layer's Shape): a harder beater is a shorter contact and a brighter sound. Velocity adds to it. <span class="range">0–100 %</span></dd>
+  <dt>Decay</dt><dd>How long it rings: the object's damping turned round. On the shakers it is how long the shake lasts. <span class="range">0–100 %, 50 % to start</span></dd>
+  <dt>Color</dt><dd>The material, soft to hard: how much faster the upper modes die than the low. Its name follows the model: Head on membranes, Material on bars and metal, Size on cymbals, Rattle on shakers, Rub on the cuica, Buzz on the berimbau, Length on the spring. <span class="range">0–100 %, 50 % to start</span></dd>
+  <dt>Accent</dt><dd>What a hard hit does to the pitch: on membranes, the head's tension, which bends the pitch up and lets it sag back. Its name follows the model: Tension, Glide (timpani, tabla, gong, cuica), Bend (bars, metal, cymbals, berimbau) or Shake (shakers). <span class="range">0–100 %, 40 % to start</span></dd>
+  <dt>Body</dt><dd>What sings with the struck part, named for the model: Boom (kick), Shell (toms), Body (frame drum, glockenspiel, wood block, log drum), Wires (snare), Air (timpani), Syahi (tabla), Resonator (marimba, xylophone), Motor (vibraphone), Shimmer (metal), Sizzle (cymbals), Beads (shakers), Breath (cuica), Gourd (berimbau), Clang (spring). On a few models it does nothing; their pages say so. <span class="range">0–100 %, 50 % to start</span></dd>
+  <dt>Oct, Semi, Fine</dt><dd>The layer's tuning. See <a href="oscillator.html">The ENGINE Card</a>.</dd>
+</dl>
+<p>Hover over a knob to see its name and role on the model chosen. Position, Hardness, Decay, Color, Accent and Body are host parameters and matrix destinations.</p>
+
+<h2 id="edit-page">Its EDIT Page</h2>
+<p><strong>EDIT</strong> opens the Drum Model's voicing, <strong>DRUM MODEL / LAYER A</strong> (or the layer shown), on the frame every physical model shares (see <a href="physical-models.html#edit-page">Physical Models and EDIT Pages</a>). The drawing, <strong>THE MODEL</strong>, shows the instrument with the microphone where Mic puts it. Click a part to open its section.</p>
+<figure><img src="images/drum-model-edit.jpg" alt="The Drum Model EDIT page: a drum shell and head with the beater and an overhead microphone; the HEAD &amp; SHELL section's knobs"><figcaption>The DRUM MODEL page: THE MODEL (shell, head, beater and the overhead microphone) and HEAD &amp; SHELL, with MIC beside it.</figcaption></figure>
+
+<h3 id="edit-head">HEAD &amp; SHELL</h3>
+<p>The section starts with the layer's six knobs (Position, Hardness, Decay, Material, Tension, Body: the roles above, under their general names), then:</p>
+<dl class="params">
+  <dt>Ring</dt><dd>How long every mode rings: the head's and shell's own losses, on top of Decay. <span class="range">0.25–4 ×, 1 as built</span></dd>
+  <dt>High Damping</dt><dd>How much faster the upper modes die than the low. <span class="range">0.25–4 ×, 1 as built</span></dd>
+  <dt>Pitch</dt><dd>The object tuned up or down from as built, on every key. <span class="range">−1200 to +1200 ct</span></dd>
+</dl>
+<h3 id="edit-mic">MIC</h3>
+<dl class="params">
+  <dt>Mic</dt><dd>Where it is heard from: <strong>Close</strong> (one microphone, mono and a little brighter), <strong>Overhead</strong> (a pair above, each mode a little louder in one side than the other; as built) or <strong>Room</strong> (the pair with a room's early reflections round it).</dd>
+</dl>
+<p>The shakers play their beads straight to the output, mono: Mic, Ring and High Damping do nothing on them.</p>
+<h3 id="edit-curves">Across the Keys and Snapshots</h3>
+<p>Two curves: <strong>LEVEL</strong> sets each key's loudness (±12 dB) and <strong>TUNE</strong> each key a little sharp or flat (±100 ct). See <a href="physical-models.html#across-the-keys">ACROSS THE KEYS</a>.</p>
+<p>Snapshots: <strong>As Built</strong>, <strong>Dead Head</strong> (a shorter ring, the highs dying faster), <strong>Wide Open</strong> (a longer ring, the highs kept), <strong>Close Mic</strong> and <strong>Room</strong> (the room mic with a slightly longer ring).</p>
+<p>Ring, High Damping and Pitch are matrix destinations, as every voicing value is (see <a href="physical-models.html#voicing-modulation">Voicing Values on the Matrix</a>). The Drum Model has no ENSEMBLE card: one object plays each note.</p>
+
+<h2 id="how-it-differs">How It Differs</h2>
+<p>The Drum Model is a sound-design engine: one object a layer, any model with any exciter, every value open. <a href="percussion.html">Percussion</a> plays orchestral instruments as a player does, with rolls, articulations and keyswitches. <a href="drum-machine.html">Drum Machine</a> plays the voices of drum machines from their circuits. <a href="mallets.html">Mallets</a> plays tuned bars as a full keyboard instrument, with resonators, a damper and doublings; the Drum Model's bars are single struck objects that ring out.</p>
+<p>For a kit, give each of the four layers a model and a key range of its own (see <a href="layer-mix.html">MIX, RANGE and OUTPUT</a>), or put a drum layer beside melodic layers for a hit under a stab.</p>
+
+<h2 id="instruments">Its Instruments</h2>
+<p>The <strong>Drum Model</strong> menu's models, in its order, each with a section of its own below:</p>
+<table>
+  <thead><tr><th>Model</th><th>Family</th><th>Character</th></tr></thead>
+  <tbody>
+    <tr><td><a href="#drum-model-kick">Kick</a></td><td>Membrane</td><td>A large low head with a long boom.</td></tr>
+    <tr><td><a href="#drum-model-tom">Tom</a></td><td>Membrane</td><td>A mounted tom with its shell; the layer's first model.</td></tr>
+    <tr><td><a href="#drum-model-floor-tom">Floor Tom</a></td><td>Membrane</td><td>A deeper tom with its shell.</td></tr>
+    <tr><td><a href="#drum-model-snare">Snare</a></td><td>Membrane</td><td>A tight head with rattling wires.</td></tr>
+    <tr><td><a href="#drum-model-timpani">Timpani</a></td><td>Membrane</td><td>A kettle's head tuned towards a clear pitch, a long ring.</td></tr>
+    <tr><td><a href="#drum-model-tabla">Tabla</a></td><td>Membrane</td><td>A loaded head with near-harmonic modes: a singing pitch.</td></tr>
+    <tr><td><a href="#drum-model-frame-drum">Frame Drum</a></td><td>Membrane</td><td>A wide, shallow drum, low and soft.</td></tr>
+    <tr><td><a href="#drum-model-marimba">Marimba</a></td><td>Bar</td><td>A tuned wooden bar over a resonator.</td></tr>
+    <tr><td><a href="#drum-model-vibraphone">Vibraphone</a></td><td>Bar</td><td>A metal bar with the motor's tremolo.</td></tr>
+    <tr><td><a href="#drum-model-glockenspiel">Glockenspiel</a></td><td>Bar</td><td>A small, high steel bar.</td></tr>
+    <tr><td><a href="#drum-model-xylophone">Xylophone</a></td><td>Bar</td><td>A hard wooden bar, short and bright.</td></tr>
+    <tr><td><a href="#drum-model-wood-block">Wood Block</a></td><td>Block</td><td>A hollow block: a dry knock.</td></tr>
+    <tr><td><a href="#drum-model-log-drum">Log Drum</a></td><td>Block</td><td>A slit log: a low, woody tone.</td></tr>
+    <tr><td><a href="#drum-model-cowbell">Cowbell</a></td><td>Metal</td><td>A short, clanging bell.</td></tr>
+    <tr><td><a href="#drum-model-triangle">Triangle</a></td><td>Metal</td><td>A high, long ring.</td></tr>
+    <tr><td><a href="#drum-model-metal-plate">Metal Plate</a></td><td>Metal</td><td>A struck sheet of metal with a shimmer.</td></tr>
+    <tr><td><a href="#drum-model-gong">Gong</a></td><td>Metal</td><td>A large plate: a low swell and a long shimmer.</td></tr>
+    <tr><td><a href="#drum-model-crash">Crash</a></td><td>Cymbal</td><td>A crash cymbal washing up into its highs.</td></tr>
+    <tr><td><a href="#drum-model-ride">Ride</a></td><td>Cymbal</td><td>A ride cymbal with a strong bell and a long ring.</td></tr>
+    <tr><td><a href="#drum-model-hi-hat-closed">Hi-Hat Closed</a></td><td>Cymbal</td><td>A short, choked hat.</td></tr>
+    <tr><td><a href="#drum-model-hi-hat-open">Hi-Hat Open</a></td><td>Cymbal</td><td>A hat left to ring and sizzle.</td></tr>
+    <tr><td><a href="#drum-model-hi-hat-pedal">Hi-Hat Pedal</a></td><td>Cymbal</td><td>The hat closed by the foot: the shortest chick.</td></tr>
+    <tr><td><a href="#drum-model-maracas">Maracas</a></td><td>Shaker</td><td>A few seeds in a gourd.</td></tr>
+    <tr><td><a href="#drum-model-cabasa">Cabasa</a></td><td>Shaker</td><td>Many beads scraped round a cylinder.</td></tr>
+    <tr><td><a href="#drum-model-sleigh-bells">Sleigh Bells</a></td><td>Shaker</td><td>Jingling bells, ringing long.</td></tr>
+    <tr><td><a href="#drum-model-tambourine">Tambourine</a></td><td>Shaker</td><td>Jingles in a frame, with their sizzle.</td></tr>
+    <tr><td><a href="#drum-model-cuica">Cuica</a></td><td>Rubbed</td><td>A rubbed drum whose pitch rises and falls.</td></tr>
+    <tr><td><a href="#drum-model-berimbau">Berimbau</a></td><td>String</td><td>A struck steel string with a gourd and a buzzing coin.</td></tr>
+    <tr><td><a href="#drum-model-coil-spring">Coil Spring</a></td><td>Spring</td><td>A long spring: chirps, a boing and a metallic clang.</td></tr>
+  </tbody>
+</table>
+
+<h2 id="drum-model-kick">Kick</h2>
+<p>The Kick is the bass drum of a drum kit: a large, low head struck by a pedal's beater.html">Drum Model</a>.</p>
+
+<h3 id="drum-model-kick-what-it-is">What It Is</h3>
+<p>A kit's bass drum has two heads on a deep shell and is played with a felt or plastic beater on a pedal. Its sound is a thump of the low head with a short attack, its upper overtones soaked up quickly.</p>
+<p>The model is a round membrane with twelve modes, its fundamental about 55 Hz at C3. Its upper modes die faster than on any other drum, so the low tone dominates. A hard hit stretches the head and bends the pitch up, sagging back as it rings: the drop of a kick drum.</p>
+<p>Choose <strong>Drum Model</strong> in the <strong>Physical</strong> group of the engine menu, then <strong>Kick</strong> in its <strong>Drum Model</strong> menu. The EDIT page is pictured on the engine's page: see <a href="#edit-page">Its EDIT Page</a>.</p>
+
+<h3 id="drum-model-kick-controls">Its Controls</h3>
+<p>On the Kick the layer's knobs read as follows (the role in brackets; see <a href="#controls">Drum Model</a> for the roles):</p>
+<dl class="params">
+  <dt>Position</dt><dd>(Position) Where the beater meets the head: near the centre, a round fundamental; towards the edge, more of the upper modes and a papery slap. <span class="range">0–100 %</span></dd>
+  <dt>Hardness</dt><dd>(Shape) The beater: soft felt to a hard click. <span class="range">0–100 %</span></dd>
+  <dt>Decay</dt><dd>(Decay) How long the head rings: its fundamental from about 0.12 s to 1.6 s. <span class="range">0–100 %</span></dd>
+  <dt>Head</dt><dd>(Color) A coated, warm head (the highs die quickly) to a clear, bright one. <span class="range">0–100 %</span></dd>
+  <dt>Tension</dt><dd>(Accent) How far a hard hit bends the pitch up before it sags back. High, it gives the long pitch drop of an electronic kick. <span class="range">0–100 %</span></dd>
+  <dt>Boom</dt><dd>(Body) The fundamental's ring, up to two and a half times longer, with the low modes drawn a little towards harmonics: the shell's boom. <span class="range">0–100 %</span></dd>
+</dl>
+<h4 id="drum-model-kick-exciters">Which Exciters Suit It</h4>
+<p><strong>Beater</strong> is the pedal's, with its knock. <strong>Mallet</strong> gives a soft, rounded thump; <strong>Hand</strong> a muffled one. <strong>Stick</strong> adds a sharp click.</p>
+
+<h3 id="drum-model-kick-edit-page">Its EDIT Page</h3>
+<p>On its EDIT page, <strong>Ring</strong> lengthens or shortens every mode on top of Decay, <strong>High Damping</strong> sets how much faster the upper modes die, and <strong>Pitch</strong> tunes it up to an octave either way. <strong>Mic</strong> chooses Close, Overhead or Room. The <strong>Close</strong> mic gives a tight, mono kick; <strong>Room</strong> puts it in a space.</p>
+
+<h3 id="drum-model-kick-how-it-differs">How It Differs</h3>
+<p>The <a href="#drum-model-tom">Tom</a> and <a href="#drum-model-floor-tom">Floor Tom</a> are smaller heads with a shell that rings with them and more overtones. For a kick from a drum machine's circuit, see <a href="drum-machine.html">Drum Machine</a>; for an orchestral bass drum with rolls, <a href="percussion.html#percussion-bass-drum">Bass Drum</a> in Percussion.</p>
+
+<h3 id="drum-model-kick-starting-points">Starting Points and Presets</h3>
+<p>The Drum Model has no factory starting points or presets. Set the Kick up on a layer and save it as a starting point of your own (listed under <strong>Yours</strong>) or as a preset; see <a href="physical-models.html#engine-menu">Choosing a Model</a>.</p>
+
+<h3 id="drum-model-kick-tips">Tips</h3>
+<ul>
+  <li>Play the Kick down the keys for a tuned drum bass; Tension and a long Decay make each note drop.</li>
+  <li>Short Decay, a soft Head and the Close mic give a tight, dry kick; layer it under a bass layer with the same key range for a kick on every bass note.</li>
+  <li>An octave below C3 it turns into a sub thump.</li>
+</ul>
+
+<h2 id="drum-model-tom">Tom</h2>
+<p>The Tom is a mounted tom-tom of a drum kit, and the model a new Drum Model layer plays.html">Drum Model</a>.</p>
+
+<h3 id="drum-model-tom-what-it-is">What It Is</h3>
+<p>A tom is a cylindrical shell with a head on top (and usually one below), tuned to a pitch and struck with sticks. Toms are played as a set from high to low, for fills.</p>
+<p>The model is a round membrane with 24 modes, its fundamental about 110 Hz at C3, with the shell's own two modes ringing beside the head's. A hard hit bends the pitch up and it sags back as the drum rings.</p>
+<p>Choose <strong>Drum Model</strong> in the <strong>Physical</strong> group of the engine menu, then <strong>Tom</strong> in its <strong>Drum Model</strong> menu. The EDIT page is pictured on the engine's page: see <a href="#edit-page">Its EDIT Page</a>.</p>
+
+<h3 id="drum-model-tom-controls">Its Controls</h3>
+<p>On the Tom the layer's knobs read as follows (the role in brackets; see <a href="#controls">Drum Model</a> for the roles):</p>
+<dl class="params">
+  <dt>Position</dt><dd>(Position) Where the stick meets the head: the centre gives the fullest tone, the edge more overtones and ring. <span class="range">0–100 %</span></dd>
+  <dt>Hardness</dt><dd>(Shape) The beater: soft to hard. Harder is brighter, with more attack. <span class="range">0–100 %</span></dd>
+  <dt>Decay</dt><dd>(Decay) How long the head rings: its fundamental from about 0.15 s to 1.8 s. <span class="range">0–100 %</span></dd>
+  <dt>Head</dt><dd>(Color) A coated, warm head to a clear, bright one: how fast the upper modes die. <span class="range">0–100 %</span></dd>
+  <dt>Tension</dt><dd>(Accent) How far a hard hit bends the pitch up, sagging back as it rings. <span class="range">0–100 %</span></dd>
+  <dt>Shell</dt><dd>(Body) The shell's own two modes, fixed above the head's pitch and ringing shorter: at 0 the head alone. <span class="range">0–100 %</span></dd>
+</dl>
+<h4 id="drum-model-tom-exciters">Which Exciters Suit It</h4>
+<p><strong>Stick</strong> is the kit's; <strong>Flam</strong> doubles it; <strong>Rim</strong> gives a rim shot's crack. <strong>Mallet</strong> makes it a soft, rolling tom for film and ambient percussion; <strong>Brush</strong> a swish.</p>
+
+<h3 id="drum-model-tom-edit-page">Its EDIT Page</h3>
+<p>On its EDIT page, <strong>Ring</strong> lengthens or shortens every mode on top of Decay, <strong>High Damping</strong> sets how much faster the upper modes die, and <strong>Pitch</strong> tunes it up to an octave either way. <strong>Mic</strong> chooses Close, Overhead or Room.</p>
+
+<h3 id="drum-model-tom-how-it-differs">How It Differs</h3>
+<p>The <a href="#drum-model-floor-tom">Floor Tom</a> is the same drum, larger and lower. The <a href="#drum-model-frame-drum">Frame Drum</a> is wider and shallower, played by hand. For concert toms with rolls, see <a href="percussion.html#percussion-concert-toms">Concert Toms</a> in Percussion.</p>
+
+<h3 id="drum-model-tom-starting-points">Starting Points and Presets</h3>
+<p>The Drum Model has no factory starting points or presets. Set the Tom up on a layer and save it as a starting point of your own (listed under <strong>Yours</strong>) or as a preset; see <a href="physical-models.html#engine-menu">Choosing a Model</a>.</p>
+
+<h3 id="drum-model-tom-tips">Tips</h3>
+<ul>
+  <li>A set of toms is one layer played across the keys: C3 as built, the keys a few semitones apart for a fill.</li>
+  <li>More Tension and a longer Decay give the pitch-dropping toms of electronic kits.</li>
+  <li>Shell at 0 and a soft Head make a dull, dead tom; full Shell and a clear Head a ringing one.</li>
+</ul>
+
+<h2 id="drum-model-floor-tom">Floor Tom</h2>
+<p>The Floor Tom is the largest tom of a drum kit, standing on its legs beside the drummer.html">Drum Model</a>.</p>
+
+<h3 id="drum-model-floor-tom-what-it-is">What It Is</h3>
+<p>A floor tom is a deep shell with a large head, tuned low: the bottom of a kit's toms. It rings longer and darker than the mounted toms.</p>
+<p>The model is the <a href="#drum-model-tom">Tom</a>'s round membrane with its shell, larger: its fundamental about 75 Hz at C3. A hard hit bends the pitch up and it sags back as the drum rings.</p>
+<p>Choose <strong>Drum Model</strong> in the <strong>Physical</strong> group of the engine menu, then <strong>Floor Tom</strong> in its <strong>Drum Model</strong> menu. The EDIT page is pictured on the engine's page: see <a href="#edit-page">Its EDIT Page</a>.</p>
+
+<h3 id="drum-model-floor-tom-controls">Its Controls</h3>
+<p>On the Floor Tom the layer's knobs read as follows (the role in brackets; see <a href="#controls">Drum Model</a> for the roles):</p>
+<dl class="params">
+  <dt>Position</dt><dd>(Position) Where the stick meets the head: the centre gives the fullest tone, the edge more overtones and ring. <span class="range">0–100 %</span></dd>
+  <dt>Hardness</dt><dd>(Shape) The beater: soft to hard. Harder is brighter, with more attack. <span class="range">0–100 %</span></dd>
+  <dt>Decay</dt><dd>(Decay) How long the head rings: its fundamental from about 0.15 s to 1.8 s. <span class="range">0–100 %</span></dd>
+  <dt>Head</dt><dd>(Color) A coated, warm head to a clear, bright one: how fast the upper modes die. <span class="range">0–100 %</span></dd>
+  <dt>Tension</dt><dd>(Accent) How far a hard hit bends the pitch up, sagging back as it rings. <span class="range">0–100 %</span></dd>
+  <dt>Shell</dt><dd>(Body) The shell's own two modes, fixed above the head's pitch and ringing shorter: at 0 the head alone. <span class="range">0–100 %</span></dd>
+</dl>
+<h4 id="drum-model-floor-tom-exciters">Which Exciters Suit It</h4>
+<p><strong>Stick</strong> for the kit, <strong>Mallet</strong> for a deep, soft roll of thunder, <strong>Hand</strong> for a muffled thud. <strong>Flam</strong> gives a heavy double stroke.</p>
+
+<h3 id="drum-model-floor-tom-edit-page">Its EDIT Page</h3>
+<p>On its EDIT page, <strong>Ring</strong> lengthens or shortens every mode on top of Decay, <strong>High Damping</strong> sets how much faster the upper modes die, and <strong>Pitch</strong> tunes it up to an octave either way. <strong>Mic</strong> chooses Close, Overhead or Room. A longer Ring and the <strong>Room</strong> mic give it the boom of a large drum in a hall.</p>
+
+<h3 id="drum-model-floor-tom-how-it-differs">How It Differs</h3>
+<p>Lower and fuller than the <a href="#drum-model-tom">Tom</a>, with the same controls. Higher and more ringing than the <a href="#drum-model-kick">Kick</a>, whose upper modes die faster. For a deeper, pitched drum, see the <a href="#drum-model-timpani">Timpani</a>.</p>
+
+<h3 id="drum-model-floor-tom-starting-points">Starting Points and Presets</h3>
+<p>The Drum Model has no factory starting points or presets. Set the Floor Tom up on a layer and save it as a starting point of your own (listed under <strong>Yours</strong>) or as a preset; see <a href="physical-models.html#engine-menu">Choosing a Model</a>.</p>
+
+<h3 id="drum-model-floor-tom-tips">Tips</h3>
+<ul>
+  <li>Two octaves down with a long Decay, it becomes a cinematic hit; the Room mic and a reverb make it larger.</li>
+  <li>Use it beside a Tom layer for a set: the Floor Tom in the lower keys, the Tom above it.</li>
+</ul>
+
+<h2 id="drum-model-snare">Snare</h2>
+<p>The Snare is a snare drum: a tight head over wires that rattle against the bottom head.html">Drum Model</a>.</p>
+
+<h3 id="drum-model-snare-what-it-is">What It Is</h3>
+<p>A snare drum is a shallow shell with a tight batter head on top and a thin head below, against which wires (the snares) are stretched. Struck, the wires rattle on the bottom head and give the snare its buzz over the head's short tone.</p>
+<p>The model is a round membrane with 24 modes, its fundamental about 190 Hz at C3, ringing shorter than the toms. Its wires rattle in time with the head's motion: a band of noise in the upper middle and the highs that follows each hit and dies with it.</p>
+<p>Choose <strong>Drum Model</strong> in the <strong>Physical</strong> group of the engine menu, then <strong>Snare</strong> in its <strong>Drum Model</strong> menu. The EDIT page is pictured on the engine's page: see <a href="#edit-page">Its EDIT Page</a>.</p>
+
+<h3 id="drum-model-snare-controls">Its Controls</h3>
+<p>On the Snare the layer's knobs read as follows (the role in brackets; see <a href="#controls">Drum Model</a> for the roles):</p>
+<dl class="params">
+  <dt>Position</dt><dd>(Position) Where the stick meets the head: near the centre, fat and full; towards the edge, ringing and rich in overtones. <span class="range">0–100 %</span></dd>
+  <dt>Hardness</dt><dd>(Shape) The stick or beater: soft to hard. <span class="range">0–100 %</span></dd>
+  <dt>Decay</dt><dd>(Decay) How long the head rings: from about 0.08 s to 0.8 s. <span class="range">0–100 %</span></dd>
+  <dt>Head</dt><dd>(Color) A coated, warm head to a clear, bright one. <span class="range">0–100 %</span></dd>
+  <dt>Tension</dt><dd>(Accent) How far a hard hit bends the pitch up. <span class="range">0–100 %</span></dd>
+  <dt>Wires</dt><dd>(Body) How loudly the snares rattle: at 0 the snares are off and the drum sounds as a small tom. <span class="range">0–100 %</span></dd>
+</dl>
+<h4 id="drum-model-snare-exciters">Which Exciters Suit It</h4>
+<p><strong>Stick</strong> for a backbeat, <strong>Rim</strong> for a rim shot's crack, <strong>Flam</strong> for the drummer's flam, <strong>Brush</strong> for a jazz swish.</p>
+
+<h3 id="drum-model-snare-edit-page">Its EDIT Page</h3>
+<p>On its EDIT page, <strong>Ring</strong> lengthens or shortens every mode on top of Decay, <strong>High Damping</strong> sets how much faster the upper modes die, and <strong>Pitch</strong> tunes it up to an octave either way. <strong>Mic</strong> chooses Close, Overhead or Room. <strong>Dead Head</strong> gives a short, dry snare; <strong>Wide Open</strong> a ringing one.</p>
+
+<h3 id="drum-model-snare-how-it-differs">How It Differs</h3>
+<p>The only Drum Model with snare wires; without them it is a high, short <a href="#drum-model-tom">Tom</a>. For an orchestral snare with rolls, rim shots and snares off as articulations, see <a href="percussion.html#percussion-snare-drum">Snare Drum</a> in Percussion; for a drum machine's snare, <a href="drum-machine.html">Drum Machine</a>.</p>
+
+<h3 id="drum-model-snare-starting-points">Starting Points and Presets</h3>
+<p>The Drum Model has no factory starting points or presets. Set the Snare up on a layer and save it as a starting point of your own (listed under <strong>Yours</strong>) or as a preset; see <a href="physical-models.html#engine-menu">Choosing a Model</a>.</p>
+
+<h3 id="drum-model-snare-tips">Tips</h3>
+<ul>
+  <li>Play a few keys above C3 for a piccolo snare, below for a deep, fat one.</li>
+  <li>A short Decay, a soft Head and the Close mic give a tight, dry snare; full Wires and the Room mic a loose, rattling one.</li>
+  <li>The Brush with a long Decay and Wires low gives a soft swish for ballads.</li>
+</ul>
+
+<h2 id="drum-model-timpani">Timpani</h2>
+<p>The Timpani is a kettle drum: a head stretched over a bowl, tuned to a clear pitch.html">Drum Model</a>.</p>
+
+<h3 id="drum-model-timpani-what-it-is">What It Is</h3>
+<p>A timpano is a large calfskin or plastic head over a copper bowl, tuned by a pedal to a definite pitch and played with felt mallets. The air in the kettle pulls the head's modes towards harmonic ratios, which is why a timpano has a clear note where other drums have a thud.</p>
+<p>The model is a round membrane with 24 modes, its fundamental about 98 Hz at C3, ringing long. Air draws its main modes towards the ratios 1, 1.5 and 2 and soaks up the modes that move the head as a whole, as the kettle does. A hard hit stretches the head and the pitch glides back down.</p>
+<p>Choose <strong>Drum Model</strong> in the <strong>Physical</strong> group of the engine menu, then <strong>Timpani</strong> in its <strong>Drum Model</strong> menu. The EDIT page is pictured on the engine's page: see <a href="#edit-page">Its EDIT Page</a>.</p>
+
+<h3 id="drum-model-timpani-controls">Its Controls</h3>
+<p>On the Timpani the layer's knobs read as follows (the role in brackets; see <a href="#controls">Drum Model</a> for the roles):</p>
+<dl class="params">
+  <dt>Position</dt><dd>(Position) Where the mallet meets the head. Timpanists strike about a quarter of the way in from the rim; nearer the centre the sound is dull and thuddy. <span class="range">0–100 %</span></dd>
+  <dt>Hardness</dt><dd>(Shape) The mallet: soft felt to hard. <span class="range">0–100 %</span></dd>
+  <dt>Decay</dt><dd>(Decay) How long the head rings: its fundamental from about 0.6 s to 5 s. <span class="range">0–100 %</span></dd>
+  <dt>Head</dt><dd>(Color) A warm head whose highs die quickly to a clear, bright one. <span class="range">0–100 %</span></dd>
+  <dt>Glide</dt><dd>(Accent) How far a hard hit raises the pitch before it glides back. <span class="range">0–100 %</span></dd>
+  <dt>Air</dt><dd>(Body) The kettle's air: up, the modes come closer to harmonic and the note is clearer. <span class="range">0–100 %</span></dd>
+</dl>
+<h4 id="drum-model-timpani-exciters">Which Exciters Suit It</h4>
+<p><strong>Mallet</strong> is the timpanist's; a hard <strong>Stick</strong> gives the bright attack of wooden sticks. <strong>Flam</strong> doubles the stroke.</p>
+
+<h3 id="drum-model-timpani-edit-page">Its EDIT Page</h3>
+<p>On its EDIT page, <strong>Ring</strong> lengthens or shortens every mode on top of Decay, <strong>High Damping</strong> sets how much faster the upper modes die, and <strong>Pitch</strong> tunes it up to an octave either way. <strong>Mic</strong> chooses Close, Overhead or Room. A longer Ring and the <strong>Room</strong> mic place it in a hall.</p>
+
+<h3 id="drum-model-timpani-how-it-differs">How It Differs</h3>
+<p>With the <a href="#drum-model-tabla">Tabla</a>, the most pitched of the membranes. For an orchestral timpani with rolls and articulations, see <a href="percussion.html#percussion-timpani">Timpani</a> in Percussion; this model is a single struck head for sound design.</p>
+
+<h3 id="drum-model-timpani-starting-points">Starting Points and Presets</h3>
+<p>The Drum Model has no factory starting points or presets. Set the Timpani up on a layer and save it as a starting point of your own (listed under <strong>Yours</strong>) or as a preset; see <a href="physical-models.html#engine-menu">Choosing a Model</a>.</p>
+
+<h3 id="drum-model-timpani-tips">Tips</h3>
+<ul>
+  <li>Position at about a quarter, Air high and the Mallet give a clear, tuned note; play it across the keys for a timpani line.</li>
+  <li>Glide high and Decay long give a pitch that sinks after each stroke.</li>
+  <li>Two octaves down with the Room mic, it becomes a deep cinematic boom.</li>
+</ul>
+
+<h2 id="drum-model-tabla">Tabla</h2>
+<p>The Tabla is the smaller, right-hand drum of the Indian tabla pair, with a singing pitch.html">Drum Model</a>.</p>
+
+<h3 id="drum-model-tabla-what-it-is">What It Is</h3>
+<p>The tabla's right-hand drum is a wooden shell with a goatskin head, its centre loaded with a black paste called syahi. The paste's weight pulls the head's modes into near-harmonic ratios, so the drum rings with a clear, singing pitch. It is played with the fingers.</p>
+<p>The model is a round membrane with 24 modes, its fundamental about 330 Hz at C3. Syahi draws its modes towards the harmonics 1, 2, 3 and on, as the paste does. A hard stroke raises the pitch and it glides back.</p>
+<p>Choose <strong>Drum Model</strong> in the <strong>Physical</strong> group of the engine menu, then <strong>Tabla</strong> in its <strong>Drum Model</strong> menu. The EDIT page is pictured on the engine's page: see <a href="#edit-page">Its EDIT Page</a>.</p>
+
+<h3 id="drum-model-tabla-controls">Its Controls</h3>
+<p>On the Tabla the layer's knobs read as follows (the role in brackets; see <a href="#controls">Drum Model</a> for the roles):</p>
+<dl class="params">
+  <dt>Position</dt><dd>(Position) Where the finger strikes: the centre gives a dull, short stroke; nearer the edge, the ringing strokes. <span class="range">0–100 %</span></dd>
+  <dt>Hardness</dt><dd>(Shape) How hard the strike: a soft finger to a sharp one. <span class="range">0–100 %</span></dd>
+  <dt>Decay</dt><dd>(Decay) How long the head rings: from about 0.3 s to 2.5 s. <span class="range">0–100 %</span></dd>
+  <dt>Head</dt><dd>(Color) How fast the upper modes die: warm to bright. <span class="range">0–100 %</span></dd>
+  <dt>Glide</dt><dd>(Accent) How far a hard stroke raises the pitch before it glides back. <span class="range">0–100 %</span></dd>
+  <dt>Syahi</dt><dd>(Body) The paste's load: up, the modes come nearer to harmonics and the pitch rings clearer. <span class="range">0–100 %</span></dd>
+</dl>
+<h4 id="drum-model-tabla-exciters">Which Exciters Suit It</h4>
+<p><strong>Hand</strong> is the player's; <strong>Stick</strong> gives a sharper finger. <strong>Flam</strong> doubles the stroke.</p>
+
+<h3 id="drum-model-tabla-edit-page">Its EDIT Page</h3>
+<p>On its EDIT page, <strong>Ring</strong> lengthens or shortens every mode on top of Decay, <strong>High Damping</strong> sets how much faster the upper modes die, and <strong>Pitch</strong> tunes it up to an octave either way. <strong>Mic</strong> chooses Close, Overhead or Room.</p>
+
+<h3 id="drum-model-tabla-how-it-differs">How It Differs</h3>
+<p>The <a href="#drum-model-timpani">Timpani</a> is the other tuned membrane, far lower. The <a href="#drum-model-frame-drum">Frame Drum</a> is a hand drum without the paste, low and less pitched.</p>
+
+<h3 id="drum-model-tabla-starting-points">Starting Points and Presets</h3>
+<p>The Drum Model has no factory starting points or presets. Set the Tabla up on a layer and save it as a starting point of your own (listed under <strong>Yours</strong>) or as a preset; see <a href="physical-models.html#engine-menu">Choosing a Model</a>.</p>
+
+<h3 id="drum-model-tabla-tips">Tips</h3>
+<ul>
+  <li>Syahi high, Position near the edge and the Hand give the ringing stroke; Position near the centre a short, closed one.</li>
+  <li>Play the Tabla on the notes of a melody: its clear pitch follows the keys.</li>
+</ul>
+
+<h2 id="drum-model-frame-drum">Frame Drum</h2>
+<p>The Frame Drum is a wide, shallow drum: a head on a narrow wooden frame, played by hand.html">Drum Model</a>.</p>
+
+<h3 id="drum-model-frame-drum-what-it-is">What It Is</h3>
+<p>Frame drums are among the oldest drums: a large head on a frame narrower than the head is wide, held in one hand and struck with the other. Their sound is low and soft, with the frame ringing a little.</p>
+<p>The model is a round membrane with 24 modes, its fundamental about 85 Hz at C3, with the frame's own two modes ringing beside it. A hard hit bends the pitch up and it sags back.</p>
+<p>Choose <strong>Drum Model</strong> in the <strong>Physical</strong> group of the engine menu, then <strong>Frame Drum</strong> in its <strong>Drum Model</strong> menu. The EDIT page is pictured on the engine's page: see <a href="#edit-page">Its EDIT Page</a>.</p>
+
+<h3 id="drum-model-frame-drum-controls">Its Controls</h3>
+<p>On the Frame Drum the layer's knobs read as follows (the role in brackets; see <a href="#controls">Drum Model</a> for the roles):</p>
+<dl class="params">
+  <dt>Position</dt><dd>(Position) Where the stick meets the head: the centre gives the fullest tone, the edge more overtones and ring. <span class="range">0–100 %</span></dd>
+  <dt>Hardness</dt><dd>(Shape) The beater: soft to hard. Harder is brighter, with more attack. <span class="range">0–100 %</span></dd>
+  <dt>Decay</dt><dd>(Decay) How long the head rings: its fundamental from about 0.15 s to 1.8 s. <span class="range">0–100 %</span></dd>
+  <dt>Head</dt><dd>(Color) A coated, warm head to a clear, bright one: how fast the upper modes die. <span class="range">0–100 %</span></dd>
+  <dt>Tension</dt><dd>(Accent) How far a hard hit bends the pitch up, sagging back as it rings. <span class="range">0–100 %</span></dd>
+  <dt>Body</dt><dd>(Body) The frame's own two modes, fixed above the head's pitch and ringing shorter: at 0 the head alone. <span class="range">0–100 %</span></dd>
+</dl>
+<h4 id="drum-model-frame-drum-exciters">Which Exciters Suit It</h4>
+<p><strong>Hand</strong> is the player's; <strong>Mallet</strong> gives a soft, booming stroke and <strong>Brush</strong> a swish. <strong>Flam</strong> doubles the stroke.</p>
+
+<h3 id="drum-model-frame-drum-edit-page">Its EDIT Page</h3>
+<p>On its EDIT page, <strong>Ring</strong> lengthens or shortens every mode on top of Decay, <strong>High Damping</strong> sets how much faster the upper modes die, and <strong>Pitch</strong> tunes it up to an octave either way. <strong>Mic</strong> chooses Close, Overhead or Room.</p>
+
+<h3 id="drum-model-frame-drum-how-it-differs">How It Differs</h3>
+<p>Lower and softer than the <a href="#drum-model-tom">Tom</a>, with the same controls. The <a href="#drum-model-tabla">Tabla</a> is the pitched hand drum. For jingles in a frame, see the <a href="#drum-model-tambourine">Tambourine</a>.</p>
+
+<h3 id="drum-model-frame-drum-starting-points">Starting Points and Presets</h3>
+<p>The Drum Model has no factory starting points or presets. Set the Frame Drum up on a layer and save it as a starting point of your own (listed under <strong>Yours</strong>) or as a preset; see <a href="physical-models.html#engine-menu">Choosing a Model</a>.</p>
+
+<h3 id="drum-model-frame-drum-tips">Tips</h3>
+<ul>
+  <li>The Hand with a soft Head and Position towards the centre gives a deep, round stroke; near the edge a sharper one.</li>
+  <li>With a long Decay and the Room mic it makes a soft pulse under pads.</li>
+</ul>
+
+<h2 id="drum-model-marimba">Marimba</h2>
+<p>The Marimba is a tuned wooden bar of a marimba, with its resonator tube beneath.html">Drum Model</a>.</p>
+
+<h3 id="drum-model-marimba-what-it-is">What It Is</h3>
+<p>A marimba bar is a rosewood bar with an arch cut under its middle, tuned so its first overtone sits two octaves above the note. A tube under each bar resonates with the fundamental, giving the marimba its warm, round tone.</p>
+<p>The model is a free bar with four modes at the marimba's ratios (1, about 3.9, 9.2 and 15.7 times the note), its note at C3 close to middle C (about 262 Hz). Resonator makes the fundamental louder and longer.</p>
+<p>Choose <strong>Drum Model</strong> in the <strong>Physical</strong> group of the engine menu, then <strong>Marimba</strong> in its <strong>Drum Model</strong> menu. The EDIT page is pictured on the engine's page: see <a href="#edit-page">Its EDIT Page</a>.</p>
+
+<h3 id="drum-model-marimba-controls">Its Controls</h3>
+<p>On the Marimba the layer's knobs read as follows (the role in brackets; see <a href="#controls">Drum Model</a> for the roles):</p>
+<dl class="params">
+  <dt>Position</dt><dd>(Position) Where the bar is struck, from its middle towards its end: each mode sounds as much as that place moves it, so Position changes the balance of the overtones. <span class="range">0–100 %</span></dd>
+  <dt>Hardness</dt><dd>(Shape) The mallet: soft to hard. Harder brings out the overtones. <span class="range">0–100 %</span></dd>
+  <dt>Decay</dt><dd>(Decay) How long the bar rings, together with Material: a harder material rings longer. <span class="range">0–100 %</span></dd>
+  <dt>Material</dt><dd>(Color) What the bar is made of, from wood (short and dull) towards metal (long and clear). <span class="range">0–100 %</span></dd>
+  <dt>Bend</dt><dd>(Accent) How far a hard hit lifts the pitch: on a bar, only slightly. <span class="range">0–100 %</span></dd>
+  <dt>Resonator</dt><dd>(Body) The tube under the bar: the fundamental up to two and a half times louder and nearly twice as long. <span class="range">0–100 %</span></dd>
+</dl>
+<h4 id="drum-model-marimba-exciters">Which Exciters Suit It</h4>
+<p><strong>Mallet</strong> is the marimba's yarn mallet; a hard <strong>Stick</strong> gives a bright, clicking attack. <strong>Flam</strong> doubles the stroke.</p>
+
+<h3 id="drum-model-marimba-edit-page">Its EDIT Page</h3>
+<p>On its EDIT page, <strong>Ring</strong> lengthens or shortens every mode on top of Decay, <strong>High Damping</strong> sets how much faster the upper modes die, and <strong>Pitch</strong> tunes it up to an octave either way. <strong>Mic</strong> chooses Close, Overhead or Room.</p>
+
+<h3 id="drum-model-marimba-how-it-differs">How It Differs</h3>
+<p>The <a href="#drum-model-xylophone">Xylophone</a> is the same kind of bar tuned to a twelfth, harder and shorter. For a full marimba with a damper, doublings and its range, see <a href="mallets.html#mallets-marimba">Marimba</a> in Mallets; the Drum Model's bar is a single struck object for sound design.</p>
+
+<h3 id="drum-model-marimba-starting-points">Starting Points and Presets</h3>
+<p>The Drum Model has no factory starting points or presets. Set the Marimba up on a layer and save it as a starting point of your own (listed under <strong>Yours</strong>) or as a preset; see <a href="physical-models.html#engine-menu">Choosing a Model</a>.</p>
+
+<h3 id="drum-model-marimba-tips">Tips</h3>
+<ul>
+  <li>A Marimba with the Mallet and the Room mic sits between percussion and a melodic instrument.</li>
+  <li>Material up gives a bar halfway to metal: a bell-like marimba.</li>
+</ul>
+
+<h2 id="drum-model-vibraphone">Vibraphone</h2>
+<p>The Vibraphone is a metal bar of a vibraphone, with the tremolo of its motor.html">Drum Model</a>.</p>
+
+<h3 id="drum-model-vibraphone-what-it-is">What It Is</h3>
+<p>A vibraphone has aluminium bars over resonator tubes whose tops are opened and closed by discs turned by a motor, which makes the notes pulse. Its bars ring long and clear.</p>
+<p>The model is a metal bar with four modes (1, 4, 10 and 17 times the note), its note about 349 Hz at C3, ringing up to about seven seconds. Motor adds the discs' tremolo, at about 5.5 Hz.</p>
+<p>Choose <strong>Drum Model</strong> in the <strong>Physical</strong> group of the engine menu, then <strong>Vibraphone</strong> in its <strong>Drum Model</strong> menu. The EDIT page is pictured on the engine's page: see <a href="#edit-page">Its EDIT Page</a>.</p>
+
+<h3 id="drum-model-vibraphone-controls">Its Controls</h3>
+<p>On the Vibraphone the layer's knobs read as follows (the role in brackets; see <a href="#controls">Drum Model</a> for the roles):</p>
+<dl class="params">
+  <dt>Position</dt><dd>(Position) Where the bar is struck, from its middle towards its end: each mode sounds as much as that place moves it, so Position changes the balance of the overtones. <span class="range">0–100 %</span></dd>
+  <dt>Hardness</dt><dd>(Shape) The mallet: soft to hard. Harder brings out the overtones. <span class="range">0–100 %</span></dd>
+  <dt>Decay</dt><dd>(Decay) How long the bar rings, together with Material: a harder material rings longer. <span class="range">0–100 %</span></dd>
+  <dt>Material</dt><dd>(Color) What the bar is made of, from wood (short and dull) towards metal (long and clear). <span class="range">0–100 %</span></dd>
+  <dt>Bend</dt><dd>(Accent) How far a hard hit lifts the pitch: on a bar, only slightly. <span class="range">0–100 %</span></dd>
+  <dt>Motor</dt><dd>(Body) The motor's tremolo depth: 0 is the motor stopped, full a deep pulse. <span class="range">0–100 %</span></dd>
+</dl>
+<h4 id="drum-model-vibraphone-exciters">Which Exciters Suit It</h4>
+<p><strong>Mallet</strong> is the vibraphone's; a harder <strong>Stick</strong> or <strong>Beater</strong> gives a glassier attack. <strong>Brush</strong> gives a soft shimmer.</p>
+
+<h3 id="drum-model-vibraphone-edit-page">Its EDIT Page</h3>
+<p>On its EDIT page, <strong>Ring</strong> lengthens or shortens every mode on top of Decay, <strong>High Damping</strong> sets how much faster the upper modes die, and <strong>Pitch</strong> tunes it up to an octave either way. <strong>Mic</strong> chooses Close, Overhead or Room.</p>
+
+<h3 id="drum-model-vibraphone-how-it-differs">How It Differs</h3>
+<p>On the Vibraphone, Material starts at metal and goes towards a harder, brighter one. The <a href="#drum-model-glockenspiel">Glockenspiel</a> is a small, high steel bar without a motor. For a full vibraphone with its damper pedal, see <a href="mallets.html#mallets-vibraphone">Vibraphone</a> in Mallets.</p>
+
+<h3 id="drum-model-vibraphone-starting-points">Starting Points and Presets</h3>
+<p>The Drum Model has no factory starting points or presets. Set the Vibraphone up on a layer and save it as a starting point of your own (listed under <strong>Yours</strong>) or as a preset; see <a href="physical-models.html#engine-menu">Choosing a Model</a>.</p>
+
+<h3 id="drum-model-vibraphone-tips">Tips</h3>
+<ul>
+  <li>Motor at about half and a long Decay give the slow pulse of a vibraphone.</li>
+  <li>Motor at 0 with the Room mic gives a pure, ringing metal bar for ambient beds.</li>
+</ul>
+
+<h2 id="drum-model-glockenspiel">Glockenspiel</h2>
+<p>The Glockenspiel is a small steel bar of a glockenspiel: high, bright and ringing.html">Drum Model</a>.</p>
+
+<h3 id="drum-model-glockenspiel-what-it-is">What It Is</h3>
+<p>The glockenspiel has small steel bars without resonators, struck with hard mallets. Its overtones are not harmonic, which gives it its bell-like sparkle, and it sounds high: its music is written two octaves below the sound.</p>
+<p>The model is a steel bar with five modes (1, about 2.7, 5.2, 8.4 and 12.6 times the note), its note about 1047 Hz at C3. Like the vibraphone's, its Material starts at metal.</p>
+<p>Choose <strong>Drum Model</strong> in the <strong>Physical</strong> group of the engine menu, then <strong>Glockenspiel</strong> in its <strong>Drum Model</strong> menu. The EDIT page is pictured on the engine's page: see <a href="#edit-page">Its EDIT Page</a>.</p>
+
+<h3 id="drum-model-glockenspiel-controls">Its Controls</h3>
+<p>On the Glockenspiel the layer's knobs read as follows (the role in brackets; see <a href="#controls">Drum Model</a> for the roles):</p>
+<dl class="params">
+  <dt>Position</dt><dd>(Position) Where the bar is struck, from its middle towards its end: each mode sounds as much as that place moves it, so Position changes the balance of the overtones. <span class="range">0–100 %</span></dd>
+  <dt>Hardness</dt><dd>(Shape) The mallet: soft to hard. Harder brings out the overtones. <span class="range">0–100 %</span></dd>
+  <dt>Decay</dt><dd>(Decay) How long the bar rings, together with Material: a harder material rings longer. <span class="range">0–100 %</span></dd>
+  <dt>Material</dt><dd>(Color) What the bar is made of, from wood (short and dull) towards metal (long and clear). <span class="range">0–100 %</span></dd>
+  <dt>Bend</dt><dd>(Accent) How far a hard hit lifts the pitch: on a bar, only slightly. <span class="range">0–100 %</span></dd>
+  <dt>Body</dt><dd>(Body) Does nothing on the Glockenspiel: its bars have no resonator. <span class="range">0–100 %</span></dd>
+</dl>
+<h4 id="drum-model-glockenspiel-exciters">Which Exciters Suit It</h4>
+<p><strong>Stick</strong> or a hard <strong>Beater</strong> for the bright attack; <strong>Mallet</strong> for a softer, rounder one.</p>
+
+<h3 id="drum-model-glockenspiel-edit-page">Its EDIT Page</h3>
+<p>On its EDIT page, <strong>Ring</strong> lengthens or shortens every mode on top of Decay, <strong>High Damping</strong> sets how much faster the upper modes die, and <strong>Pitch</strong> tunes it up to an octave either way. <strong>Mic</strong> chooses Close, Overhead or Room.</p>
+
+<h3 id="drum-model-glockenspiel-how-it-differs">How It Differs</h3>
+<p>The highest bar. The <a href="#drum-model-vibraphone">Vibraphone</a> is a lower metal bar with a tremolo; the <a href="#drum-model-triangle">Triangle</a> rings higher and longer. For a playable glockenspiel, see <a href="mallets.html#mallets-glockenspiel">Glockenspiel</a> in Mallets.</p>
+
+<h3 id="drum-model-glockenspiel-starting-points">Starting Points and Presets</h3>
+<p>The Drum Model has no factory starting points or presets. Set the Glockenspiel up on a layer and save it as a starting point of your own (listed under <strong>Yours</strong>) or as a preset; see <a href="physical-models.html#engine-menu">Choosing a Model</a>.</p>
+
+<h3 id="drum-model-glockenspiel-tips">Tips</h3>
+<ul>
+  <li>Play it an octave or two below C3 for a lower bell.</li>
+  <li>A short Decay makes it a sparkle on top of a beat; a long one a bell.</li>
+</ul>
+
+<h2 id="drum-model-xylophone">Xylophone</h2>
+<p>The Xylophone is a hard wooden bar of a xylophone: short, bright and dry.html">Drum Model</a>.</p>
+
+<h3 id="drum-model-xylophone-what-it-is">What It Is</h3>
+<p>A xylophone has hard rosewood or synthetic bars, tuned so the first overtone sits a twelfth (an octave and a fifth) above the note, struck with hard mallets. It is brighter and shorter than the marimba.</p>
+<p>The model is a free bar with four modes (1, about 3, 6.1 and 9.8 times the note), its note about 523 Hz at C3. Resonator makes the fundamental louder and longer, as the tubes under the bars do.</p>
+<p>Choose <strong>Drum Model</strong> in the <strong>Physical</strong> group of the engine menu, then <strong>Xylophone</strong> in its <strong>Drum Model</strong> menu. The EDIT page is pictured on the engine's page: see <a href="#edit-page">Its EDIT Page</a>.</p>
+
+<h3 id="drum-model-xylophone-controls">Its Controls</h3>
+<p>On the Xylophone the layer's knobs read as follows (the role in brackets; see <a href="#controls">Drum Model</a> for the roles):</p>
+<dl class="params">
+  <dt>Position</dt><dd>(Position) Where the bar is struck, from its middle towards its end: each mode sounds as much as that place moves it, so Position changes the balance of the overtones. <span class="range">0–100 %</span></dd>
+  <dt>Hardness</dt><dd>(Shape) The mallet: soft to hard. Harder brings out the overtones. <span class="range">0–100 %</span></dd>
+  <dt>Decay</dt><dd>(Decay) How long the bar rings, together with Material: a harder material rings longer. <span class="range">0–100 %</span></dd>
+  <dt>Material</dt><dd>(Color) What the bar is made of, from wood (short and dull) towards metal (long and clear). <span class="range">0–100 %</span></dd>
+  <dt>Bend</dt><dd>(Accent) How far a hard hit lifts the pitch: on a bar, only slightly. <span class="range">0–100 %</span></dd>
+  <dt>Resonator</dt><dd>(Body) The tube under the bar: the fundamental louder and longer. <span class="range">0–100 %</span></dd>
+</dl>
+<h4 id="drum-model-xylophone-exciters">Which Exciters Suit It</h4>
+<p><strong>Stick</strong> and a hard <strong>Beater</strong> are the xylophone's; <strong>Mallet</strong> softens it towards a marimba.</p>
+
+<h3 id="drum-model-xylophone-edit-page">Its EDIT Page</h3>
+<p>On its EDIT page, <strong>Ring</strong> lengthens or shortens every mode on top of Decay, <strong>High Damping</strong> sets how much faster the upper modes die, and <strong>Pitch</strong> tunes it up to an octave either way. <strong>Mic</strong> chooses Close, Overhead or Room.</p>
+
+<h3 id="drum-model-xylophone-how-it-differs">How It Differs</h3>
+<p>The <a href="#drum-model-marimba">Marimba</a> is lower, tuned to two octaves, warmer and longer. For a playable xylophone, see <a href="mallets.html#mallets-xylophone">Xylophone</a> in Mallets.</p>
+
+<h3 id="drum-model-xylophone-starting-points">Starting Points and Presets</h3>
+<p>The Drum Model has no factory starting points or presets. Set the Xylophone up on a layer and save it as a starting point of your own (listed under <strong>Yours</strong>) or as a preset; see <a href="physical-models.html#engine-menu">Choosing a Model</a>.</p>
+
+<h3 id="drum-model-xylophone-tips">Tips</h3>
+<ul>
+  <li>A short Decay and the Close mic give a dry click for fast patterns.</li>
+  <li>Resonator up and Material low give a warmer, rounder bar.</li>
+</ul>
+
+<h2 id="drum-model-wood-block">Wood Block</h2>
+<p>The Wood Block is a hollow block of wood struck with a stick: a dry, pitched knock.html">Drum Model</a>.</p>
+
+<h3 id="drum-model-wood-block-what-it-is">What It Is</h3>
+<p>A wood block is a hollowed block of hard wood with a slot, struck with a stick. It gives a short, hollow knock with a vague pitch, used in orchestras, in Latin music and as a click.</p>
+<p>The model is a block with five modes (1, about 2.3, 3.9, 5.3 and 6.1 times its pitch), about 900 Hz at C3. It is the shortest of the bars: at low Decay, a click of a few hundredths of a second.</p>
+<p>Choose <strong>Drum Model</strong> in the <strong>Physical</strong> group of the engine menu, then <strong>Wood Block</strong> in its <strong>Drum Model</strong> menu. The EDIT page is pictured on the engine's page: see <a href="#edit-page">Its EDIT Page</a>.</p>
+
+<h3 id="drum-model-wood-block-controls">Its Controls</h3>
+<p>On the Wood Block the layer's knobs read as follows (the role in brackets; see <a href="#controls">Drum Model</a> for the roles):</p>
+<dl class="params">
+  <dt>Position</dt><dd>(Position) Where the bar is struck, from its middle towards its end: each mode sounds as much as that place moves it, so Position changes the balance of the overtones. <span class="range">0–100 %</span></dd>
+  <dt>Hardness</dt><dd>(Shape) The mallet: soft to hard. Harder brings out the overtones. <span class="range">0–100 %</span></dd>
+  <dt>Decay</dt><dd>(Decay) How long the bar rings, together with Material: a harder material rings longer. <span class="range">0–100 %</span></dd>
+  <dt>Material</dt><dd>(Color) What the bar is made of, from wood (short and dull) towards metal (long and clear). <span class="range">0–100 %</span></dd>
+  <dt>Bend</dt><dd>(Accent) How far a hard hit lifts the pitch: on a bar, only slightly. <span class="range">0–100 %</span></dd>
+  <dt>Body</dt><dd>(Body) Does nothing on the Wood Block. <span class="range">0–100 %</span></dd>
+</dl>
+<h4 id="drum-model-wood-block-exciters">Which Exciters Suit It</h4>
+<p><strong>Stick</strong> is its own; <strong>Mallet</strong> gives a softer knock; <strong>Flam</strong> a double click.</p>
+
+<h3 id="drum-model-wood-block-edit-page">Its EDIT Page</h3>
+<p>On its EDIT page, <strong>Ring</strong> lengthens or shortens every mode on top of Decay, <strong>High Damping</strong> sets how much faster the upper modes die, and <strong>Pitch</strong> tunes it up to an octave either way. <strong>Mic</strong> chooses Close, Overhead or Room.</p>
+
+<h3 id="drum-model-wood-block-how-it-differs">How It Differs</h3>
+<p>Shorter and higher than the <a href="#drum-model-log-drum">Log Drum</a>. For temple blocks with articulations, see <a href="percussion.html#percussion-temple-blocks">Temple Blocks</a> in Percussion.</p>
+
+<h3 id="drum-model-wood-block-starting-points">Starting Points and Presets</h3>
+<p>The Drum Model has no factory starting points or presets. Set the Wood Block up on a layer and save it as a starting point of your own (listed under <strong>Yours</strong>) or as a preset; see <a href="physical-models.html#engine-menu">Choosing a Model</a>.</p>
+
+<h3 id="drum-model-wood-block-tips">Tips</h3>
+<ul>
+  <li>Two or three keys apart make a pair of blocks, high and low.</li>
+  <li>Material up gives a ringing, hollow block; down, a dead click.</li>
+</ul>
+
+<h2 id="drum-model-log-drum">Log Drum</h2>
+<p>The Log Drum is a slit drum: a hollowed log with tongues cut into its top.html">Drum Model</a>.</p>
+
+<h3 id="drum-model-log-drum-what-it-is">What It Is</h3>
+<p>A slit drum is a hollowed log or wooden box with a slit cut to leave tongues of different lengths, each struck with a mallet for its own pitch. It gives a low, warm, woody tone.</p>
+<p>The model is a tongue with four modes (1, 1.5, about 2.45 and 3.7 times its pitch), about 196 Hz at C3: its first overtone a fifth above, which gives it its hollow, pitched tone.</p>
+<p>Choose <strong>Drum Model</strong> in the <strong>Physical</strong> group of the engine menu, then <strong>Log Drum</strong> in its <strong>Drum Model</strong> menu. The EDIT page is pictured on the engine's page: see <a href="#edit-page">Its EDIT Page</a>.</p>
+
+<h3 id="drum-model-log-drum-controls">Its Controls</h3>
+<p>On the Log Drum the layer's knobs read as follows (the role in brackets; see <a href="#controls">Drum Model</a> for the roles):</p>
+<dl class="params">
+  <dt>Position</dt><dd>(Position) Where the bar is struck, from its middle towards its end: each mode sounds as much as that place moves it, so Position changes the balance of the overtones. <span class="range">0–100 %</span></dd>
+  <dt>Hardness</dt><dd>(Shape) The mallet: soft to hard. Harder brings out the overtones. <span class="range">0–100 %</span></dd>
+  <dt>Decay</dt><dd>(Decay) How long the bar rings, together with Material: a harder material rings longer. <span class="range">0–100 %</span></dd>
+  <dt>Material</dt><dd>(Color) What the bar is made of, from wood (short and dull) towards metal (long and clear). <span class="range">0–100 %</span></dd>
+  <dt>Bend</dt><dd>(Accent) How far a hard hit lifts the pitch: on a bar, only slightly. <span class="range">0–100 %</span></dd>
+  <dt>Body</dt><dd>(Body) Does nothing on the Log Drum. <span class="range">0–100 %</span></dd>
+</dl>
+<h4 id="drum-model-log-drum-exciters">Which Exciters Suit It</h4>
+<p><strong>Mallet</strong> is its own; <strong>Hand</strong> gives a muffled tone and <strong>Stick</strong> a harder knock.</p>
+
+<h3 id="drum-model-log-drum-edit-page">Its EDIT Page</h3>
+<p>On its EDIT page, <strong>Ring</strong> lengthens or shortens every mode on top of Decay, <strong>High Damping</strong> sets how much faster the upper modes die, and <strong>Pitch</strong> tunes it up to an octave either way. <strong>Mic</strong> chooses Close, Overhead or Room.</p>
+
+<h3 id="drum-model-log-drum-how-it-differs">How It Differs</h3>
+<p>Lower, longer and more pitched than the <a href="#drum-model-wood-block">Wood Block</a>. The <a href="#drum-model-marimba">Marimba</a> is a tuned bar with a resonator, rounder and longer.</p>
+
+<h3 id="drum-model-log-drum-starting-points">Starting Points and Presets</h3>
+<p>The Drum Model has no factory starting points or presets. Set the Log Drum up on a layer and save it as a starting point of your own (listed under <strong>Yours</strong>) or as a preset; see <a href="physical-models.html#engine-menu">Choosing a Model</a>.</p>
+
+<h3 id="drum-model-log-drum-tips">Tips</h3>
+<ul>
+  <li>Played across the keys with the Mallet, it makes a warm, woody bass line.</li>
+  <li>A longer Decay with Material up gives a ringing, almost metallic tongue.</li>
+</ul>
+
+<h2 id="drum-model-cowbell">Cowbell</h2>
+<p>The Cowbell is a struck metal bell, as played in Latin music and rock.html">Drum Model</a>.</p>
+
+<h3 id="drum-model-cowbell-what-it-is">What It Is</h3>
+<p>A cowbell is a box of sheet metal, open at one end, struck with a stick. Its few strong, inharmonic modes give a short, clanging tone.</p>
+<p>The model has six modes (1, about 1.5, 2, 2.7, 3.2 and 4.1 times its pitch), its lowest about 560 Hz at C3, ringing short.</p>
+<p>Choose <strong>Drum Model</strong> in the <strong>Physical</strong> group of the engine menu, then <strong>Cowbell</strong> in its <strong>Drum Model</strong> menu. The EDIT page is pictured on the engine's page: see <a href="#edit-page">Its EDIT Page</a>.</p>
+
+<h3 id="drum-model-cowbell-controls">Its Controls</h3>
+<p>On the Cowbell the layer's knobs read as follows (the role in brackets; see <a href="#controls">Drum Model</a> for the roles):</p>
+<dl class="params">
+  <dt>Position</dt><dd>(Position) Where it is struck: each mode sounds as much as that place moves it, so Position changes the colour of the clang. <span class="range">0–100 %</span></dd>
+  <dt>Hardness</dt><dd>(Shape) The beater: soft to hard. Struck softly, metal reaches only its lowest modes. <span class="range">0–100 %</span></dd>
+  <dt>Decay</dt><dd>(Decay) How long it rings: from about 0.15 s to 1.2 s. <span class="range">0–100 %</span></dd>
+  <dt>Material</dt><dd>(Color) How fast the upper modes die against the low: a soft, dull metal to a hard, bright one whose highs ring long. <span class="range">0–100 %</span></dd>
+  <dt>Bend</dt><dd>(Accent) How far a hard hit lifts the pitch: only slightly. <span class="range">0–100 %</span></dd>
+  <dt>Shimmer</dt><dd>(Body) Does nothing on the Cowbell. <span class="range">0–100 %</span></dd>
+</dl>
+<h4 id="drum-model-cowbell-exciters">Which Exciters Suit It</h4>
+<p><strong>Stick</strong> is its own; a <strong>Beater</strong> gives a heavier clang, <strong>Mallet</strong> a dull tonk.</p>
+
+<h3 id="drum-model-cowbell-edit-page">Its EDIT Page</h3>
+<p>On its EDIT page, <strong>Ring</strong> lengthens or shortens every mode on top of Decay, <strong>High Damping</strong> sets how much faster the upper modes die, and <strong>Pitch</strong> tunes it up to an octave either way. <strong>Mic</strong> chooses Close, Overhead or Room.</p>
+
+<h3 id="drum-model-cowbell-how-it-differs">How It Differs</h3>
+<p>Shorter and lower than the <a href="#drum-model-triangle">Triangle</a>. For a drum machine's cowbell, see <a href="drum-machine.html">Drum Machine</a>.</p>
+
+<h3 id="drum-model-cowbell-starting-points">Starting Points and Presets</h3>
+<p>The Drum Model has no factory starting points or presets. Set the Cowbell up on a layer and save it as a starting point of your own (listed under <strong>Yours</strong>) or as a preset; see <a href="physical-models.html#engine-menu">Choosing a Model</a>.</p>
+
+<h3 id="drum-model-cowbell-tips">Tips</h3>
+<ul>
+  <li>Two cowbell layers a fifth apart give a two-tone pattern.</li>
+  <li>A short Decay and a hard Stick give a tight tonk; longer with Material up, a ringing bell.</li>
+</ul>
+
+<h2 id="drum-model-triangle">Triangle</h2>
+<p>The Triangle is a steel rod bent into a triangle and struck with a metal beater: high and long.html">Drum Model</a>.</p>
+
+<h3 id="drum-model-triangle-what-it-is">What It Is</h3>
+<p>A triangle is a steel rod bent into a triangle, one corner open, hung free and struck with a metal beater. Its many close overtones blur the pitch into a bright, ringing shimmer.</p>
+<p>The model has ten modes, spread a little wider as they rise, its lowest about 1180 Hz at C3, ringing long.</p>
+<p>Choose <strong>Drum Model</strong> in the <strong>Physical</strong> group of the engine menu, then <strong>Triangle</strong> in its <strong>Drum Model</strong> menu. The EDIT page is pictured on the engine's page: see <a href="#edit-page">Its EDIT Page</a>.</p>
+
+<h3 id="drum-model-triangle-controls">Its Controls</h3>
+<p>On the Triangle the layer's knobs read as follows (the role in brackets; see <a href="#controls">Drum Model</a> for the roles):</p>
+<dl class="params">
+  <dt>Position</dt><dd>(Position) Where it is struck: each mode sounds as much as that place moves it, so Position changes the colour of the clang. <span class="range">0–100 %</span></dd>
+  <dt>Hardness</dt><dd>(Shape) The beater: soft to hard. Struck softly, metal reaches only its lowest modes. <span class="range">0–100 %</span></dd>
+  <dt>Decay</dt><dd>(Decay) How long it rings: from about 0.6 s to 5 s. <span class="range">0–100 %</span></dd>
+  <dt>Material</dt><dd>(Color) How fast the upper modes die against the low: a soft, dull metal to a hard, bright one whose highs ring long. <span class="range">0–100 %</span></dd>
+  <dt>Bend</dt><dd>(Accent) How far a hard hit lifts the pitch: only slightly. <span class="range">0–100 %</span></dd>
+  <dt>Shimmer</dt><dd>(Body) Does nothing on the Triangle. <span class="range">0–100 %</span></dd>
+</dl>
+<h4 id="drum-model-triangle-exciters">Which Exciters Suit It</h4>
+<p><strong>Stick</strong> or a hard <strong>Beater</strong> is its metal beater; <strong>Mallet</strong> gives a soft chime. <strong>Flam</strong> doubles the stroke.</p>
+
+<h3 id="drum-model-triangle-edit-page">Its EDIT Page</h3>
+<p>On its EDIT page, <strong>Ring</strong> lengthens or shortens every mode on top of Decay, <strong>High Damping</strong> sets how much faster the upper modes die, and <strong>Pitch</strong> tunes it up to an octave either way. <strong>Mic</strong> chooses Close, Overhead or Room. <strong>Dead Head</strong> gives the short, choked stroke of a triangle held in the hand.</p>
+
+<h3 id="drum-model-triangle-how-it-differs">How It Differs</h3>
+<p>Higher and longer than the <a href="#drum-model-cowbell">Cowbell</a>, purer than the <a href="#drum-model-metal-plate">Metal Plate</a>. For an orchestral triangle with rolls, see <a href="percussion.html#percussion-triangle">Triangle</a> in Percussion.</p>
+
+<h3 id="drum-model-triangle-starting-points">Starting Points and Presets</h3>
+<p>The Drum Model has no factory starting points or presets. Set the Triangle up on a layer and save it as a starting point of your own (listed under <strong>Yours</strong>) or as a preset; see <a href="physical-models.html#engine-menu">Choosing a Model</a>.</p>
+
+<h3 id="drum-model-triangle-tips">Tips</h3>
+<ul>
+  <li>A short Decay on the beats and a long one on the off-beats gives the closed and open strokes of Latin music.</li>
+  <li>Played well below C3, it becomes a bell-like chime.</li>
+</ul>
+
+<h2 id="drum-model-metal-plate">Metal Plate</h2>
+<p>The Metal Plate is a rectangular sheet of metal, struck and left to ring.html">Drum Model</a>.</p>
+
+<h3 id="drum-model-metal-plate-what-it-is">What It Is</h3>
+<p>A struck sheet of metal, such as a thunder sheet or a found piece of steel, rings with many inharmonic modes. Large plates swell after the strike, their energy moving up into a bright wash.</p>
+<p>The model is a rectangular plate with 36 modes, its lowest about 180 Hz at C3. Shimmer passes the energy of the low modes up into the high ones as the plate rings.</p>
+<p>Choose <strong>Drum Model</strong> in the <strong>Physical</strong> group of the engine menu, then <strong>Metal Plate</strong> in its <strong>Drum Model</strong> menu. The EDIT page is pictured on the engine's page: see <a href="#edit-page">Its EDIT Page</a>.</p>
+
+<h3 id="drum-model-metal-plate-controls">Its Controls</h3>
+<p>On the Metal Plate the layer's knobs read as follows (the role in brackets; see <a href="#controls">Drum Model</a> for the roles):</p>
+<dl class="params">
+  <dt>Position</dt><dd>(Position) Where it is struck: each mode sounds as much as that place moves it, so Position changes the colour of the clang. <span class="range">0–100 %</span></dd>
+  <dt>Hardness</dt><dd>(Shape) The beater: soft to hard. Struck softly, metal reaches only its lowest modes. <span class="range">0–100 %</span></dd>
+  <dt>Decay</dt><dd>(Decay) How long it rings: from about 0.6 s to 5 s. <span class="range">0–100 %</span></dd>
+  <dt>Material</dt><dd>(Color) How fast the upper modes die against the low: a soft, dull metal to a hard, bright one whose highs ring long. <span class="range">0–100 %</span></dd>
+  <dt>Bend</dt><dd>(Accent) How far a hard hit lifts the pitch: only slightly. <span class="range">0–100 %</span></dd>
+  <dt>Shimmer</dt><dd>(Body) How much of the low modes' energy passes up into the high ones: the swell and wash after the strike. At 0, a plain clang. <span class="range">0–100 %</span></dd>
+</dl>
+<h4 id="drum-model-metal-plate-exciters">Which Exciters Suit It</h4>
+<p><strong>Mallet</strong> gives a soft, swelling roar, <strong>Stick</strong> a bright clang, <strong>Hand</strong> a dull thump, <strong>Brush</strong> a hiss.</p>
+
+<h3 id="drum-model-metal-plate-edit-page">Its EDIT Page</h3>
+<p>On its EDIT page, <strong>Ring</strong> lengthens or shortens every mode on top of Decay, <strong>High Damping</strong> sets how much faster the upper modes die, and <strong>Pitch</strong> tunes it up to an octave either way. <strong>Mic</strong> chooses Close, Overhead or Room.</p>
+
+<h3 id="drum-model-metal-plate-how-it-differs">How It Differs</h3>
+<p>Square and much lower, the plate becomes the <a href="#drum-model-gong">Gong</a>. The <a href="#drum-model-crash">Crash</a> is a cymbal's denser spread. For bowed metal, see <a href="objects.html">Objects</a>.</p>
+
+<h3 id="drum-model-metal-plate-starting-points">Starting Points and Presets</h3>
+<p>The Drum Model has no factory starting points or presets. Set the Metal Plate up on a layer and save it as a starting point of your own (listed under <strong>Yours</strong>) or as a preset; see <a href="physical-models.html#engine-menu">Choosing a Model</a>.</p>
+
+<h3 id="drum-model-metal-plate-tips">Tips</h3>
+<ul>
+  <li>The Mallet, a long Decay and Shimmer up give a cinematic metal swell.</li>
+  <li>Two octaves down with the Room mic, it is a thunder sheet.</li>
+</ul>
+
+<h2 id="drum-model-gong">Gong</h2>
+<p>The Gong is a large, flat metal gong: a low strike swelling into a long shimmer.html">Drum Model</a>.</p>
+
+<h3 id="drum-model-gong-what-it-is">What It Is</h3>
+<p>A large flat gong is a bronze disc hung free and struck with a soft beater. It builds after the strike, its energy rising from the low modes into a roaring shimmer that rings for many seconds.</p>
+<p>The model is a square plate with 36 modes, its lowest about 70 Hz at C3, ringing up to about nine seconds. Shimmer passes the energy up into the high modes as it rings, and a hard hit bends the pitch a little down before it rises back.</p>
+<p>Choose <strong>Drum Model</strong> in the <strong>Physical</strong> group of the engine menu, then <strong>Gong</strong> in its <strong>Drum Model</strong> menu. The EDIT page is pictured on the engine's page: see <a href="#edit-page">Its EDIT Page</a>.</p>
+
+<h3 id="drum-model-gong-controls">Its Controls</h3>
+<p>On the Gong the layer's knobs read as follows (the role in brackets; see <a href="#controls">Drum Model</a> for the roles):</p>
+<dl class="params">
+  <dt>Position</dt><dd>(Position) Where it is struck: each mode sounds as much as that place moves it, so Position changes the colour of the clang. <span class="range">0–100 %</span></dd>
+  <dt>Hardness</dt><dd>(Shape) The beater: soft to hard. Struck softly, metal reaches only its lowest modes. <span class="range">0–100 %</span></dd>
+  <dt>Decay</dt><dd>(Decay) How long it rings: from about 0.6 s to 9 s. <span class="range">0–100 %</span></dd>
+  <dt>Material</dt><dd>(Color) How fast the upper modes die against the low: a soft, dull metal to a hard, bright one whose highs ring long. <span class="range">0–100 %</span></dd>
+  <dt>Glide</dt><dd>(Accent) How far a hard hit bends the pitch down; it rises back as the gong rings. <span class="range">0–100 %</span></dd>
+  <dt>Shimmer</dt><dd>(Body) How much of the energy passes up into the high modes: the gong's swell and roar. <span class="range">0–100 %</span></dd>
+</dl>
+<h4 id="drum-model-gong-exciters">Which Exciters Suit It</h4>
+<p><strong>Mallet</strong> and <strong>Beater</strong> are its own; <strong>Stick</strong> gives a sharp crash, <strong>Brush</strong> a soft wash.</p>
+
+<h3 id="drum-model-gong-edit-page">Its EDIT Page</h3>
+<p>On its EDIT page, <strong>Ring</strong> lengthens or shortens every mode on top of Decay, <strong>High Damping</strong> sets how much faster the upper modes die, and <strong>Pitch</strong> tunes it up to an octave either way. <strong>Mic</strong> chooses Close, Overhead or Room. <strong>Wide Open</strong> lengthens the ring and keeps the highs.</p>
+
+<h3 id="drum-model-gong-how-it-differs">How It Differs</h3>
+<p>The lowest and longest of the metals; the <a href="#drum-model-metal-plate">Metal Plate</a> is the same kind of plate, rectangular and higher. For orchestral gongs and tam-tams with rolls and swells, see <a href="percussion.html#percussion-gong">Gong</a> and <a href="percussion.html#percussion-tam-tam">Tam-tam</a> in Percussion.</p>
+
+<h3 id="drum-model-gong-starting-points">Starting Points and Presets</h3>
+<p>The Drum Model has no factory starting points or presets. Set the Gong up on a layer and save it as a starting point of your own (listed under <strong>Yours</strong>) or as a preset; see <a href="physical-models.html#engine-menu">Choosing a Model</a>.</p>
+
+<h3 id="drum-model-gong-tips">Tips</h3>
+<ul>
+  <li>The Mallet, full Decay and Shimmer high, an octave down, give a swelling cinematic gong.</li>
+  <li>A soft stroke builds slowly: keep the velocity low for a distant gong.</li>
+</ul>
+
+<h2 id="drum-model-crash">Crash</h2>
+<p>The Crash is a crash cymbal: a thin cymbal struck for an accent, washing into its highs.html">Drum Model</a>.</p>
+
+<h3 id="drum-model-crash-what-it-is">What It Is</h3>
+<p>A crash cymbal is thin and of medium size, struck on its edge for an explosive accent that decays over a few seconds. Its energy spreads from the low modes into a bright, noisy wash.</p>
+<p>The model has 64 inharmonic modes, the lowest about 240 Hz at C3. Sizzle passes the low modes' energy up into the high ones and adds a cymbal's rattle.</p>
+<p>Choose <strong>Drum Model</strong> in the <strong>Physical</strong> group of the engine menu, then <strong>Crash</strong> in its <strong>Drum Model</strong> menu. The EDIT page is pictured on the engine's page: see <a href="#edit-page">Its EDIT Page</a>.</p>
+
+<h3 id="drum-model-crash-controls">Its Controls</h3>
+<p>On the Crash the layer's knobs read as follows (the role in brackets; see <a href="#controls">Drum Model</a> for the roles):</p>
+<dl class="params">
+  <dt>Position</dt><dd>(Position) Where the stick meets the cymbal: near the centre, the bell and the lowest modes; towards the edge, the bright upper modes. <span class="range">0–100 %</span></dd>
+  <dt>Hardness</dt><dd>(Shape) The stick or beater: soft to hard. <span class="range">0–100 %</span></dd>
+  <dt>Decay</dt><dd>(Decay) How long it rings: from about 1 s to 5 s. <span class="range">0–100 %</span></dd>
+  <dt>Size</dt><dd>(Color) The cymbal's size: larger is lower and denser, its highs ringing longer. <span class="range">0–100 %</span></dd>
+  <dt>Bend</dt><dd>(Accent) How far a hard hit lifts the pitch: only slightly. <span class="range">0–100 %</span></dd>
+  <dt>Sizzle</dt><dd>(Body) The wash: the energy rising into the high modes, with a rattling sizzle on top. <span class="range">0–100 %</span></dd>
+</dl>
+<h4 id="drum-model-crash-exciters">Which Exciters Suit It</h4>
+<p><strong>Stick</strong> is its own; <strong>Mallet</strong> gives a soft swell and <strong>Brush</strong> a jazz swish. Struck softly, a cymbal reaches only its lowest modes.</p>
+
+<h3 id="drum-model-crash-edit-page">Its EDIT Page</h3>
+<p>On its EDIT page, <strong>Ring</strong> lengthens or shortens every mode on top of Decay, <strong>High Damping</strong> sets how much faster the upper modes die, and <strong>Pitch</strong> tunes it up to an octave either way. <strong>Mic</strong> chooses Close, Overhead or Room.</p>
+
+<h3 id="drum-model-crash-how-it-differs">How It Differs</h3>
+<p>The <a href="#drum-model-ride">Ride</a> is a heavier cymbal with a strong bell and a longer ring. For suspended, clash, china and splash cymbals with swells and rolls, see <a href="percussion.html">Percussion</a>.</p>
+
+<h3 id="drum-model-crash-starting-points">Starting Points and Presets</h3>
+<p>The Drum Model has no factory starting points or presets. Set the Crash up on a layer and save it as a starting point of your own (listed under <strong>Yours</strong>) or as a preset; see <a href="physical-models.html#engine-menu">Choosing a Model</a>.</p>
+
+<h3 id="drum-model-crash-tips">Tips</h3>
+<ul>
+  <li>Position high and Sizzle up give an explosive crash; the Mallet at a low velocity a soft swell.</li>
+  <li>A short Decay gives a choked crash.</li>
+</ul>
+
+<h2 id="drum-model-ride">Ride</h2>
+<p>The Ride is a ride cymbal: a heavy cymbal played in patterns, with a strong bell.html">Drum Model</a>.</p>
+
+<h3 id="drum-model-ride-what-it-is">What It Is</h3>
+<p>A ride cymbal is large and heavy, played with the stick's tip for a clear ping over a long, steady ring, or on the bell near its centre for a bright, pitched tone.</p>
+<p>The model has 64 inharmonic modes, the lowest about 300 Hz at C3; its bell brings out the low modes twice as strongly as the crash's. Sizzle passes energy up into the high modes and adds a rattle.</p>
+<p>Choose <strong>Drum Model</strong> in the <strong>Physical</strong> group of the engine menu, then <strong>Ride</strong> in its <strong>Drum Model</strong> menu. The EDIT page is pictured on the engine's page: see <a href="#edit-page">Its EDIT Page</a>.</p>
+
+<h3 id="drum-model-ride-controls">Its Controls</h3>
+<p>On the Ride the layer's knobs read as follows (the role in brackets; see <a href="#controls">Drum Model</a> for the roles):</p>
+<dl class="params">
+  <dt>Position</dt><dd>(Position) Where the stick meets the cymbal: near the centre, the bell and the lowest modes; towards the edge, the bright upper modes. <span class="range">0–100 %</span></dd>
+  <dt>Hardness</dt><dd>(Shape) The stick or beater: soft to hard. <span class="range">0–100 %</span></dd>
+  <dt>Decay</dt><dd>(Decay) How long it rings: from about 1 s to 8 s. <span class="range">0–100 %</span></dd>
+  <dt>Size</dt><dd>(Color) The cymbal's size: larger is lower and denser, its highs ringing longer. <span class="range">0–100 %</span></dd>
+  <dt>Bend</dt><dd>(Accent) How far a hard hit lifts the pitch: only slightly. <span class="range">0–100 %</span></dd>
+  <dt>Sizzle</dt><dd>(Body) The wash and the rattle over the ring. <span class="range">0–100 %</span></dd>
+</dl>
+<h4 id="drum-model-ride-exciters">Which Exciters Suit It</h4>
+<p><strong>Stick</strong> is its own; <strong>Mallet</strong> gives a soft swell and <strong>Brush</strong> a jazz swish. Struck softly, a cymbal reaches only its lowest modes.</p>
+
+<h3 id="drum-model-ride-edit-page">Its EDIT Page</h3>
+<p>On its EDIT page, <strong>Ring</strong> lengthens or shortens every mode on top of Decay, <strong>High Damping</strong> sets how much faster the upper modes die, and <strong>Pitch</strong> tunes it up to an octave either way. <strong>Mic</strong> chooses Close, Overhead or Room.</p>
+
+<h3 id="drum-model-ride-how-it-differs">How It Differs</h3>
+<p>Heavier and longer than the <a href="#drum-model-crash">Crash</a>, with more bell. For an orchestral ride, see <a href="percussion.html#percussion-ride-cymbal">Ride Cymbal</a> in Percussion.</p>
+
+<h3 id="drum-model-ride-starting-points">Starting Points and Presets</h3>
+<p>The Drum Model has no factory starting points or presets. Set the Ride up on a layer and save it as a starting point of your own (listed under <strong>Yours</strong>) or as a preset; see <a href="physical-models.html#engine-menu">Choosing a Model</a>.</p>
+
+<h3 id="drum-model-ride-tips">Tips</h3>
+<ul>
+  <li>Position near 0 gives the bell; play it in a pattern over a long Decay for a jazz ride.</li>
+  <li>Sizzle low keeps the ping clear; high, the ride washes like a crash.</li>
+</ul>
+
+<h2 id="drum-model-hi-hat-closed">Hi-Hat Closed</h2>
+<p>The Hi-Hat Closed is a pair of hi-hat cymbals held shut: a short, tight tick.html">Drum Model</a>.</p>
+
+<h3 id="drum-model-hi-hat-closed-what-it-is">What It Is</h3>
+<p>A hi-hat is two small cymbals on a stand, opened and closed by a pedal. Struck while closed, the pair chokes each other and gives a short, tight tick.</p>
+<p>The model has 64 inharmonic modes, the lowest about 380 Hz at C3, choked short. Sizzle adds a rattle that follows each hit.</p>
+<p>Choose <strong>Drum Model</strong> in the <strong>Physical</strong> group of the engine menu, then <strong>Hi-Hat Closed</strong> in its <strong>Drum Model</strong> menu. The EDIT page is pictured on the engine's page: see <a href="#edit-page">Its EDIT Page</a>.</p>
+
+<h3 id="drum-model-hi-hat-closed-controls">Its Controls</h3>
+<p>On the Hi-Hat Closed the layer's knobs read as follows (the role in brackets; see <a href="#controls">Drum Model</a> for the roles):</p>
+<dl class="params">
+  <dt>Position</dt><dd>(Position) Where the stick meets the cymbal: near the centre, the bell and the lowest modes; towards the edge, the bright upper modes. <span class="range">0–100 %</span></dd>
+  <dt>Hardness</dt><dd>(Shape) The stick or beater: soft to hard. <span class="range">0–100 %</span></dd>
+  <dt>Decay</dt><dd>(Decay) How long it rings: from about 0.04 s to 0.2 s. <span class="range">0–100 %</span></dd>
+  <dt>Size</dt><dd>(Color) The cymbal's size: larger is lower and denser, its highs ringing longer. <span class="range">0–100 %</span></dd>
+  <dt>Bend</dt><dd>(Accent) How far a hard hit lifts the pitch: only slightly. <span class="range">0–100 %</span></dd>
+  <dt>Sizzle</dt><dd>(Body) The rattle of the two cymbals against each other. <span class="range">0–100 %</span></dd>
+</dl>
+<h4 id="drum-model-hi-hat-closed-exciters">Which Exciters Suit It</h4>
+<p><strong>Stick</strong> is its own; <strong>Brush</strong> gives a soft swish, <strong>Flam</strong> a double tick.</p>
+
+<h3 id="drum-model-hi-hat-closed-edit-page">Its EDIT Page</h3>
+<p>On its EDIT page, <strong>Ring</strong> lengthens or shortens every mode on top of Decay, <strong>High Damping</strong> sets how much faster the upper modes die, and <strong>Pitch</strong> tunes it up to an octave either way. <strong>Mic</strong> chooses Close, Overhead or Room.</p>
+
+<h3 id="drum-model-hi-hat-closed-how-it-differs">How It Differs</h3>
+<p>Longer than the <a href="#drum-model-hi-hat-pedal">Hi-Hat Pedal</a>; the <a href="#drum-model-hi-hat-open">Hi-Hat Open</a> rings on. For a drum machine's hats, see <a href="drum-machine.html">Drum Machine</a>.</p>
+
+<h3 id="drum-model-hi-hat-closed-starting-points">Starting Points and Presets</h3>
+<p>The Drum Model has no factory starting points or presets. Set the Hi-Hat Closed up on a layer and save it as a starting point of your own (listed under <strong>Yours</strong>) or as a preset; see <a href="physical-models.html#engine-menu">Choosing a Model</a>.</p>
+
+<h3 id="drum-model-hi-hat-closed-tips">Tips</h3>
+<ul>
+  <li>Put closed and open hats on two layers with the same Size, so they sound as the same pair.</li>
+  <li>Velocity changes its brightness: program the hats with varied velocities.</li>
+</ul>
+
+<h2 id="drum-model-hi-hat-open">Hi-Hat Open</h2>
+<p>The Hi-Hat Open is a pair of hi-hat cymbals struck while apart: a ringing, sizzling hat.html">Drum Model</a>.</p>
+
+<h3 id="drum-model-hi-hat-open-what-it-is">What It Is</h3>
+<p>Struck with the pedal up, the hi-hat's two cymbals ring and rattle against each other until the foot closes them.</p>
+<p>The model has 64 inharmonic modes, the lowest about 380 Hz at C3, ringing longer than the closed hat. Sizzle adds the rattle.</p>
+<p>Choose <strong>Drum Model</strong> in the <strong>Physical</strong> group of the engine menu, then <strong>Hi-Hat Open</strong> in its <strong>Drum Model</strong> menu. The EDIT page is pictured on the engine's page: see <a href="#edit-page">Its EDIT Page</a>.</p>
+
+<h3 id="drum-model-hi-hat-open-controls">Its Controls</h3>
+<p>On the Hi-Hat Open the layer's knobs read as follows (the role in brackets; see <a href="#controls">Drum Model</a> for the roles):</p>
+<dl class="params">
+  <dt>Position</dt><dd>(Position) Where the stick meets the cymbal: near the centre, the bell and the lowest modes; towards the edge, the bright upper modes. <span class="range">0–100 %</span></dd>
+  <dt>Hardness</dt><dd>(Shape) The stick or beater: soft to hard. <span class="range">0–100 %</span></dd>
+  <dt>Decay</dt><dd>(Decay) How long it rings: from about 0.3 s to 2 s. <span class="range">0–100 %</span></dd>
+  <dt>Size</dt><dd>(Color) The cymbal's size: larger is lower and denser, its highs ringing longer. <span class="range">0–100 %</span></dd>
+  <dt>Bend</dt><dd>(Accent) How far a hard hit lifts the pitch: only slightly. <span class="range">0–100 %</span></dd>
+  <dt>Sizzle</dt><dd>(Body) The rattle of the two cymbals against each other. <span class="range">0–100 %</span></dd>
+</dl>
+<h4 id="drum-model-hi-hat-open-exciters">Which Exciters Suit It</h4>
+<p><strong>Stick</strong> is its own; <strong>Brush</strong> gives a soft swish.</p>
+
+<h3 id="drum-model-hi-hat-open-edit-page">Its EDIT Page</h3>
+<p>On its EDIT page, <strong>Ring</strong> lengthens or shortens every mode on top of Decay, <strong>High Damping</strong> sets how much faster the upper modes die, and <strong>Pitch</strong> tunes it up to an octave either way. <strong>Mic</strong> chooses Close, Overhead or Room.</p>
+
+<h3 id="drum-model-hi-hat-open-how-it-differs">How It Differs</h3>
+<p>The <a href="#drum-model-hi-hat-closed">Hi-Hat Closed</a> and <a href="#drum-model-hi-hat-pedal">Hi-Hat Pedal</a> are the same pair shut. Each note rings out by itself: a closed hat on another layer does not choke it.</p>
+
+<h3 id="drum-model-hi-hat-open-starting-points">Starting Points and Presets</h3>
+<p>The Drum Model has no factory starting points or presets. Set the Hi-Hat Open up on a layer and save it as a starting point of your own (listed under <strong>Yours</strong>) or as a preset; see <a href="physical-models.html#engine-menu">Choosing a Model</a>.</p>
+
+<h3 id="drum-model-hi-hat-open-tips">Tips</h3>
+<ul>
+  <li>A short Decay gives a half-open hat.</li>
+  <li>Sizzle high and the Room mic make a loose, trashy hat.</li>
+</ul>
+
+<h2 id="drum-model-hi-hat-pedal">Hi-Hat Pedal</h2>
+<p>The Hi-Hat Pedal is the hi-hat closed by the foot alone: the shortest chick.html">Drum Model</a>.</p>
+
+<h3 id="drum-model-hi-hat-pedal-what-it-is">What It Is</h3>
+<p>Closing the hi-hat with the pedal, without a stick, brings the two cymbals together for a short chick, often played on the off-beats.</p>
+<p>The model has 64 inharmonic modes, the lowest about 380 Hz at C3, choked shorter than the closed hat.</p>
+<p>Choose <strong>Drum Model</strong> in the <strong>Physical</strong> group of the engine menu, then <strong>Hi-Hat Pedal</strong> in its <strong>Drum Model</strong> menu. The EDIT page is pictured on the engine's page: see <a href="#edit-page">Its EDIT Page</a>.</p>
+
+<h3 id="drum-model-hi-hat-pedal-controls">Its Controls</h3>
+<p>On the Hi-Hat Pedal the layer's knobs read as follows (the role in brackets; see <a href="#controls">Drum Model</a> for the roles):</p>
+<dl class="params">
+  <dt>Position</dt><dd>(Position) Where the stick meets the cymbal: near the centre, the bell and the lowest modes; towards the edge, the bright upper modes. <span class="range">0–100 %</span></dd>
+  <dt>Hardness</dt><dd>(Shape) The stick or beater: soft to hard. <span class="range">0–100 %</span></dd>
+  <dt>Decay</dt><dd>(Decay) How long it rings: from about 0.02 s to 0.08 s. <span class="range">0–100 %</span></dd>
+  <dt>Size</dt><dd>(Color) The cymbal's size: larger is lower and denser, its highs ringing longer. <span class="range">0–100 %</span></dd>
+  <dt>Bend</dt><dd>(Accent) How far a hard hit lifts the pitch: only slightly. <span class="range">0–100 %</span></dd>
+  <dt>Sizzle</dt><dd>(Body) Does nothing on the Hi-Hat Pedal. <span class="range">0–100 %</span></dd>
+</dl>
+<h4 id="drum-model-hi-hat-pedal-exciters">Which Exciters Suit It</h4>
+<p><strong>Beater</strong> or <strong>Hand</strong> give the soft chick of the cymbals meeting; <strong>Stick</strong> makes it sharper.</p>
+
+<h3 id="drum-model-hi-hat-pedal-edit-page">Its EDIT Page</h3>
+<p>On its EDIT page, <strong>Ring</strong> lengthens or shortens every mode on top of Decay, <strong>High Damping</strong> sets how much faster the upper modes die, and <strong>Pitch</strong> tunes it up to an octave either way. <strong>Mic</strong> chooses Close, Overhead or Room.</p>
+
+<h3 id="drum-model-hi-hat-pedal-how-it-differs">How It Differs</h3>
+<p>Shorter and softer than the <a href="#drum-model-hi-hat-closed">Hi-Hat Closed</a>; the <a href="#drum-model-hi-hat-open">Hi-Hat Open</a> rings on.</p>
+
+<h3 id="drum-model-hi-hat-pedal-starting-points">Starting Points and Presets</h3>
+<p>The Drum Model has no factory starting points or presets. Set the Hi-Hat Pedal up on a layer and save it as a starting point of your own (listed under <strong>Yours</strong>) or as a preset; see <a href="physical-models.html#engine-menu">Choosing a Model</a>.</p>
+
+<h3 id="drum-model-hi-hat-pedal-tips">Tips</h3>
+<ul>
+  <li>Put the pedal chick on the off-beats under a ride for a jazz pattern.</li>
+  <li>Played a few keys up, it gives a tighter, higher chick.</li>
+</ul>
+
+<h2 id="drum-model-maracas">Maracas</h2>
+<p>The Maracas is a maraca: a gourd or shell filled with seeds, shaken.html">Drum Model</a>.</p>
+
+<h3 id="drum-model-maracas-what-it-is">What It Is</h3>
+<p>A maraca is a hollow gourd or shell on a handle, filled with dried seeds or beads. Shaken, the seeds strike the shell at random and the shell resonates, giving a bright, grainy rattle.</p>
+<p>The model shakes a couple of dozen beads at random inside a shell with one resonance, about 3.2 kHz at C3. The shake's energy dies away, and each collision is a click through the resonance.</p>
+<p>Choose <strong>Drum Model</strong> in the <strong>Physical</strong> group of the engine menu, then <strong>Maracas</strong> in its <strong>Drum Model</strong> menu. The EDIT page is pictured on the engine's page: see <a href="#edit-page">Its EDIT Page</a>.</p>
+
+<h3 id="drum-model-maracas-controls">Its Controls</h3>
+<p>On the Maracas the layer's knobs read as follows (the role in brackets; see <a href="#controls">Drum Model</a> for the roles):</p>
+<dl class="params">
+  <dt>Tuning</dt><dd>(Position) The shell's resonance, from 0.7 to 1.4 times its own: a smaller or larger gourd. <span class="range">0–100 %</span></dd>
+  <dt>Hardness</dt><dd>(Shape) How loud each bead's click is. <span class="range">0–100 %</span></dd>
+  <dt>Decay</dt><dd>(Decay) How long the shake lasts: the shake's energy dying away. <span class="range">0–100 %</span></dd>
+  <dt>Rattle</dt><dd>(Color) How long each collision's sound rings in the shell. <span class="range">0–100 %</span></dd>
+  <dt>Shake</dt><dd>(Accent) How hard the shake is: more energy, more and louder collisions. <span class="range">0–100 %</span></dd>
+  <dt>Beads</dt><dd>(Body) How many beads collide: from a quarter to four times the instrument's own number. <span class="range">0–100 %</span></dd>
+</dl>
+<h4 id="drum-model-maracas-exciters">Which Exciters Suit It</h4>
+<p>The exciter does nothing on a shaker: each note is a shake, and velocity sets how hard.</p>
+
+<h3 id="drum-model-maracas-edit-page">Its EDIT Page</h3>
+<p>On a shaker the EDIT page's <strong>Mic</strong>, <strong>Ring</strong> and <strong>High Damping</strong> do nothing: the beads are heard directly, in mono. <strong>Pitch</strong> moves the shell's resonances up or down, and the <strong>LEVEL</strong> and <strong>TUNE</strong> curves work as on every model.</p>
+
+<h3 id="drum-model-maracas-how-it-differs">How It Differs</h3>
+<p>The <a href="#drum-model-cabasa">Cabasa</a> has many more beads and a softer resonance; the <a href="#drum-model-sleigh-bells">Sleigh Bells</a> and <a href="#drum-model-tambourine">Tambourine</a> ring with metal. For a drum machine's maracas, see <a href="drum-machine.html">Drum Machine</a>.</p>
+
+<h3 id="drum-model-maracas-starting-points">Starting Points and Presets</h3>
+<p>The Drum Model has no factory starting points or presets. Set the Maracas up on a layer and save it as a starting point of your own (listed under <strong>Yours</strong>) or as a preset; see <a href="physical-models.html#engine-menu">Choosing a Model</a>.</p>
+
+<h3 id="drum-model-maracas-tips">Tips</h3>
+<ul>
+  <li>Program sixteenth notes with alternating velocities for a played shaker.</li>
+  <li>Fewer Beads and a short Decay give a sparse, dry rattle.</li>
+</ul>
+
+<h2 id="drum-model-cabasa">Cabasa</h2>
+<p>The Cabasa is a cabasa: chains of steel beads wrapped round a cylinder, scraped and turned.html">Drum Model</a>.</p>
+
+<h3 id="drum-model-cabasa-what-it-is">What It Is</h3>
+<p>A cabasa is a cylinder wrapped in loops of steel beads, turned against the hand so the beads scrape over its ridged surface. It gives a dense, hissing scrape.</p>
+<p>The model shakes several hundred beads inside a broad, soft resonance about 3 kHz at C3: the densest of the shakers.</p>
+<p>Choose <strong>Drum Model</strong> in the <strong>Physical</strong> group of the engine menu, then <strong>Cabasa</strong> in its <strong>Drum Model</strong> menu. The EDIT page is pictured on the engine's page: see <a href="#edit-page">Its EDIT Page</a>.</p>
+
+<h3 id="drum-model-cabasa-controls">Its Controls</h3>
+<p>On the Cabasa the layer's knobs read as follows (the role in brackets; see <a href="#controls">Drum Model</a> for the roles):</p>
+<dl class="params">
+  <dt>Tuning</dt><dd>(Position) The resonance, from 0.7 to 1.4 times its own. <span class="range">0–100 %</span></dd>
+  <dt>Hardness</dt><dd>(Shape) How loud each bead's click is. <span class="range">0–100 %</span></dd>
+  <dt>Decay</dt><dd>(Decay) How long the shake lasts: the shake's energy dying away. <span class="range">0–100 %</span></dd>
+  <dt>Rattle</dt><dd>(Color) How long each collision's sound rings in the shell. <span class="range">0–100 %</span></dd>
+  <dt>Shake</dt><dd>(Accent) How hard the shake is: more energy, more and louder collisions. <span class="range">0–100 %</span></dd>
+  <dt>Beads</dt><dd>(Body) How many beads collide: from a quarter to four times the instrument's own number. <span class="range">0–100 %</span></dd>
+</dl>
+<h4 id="drum-model-cabasa-exciters">Which Exciters Suit It</h4>
+<p>The exciter does nothing on a shaker: each note is a shake, and velocity sets how hard.</p>
+
+<h3 id="drum-model-cabasa-edit-page">Its EDIT Page</h3>
+<p>On a shaker the EDIT page's <strong>Mic</strong>, <strong>Ring</strong> and <strong>High Damping</strong> do nothing: the beads are heard directly, in mono. <strong>Pitch</strong> moves the shell's resonances up or down, and the <strong>LEVEL</strong> and <strong>TUNE</strong> curves work as on every model.</p>
+
+<h3 id="drum-model-cabasa-how-it-differs">How It Differs</h3>
+<p>Denser and more hissing than the <a href="#drum-model-maracas">Maracas</a>; the <a href="#drum-model-sleigh-bells">Sleigh Bells</a> ring where it hisses.</p>
+
+<h3 id="drum-model-cabasa-starting-points">Starting Points and Presets</h3>
+<p>The Drum Model has no factory starting points or presets. Set the Cabasa up on a layer and save it as a starting point of your own (listed under <strong>Yours</strong>) or as a preset; see <a href="physical-models.html#engine-menu">Choosing a Model</a>.</p>
+
+<h3 id="drum-model-cabasa-tips">Tips</h3>
+<ul>
+  <li>A longer Decay gives the slow scrape of the cylinder turned; short, a single chick.</li>
+  <li>With Beads low it sounds closer to a maraca.</li>
+</ul>
+
+<h2 id="drum-model-sleigh-bells">Sleigh Bells</h2>
+<p>The Sleigh Bells are a set of small bells on a strap or handle, shaken.html">Drum Model</a>.</p>
+
+<h3 id="drum-model-sleigh-bells-what-it-is">What It Is</h3>
+<p>Sleigh bells are small metal spheres with a loose pellet inside, mounted together and shaken. Each rings with its own bright, high tone.</p>
+<p>The model shakes about thirty jingles inside five long-ringing resonances, from about 2.5 to 9.8 kHz at C3: the longest-ringing of the shakers.</p>
+<p>Choose <strong>Drum Model</strong> in the <strong>Physical</strong> group of the engine menu, then <strong>Sleigh Bells</strong> in its <strong>Drum Model</strong> menu. The EDIT page is pictured on the engine's page: see <a href="#edit-page">Its EDIT Page</a>.</p>
+
+<h3 id="drum-model-sleigh-bells-controls">Its Controls</h3>
+<p>On the Sleigh Bells the layer's knobs read as follows (the role in brackets; see <a href="#controls">Drum Model</a> for the roles):</p>
+<dl class="params">
+  <dt>Tuning</dt><dd>(Position) The bells' resonances, from 0.7 to 1.4 times their own: smaller or larger bells. <span class="range">0–100 %</span></dd>
+  <dt>Hardness</dt><dd>(Shape) How loud each bead's click is. <span class="range">0–100 %</span></dd>
+  <dt>Decay</dt><dd>(Decay) How long the shake lasts: the shake's energy dying away. <span class="range">0–100 %</span></dd>
+  <dt>Rattle</dt><dd>(Color) How long each collision's sound rings in the shell. <span class="range">0–100 %</span></dd>
+  <dt>Shake</dt><dd>(Accent) How hard the shake is: more energy, more and louder collisions. <span class="range">0–100 %</span></dd>
+  <dt>Beads</dt><dd>(Body) How many beads collide: from a quarter to four times the instrument's own number. <span class="range">0–100 %</span></dd>
+</dl>
+<h4 id="drum-model-sleigh-bells-exciters">Which Exciters Suit It</h4>
+<p>The exciter does nothing on a shaker: each note is a shake, and velocity sets how hard.</p>
+
+<h3 id="drum-model-sleigh-bells-edit-page">Its EDIT Page</h3>
+<p>On a shaker the EDIT page's <strong>Mic</strong>, <strong>Ring</strong> and <strong>High Damping</strong> do nothing: the beads are heard directly, in mono. <strong>Pitch</strong> moves the shell's resonances up or down, and the <strong>LEVEL</strong> and <strong>TUNE</strong> curves work as on every model.</p>
+
+<h3 id="drum-model-sleigh-bells-how-it-differs">How It Differs</h3>
+<p>The most ringing shaker; the <a href="#drum-model-tambourine">Tambourine</a> has shorter jingles. For an orchestral set with articulations, see <a href="percussion.html#percussion-sleigh-bells">Sleigh Bells</a> in Percussion.</p>
+
+<h3 id="drum-model-sleigh-bells-starting-points">Starting Points and Presets</h3>
+<p>The Drum Model has no factory starting points or presets. Set the Sleigh Bells up on a layer and save it as a starting point of your own (listed under <strong>Yours</strong>) or as a preset; see <a href="physical-models.html#engine-menu">Choosing a Model</a>.</p>
+
+<h3 id="drum-model-sleigh-bells-tips">Tips</h3>
+<ul>
+  <li>A long Decay and full Shake give a continuous jingle; short notes on the beat a rhythmic one.</li>
+  <li>Tuning lower gives larger, darker bells.</li>
+</ul>
+
+<h2 id="drum-model-tambourine">Tambourine</h2>
+<p>The Tambourine is a tambourine shaken: metal jingles in a frame.html">Drum Model</a>.</p>
+
+<h3 id="drum-model-tambourine-what-it-is">What It Is</h3>
+<p>A tambourine is a frame with pairs of small metal jingles set in slots, with or without a head. Shaken or struck, the jingles clash and ring briefly.</p>
+<p>The model shakes about thirty jingles inside three resonances, about 2.3, 5.6 and 8.1 kHz at C3.</p>
+<p>Choose <strong>Drum Model</strong> in the <strong>Physical</strong> group of the engine menu, then <strong>Tambourine</strong> in its <strong>Drum Model</strong> menu. The EDIT page is pictured on the engine's page: see <a href="#edit-page">Its EDIT Page</a>.</p>
+
+<h3 id="drum-model-tambourine-controls">Its Controls</h3>
+<p>On the Tambourine the layer's knobs read as follows (the role in brackets; see <a href="#controls">Drum Model</a> for the roles):</p>
+<dl class="params">
+  <dt>Tuning</dt><dd>(Position) The jingles' resonances, from 0.7 to 1.4 times their own. <span class="range">0–100 %</span></dd>
+  <dt>Hardness</dt><dd>(Shape) How loud each bead's click is. <span class="range">0–100 %</span></dd>
+  <dt>Decay</dt><dd>(Decay) How long the shake lasts: the shake's energy dying away. <span class="range">0–100 %</span></dd>
+  <dt>Rattle</dt><dd>(Color) How long each collision's sound rings in the shell. <span class="range">0–100 %</span></dd>
+  <dt>Shake</dt><dd>(Accent) How hard the shake is: more energy, more and louder collisions. <span class="range">0–100 %</span></dd>
+  <dt>Beads</dt><dd>(Body) How many beads collide: from a quarter to four times the instrument's own number. <span class="range">0–100 %</span></dd>
+</dl>
+<h4 id="drum-model-tambourine-exciters">Which Exciters Suit It</h4>
+<p>The exciter does nothing on a shaker: each note is a shake, and velocity sets how hard.</p>
+
+<h3 id="drum-model-tambourine-edit-page">Its EDIT Page</h3>
+<p>On a shaker the EDIT page's <strong>Mic</strong>, <strong>Ring</strong> and <strong>High Damping</strong> do nothing: the beads are heard directly, in mono. <strong>Pitch</strong> moves the shell's resonances up or down, and the <strong>LEVEL</strong> and <strong>TUNE</strong> curves work as on every model.</p>
+
+<h3 id="drum-model-tambourine-how-it-differs">How It Differs</h3>
+<p>Shorter than the <a href="#drum-model-sleigh-bells">Sleigh Bells</a>, metallic where the <a href="#drum-model-maracas">Maracas</a> are grainy. For a tambourine struck and shaken with articulations, see <a href="percussion.html#percussion-tambourine">Tambourine</a> in Percussion; the <a href="#drum-model-frame-drum">Frame Drum</a> is the head without jingles.</p>
+
+<h3 id="drum-model-tambourine-starting-points">Starting Points and Presets</h3>
+<p>The Drum Model has no factory starting points or presets. Set the Tambourine up on a layer and save it as a starting point of your own (listed under <strong>Yours</strong>) or as a preset; see <a href="physical-models.html#engine-menu">Choosing a Model</a>.</p>
+
+<h3 id="drum-model-tambourine-tips">Tips</h3>
+<ul>
+  <li>Put it on the backbeat with a short Decay for a pop tambourine.</li>
+  <li>A long Decay and full Shake give a sustained shake.</li>
+</ul>
+
+<h2 id="drum-model-cuica">Cuica</h2>
+<p>The Cuica is a Brazilian friction drum: a stick inside the drum rubbed to make the head squeak.html">Drum Model</a>.</p>
+
+<h3 id="drum-model-cuica-what-it-is">What It Is</h3>
+<p>A cuica has a thin stick fixed to the centre of its head, inside the shell. The player rubs the stick with a damp cloth and presses the head with a thumb, and the head squeaks and moans, its pitch rising and falling: a sound heard in samba.</p>
+<p>The model is a membrane with six modes, about 330 Hz at C3, driven by a slip at every cycle of the head through a rubbing stroke. Over the stroke its pitch rises and falls.</p>
+<p>Choose <strong>Drum Model</strong> in the <strong>Physical</strong> group of the engine menu, then <strong>Cuica</strong> in its <strong>Drum Model</strong> menu. The EDIT page is pictured on the engine's page: see <a href="#edit-page">Its EDIT Page</a>.</p>
+
+<h3 id="drum-model-cuica-controls">Its Controls</h3>
+<p>On the Cuica the layer's knobs read as follows (the role in brackets; see <a href="#controls">Drum Model</a> for the roles):</p>
+<dl class="params">
+  <dt>Position</dt><dd>(Position) Where the head is driven: changes which modes sound. <span class="range">0–100 %</span></dd>
+  <dt>Hardness</dt><dd>(Shape) Does nothing on the Cuica: it is rubbed, not struck. <span class="range">0–100 %</span></dd>
+  <dt>Decay</dt><dd>(Decay) How long the rubbing stroke lasts (from about 0.12 s to 0.6 s) and how long the head rings after it. <span class="range">0–100 %</span></dd>
+  <dt>Rub</dt><dd>(Color) How strong each slip of the stick is, and how bright the head. <span class="range">0–100 %</span></dd>
+  <dt>Glide</dt><dd>(Accent) How far the pitch rises and falls over the stroke: at full, nearly an octave. <span class="range">0–100 %</span></dd>
+  <dt>Breath</dt><dd>(Body) The breathy noise of the cloth on the stick. <span class="range">0–100 %</span></dd>
+</dl>
+<h4 id="drum-model-cuica-exciters">Which Exciters Suit It</h4>
+<p>The exciter does nothing on the Cuica: each note is a rubbing stroke, and velocity sets how hard.</p>
+
+<h3 id="drum-model-cuica-edit-page">Its EDIT Page</h3>
+<p>On its EDIT page, <strong>Ring</strong> lengthens or shortens every mode on top of Decay, <strong>High Damping</strong> sets how much faster the upper modes die, and <strong>Pitch</strong> tunes it up to an octave either way. <strong>Mic</strong> chooses Close, Overhead or Room.</p>
+
+<h3 id="drum-model-cuica-how-it-differs">How It Differs</h3>
+<p>The only rubbed membrane. For rubbed and bowed objects that sustain, see <a href="objects.html">Objects</a>.</p>
+
+<h3 id="drum-model-cuica-starting-points">Starting Points and Presets</h3>
+<p>The Drum Model has no factory starting points or presets. Set the Cuica up on a layer and save it as a starting point of your own (listed under <strong>Yours</strong>) or as a preset; see <a href="physical-models.html#engine-menu">Choosing a Model</a>.</p>
+
+<h3 id="drum-model-cuica-tips">Tips</h3>
+<ul>
+  <li>Glide high and a short Decay give the squeak; Glide low a steady moan.</li>
+  <li>Play short notes in a samba pattern, varying the velocity.</li>
+</ul>
+
+<h2 id="drum-model-berimbau">Berimbau</h2>
+<p>The Berimbau is a Brazilian musical bow: a steel wire on a bow, with a gourd, struck with a stick.html">Drum Model</a>.</p>
+
+<h3 id="drum-model-berimbau-what-it-is">What It Is</h3>
+<p>A berimbau is a wooden bow strung with a steel wire, a hollow gourd tied near one end as a resonator. The player strikes the wire with a thin stick and presses a coin or stone against it to change the pitch and add a buzz. It leads the music of capoeira.</p>
+<p>The model is a stiff steel string with sixteen partials, about 110 Hz at C3. Gourd lifts the partials round the fourth harmonic; Buzz rattles the coin against the string.</p>
+<p>Choose <strong>Drum Model</strong> in the <strong>Physical</strong> group of the engine menu, then <strong>Berimbau</strong> in its <strong>Drum Model</strong> menu. The EDIT page is pictured on the engine's page: see <a href="#edit-page">Its EDIT Page</a>.</p>
+
+<h3 id="drum-model-berimbau-controls">Its Controls</h3>
+<p>On the Berimbau the layer's knobs read as follows (the role in brackets; see <a href="#controls">Drum Model</a> for the roles):</p>
+<dl class="params">
+  <dt>Position</dt><dd>(Position) Where the stick strikes the wire: near its end, thin and bright; towards the middle, fuller. <span class="range">0–100 %</span></dd>
+  <dt>Hardness</dt><dd>(Shape) The stick: soft to hard. <span class="range">0–100 %</span></dd>
+  <dt>Decay</dt><dd>(Decay) How long the wire rings: from about 0.4 s to 4 s. <span class="range">0–100 %</span></dd>
+  <dt>Buzz</dt><dd>(Color) The coin buzzing against the wire: 0 is a clean string. <span class="range">0–100 %</span></dd>
+  <dt>Bend</dt><dd>(Accent) How far a hard hit lifts the pitch: only slightly. <span class="range">0–100 %</span></dd>
+  <dt>Gourd</dt><dd>(Body) The gourd's resonance, lifting the partials round the fourth harmonic: the berimbau's nasal tone. <span class="range">0–100 %</span></dd>
+</dl>
+<h4 id="drum-model-berimbau-exciters">Which Exciters Suit It</h4>
+<p><strong>Stick</strong> is its own; <strong>Flam</strong> doubles the stroke, <strong>Mallet</strong> softens it.</p>
+
+<h3 id="drum-model-berimbau-edit-page">Its EDIT Page</h3>
+<p>On its EDIT page, <strong>Ring</strong> lengthens or shortens every mode on top of Decay, <strong>High Damping</strong> sets how much faster the upper modes die, and <strong>Pitch</strong> tunes it up to an octave either way. <strong>Mic</strong> chooses Close, Overhead or Room.</p>
+
+<h3 id="drum-model-berimbau-how-it-differs">How It Differs</h3>
+<p>The only string among the Drum Models. For plucked strings played as an instrument, see <a href="plucked.html">Plucked</a>.</p>
+
+<h3 id="drum-model-berimbau-starting-points">Starting Points and Presets</h3>
+<p>The Drum Model has no factory starting points or presets. Set the Berimbau up on a layer and save it as a starting point of your own (listed under <strong>Yours</strong>) or as a preset; see <a href="physical-models.html#engine-menu">Choosing a Model</a>.</p>
+
+<h3 id="drum-model-berimbau-tips">Tips</h3>
+<ul>
+  <li>Two keys a tone apart give the berimbau's two notes: the open wire and the wire stopped by the coin.</li>
+  <li>Route an LFO or the mod wheel to Gourd for the player moving the gourd against the body.</li>
+</ul>
+
+<h2 id="drum-model-coil-spring">Coil Spring</h2>
+<p>The Coil Spring is a long metal spring struck: chirps, a boing and a metallic clang.html">Drum Model</a>.</p>
+
+<h3 id="drum-model-coil-spring-what-it-is">What It Is</h3>
+<p>A long, slack spring struck at one end sends waves along its coils. Their high frequencies travel faster than the low, so each trip along the spring arrives as a falling chirp, and the spring boings at the rate the wave goes there and back. The thick wire itself rings with a metallic clang above it.</p>
+<p>The model computes the waves travelling along the coil and back, under the wire's own twelve bending modes. The keys tune the coil's trip, so the boing follows the pitch played.</p>
+<p>Choose <strong>Drum Model</strong> in the <strong>Physical</strong> group of the engine menu, then <strong>Coil Spring</strong> in its <strong>Drum Model</strong> menu. The EDIT page is pictured on the engine's page: see <a href="#edit-page">Its EDIT Page</a>.</p>
+
+<h3 id="drum-model-coil-spring-controls">Its Controls</h3>
+<p>On the Coil Spring the layer's knobs read as follows (the role in brackets; see <a href="#controls">Drum Model</a> for the roles):</p>
+<dl class="params">
+  <dt>Position</dt><dd>(Position) Where it is struck along the spring. <span class="range">0–100 %</span></dd>
+  <dt>Hardness</dt><dd>(Shape) The beater: soft to hard. With Tension, how bright the chirps are. <span class="range">0–100 %</span></dd>
+  <dt>Decay</dt><dd>(Decay) How long the spring rings: from about 0.15 s to 5 s. <span class="range">0–100 %</span></dd>
+  <dt>Length</dt><dd>(Color) The spring's length: longer is a slower, lower boing and a deeper wire. <span class="range">0–100 %</span></dd>
+  <dt>Tension</dt><dd>(Accent) How taut the coils are: slack coils chirp long and slow and boing far after a hard hit; tight ones are quick and bright. <span class="range">0–100 %</span></dd>
+  <dt>Clang</dt><dd>(Body) The wire's own metallic ring under the chirps: 0 is the coil alone. <span class="range">0–100 %</span></dd>
+</dl>
+<h4 id="drum-model-coil-spring-exciters">Which Exciters Suit It</h4>
+<p><strong>Stick</strong> gives a sharp strike; <strong>Mallet</strong> and <strong>Hand</strong> softer, darker chirps; <strong>Flam</strong> a double boing.</p>
+
+<h3 id="drum-model-coil-spring-edit-page">Its EDIT Page</h3>
+<p>On its EDIT page, <strong>Ring</strong> lengthens or shortens every mode on top of Decay, <strong>High Damping</strong> sets how much faster the upper modes die, and <strong>Pitch</strong> tunes it up to an octave either way. <strong>Mic</strong> chooses Close, Overhead or Room.</p>
+
+<h3 id="drum-model-coil-spring-how-it-differs">How It Differs</h3>
+<p>The only spring among the Drum Models. For a spring tank on any sound, the effects have one: see <a href="effect-list.html">The Effects</a>.</p>
+
+<h3 id="drum-model-coil-spring-starting-points">Starting Points and Presets</h3>
+<p>The Drum Model has no factory starting points or presets. Set the Coil Spring up on a layer and save it as a starting point of your own (listed under <strong>Yours</strong>) or as a preset; see <a href="physical-models.html#engine-menu">Choosing a Model</a>.</p>
+
+<h3 id="drum-model-coil-spring-tips">Tips</h3>
+<ul>
+  <li>Low Tension and a long Length give the slow boing of a toy spring; high Tension a quick, bright zap.</li>
+  <li>Play it across the keys: each pitch is a different spring.</li>
+</ul>
+
+<h2 id="starting-points">Starting Points and Presets</h2>
+<p>The Drum Model has no factory starting points and no factory presets: choose the model, the exciter and the knobs on the layer page, and save the result as a starting point of your own (it is listed under <strong>Yours</strong>) or as a preset. See <a href="physical-models.html#engine-menu">Choosing a Model</a> and <a href="presets.html">Presets and Searching</a>.</p>
+
+<h2 id="tips">Tips</h2>
+<ul>
+  <li>Play a Kick or a Tom down the keys for tuned drum basses; a little more Accent adds the drop after each hit.</li>
+  <li>A Marimba or a Metal Plate struck with the Mallet and heard through the Room mic sits between percussion and a melodic instrument.</li>
+  <li>The exciter changes a model as much as its knobs: try the Brush on the snare, the Hand on the frame drum, the Flam on a tom.</li>
+  <li>Drum layers go through the layer's filters, drive and effects like any other: drive and a band-pass turn a hat into a lo-fi click.</li>
+</ul>
+
+<nav class="pager"><a class="prev" href="choir.html"><span>Previous</span>Choir</a><a class="next" href="electric-keys.html"><span>Next</span>Electric Keys</a></nav>
+</article>
+<footer>Tesseract 0.1.0 User Manual · Robotic Audio</footer>
+</main>
+<aside class="onpage"><div class="label">On this page</div><ol><li class="l2"><a href="#what-it-is">What It Is</a></li><li class="l2"><a href="#controls">Its Controls</a></li><li class="l2"><a href="#edit-page">Its EDIT Page</a></li><li class="l3"><a href="#edit-head">HEAD &amp; SHELL</a></li><li class="l3"><a href="#edit-mic">MIC</a></li><li class="l3"><a href="#edit-curves">Across the Keys and Snapshots</a></li><li class="l2"><a href="#how-it-differs">How It Differs</a></li><li class="l2"><a href="#instruments">Its Instruments</a></li><li class="l2"><a href="#drum-model-kick">Kick</a></li><li class="l3"><a href="#drum-model-kick-what-it-is">What It Is</a></li><li class="l3"><a href="#drum-model-kick-controls">Its Controls</a></li><li class="l3"><a href="#drum-model-kick-edit-page">Its EDIT Page</a></li><li class="l3"><a href="#drum-model-kick-how-it-differs">How It Differs</a></li><li class="l3"><a href="#drum-model-kick-starting-points">Starting Points and Presets</a></li><li class="l3"><a href="#drum-model-kick-tips">Tips</a></li><li class="l2"><a href="#drum-model-tom">Tom</a></li><li class="l3"><a href="#drum-model-tom-what-it-is">What It Is</a></li><li class="l3"><a href="#drum-model-tom-controls">Its Controls</a></li><li class="l3"><a href="#drum-model-tom-edit-page">Its EDIT Page</a></li><li class="l3"><a href="#drum-model-tom-how-it-differs">How It Differs</a></li><li class="l3"><a href="#drum-model-tom-starting-points">Starting Points and Presets</a></li><li class="l3"><a href="#drum-model-tom-tips">Tips</a></li><li class="l2"><a href="#drum-model-floor-tom">Floor Tom</a></li><li class="l3"><a href="#drum-model-floor-tom-what-it-is">What It Is</a></li><li class="l3"><a href="#drum-model-floor-tom-controls">Its Controls</a></li><li class="l3"><a href="#drum-model-floor-tom-edit-page">Its EDIT Page</a></li><li class="l3"><a href="#drum-model-floor-tom-how-it-differs">How It Differs</a></li><li class="l3"><a href="#drum-model-floor-tom-starting-points">Starting Points and Presets</a></li><li class="l3"><a href="#drum-model-floor-tom-tips">Tips</a></li><li class="l2"><a href="#drum-model-snare">Snare</a></li><li class="l3"><a href="#drum-model-snare-what-it-is">What It Is</a></li><li class="l3"><a href="#drum-model-snare-controls">Its Controls</a></li><li class="l3"><a href="#drum-model-snare-edit-page">Its EDIT Page</a></li><li class="l3"><a href="#drum-model-snare-how-it-differs">How It Differs</a></li><li class="l3"><a href="#drum-model-snare-starting-points">Starting Points and Presets</a></li><li class="l3"><a href="#drum-model-snare-tips">Tips</a></li><li class="l2"><a href="#drum-model-timpani">Timpani</a></li><li class="l3"><a href="#drum-model-timpani-what-it-is">What It Is</a></li><li class="l3"><a href="#drum-model-timpani-controls">Its Controls</a></li><li class="l3"><a href="#drum-model-timpani-edit-page">Its EDIT Page</a></li><li class="l3"><a href="#drum-model-timpani-how-it-differs">How It Differs</a></li><li class="l3"><a href="#drum-model-timpani-starting-points">Starting Points and Presets</a></li><li class="l3"><a href="#drum-model-timpani-tips">Tips</a></li><li class="l2"><a href="#drum-model-tabla">Tabla</a></li><li class="l3"><a href="#drum-model-tabla-what-it-is">What It Is</a></li><li class="l3"><a href="#drum-model-tabla-controls">Its Controls</a></li><li class="l3"><a href="#drum-model-tabla-edit-page">Its EDIT Page</a></li><li class="l3"><a href="#drum-model-tabla-how-it-differs">How It Differs</a></li><li class="l3"><a href="#drum-model-tabla-starting-points">Starting Points and Presets</a></li><li class="l3"><a href="#drum-model-tabla-tips">Tips</a></li><li class="l2"><a href="#drum-model-frame-drum">Frame Drum</a></li><li class="l3"><a href="#drum-model-frame-drum-what-it-is">What It Is</a></li><li class="l3"><a href="#drum-model-frame-drum-controls">Its Controls</a></li><li class="l3"><a href="#drum-model-frame-drum-edit-page">Its EDIT Page</a></li><li class="l3"><a href="#drum-model-frame-drum-how-it-differs">How It Differs</a></li><li class="l3"><a href="#drum-model-frame-drum-starting-points">Starting Points and Presets</a></li><li class="l3"><a href="#drum-model-frame-drum-tips">Tips</a></li><li class="l2"><a href="#drum-model-marimba">Marimba</a></li><li class="l3"><a href="#drum-model-marimba-what-it-is">What It Is</a></li><li class="l3"><a href="#drum-model-marimba-controls">Its Controls</a></li><li class="l3"><a href="#drum-model-marimba-edit-page">Its EDIT Page</a></li><li class="l3"><a href="#drum-model-marimba-how-it-differs">How It Differs</a></li><li class="l3"><a href="#drum-model-marimba-starting-points">Starting Points and Presets</a></li><li class="l3"><a href="#drum-model-marimba-tips">Tips</a></li><li class="l2"><a href="#drum-model-vibraphone">Vibraphone</a></li><li class="l3"><a href="#drum-model-vibraphone-what-it-is">What It Is</a></li><li class="l3"><a href="#drum-model-vibraphone-controls">Its Controls</a></li><li class="l3"><a href="#drum-model-vibraphone-edit-page">Its EDIT Page</a></li><li class="l3"><a href="#drum-model-vibraphone-how-it-differs">How It Differs</a></li><li class="l3"><a href="#drum-model-vibraphone-starting-points">Starting Points and Presets</a></li><li class="l3"><a href="#drum-model-vibraphone-tips">Tips</a></li><li class="l2"><a href="#drum-model-glockenspiel">Glockenspiel</a></li><li class="l3"><a href="#drum-model-glockenspiel-what-it-is">What It Is</a></li><li class="l3"><a href="#drum-model-glockenspiel-controls">Its Controls</a></li><li class="l3"><a href="#drum-model-glockenspiel-edit-page">Its EDIT Page</a></li><li class="l3"><a href="#drum-model-glockenspiel-how-it-differs">How It Differs</a></li><li class="l3"><a href="#drum-model-glockenspiel-starting-points">Starting Points and Presets</a></li><li class="l3"><a href="#drum-model-glockenspiel-tips">Tips</a></li><li class="l2"><a href="#drum-model-xylophone">Xylophone</a></li><li class="l3"><a href="#drum-model-xylophone-what-it-is">What It Is</a></li><li class="l3"><a href="#drum-model-xylophone-controls">Its Controls</a></li><li class="l3"><a href="#drum-model-xylophone-edit-page">Its EDIT Page</a></li><li class="l3"><a href="#drum-model-xylophone-how-it-differs">How It Differs</a></li><li class="l3"><a href="#drum-model-xylophone-starting-points">Starting Points and Presets</a></li><li class="l3"><a href="#drum-model-xylophone-tips">Tips</a></li><li class="l2"><a href="#drum-model-wood-block">Wood Block</a></li><li class="l3"><a href="#drum-model-wood-block-what-it-is">What It Is</a></li><li class="l3"><a href="#drum-model-wood-block-controls">Its Controls</a></li><li class="l3"><a href="#drum-model-wood-block-edit-page">Its EDIT Page</a></li><li class="l3"><a href="#drum-model-wood-block-how-it-differs">How It Differs</a></li><li class="l3"><a href="#drum-model-wood-block-starting-points">Starting Points and Presets</a></li><li class="l3"><a href="#drum-model-wood-block-tips">Tips</a></li><li class="l2"><a href="#drum-model-log-drum">Log Drum</a></li><li class="l3"><a href="#drum-model-log-drum-what-it-is">What It Is</a></li><li class="l3"><a href="#drum-model-log-drum-controls">Its Controls</a></li><li class="l3"><a href="#drum-model-log-drum-edit-page">Its EDIT Page</a></li><li class="l3"><a href="#drum-model-log-drum-how-it-differs">How It Differs</a></li><li class="l3"><a href="#drum-model-log-drum-starting-points">Starting Points and Presets</a></li><li class="l3"><a href="#drum-model-log-drum-tips">Tips</a></li><li class="l2"><a href="#drum-model-cowbell">Cowbell</a></li><li class="l3"><a href="#drum-model-cowbell-what-it-is">What It Is</a></li><li class="l3"><a href="#drum-model-cowbell-controls">Its Controls</a></li><li class="l3"><a href="#drum-model-cowbell-edit-page">Its EDIT Page</a></li><li class="l3"><a href="#drum-model-cowbell-how-it-differs">How It Differs</a></li><li class="l3"><a href="#drum-model-cowbell-starting-points">Starting Points and Presets</a></li><li class="l3"><a href="#drum-model-cowbell-tips">Tips</a></li><li class="l2"><a href="#drum-model-triangle">Triangle</a></li><li class="l3"><a href="#drum-model-triangle-what-it-is">What It Is</a></li><li class="l3"><a href="#drum-model-triangle-controls">Its Controls</a></li><li class="l3"><a href="#drum-model-triangle-edit-page">Its EDIT Page</a></li><li class="l3"><a href="#drum-model-triangle-how-it-differs">How It Differs</a></li><li class="l3"><a href="#drum-model-triangle-starting-points">Starting Points and Presets</a></li><li class="l3"><a href="#drum-model-triangle-tips">Tips</a></li><li class="l2"><a href="#drum-model-metal-plate">Metal Plate</a></li><li class="l3"><a href="#drum-model-metal-plate-what-it-is">What It Is</a></li><li class="l3"><a href="#drum-model-metal-plate-controls">Its Controls</a></li><li class="l3"><a href="#drum-model-metal-plate-edit-page">Its EDIT Page</a></li><li class="l3"><a href="#drum-model-metal-plate-how-it-differs">How It Differs</a></li><li class="l3"><a href="#drum-model-metal-plate-starting-points">Starting Points and Presets</a></li><li class="l3"><a href="#drum-model-metal-plate-tips">Tips</a></li><li class="l2"><a href="#drum-model-gong">Gong</a></li><li class="l3"><a href="#drum-model-gong-what-it-is">What It Is</a></li><li class="l3"><a href="#drum-model-gong-controls">Its Controls</a></li><li class="l3"><a href="#drum-model-gong-edit-page">Its EDIT Page</a></li><li class="l3"><a href="#drum-model-gong-how-it-differs">How It Differs</a></li><li class="l3"><a href="#drum-model-gong-starting-points">Starting Points and Presets</a></li><li class="l3"><a href="#drum-model-gong-tips">Tips</a></li><li class="l2"><a href="#drum-model-crash">Crash</a></li><li class="l3"><a href="#drum-model-crash-what-it-is">What It Is</a></li><li class="l3"><a href="#drum-model-crash-controls">Its Controls</a></li><li class="l3"><a href="#drum-model-crash-edit-page">Its EDIT Page</a></li><li class="l3"><a href="#drum-model-crash-how-it-differs">How It Differs</a></li><li class="l3"><a href="#drum-model-crash-starting-points">Starting Points and Presets</a></li><li class="l3"><a href="#drum-model-crash-tips">Tips</a></li><li class="l2"><a href="#drum-model-ride">Ride</a></li><li class="l3"><a href="#drum-model-ride-what-it-is">What It Is</a></li><li class="l3"><a href="#drum-model-ride-controls">Its Controls</a></li><li class="l3"><a href="#drum-model-ride-edit-page">Its EDIT Page</a></li><li class="l3"><a href="#drum-model-ride-how-it-differs">How It Differs</a></li><li class="l3"><a href="#drum-model-ride-starting-points">Starting Points and Presets</a></li><li class="l3"><a href="#drum-model-ride-tips">Tips</a></li><li class="l2"><a href="#drum-model-hi-hat-closed">Hi-Hat Closed</a></li><li class="l3"><a href="#drum-model-hi-hat-closed-what-it-is">What It Is</a></li><li class="l3"><a href="#drum-model-hi-hat-closed-controls">Its Controls</a></li><li class="l3"><a href="#drum-model-hi-hat-closed-edit-page">Its EDIT Page</a></li><li class="l3"><a href="#drum-model-hi-hat-closed-how-it-differs">How It Differs</a></li><li class="l3"><a href="#drum-model-hi-hat-closed-starting-points">Starting Points and Presets</a></li><li class="l3"><a href="#drum-model-hi-hat-closed-tips">Tips</a></li><li class="l2"><a href="#drum-model-hi-hat-open">Hi-Hat Open</a></li><li class="l3"><a href="#drum-model-hi-hat-open-what-it-is">What It Is</a></li><li class="l3"><a href="#drum-model-hi-hat-open-controls">Its Controls</a></li><li class="l3"><a href="#drum-model-hi-hat-open-edit-page">Its EDIT Page</a></li><li class="l3"><a href="#drum-model-hi-hat-open-how-it-differs">How It Differs</a></li><li class="l3"><a href="#drum-model-hi-hat-open-starting-points">Starting Points and Presets</a></li><li class="l3"><a href="#drum-model-hi-hat-open-tips">Tips</a></li><li class="l2"><a href="#drum-model-hi-hat-pedal">Hi-Hat Pedal</a></li><li class="l3"><a href="#drum-model-hi-hat-pedal-what-it-is">What It Is</a></li><li class="l3"><a href="#drum-model-hi-hat-pedal-controls">Its Controls</a></li><li class="l3"><a href="#drum-model-hi-hat-pedal-edit-page">Its EDIT Page</a></li><li class="l3"><a href="#drum-model-hi-hat-pedal-how-it-differs">How It Differs</a></li><li class="l3"><a href="#drum-model-hi-hat-pedal-starting-points">Starting Points and Presets</a></li><li class="l3"><a href="#drum-model-hi-hat-pedal-tips">Tips</a></li><li class="l2"><a href="#drum-model-maracas">Maracas</a></li><li class="l3"><a href="#drum-model-maracas-what-it-is">What It Is</a></li><li class="l3"><a href="#drum-model-maracas-controls">Its Controls</a></li><li class="l3"><a href="#drum-model-maracas-edit-page">Its EDIT Page</a></li><li class="l3"><a href="#drum-model-maracas-how-it-differs">How It Differs</a></li><li class="l3"><a href="#drum-model-maracas-starting-points">Starting Points and Presets</a></li><li class="l3"><a href="#drum-model-maracas-tips">Tips</a></li><li class="l2"><a href="#drum-model-cabasa">Cabasa</a></li><li class="l3"><a href="#drum-model-cabasa-what-it-is">What It Is</a></li><li class="l3"><a href="#drum-model-cabasa-controls">Its Controls</a></li><li class="l3"><a href="#drum-model-cabasa-edit-page">Its EDIT Page</a></li><li class="l3"><a href="#drum-model-cabasa-how-it-differs">How It Differs</a></li><li class="l3"><a href="#drum-model-cabasa-starting-points">Starting Points and Presets</a></li><li class="l3"><a href="#drum-model-cabasa-tips">Tips</a></li><li class="l2"><a href="#drum-model-sleigh-bells">Sleigh Bells</a></li><li class="l3"><a href="#drum-model-sleigh-bells-what-it-is">What It Is</a></li><li class="l3"><a href="#drum-model-sleigh-bells-controls">Its Controls</a></li><li class="l3"><a href="#drum-model-sleigh-bells-edit-page">Its EDIT Page</a></li><li class="l3"><a href="#drum-model-sleigh-bells-how-it-differs">How It Differs</a></li><li class="l3"><a href="#drum-model-sleigh-bells-starting-points">Starting Points and Presets</a></li><li class="l3"><a href="#drum-model-sleigh-bells-tips">Tips</a></li><li class="l2"><a href="#drum-model-tambourine">Tambourine</a></li><li class="l3"><a href="#drum-model-tambourine-what-it-is">What It Is</a></li><li class="l3"><a href="#drum-model-tambourine-controls">Its Controls</a></li><li class="l3"><a href="#drum-model-tambourine-edit-page">Its EDIT Page</a></li><li class="l3"><a href="#drum-model-tambourine-how-it-differs">How It Differs</a></li><li class="l3"><a href="#drum-model-tambourine-starting-points">Starting Points and Presets</a></li><li class="l3"><a href="#drum-model-tambourine-tips">Tips</a></li><li class="l2"><a href="#drum-model-cuica">Cuica</a></li><li class="l3"><a href="#drum-model-cuica-what-it-is">What It Is</a></li><li class="l3"><a href="#drum-model-cuica-controls">Its Controls</a></li><li class="l3"><a href="#drum-model-cuica-edit-page">Its EDIT Page</a></li><li class="l3"><a href="#drum-model-cuica-how-it-differs">How It Differs</a></li><li class="l3"><a href="#drum-model-cuica-starting-points">Starting Points and Presets</a></li><li class="l3"><a href="#drum-model-cuica-tips">Tips</a></li><li class="l2"><a href="#drum-model-berimbau">Berimbau</a></li><li class="l3"><a href="#drum-model-berimbau-what-it-is">What It Is</a></li><li class="l3"><a href="#drum-model-berimbau-controls">Its Controls</a></li><li class="l3"><a href="#drum-model-berimbau-edit-page">Its EDIT Page</a></li><li class="l3"><a href="#drum-model-berimbau-how-it-differs">How It Differs</a></li><li class="l3"><a href="#drum-model-berimbau-starting-points">Starting Points and Presets</a></li><li class="l3"><a href="#drum-model-berimbau-tips">Tips</a></li><li class="l2"><a href="#drum-model-coil-spring">Coil Spring</a></li><li class="l3"><a href="#drum-model-coil-spring-what-it-is">What It Is</a></li><li class="l3"><a href="#drum-model-coil-spring-controls">Its Controls</a></li><li class="l3"><a href="#drum-model-coil-spring-edit-page">Its EDIT Page</a></li><li class="l3"><a href="#drum-model-coil-spring-how-it-differs">How It Differs</a></li><li class="l3"><a href="#drum-model-coil-spring-starting-points">Starting Points and Presets</a></li><li class="l3"><a href="#drum-model-coil-spring-tips">Tips</a></li><li class="l2"><a href="#starting-points">Starting Points and Presets</a></li><li class="l2"><a href="#tips">Tips</a></li></ol></aside>
+</div>
+<script src="search-index.js"></script>
+<script src="manual.js"></script>
+</body>
+</html>

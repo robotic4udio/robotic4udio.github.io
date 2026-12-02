@@ -1,0 +1,35 @@
+<p class="lead">What the installer puts on your computer, which plugin formats Tesseract comes in, and where it keeps your presets and samples.</p>
+
+<h2 id="formats">Formats</h2>
+<p>Tesseract is an instrument plugin and a standalone application:</p>
+<table><thead><tr><th>Format</th><th>Where it runs</th></tr></thead><tbody>
+<tr><td>AU (Audio Unit)</td><td>Logic Pro, GarageBand and other Audio Unit hosts on macOS.</td></tr>
+<tr><td>VST3</td><td>Most hosts on macOS, Windows and Linux.</td></tr>
+<tr><td>Standalone</td><td>On its own, with an on-screen keyboard strip and the computer's audio and MIDI devices.</td></tr>
+</tbody></table>
+<p>Every format is the same instrument and reads the same presets and samples. A session saved in one host with one format opens in another.</p>
+
+<h2 id="installing">Installing</h2>
+<h3 id="install-macos">macOS</h3>
+<ol class="steps">
+<li>Open the installer package and follow its steps. It installs for every user of the computer.</li>
+<li>The AU goes to <code>/Library/Audio/Plug-Ins/Components</code>, the VST3 to <code>/Library/Audio/Plug-Ins/VST3</code> and the standalone application to <code>/Applications</code>.</li>
+<li>Tesseract's factory content (the samples some presets play) goes to <code>/Library/Application Support/Robotic Audio/Tesseract/Content</code>.</li>
+<li>Open your host and let it scan for new plugins. Tesseract is listed under Robotic Audio, as an instrument.</li>
+</ol>
+<h3 id="install-windows">Windows</h3>
+<p>The installer puts the VST3 in <code>Common Files\VST3</code>, the standalone application in <code>Program Files\Robotic Audio\Tesseract</code> with an entry in the Start menu, and the factory content in <code>C:\ProgramData\Robotic Audio\Tesseract\Content</code>. It installs for Intel and Arm processors alike. An uninstaller is added to the system's list of applications.</p>
+<h3 id="install-linux">Linux</h3>
+<p>Unpack the archive and run <code>sudo ./install.sh</code> to install for every user (the VST3 in <code>/usr/lib/vst3</code>, the application and content in <code>/opt/Robotic Audio/Tesseract</code>), or <code>./install.sh</code> without <code>sudo</code> to install for yourself alone. <code>./install.sh --uninstall</code> removes it again.</p>
+
+<h2 id="your-files">Where Your Files Are</h2>
+<p>Presets you save, samples you add and sounds Tesseract records for you are kept in one folder per user, shared by every format and host:</p>
+<table><thead><tr><th>What</th><th>macOS</th><th>Windows and Linux</th></tr></thead><tbody>
+<tr><td>Your presets</td><td><code>~/Library/Audio/Presets/Robotic Audio/Tesseract</code></td><td><code>Documents/Presets/Robotic Audio/Tesseract</code></td></tr>
+<tr><td>Your samples</td><td colspan="2">The <code>Samples</code> folder inside the presets folder, with <code>Generated</code>, <code>Resampled</code> and <code>Auto Sampled</code> folders of the sounds Tesseract made for you</td></tr>
+</tbody></table>
+<p>Samples dropped onto a layer from elsewhere are copied into the Samples folder, so a preset that uses them keeps working when the original files move. In the browser the folder is <strong>Your Samples</strong>. See <a href="browser.html">The Browser</a>.</p>
+<p>Settings that are yours rather than a preset's (the look, the zoom, whether to check for updates) are kept in <code>Robotic Audio/Tesseract.settings</code> in the user's application data folder.</p>
+
+<h2 id="requirements">Requirements</h2>
+<p>A 64-bit host that loads AU or VST3 instruments, or none for the standalone. Tesseract's sound engines are demanding when many voices of the heavier physical models play at once; see <a href="cpu.html">CPU and Memory</a>. The AI features and online activation need an internet connection; everything else works offline.</p>

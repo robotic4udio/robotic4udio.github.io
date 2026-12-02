@@ -1,0 +1,26 @@
+<p class="lead">How many notes Tesseract plays at once, which note gives way when there are too many, and how each layer behaves when one note follows another: retriggered or legato, with or without glide.</p>
+
+<h2 id="voices">Voices</h2>
+<p><strong>Voices</strong>, in the GLOBAL page's VOICE card and on the master strip of the MIX page, sets the most notes that sound at once. A note takes one voice whatever number of layers it plays. <span class="range">1–32, 16 to start</span></p>
+<p>When every voice is busy, a new note takes a voice that has fallen silent, else the oldest note already released, else the oldest note held. The note taken over fades out from where its envelope is, without a click.</p>
+<p>With Voices at <strong>1</strong>, Tesseract is monophonic: a new note played while one is held takes over from it, and the layers' Trigger and Glide decide how.</p>
+
+<h2 id="bend-and-sustain">Pitch Bend and Sustain</h2>
+<p><strong>Bend</strong> (the master's Bend Range) is how far the pitch wheel bends every layer, up and down. <span class="range">0–24 st, 2 st to start</span> The sustain pedal (CC 64) holds notes after their keys are let go. Some models take more pedals of their own; see <a href="mpe.html">MIDI, MPE and Keyswitches</a>.</p>
+
+<h2 id="trigger">Trigger</h2>
+<p>Each layer's <strong>Trigger</strong> menu (in its MIX card) sets what a note played while the layer's note is still held does, with Voices at 1:</p>
+<dl class="params">
+<dt>Retrigger</dt><dd>Restarts the layer's envelopes: each note is a new attack. The models tongue, bow or pluck again.</dd>
+<dt>Legato</dt><dd>Restarts nothing: the note only changes pitch (single trigger). The winds, strings, brass and choir slur from note to note, a classic synth's envelopes run on, the Acid Line slides.</dd>
+</dl>
+
+<h2 id="glide">Glide</h2>
+<dl class="params">
+<dt>GLIDE</dt><dd>The layer's portamento: how long a note takes to glide from the previous pitch. Oscillators, the Sampler, the Organ, Additive, Tal, Chip and Modular use it. The classic synths and the physical models have a glide of their own on their panels, which acts in their way (a voltage's glide, a slur's settling). <span class="range">Off – 2 s</span></dd>
+<dt>Glide Mode</dt><dd><strong>Always</strong> glides every note from the voice's last pitch while it still sounds. <strong>Legato Only</strong> glides only notes played over a held one, so detached notes start at their own pitch. The models glide only on a slur.</dd>
+</dl>
+<p>Different layers can glide differently: a bass that slides under a lead that doesn't. To glide between notes of a chord or a polyphonic part, use Always with Voices above 1; each voice glides from the note it last played.</p>
+
+<h2 id="per-layer-polyphony">Mono and Poly Layers Together</h2>
+<p>Voices is one setting for the whole patch. For a monophonic lead over polyphonic chords, use a Multi with two parts, each its own patch and Voices. See <a href="multi.html">Multis</a>. The Duo Mono engine plays two notes of its own within one layer. See <a href="duo-mono.html">Duo Mono</a>.</p>

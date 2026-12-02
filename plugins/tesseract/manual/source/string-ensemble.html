@@ -1,0 +1,95 @@
+<p class="modelled-on">Modelled on Eminent Solina String Ensemble and ARP String Ensemble</p>
+<p class="modelled">ARP is a trademark of Korg Inc.; Eminent and Solina of their respective owners. They are used only to identify the instruments studied; Robotic Audio is not affiliated with, sponsored or endorsed by any of them.</p>
+<p class="lead">String Ensemble is a divide-down string machine modelled as its circuits: one master clock divided down to every key, six registers voiced by filter networks, one envelope for the whole section, and a three-line bucket-brigade ensemble that makes the sound move.</p>
+
+<h2 id="what-it-is">What It Is</h2>
+<p>String machines of the 1970s played every key at once from one oscillator divided down, as organs did, then made the thin tone sound like a section with a chorus of delay lines swept by slow and fast LFOs. Their warm, swirling strings sit under much of the pop and film music of the decade.</p>
+<p>In Tesseract every note comes from one top-octave generator: a crystal clock divided into the twelve notes of the top octave, then halved by flip-flops for each octave below. So every key, octave and footage is locked to the same count, and the tuning is the dividers' own, a few cents off equal temperament here and there.</p>
+<p>Each key's tone is a staircase: its flip-flop summed with the three above it into a sixteen-step sawtooth. The six registers take this tone through networks of their own (a high-pass, a tuned formant and a low-pass) to give each section its character. The tone control and the ensemble follow.</p>
+<ul>
+<li>One clock serves every key. The layer's <strong>OCT</strong> and <strong>SEMI</strong> move the key; <strong>FINE</strong> and the pitch bend retune the clock, moving every note together. Per-note pitch (MPE bends, the matrix's Pitch) doesn't reach it.</li>
+<li>There is one source a key: <strong>UNISON</strong>, <strong>DETUNE</strong> and <strong>SPREAD</strong> are hidden.</li>
+<li>The keyers and the section's envelope end a note. The amp envelope is off in every starting point and preset, and velocity is off in the presets: the originals had none.</li>
+</ul>
+<p>To play it, choose <strong>Analog › String Ensemble</strong> from the layer's engine menu. The other analog engines are listed on <a href="analog-models.html">The Analog Models</a>.</p>
+<figure><img src="images/string-ensemble-edit.jpg" alt="The String Ensemble EDIT page: the instrument's panel with crescendo, sustain and six register tabs over its keyboard, the flip-flops, keyers, networks and three BBD lines below; the GENERATOR section"><figcaption>The STRING ENSEMBLE page for String Machine Dream: THE PANEL (VIOLIN and VIOLA on), the top-octave generator and flip-flops, the keyers, the register networks and the ENSEMBLE's three BBD lines; the GENERATOR section.</figcaption></figure>
+
+<h2 id="controls">Its Controls</h2>
+<dl class="params">
+<dt>Envelope</dt><dd>In the ENGINE card's title. <strong>Section</strong>: one envelope for the whole section, as the originals had. A key joining a held chord comes in at the chord's level without swelling again, and lifted keys ring on with the section until a new key begins. <strong>Per Note</strong>: each key its own crescendo and sustain.</dd>
+<dt>ENSEMBLE</dt><dd>How much of the sound passes through the ensemble's three bucket-brigade lines. 100 % is all of it, as built; 0 is the dividers dry. (The layer's Position.)</dd>
+<dt>TONE</dt><dd>The output's tone control, an RC low-pass from dark (800 Hz) to open (12.8 kHz). (The layer's Shape.)</dd>
+<dt>CRESCENDO</dt><dd>The attack slider: how slowly the strings swell in. <span class="range">5 ms–3 s</span></dd>
+<dt>SUSTAIN</dt><dd>The release slider: how long the strings ring on after the keys are lifted. <span class="range">40 ms–8 s</span></dd>
+<dt>OCT, SEMI, FINE</dt><dd>The layer's tuning (see above).</dd>
+</dl>
+<h3 id="registers">The Register Tabs</h3>
+<p>Six tabs, three by two as on the panel, switch the registers in. Any number can sound together.</p>
+<table>
+<thead><tr><th>Tab</th><th>What it is</th></tr></thead>
+<tbody>
+<tr><td><strong>VIOLIN</strong></td><td>The 8' and 4' through the violins' network: bright and thin, a formant near 2.3 kHz.</td></tr>
+<tr><td><strong>VIOLA</strong></td><td>The 8' through the violas' network: a fifth darker, a formant near 1.6 kHz.</td></tr>
+<tr><td><strong>CELLO</strong></td><td>The 8' and a little 16' through the cellos' network: round, a formant near 730 Hz.</td></tr>
+<tr><td><strong>BASS</strong></td><td>The 16' through the contrabass's network: a rumble under 720 Hz.</td></tr>
+<tr><td><strong>HORN</strong></td><td>The dividers' own square through a mellow network: hollow, a formant near 1.1 kHz.</td></tr>
+<tr><td><strong>TRUMPET</strong></td><td>The 8' staircase through a nasal network: a strong formant near 1.6 kHz.</td></tr>
+</tbody>
+</table>
+
+<h2 id="edit-page">Its EDIT Page</h2>
+<p>Press <strong>EDIT</strong> on the layer for the machine's voicing, in the frame shared with the other modelled engines (<a href="physical-models.html#edit-page">the EDIT page</a>). The drawing shows the panel with its tabs and sliders, the top-octave chip and its flip-flops, the keyers, the six networks, and the three bucket-brigade chips with their buckets moving as the LFOs sweep them.</p>
+<h3 id="edit-generator">GENERATOR</h3>
+<dl class="params">
+<dt>Master</dt><dd>The master clock; every note's pitch moves with it. <span class="range">1.90–2.10 MHz</span></dd>
+<dt>Drift</dt><dd>The master oscillator's slow wander, all notes together. <span class="range">0–20 ct</span></dd>
+<dt>Steps</dt><dd>How many dividers above a key its staircase sums: 1 is the flip-flop's square, 4 a sixteen-step sawtooth. <span class="range">1–4</span></dd>
+</dl>
+<h3 id="edit-keying">KEYING</h3>
+<dl class="params">
+<dt>Key Click</dt><dd>The keyers' RC: how softly a key's contact switches its tone.</dd>
+</dl>
+<p>The section also holds Crescendo and Sustain.</p>
+<h3 id="edit-registers">REGISTERS</h3>
+<dl class="params">
+<dt>Formants</dt><dd>The formant coils retuned: up, brighter and smaller instruments. <span class="range">0.5–2 x</span></dd>
+<dt>Resonance</dt><dd>The formants' Q: up, more nasal. <span class="range">0.5–2 x</span></dd>
+<dt>Upper</dt><dd>The violins and violas against the others. <span class="range">−12–12 dB</span></dd>
+<dt>Lower</dt><dd>The cellos and contrabass. <span class="range">−12–12 dB</span></dd>
+<dt>Brass</dt><dd>The horn and trumpet. <span class="range">−12–12 dB</span></dd>
+</dl>
+<p>The section also holds Tone.</p>
+<h3 id="edit-ensemble">ENSEMBLE</h3>
+<dl class="params">
+<dt>Slow Rate, Slow Depth</dt><dd>The slow LFO sweeping the three lines: the swell. <span class="range">0.1–2 Hz; 0–3 ms</span></dd>
+<dt>Fast Rate, Fast Depth</dt><dd>The fast LFO: the shimmer. <span class="range">2–12 Hz; 0–1 ms</span></dd>
+<dt>Delay</dt><dd>The lines' centre delay. <span class="range">2–10 ms</span></dd>
+<dt>Width</dt><dd>The three lines left, centre and right; 0 sums them in mono, as the originals' one output.</dd>
+<dt>Hiss</dt><dd>The chips' own noise, only while sound comes.</dd>
+</dl>
+<p>The section also holds Ensemble.</p>
+<h3 id="edit-curves">Curves and Snapshots</h3>
+<p><strong>ACROSS THE KEYS</strong> has the Level curve. <strong>SNAPSHOTS</strong>: As Built, Mellow Ensemble, Bright Strings, Slow Swirl, Fast Shimmer, Mono Output, Square Dividers, Tired Master. <strong>RESET</strong> returns the machine as built; <strong>DONE</strong> goes back to the layer's page.</p>
+
+<h2 id="how-it-differs">How It Differs</h2>
+<p>String Ensemble is a section, not a set of voices: one envelope for all the keys and one ensemble over them. <a href="divide-down-poly.html">Divide-Down Poly</a> uses the same kind of dividers but gives every key its own filter and envelopes. For a bowed string modelled as a string, use <a href="strings.html">Strings</a>; for the strings recorded onto tape strips, <a href="tape-replay.html">Tape Replay</a>, which can record this engine as its String Machine source. Choose String Ensemble for warm, moving string pads and brass-and-string beds.</p>
+
+<h2 id="starting-points">Starting Points and Presets</h2>
+<h3 id="engine-menu">In the Engine Menu</h3>
+<p>The engine menu's <strong>String Ensemble</strong> submenu starts with <strong>String Ensemble (as set)</strong>, which chooses the engine and keeps its settings as they are, then lists its starting points under these headings:</p>
+<table>
+  <thead><tr><th>Category</th><th>Starting points</th></tr></thead>
+  <tbody>
+    <tr><td>Strings</td><td>String Ensemble, Violins, Violas, Cellos, Cello Ensemble, Full Strings, Slow Strings, Strings Per Note</td></tr>
+    <tr><td>Brass</td><td>Horn Section, Trumpets, Brass and Strings</td></tr>
+    <tr><td>Character</td><td>Dry Dividers, Swirling Ensemble, Mono Ensemble, Square Organ</td></tr>
+  </tbody>
+</table>
+<p>Factory presets (category Analog, each with a reverb in the layer's rack): String Machine Dream (soft, a slow crescendo and a deep slow sweep), Strings 1979, Cello Ensemble, Slow Swell (per note), Brass Machine, Full Machine.</p>
+
+<h2 id="tips">Tips</h2>
+<ul>
+<li>With Envelope on Section, play legato chords: new keys join without swelling again, as on the originals.</li>
+<li>Per Note suits melodies whose notes should each swell in.</li>
+<li>Width at 0 gives the mono output of the originals; Mono Output sets it.</li>
+</ul>

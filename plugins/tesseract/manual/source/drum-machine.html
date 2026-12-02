@@ -1,0 +1,537 @@
+<p class="lead">The Drum Machine engine plays the voices of six classic drum machines as synth layers, each computed the way its circuit makes it. This page covers what the engine shares across its circuits: playing it, its five knobs and their names, and the matrix, then each machine's circuits in a section of their own.</p>
+
+
+<figure><img src="images/eng-drum-machine.jpg" alt="The ENGINE card with Drum Machine chosen"><figcaption>Drum Machine on the ENGINE card, playing Hit Boom Slam: its display and knobs.</figcaption></figure>
+<h2 id="what-it-is">What It Is</h2>
+<p>An analog drum machine makes each of its sounds with a small circuit of its own: a resonator rung by a trigger pulse, an oscillator swept down in pitch, filtered noise, a bank of square waves through band-passes, noise re-triggered for a clap. The Drum Machine engine computes those circuits, not recordings of them. Its <strong>circuit</strong> menu holds 48 voices from six machines, named after the machine they come from.</p>
+<p>Choose <strong>Drum Machine</strong> from the engine menu's <strong>Synthesis</strong> group. Each layer plays one circuit; for a kit, use several layers (see <a href="#kits">Kits Across Layers</a>). For drums made from the way they vibrate, rather than from circuits, see <a href="drum-model.html">Drum Model</a>; for orchestral and concert percussion with rolls and articulations, see <a href="percussion.html">Percussion</a>.</p>
+
+<h3 id="playing">Playing a Drum Machine Layer</h3>
+<ul>
+<li><strong>C3</strong> plays the circuit as the machine tuned it. Other keys tune it up or down, so a kick or a tom can be played as a melody.</li>
+<li>Each note rings out by itself, however short the key, and the voice ends once it has fallen silent. There is no damper.</li>
+<li>Velocity strikes harder: the trigger is louder and drives the circuit further into its saturation, as the machine's accent does.</li>
+</ul>
+
+<h2 id="controls">Its Controls</h2>
+<p>The ENGINE card shows the circuit menu and five knobs. The knobs are the same five parameters on every circuit, but each circuit gives them the names of its own controls, so they read as the machine's own panel. Hover over a knob to see what it does on the circuit chosen.</p>
+<dl class="params">
+<dt>Drum Machine</dt><dd>The circuit menu: 808 Kick to West Coast Wood, grouped by machine in the menu's order (below).</dd>
+<dt>Position</dt><dd>The circuit's tone control: <strong>Tone</strong> on most circuits, <strong>Sweep</strong> on the 909 and Hex Pad kicks. <span class="range">0–100 %</span></dd>
+<dt>Shape</dt><dd>The circuit's second control: the click, the snare wires, the noise or the clap's bursts (<strong>Click</strong>, <strong>Snappy</strong>, <strong>Noise</strong>, <strong>Bursts</strong>, <strong>Grit</strong>, <strong>Snap</strong>, <strong>Attack</strong>, <strong>Strike</strong>). <span class="range">0–100 %</span></dd>
+<dt>Decay</dt><dd>How long it rings: <strong>Decay</strong>, or <strong>Tail</strong> on the claps. <span class="range">0–100 %, 50 % as set</span></dd>
+<dt>Color</dt><dd>The circuit's third control: <strong>Glide</strong>, <strong>Body</strong>, <strong>Bend</strong>, <strong>Bend Time</strong>, <strong>Spacing</strong>, <strong>Spread</strong>, <strong>Rate</strong>, <strong>Vactrol</strong> or <strong>Color</strong>. <span class="range">0–100 %, 50 % as set</span></dd>
+<dt>Accent</dt><dd>How hard the trigger strikes: louder and harder into the circuit's saturation. <strong>Drive</strong> on the 909 and Hex Pad kicks. <span class="range">0–100 %, 40 % as set</span></dd>
+</dl>
+
+<h3 id="knob-names">The Knobs' Names</h3>
+<p>In the order Position, Shape, Decay, Color, Accent:</p>
+<table>
+<thead><tr><th>Circuits</th><th>Position</th><th>Shape</th><th>Decay</th><th>Color</th><th>Accent</th></tr></thead>
+<tbody>
+<tr><td>808, 606 and Rhythm Box kicks</td><td>Tone</td><td>Click</td><td>Decay</td><td>Glide</td><td>Accent</td></tr>
+<tr><td>909 and Hex Pad kicks</td><td>Sweep</td><td>Attack</td><td>Decay</td><td>Bend Time</td><td>Drive</td></tr>
+<tr><td>808, 606 and Rhythm Box snares</td><td>Tone</td><td>Snappy</td><td>Decay</td><td>Body</td><td>Accent</td></tr>
+<tr><td>909 and Hex Pad snares</td><td>Tone</td><td>Snappy</td><td>Decay</td><td>Bend</td><td>Accent</td></tr>
+<tr><td>Claps (808, 909)</td><td>Tone</td><td>Bursts</td><td>Tail</td><td>Spacing</td><td>Accent</td></tr>
+<tr><td>Hats, cymbals, crash, ride, 808 Cowbell, Rhythm Box Metal Beat</td><td>Tone</td><td>Noise</td><td>Decay</td><td>Spread</td><td>Accent</td></tr>
+<tr><td>Rhythm Box Guiro and Tambourine, 808 Maracas</td><td>Tone</td><td>Grit</td><td>Decay</td><td>Rate</td><td>Accent</td></tr>
+<tr><td>Toms (808, 909, 606, Hex Pad)</td><td>Tone</td><td>Noise</td><td>Decay</td><td>Bend</td><td>Accent</td></tr>
+<tr><td>West Coast</td><td>Tone</td><td>Strike</td><td>Decay</td><td>Vactrol</td><td>Accent</td></tr>
+<tr><td>Congas, bongo, rimshots, claves</td><td>Tone</td><td>Snap</td><td>Decay</td><td>Color</td><td>Accent</td></tr>
+</tbody>
+</table>
+<p>A few circuits leave a knob unused; each machine's section says which.</p>
+
+<h3 id="matrix">On the Matrix</h3>
+<p>Position and Shape are the layer's own destinations. <strong>Decay</strong>, <strong>Color</strong> and <strong>Accent</strong> are destinations in the layer's <strong>Drum</strong> group of <a href="matrix.html">the matrix</a>. A circuit takes a change of its knobs at once, also while it rings, so an LFO on Tone or Color moves a long cymbal or kick as it sounds.</p>
+
+<h3 id="kits">Kits Across Layers</h3>
+<p>A layer plays one circuit. For a kit, give each of the four layers a circuit and a key range of its own (see <a href="layer-mix.html">MIX, RANGE and OUTPUT</a>), or put a drum layer beside melodic layers for a hit under a stab. Drum layers go through the layer's filters, drive and effects like any other layer.</p>
+
+<h2 id="edit-page">Its EDIT Page</h2>
+<p>The Drum Machine has no EDIT page: everything a circuit has is on its five knobs.</p>
+
+<h2 id="instruments">Its Instruments</h2>
+<p>The circuit menu, grouped by the machine in their names:</p>
+<table>
+<thead><tr><th>Machine</th><th>Circuits</th><th>Character</th></tr></thead>
+<tbody>
+<tr><td><a href="#drum-machine-808">808</a></td><td>16: kick, snare, three toms, three congas, rimshot, claves, clap, maracas, cowbell, closed and open hats, cymbal</td><td>Resonators rung by a pulse: the long, round kick and soft metals.</td></tr>
+<tr><td><a href="#drum-machine-909">909</a></td><td>11: kick, snare, three toms, rimshot, clap, closed and open hats, crash, ride</td><td>Swept oscillators with a hard click; grainy metals.</td></tr>
+<tr><td><a href="#drum-machine-rhythm-box">Rhythm Box</a></td><td>9: kick, snare, conga, bongo, hat, cymbal, guiro, tambourine, metal beat</td><td>Softer and shorter, with scraped and jingling noise.</td></tr>
+<tr><td><a href="#drum-machine-606">606</a></td><td>7: kick, snare, two toms, closed and open hats, cymbal</td><td>Small, tight and bright.</td></tr>
+<tr><td><a href="#drum-machine-hex-pad">Hex Pad</a></td><td>3: kick, snare, tom</td><td>A swept oscillator and noise: the deep pitch dive.</td></tr>
+<tr><td><a href="#drum-machine-west-coast">West Coast</a></td><td>2: bongo, wood</td><td>An oscillator through a low-pass gate: a soft, woody pluck.</td></tr>
+</tbody>
+</table>
+
+<h2 id="drum-machine-808">808</h2>
+<p class="modelled-on">Modelled on Roland TR-808</p>
+<p class="modelled">Roland and TR-808 are trademarks of Roland Corporation. They are used only to identify the instrument studied; Robotic Audio is not affiliated with, sponsored or endorsed by Roland.</p>
+<p>The sixteen 808 circuits of the Drum Machine engine: the kick, snare, toms, congas, rimshot, claves, clap, maracas, cowbell, hats and cymbal of an early-1980s analog drum machine.</p>
+
+<h3 id="drum-machine-808-what-it-is">What It Is</h3>
+<p>The 808 was an analog drum machine with every sound made by its own circuit. Its drums are resonant filters rung by a short trigger pulse, so they ring like a struck object and die away: the kick a long, round, nearly pure low tone, the toms and congas shorter and higher. Its metals (hats, cymbal, cowbell) come from six square-wave oscillators at fixed, unrelated frequencies, filtered through band-passes. Little-used on release, it became the sound of hip-hop, electro and much of the dance music that followed; its kick, long and tuned, is still played as a bass.</p>
+<p>The engine computes those circuits: resonators rung by the pulse, the six square oscillators at the machine's own frequencies, filtered noise, and the clap's noise struck three times and then left to tail off. C3 plays each circuit as the machine tuned it.</p>
+
+<h3 id="drum-machine-808-controls">Its Controls</h3>
+<p>The knobs are the engine's five (see <a href="#controls">Drum Machine</a>), named per circuit. In each list below they come in the order Position, Shape, Decay, Color, Accent. Accent makes the trigger louder and drives the circuit harder on every circuit.</p>
+
+<h4 id="drum-machine-808-kick">808 Kick</h4>
+<p>A resonator tuned low, rung by the trigger pulse: the long, round kick. A hard hit bends its pitch up a little at the start and lets it settle, as the circuit's diodes do.</p>
+<dl class="params">
+<dt>Tone</dt><dd>A low-pass after the resonator, from dark (the pure boom) to open (the pulse's edge heard).</dd>
+<dt>Click</dt><dd>How much of the trigger pulse is heard: the click at the start of the note.</dd>
+<dt>Decay</dt><dd>How long it rings, from about 0.1 s to 1.6 s.</dd>
+<dt>Glide</dt><dd>How far a hard hit bends the pitch up before it settles. It works with Accent: at no Accent there is no glide.</dd>
+<dt>Accent</dt><dd>The hit's strength, and with it the glide and the saturation.</dd>
+</dl>
+
+<h4 id="drum-machine-808-snare">808 Snare</h4>
+<p>Two resonators, a low and a high one, for the drum's body, and noise filtered to a band for the snares.</p>
+<dl class="params">
+<dt>Tone</dt><dd>The balance between the low and the high resonator, and a low-pass over all: dull to bright.</dd>
+<dt>Snappy</dt><dd>The level of the snare noise.</dd>
+<dt>Decay</dt><dd>How long both the body and the snares ring.</dd>
+<dt>Body</dt><dd>How long the body rings against the snares: a short, papery snare to a ringing, tonal one.</dd>
+<dt>Accent</dt><dd>The hit's strength.</dd>
+</dl>
+
+<h4 id="drum-machine-808-toms">808 Low Tom, Mid Tom, High Tom</h4>
+<p>A resonator each, from low to high, and a short burst of noise for the stick. The pitch drops a little as the tom settles.</p>
+<dl class="params">
+<dt>Tone</dt><dd>The noise burst's brightness and a low-pass over the whole.</dd>
+<dt>Noise</dt><dd>The level of the noise burst.</dd>
+<dt>Decay</dt><dd>How long it rings, from about 0.1 s to 0.9 s.</dd>
+<dt>Bend</dt><dd>How far the pitch drops as it settles.</dd>
+<dt>Accent</dt><dd>The hit's strength.</dd>
+</dl>
+
+<h4 id="drum-machine-808-congas">808 Low Conga, Mid Conga, High Conga</h4>
+<p>The toms' resonator, tuned higher and shorter, without the noise burst: a pure, tuned knock.</p>
+<dl class="params">
+<dt>Tone</dt><dd>A low-pass over the resonator.</dd>
+<dt>Decay</dt><dd>How long it rings, from about 0.05 s to 0.35 s.</dd>
+<dt>Accent</dt><dd>The hit's strength.</dd>
+</dl>
+<p><strong>Snap</strong> and <strong>Color</strong> do nothing on the congas.</p>
+
+<h4 id="drum-machine-808-rimshot">808 Rimshot</h4>
+<p>Two high resonators rung very briefly, through a high-pass and into saturation: a short, hard click with a pitch.</p>
+<dl class="params">
+<dt>Tone</dt><dd>The high-pass: fuller to thinner.</dd>
+<dt>Decay</dt><dd>How long it rings, a few milliseconds to about 60 ms.</dd>
+<dt>Color</dt><dd>How hard it drives the saturation: rounder to harsher.</dd>
+<dt>Accent</dt><dd>The hit's strength.</dd>
+</dl>
+<p><strong>Snap</strong> does nothing on the rimshot.</p>
+
+<h4 id="drum-machine-808-claves">808 Claves</h4>
+<p>One resonator tuned high and rung briefly: the wooden click.</p>
+<dl class="params">
+<dt>Decay</dt><dd>How long it rings, about 30 ms to 150 ms.</dd>
+<dt>Accent</dt><dd>The hit's strength and saturation.</dd>
+</dl>
+<p><strong>Tone</strong>, <strong>Snap</strong> and <strong>Color</strong> do nothing on the claves.</p>
+
+<h4 id="drum-machine-808-clap">808 Clap</h4>
+<p>Noise through a band-pass, struck three times a few milliseconds apart, then a tail through the same band: many hands at once.</p>
+<dl class="params">
+<dt>Tone</dt><dd>Where the band sits: lower and fuller to higher and thinner.</dd>
+<dt>Bursts</dt><dd>How loud the three bursts are against the tail.</dd>
+<dt>Tail</dt><dd>How long the tail lasts, from about 80 ms to 0.6 s.</dd>
+<dt>Spacing</dt><dd>How far apart the bursts are: tight to loose.</dd>
+<dt>Accent</dt><dd>The hit's strength.</dd>
+</dl>
+
+<h4 id="drum-machine-808-maracas">808 Maracas</h4>
+<p>A short burst of high-passed noise.</p>
+<dl class="params">
+<dt>Tone</dt><dd>Where the high-pass sits: fuller to finer.</dd>
+<dt>Grit</dt><dd>The noise's level.</dd>
+<dt>Decay</dt><dd>How long it lasts, from about 20 ms to 120 ms.</dd>
+<dt>Accent</dt><dd>The hit's strength.</dd>
+</dl>
+<p><strong>Rate</strong> does nothing on the maracas.</p>
+
+<h4 id="drum-machine-808-cowbell">808 Cowbell</h4>
+<p>Two of the square oscillators through a band-pass: a fast drop after the hit, then a ring.</p>
+<dl class="params">
+<dt>Tone</dt><dd>Where the band-pass sits.</dd>
+<dt>Decay</dt><dd>How long the ring lasts, from about 80 ms to 0.6 s.</dd>
+<dt>Accent</dt><dd>The hit's strength.</dd>
+</dl>
+<p><strong>Noise</strong> and <strong>Spread</strong> do nothing on the cowbell.</p>
+
+<h4 id="drum-machine-808-hats-cymbal">808 Closed Hat, Open Hat, Cymbal</h4>
+<p>All six square oscillators at the machine's frequencies, through band-passes and a high-pass. The cymbal has two bands, the upper one dying sooner than the lower.</p>
+<dl class="params">
+<dt>Tone</dt><dd>The filters moved down or up together: darker to brighter metal.</dd>
+<dt>Noise</dt><dd>Noise added to the squares: a hiss under the metal.</dd>
+<dt>Decay</dt><dd>How long it rings: the closed hat about 25 ms to 150 ms, the open hat 0.15 s to 1.2 s, the cymbal 0.5 s to 3 s.</dd>
+<dt>Spread</dt><dd>How far apart the six oscillators' frequencies are pushed: a tighter, more tonal metal to a wider, clangier one.</dd>
+<dt>Accent</dt><dd>The hit's strength and saturation.</dd>
+</dl>
+
+<h3 id="drum-machine-808-how-it-differs">How It Differs</h3>
+<p>The 808's drums ring rather than sweep: compare the <a href="#drum-machine-909">909</a>, whose kick and toms are oscillators swept down in pitch with a hard click. The <a href="#drum-machine-606">606</a> shares the 808's kind of kick and snare, smaller and tighter, with noise hats in place of the six squares. The <a href="#drum-machine-rhythm-box">Rhythm Box</a> is softer and shorter still. Choose the 808 for long, tuned kicks, soft congas and claves, and its square-wave metals.</p>
+
+<h3 id="drum-machine-808-starting-points">Starting Points and Presets</h3>
+<p>The 808 circuits have no starting points of their own and no factory preset uses them yet: each circuit at C3 with the knobs in the middle is the machine as set.</p>
+
+<h3 id="drum-machine-808-tips">Tips</h3>
+<ul>
+<li>For a long, tuned bass kick, raise Decay on the 808 Kick, keep Tone low and play it down the keys.</li>
+<li>Glide only works with Accent: route velocity to Accent for a drop on the hard notes only.</li>
+<li>An LFO on Spread moves an open hat or the cymbal from tonal to clangy as it rings.</li>
+</ul>
+
+<h2 id="drum-machine-909">909</h2>
+<p class="modelled-on">Modelled on Roland TR-909</p>
+<p class="modelled">Roland and TR-909 are trademarks of Roland Corporation. They are used only to identify the instrument studied; Robotic Audio is not affiliated with, sponsored or endorsed by Roland.</p>
+<p>The eleven 909 circuits of the Drum Machine engine: kick, snare, three toms, rimshot, clap, closed and open hats, crash and ride.</p>
+
+<h3 id="drum-machine-909-what-it-is">What It Is</h3>
+<p>The 909 followed the 808 and made its drums differently: its kick, snare and toms are oscillators whose pitch sweeps down fast from high to their note, with a hard click on top, so they punch rather than ring. Its hats and cymbals were short recordings of real metal, stored at a low resolution, which gives them their grainy edge. It became the drum machine of house and techno.</p>
+<p>The engine computes the swept oscillators (triangles shaped towards a sine) and their click, the snare's noise, and the clap's noise struck four times. For the hats and cymbals it makes a metal of six square oscillators and then steps it to the machine's 6-bit resolution and rate, so they keep the grain of the originals. C3 plays each circuit as the machine tuned it.</p>
+
+<h3 id="drum-machine-909-controls">Its Controls</h3>
+<p>The knobs are the engine's five (see <a href="#controls">Drum Machine</a>), named per circuit, listed below in the order Position, Shape, Decay, Color, Accent.</p>
+
+<h4 id="drum-machine-909-kick">909 Kick</h4>
+<p>A triangle shaped towards a sine, its pitch swept down from high to its note, and a click.</p>
+<dl class="params">
+<dt>Sweep</dt><dd>How high the sweep starts: a soft thud to a hard, pitched punch.</dd>
+<dt>Attack</dt><dd>The click at the start of the note.</dd>
+<dt>Decay</dt><dd>How long it lasts, from about 0.2 s to 1.2 s.</dd>
+<dt>Bend Time</dt><dd>How fast the sweep falls to the note: a snap to a slower drop.</dd>
+<dt>Drive</dt><dd>The hit's strength and how hard it drives the saturation.</dd>
+</dl>
+
+<h4 id="drum-machine-909-snare">909 Snare</h4>
+<p>Two triangles bending down into their pitches for the body, and noise through a low-pass and a high-pass for the snares.</p>
+<dl class="params">
+<dt>Tone</dt><dd>The snare noise's low-pass: darker to brighter snares.</dd>
+<dt>Snappy</dt><dd>The level of the snare noise.</dd>
+<dt>Decay</dt><dd>How long the body and the snares last.</dd>
+<dt>Bend</dt><dd>How far and how long the body bends down into its pitch.</dd>
+<dt>Accent</dt><dd>The hit's strength.</dd>
+</dl>
+
+<h4 id="drum-machine-909-toms">909 Low Tom, Mid Tom, High Tom</h4>
+<p>A triangle bending down into its pitch, with a little noise, mostly heard as it is.</p>
+<dl class="params">
+<dt>Tone</dt><dd>A low-pass over the noise and a part of the body.</dd>
+<dt>Noise</dt><dd>The noise's level.</dd>
+<dt>Decay</dt><dd>How long it lasts, from about 0.15 s to 0.9 s.</dd>
+<dt>Bend</dt><dd>How far the pitch falls at the start.</dd>
+<dt>Accent</dt><dd>The hit's strength.</dd>
+</dl>
+
+<h4 id="drum-machine-909-rimshot">909 Rimshot</h4>
+<p>Three high resonators rung very briefly, through a high-pass and into saturation: brighter than the <a href="#drum-machine-808-rimshot">808's</a>, which has two.</p>
+<dl class="params">
+<dt>Tone</dt><dd>The high-pass: fuller to thinner.</dd>
+<dt>Decay</dt><dd>How long it rings, a few milliseconds to about 60 ms.</dd>
+<dt>Color</dt><dd>How hard it drives the saturation.</dd>
+<dt>Accent</dt><dd>The hit's strength.</dd>
+</dl>
+<p><strong>Snap</strong> does nothing on the rimshot.</p>
+
+<h4 id="drum-machine-909-clap">909 Clap</h4>
+<p>Noise through a band-pass, struck four times close together, then a tail.</p>
+<dl class="params">
+<dt>Tone</dt><dd>Where the band sits.</dd>
+<dt>Bursts</dt><dd>How loud the bursts are against the tail.</dd>
+<dt>Tail</dt><dd>How long the tail lasts, from about 80 ms to 0.6 s.</dd>
+<dt>Spacing</dt><dd>How far apart the bursts are.</dd>
+<dt>Accent</dt><dd>The hit's strength.</dd>
+</dl>
+
+<h4 id="drum-machine-909-hats-cymbals">909 Closed Hat, Open Hat, Crash, Ride</h4>
+<p>Six square oscillators at a metal's frequencies, through band-passes and a high-pass, then stepped to 6 bits at the machine's rate. The crash and ride have two bands, the upper dying sooner.</p>
+<dl class="params">
+<dt>Tone</dt><dd>The filters moved down or up together.</dd>
+<dt>Noise</dt><dd>Noise added under the metal.</dd>
+<dt>Decay</dt><dd>How long it rings: the closed hat about 25 ms to 150 ms, the open hat 0.15 s to 1.2 s, the crash 0.5 s to 3 s, the ride 0.8 s to 4 s.</dd>
+<dt>Spread</dt><dd>How far apart the oscillators' frequencies are pushed.</dd>
+<dt>Accent</dt><dd>The hit's strength.</dd>
+</dl>
+
+<h3 id="drum-machine-909-how-it-differs">How It Differs</h3>
+<p>Where the <a href="#drum-machine-808">808</a> rings, the 909 sweeps and clicks: a shorter, harder kick that cuts through a mix, a brighter snare and grainy metals. The <a href="#drum-machine-hex-pad">Hex Pad</a> kick and snare work the same way with a wider sweep. Choose the 909 for punchy four-to-the-floor kicks, its claps and its ride.</p>
+
+<h3 id="drum-machine-909-starting-points">Starting Points and Presets</h3>
+<p>The 909 circuits have no starting points of their own and no factory preset uses them yet.</p>
+
+<h3 id="drum-machine-909-tips">Tips</h3>
+<ul>
+<li>Sweep and Bend Time together set the kick's punch: a high Sweep with a short Bend Time is the hard click; a lower Sweep with a longer Bend Time is a softer boom.</li>
+<li>The ride's long Decay with a slow LFO on Tone keeps a held ride moving.</li>
+<li>Route velocity to Drive on the kick for harder, louder accents.</li>
+</ul>
+
+<h2 id="drum-machine-rhythm-box">Rhythm Box</h2>
+<p class="modelled-on">Modelled on Roland CR-78</p>
+<p class="modelled">Roland and CR-78 are trademarks of Roland Corporation. They are used only to identify the instrument studied; Robotic Audio is not affiliated with, sponsored or endorsed by Roland.</p>
+<p>The nine Rhythm Box circuits of the Drum Machine engine: kick, snare, conga, bongo, hat, cymbal, guiro, tambourine and metal beat.</p>
+
+<h3 id="drum-machine-rhythm-box-what-it-is">What It Is</h3>
+<p>The Rhythm Box is a preset rhythm machine of the late 1970s, made to accompany a player with its own patterns, and one of the first to be programmable. Its sounds are softer and shorter than the later machines': gentle resonators for the drums, and gated noise for its small percussion, the guiro's scrape and the tambourine's jingles. It is heard on pop and new-wave records of its time.</p>
+<p>The engine computes its softer resonators, its noise hats, a guiro whose teeth are each a burst of noise, slowing as the scrape goes on, and a tambourine whose jingles strike again and again. C3 plays each circuit as the machine tuned it.</p>
+
+<h3 id="drum-machine-rhythm-box-controls">Its Controls</h3>
+<p>The knobs are the engine's five (see <a href="#controls">Drum Machine</a>), named per circuit, listed below in the order Position, Shape, Decay, Color, Accent.</p>
+
+<h4 id="drum-machine-rhythm-box-kick">Rhythm Box Kick</h4>
+<p>A resonator rung by the trigger pulse, higher, shorter and darker than the <a href="#drum-machine-808-kick">808's</a>.</p>
+<dl class="params">
+<dt>Tone</dt><dd>A low-pass after the resonator.</dd>
+<dt>Click</dt><dd>The trigger pulse's click.</dd>
+<dt>Decay</dt><dd>How long it rings, from about 0.08 s to 0.45 s.</dd>
+<dt>Glide</dt><dd>How far a hard hit bends the pitch up; it works with Accent, and bends half as far as the 808's.</dd>
+<dt>Accent</dt><dd>The hit's strength.</dd>
+</dl>
+
+<h4 id="drum-machine-rhythm-box-snare">Rhythm Box Snare</h4>
+<p>Two resonators close together and a band of noise set higher than the 808's.</p>
+<dl class="params">
+<dt>Tone</dt><dd>The balance of the two resonators and a low-pass over all.</dd>
+<dt>Snappy</dt><dd>The level of the snare noise.</dd>
+<dt>Decay</dt><dd>How long the body and the snares ring.</dd>
+<dt>Body</dt><dd>How long the body rings against the snares.</dd>
+<dt>Accent</dt><dd>The hit's strength.</dd>
+</dl>
+
+<h4 id="drum-machine-rhythm-box-conga-bongo">Rhythm Box Conga, Rhythm Box Bongo</h4>
+<p>A resonator each, the bongo higher: a pure, tuned knock.</p>
+<dl class="params">
+<dt>Tone</dt><dd>A low-pass over the resonator.</dd>
+<dt>Decay</dt><dd>How long it rings, from about 0.05 s to 0.35 s.</dd>
+<dt>Accent</dt><dd>The hit's strength.</dd>
+</dl>
+<p><strong>Snap</strong> and <strong>Color</strong> do nothing on the conga and bongo.</p>
+
+<h4 id="drum-machine-rhythm-box-hat-cymbal">Rhythm Box Hat, Rhythm Box Cymbal</h4>
+<p>Noise through a band-pass and a high-pass, with two square oscillators for a touch of metal.</p>
+<dl class="params">
+<dt>Tone</dt><dd>The filters moved down or up together.</dd>
+<dt>Noise</dt><dd>The noise's level.</dd>
+<dt>Decay</dt><dd>How long it rings: the hat about 20 ms to 120 ms, the cymbal 0.4 s to 2.5 s.</dd>
+<dt>Spread</dt><dd>How much of the two square oscillators is heard: plain noise to a metallic ring.</dd>
+<dt>Accent</dt><dd>The hit's strength.</dd>
+</dl>
+
+<h4 id="drum-machine-rhythm-box-guiro">Rhythm Box Guiro</h4>
+<p>The scrape: a burst of band-passed noise on every tooth, the teeth slowing as the scrape goes on.</p>
+<dl class="params">
+<dt>Tone</dt><dd>Where the band sits.</dd>
+<dt>Grit</dt><dd>The noise's level.</dd>
+<dt>Decay</dt><dd>How long the scrape lasts, from about 0.1 s to 0.45 s.</dd>
+<dt>Rate</dt><dd>How many teeth a second, about 18 to 36, also following the key.</dd>
+<dt>Accent</dt><dd>The hit's strength.</dd>
+</dl>
+
+<h4 id="drum-machine-rhythm-box-tambourine">Rhythm Box Tambourine</h4>
+<p>The jingles: high-passed noise struck again and again at uneven moments.</p>
+<dl class="params">
+<dt>Tone</dt><dd>Where the high-pass sits.</dd>
+<dt>Grit</dt><dd>The noise's level.</dd>
+<dt>Decay</dt><dd>How long the shake lasts, from about 0.12 s to 0.6 s.</dd>
+<dt>Rate</dt><dd>How often the jingles strike, about 40 to 90 times a second.</dd>
+<dt>Accent</dt><dd>The hit's strength.</dd>
+</dl>
+
+<h4 id="drum-machine-rhythm-box-metal-beat">Rhythm Box Metal Beat</h4>
+<p>Three square oscillators through a band-pass: a short, bright metallic tick.</p>
+<dl class="params">
+<dt>Tone</dt><dd>Where the band-pass sits.</dd>
+<dt>Noise</dt><dd>Noise added to the squares.</dd>
+<dt>Decay</dt><dd>How long it rings, from about 30 ms to 160 ms.</dd>
+<dt>Accent</dt><dd>The hit's strength.</dd>
+</dl>
+<p><strong>Spread</strong> does nothing on the metal beat.</p>
+
+<h3 id="drum-machine-rhythm-box-how-it-differs">How It Differs</h3>
+<p>The Rhythm Box is the gentlest of the machines: shorter, darker drums than the <a href="#drum-machine-808">808</a>, and the only one with a guiro, a tambourine and a metal beat. Choose it for light, dry patterns and for small percussion that moves (the guiro's and tambourine's Rate).</p>
+
+<h3 id="drum-machine-rhythm-box-starting-points">Starting Points and Presets</h3>
+<p>The Rhythm Box circuits have no starting points of their own and no factory preset uses them yet.</p>
+
+<h3 id="drum-machine-rhythm-box-tips">Tips</h3>
+<ul>
+<li>The guiro's Rate follows the key too: play it higher for a faster scrape.</li>
+<li>A long Decay on the tambourine with Rate low turns it into a slow shake.</li>
+<li>For a small kit in one patch, put the Kick, Hat and Metal Beat on three layers with key ranges of their own.</li>
+</ul>
+
+<h2 id="drum-machine-606">606</h2>
+<p class="modelled-on">Modelled on Roland TR-606</p>
+<p class="modelled">Roland and TR-606 are trademarks of Roland Corporation. They are used only to identify the instrument studied; Robotic Audio is not affiliated with, sponsored or endorsed by Roland.</p>
+<p>The seven 606 circuits of the Drum Machine engine: kick, snare, two toms, closed and open hats, and cymbal.</p>
+
+<h3 id="drum-machine-606-what-it-is">What It Is</h3>
+<p>The 606 was a small, battery-powered analog drum machine made as a companion to a bass-line synthesizer, with a short list of sounds. Its drums are built like the 808's, resonators rung by a pulse, but smaller and tighter; its hats and cymbal are bright filtered noise. Its thin, crisp hats became a staple of acid, electro and industrial music.</p>
+<p>The engine computes its resonators and its noise metals, with a faint pair of square oscillators under the noise. C3 plays each circuit as the machine tuned it.</p>
+
+<h3 id="drum-machine-606-controls">Its Controls</h3>
+<p>The knobs are the engine's five (see <a href="#controls">Drum Machine</a>), named per circuit, listed below in the order Position, Shape, Decay, Color, Accent.</p>
+
+<h4 id="drum-machine-606-kick">606 Kick</h4>
+<p>A resonator rung by the trigger pulse, higher and shorter than the <a href="#drum-machine-808-kick">808's</a>, with a brighter range of tone.</p>
+<dl class="params">
+<dt>Tone</dt><dd>A low-pass after the resonator, from dark to bright.</dd>
+<dt>Click</dt><dd>The trigger pulse's click.</dd>
+<dt>Decay</dt><dd>How long it rings, from about 0.08 s to 0.7 s.</dd>
+<dt>Glide</dt><dd>How far a hard hit bends the pitch up; it works with Accent, and bends half as far as the 808's.</dd>
+<dt>Accent</dt><dd>The hit's strength.</dd>
+</dl>
+
+<h4 id="drum-machine-606-snare">606 Snare</h4>
+<p>Two resonators and a band of noise.</p>
+<dl class="params">
+<dt>Tone</dt><dd>The balance of the two resonators and a low-pass over all.</dd>
+<dt>Snappy</dt><dd>The level of the snare noise.</dd>
+<dt>Decay</dt><dd>How long the body and the snares ring.</dd>
+<dt>Body</dt><dd>How long the body rings against the snares.</dd>
+<dt>Accent</dt><dd>The hit's strength.</dd>
+</dl>
+
+<h4 id="drum-machine-606-toms">606 Low Tom, 606 High Tom</h4>
+<p>A resonator each and a burst of noise; the pitch drops a little as the tom settles.</p>
+<dl class="params">
+<dt>Tone</dt><dd>The noise burst's brightness and a low-pass over the whole.</dd>
+<dt>Noise</dt><dd>The level of the noise burst.</dd>
+<dt>Decay</dt><dd>How long it rings, from about 0.1 s to 0.9 s.</dd>
+<dt>Bend</dt><dd>How far the pitch drops as it settles.</dd>
+<dt>Accent</dt><dd>The hit's strength.</dd>
+</dl>
+
+<h4 id="drum-machine-606-hats-cymbal">606 Closed Hat, Open Hat, Cymbal</h4>
+<p>Noise through a band-pass and a high-pass, with two square oscillators under it.</p>
+<dl class="params">
+<dt>Tone</dt><dd>The filters moved down or up together.</dd>
+<dt>Noise</dt><dd>The noise's level.</dd>
+<dt>Decay</dt><dd>How long it rings: the closed hat about 20 ms to 120 ms, the open hat 0.15 s to 0.9 s, the cymbal 0.4 s to 2.5 s.</dd>
+<dt>Spread</dt><dd>How much of the two square oscillators is heard: plain noise to a metallic ring.</dd>
+<dt>Accent</dt><dd>The hit's strength.</dd>
+</dl>
+
+<h3 id="drum-machine-606-how-it-differs">How It Differs</h3>
+<p>The 606 is the <a href="#drum-machine-808">808</a>'s kind of kit made small: a shorter, brighter kick and hats of noise rather than six squares, so they are crisper and less tonal. The <a href="#drum-machine-rhythm-box">Rhythm Box</a>'s hat and cymbal are made the same way. Choose the 606 for tight, busy hat patterns and small kicks that leave room for a bass line.</p>
+
+<h3 id="drum-machine-606-starting-points">Starting Points and Presets</h3>
+<p>The 606 circuits have no starting points of their own and no factory preset uses them yet.</p>
+
+<h3 id="drum-machine-606-tips">Tips</h3>
+<ul>
+<li>Velocity routed to Accent on the closed hat gives the accented sixteenths of an acid line.</li>
+<li>Spread at 0 gives the plainest noise hat; raise it for a hint of metal.</li>
+<li>Put a 606 Kick on a layer under an acid bass layer for a small kick that follows the bass.</li>
+</ul>
+
+<h2 id="drum-machine-hex-pad">Hex Pad</h2>
+<p class="modelled-on">Modelled on Simmons SDS-V</p>
+<p class="modelled">Simmons and SDS-V are trademarks of their respective owners. They are used only to identify the instrument studied; Robotic Audio is not affiliated with, sponsored or endorsed by them.</p>
+<p>The three Hex Pad circuits of the Drum Machine engine: kick, snare and tom.</p>
+
+<h3 id="drum-machine-hex-pad-what-it-is">What It Is</h3>
+<p>The Hex Pad is an electronic drum kit of the early 1980s, played with sticks on hexagonal pads, each pad triggering a module of analog circuits. Its sound is an oscillator swept down in pitch and mixed with filtered noise, and its toms, with their long, deep pitch dive, defined the electronic drums of the decade's pop records.</p>
+<p>The engine computes the swept oscillator and its noise. The kick and snare work like the <a href="#drum-machine-909">909</a>'s, with a wider sweep; the tom is a saw through a low-pass, its pitch falling far, for longer as Decay rises. C3 plays each circuit as the kit tuned it.</p>
+
+<h3 id="drum-machine-hex-pad-controls">Its Controls</h3>
+<p>The knobs are the engine's five (see <a href="#controls">Drum Machine</a>), named per circuit, listed below in the order Position, Shape, Decay, Color, Accent.</p>
+
+<h4 id="drum-machine-hex-pad-kick">Hex Pad Kick</h4>
+<p>A triangle shaped towards a sine, swept down from high to its note, three times as wide as the 909's sweep, and a click.</p>
+<dl class="params">
+<dt>Sweep</dt><dd>How high the sweep starts.</dd>
+<dt>Attack</dt><dd>The click at the start of the note.</dd>
+<dt>Decay</dt><dd>How long it lasts, from about 0.2 s to 1.2 s.</dd>
+<dt>Bend Time</dt><dd>How fast the sweep falls to the note.</dd>
+<dt>Drive</dt><dd>The hit's strength and how hard it drives the saturation.</dd>
+</dl>
+
+<h4 id="drum-machine-hex-pad-snare">Hex Pad Snare</h4>
+<p>Two triangles bending down into their pitches, and noise for the snares, with more of the low noise kept than on the 909.</p>
+<dl class="params">
+<dt>Tone</dt><dd>The snare noise's low-pass.</dd>
+<dt>Snappy</dt><dd>The level of the snare noise.</dd>
+<dt>Decay</dt><dd>How long the body and the snares last.</dd>
+<dt>Bend</dt><dd>How far and how long the body bends into its pitch.</dd>
+<dt>Accent</dt><dd>The hit's strength.</dd>
+</dl>
+
+<h4 id="drum-machine-hex-pad-tom">Hex Pad Tom</h4>
+<p>A saw through a low-pass, with noise, its pitch diving from far above.</p>
+<dl class="params">
+<dt>Tone</dt><dd>The low-pass: a dark thud to a bright, buzzing tom.</dd>
+<dt>Noise</dt><dd>The noise's level.</dd>
+<dt>Decay</dt><dd>How long it lasts, from about 0.15 s to 0.9 s, and how long the dive takes.</dd>
+<dt>Bend</dt><dd>How far the pitch dives: from a little to several times the note.</dd>
+<dt>Accent</dt><dd>The hit's strength.</dd>
+</dl>
+
+<h3 id="drum-machine-hex-pad-how-it-differs">How It Differs</h3>
+<p>The Hex Pad's tom is the only one made of a saw through a filter, with a dive far deeper than the <a href="#drum-machine-808-toms">808</a>, <a href="#drum-machine-909-toms">909</a> or <a href="#drum-machine-606-toms">606</a> toms. Its kick and snare are the 909's with a wider sweep. Choose it for the long, falling electronic tom and for kicks with more pitch movement.</p>
+
+<h3 id="drum-machine-hex-pad-starting-points">Starting Points and Presets</h3>
+<p>The Hex Pad circuits have no starting points of their own and no factory preset uses them yet.</p>
+
+<h3 id="drum-machine-hex-pad-tips">Tips</h3>
+<ul>
+<li>Play the Hex Pad Tom down the keys for a tom fill; Bend high with a long Decay gives the full dive.</li>
+<li>A chorus or a short reverb on the layer adds the space these kits were usually heard in.</li>
+</ul>
+
+<h2 id="drum-machine-west-coast">West Coast</h2>
+<p class="modelled-on">Modelled on Buchla's low-pass gate</p>
+<p class="modelled">Buchla is a trademark of its owner. It is used only to identify the instrument studied; Robotic Audio is not affiliated with, sponsored or endorsed by its owner.</p>
+<p>The two West Coast circuits of the Drum Machine engine: bongo and wood.</p>
+
+<h3 id="drum-machine-west-coast-what-it-is">What It Is</h3>
+<p>West Coast modular synthesizers shape their sounds with a low-pass gate: a filter and an amplifier in one, opened by a light shining on a light-dependent resistor (a vactrol). Struck with a short pulse, the gate opens at once and closes slowly, fast at first and then lingering, so whatever passes through it sounds bright and loud for an instant and then dark and quiet: a soft, woody pluck often called the "bongo".</p>
+<p>The engine computes that gate on an oscillator: a sine for the bongo, a triangle tuned higher for the wood. The strike also rings a band-pass at twice the pitch for the knock of the hit. C3 plays each circuit at its own pitch. For a low-pass gate on any layer, after any engine, see <a href="envelopes.html">Envelopes and the Low-Pass Gate</a>.</p>
+
+<h3 id="drum-machine-west-coast-controls">Its Controls</h3>
+<p>Both circuits name the knobs the same way, in the order Position, Shape, Decay, Color, Accent (see <a href="#controls">Drum Machine</a>):</p>
+<dl class="params">
+<dt>Tone</dt><dd>How far the gate opens: a muted, dark pluck to a bright one.</dd>
+<dt>Strike</dt><dd>The ring of the strike: how loud and how sharply tuned the knock is.</dd>
+<dt>Decay</dt><dd>How long the gate takes to close: both its fast part (about 20 ms to 0.25 s) and its slow tail.</dd>
+<dt>Vactrol</dt><dd>How long the slow tail lingers against the fast part: a short knock to a pluck that hangs on.</dd>
+<dt>Accent</dt><dd>The hit's strength.</dd>
+</dl>
+
+<h4 id="drum-machine-west-coast-bongo">West Coast Bongo</h4>
+<p>A sine through the gate: the round, hollow pluck.</p>
+
+<h4 id="drum-machine-west-coast-wood">West Coast Wood</h4>
+<p>A triangle, a little over an octave higher, through the gate: a brighter, harder knock, like a wood block.</p>
+
+<h3 id="drum-machine-west-coast-how-it-differs">How It Differs</h3>
+<p>The West Coast circuits are the only ones in the menu that are not drums from a drum machine: they are a synthesizer's pluck. They are pitched, so they play melodies as readily as hits. Compared with the layer's own low-pass gate, they are a complete sound in one circuit, with the strike's ring built in. For melodic struck sounds with more body, see <a href="mallets.html">Mallets</a>.</p>
+
+<h3 id="drum-machine-west-coast-starting-points">Starting Points and Presets</h3>
+<p>The West Coast circuits have no starting points of their own and no factory preset uses them yet. The <strong>Analog</strong> category's gated presets (such as LPG Woodpluck and FM Bongo Gate) make a similar pluck from other engines through the layer's low-pass gate.</p>
+
+<h3 id="drum-machine-west-coast-tips">Tips</h3>
+<ul>
+<li>Play the Bongo in a melody with a short delay for a plucked sequence.</li>
+<li>Route velocity to Tone so harder notes open the gate further, as a harder strike does on the modular.</li>
+<li>Raise Vactrol for a pluck that lingers under chords.</li>
+</ul>
+
+<h2 id="how-it-differs">How It Differs</h2>
+<p>The Drum Machine plays the sounds of drum machines; <a href="drum-model.html">Drum Model</a> plays drums, bars and cymbals as objects that vibrate, with an exciter, a microphone and an EDIT page. Choose the Drum Machine for electronic kits and for kicks and toms tuned as bass lines; choose Drum Model for acoustic drums. FM has percussion starting points of its own (see <a href="fm.html#starting-points">FM</a>).</p>
+
+<h2 id="starting-points">Starting Points and Presets</h2>
+<p>The Drum Machine has no starting points: the circuit menu is its starting point, each circuit as the machine set it at C3 with the knobs in the middle. No factory preset uses it yet.</p>
+
+<h2 id="tips">Tips</h2>
+<ul>
+<li>Play an 808 Kick down the keys for a tuned drum bass; a little Glide with Accent up adds the drop on hard notes.</li>
+<li>Layer a kick under a bass layer with the same key range for a kick on every bass note.</li>
+<li>Drive and a band-pass on the layer turn a hat into a lo-fi click.</li>
+</ul>

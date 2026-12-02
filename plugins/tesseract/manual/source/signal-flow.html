@@ -1,0 +1,26 @@
+<p class="lead">The path a note takes through Tesseract, from the keys to the output, and where each page of the window acts on it.</p>
+
+<h2 id="from-a-key-to-the-output">From a Key to the Output</h2>
+<ol class="steps">
+<li><strong>PLAY.</strong> The notes you play (or the host sends) go first through the note players on the PLAY page: a shared chain for every layer, then each layer's own chain. An arpeggiator, a chord or an Ensemble there turns one key into many notes. With no players, notes pass straight through. See <a href="play-page.html">The PLAY Page</a>.</li>
+<li><strong>Layers.</strong> Each note is offered to the four layers. A layer plays it if it is on, the note is inside its key and velocity range (<a href="layer-mix.html">RANGE</a>), and its Keys setting lets it. Every layer that plays makes its own voice of the note.</li>
+<li><strong>Engine.</strong> In each layer's voice the engine makes the sound: an oscillator, a sample, a modelled instrument. Another layer can modulate it (cross-modulation), and a layer can be sent in series into another layer's filter instead of the mix. See <a href="oscillator.html">The ENGINE Card</a> and <a href="cross-modulation.html">Cross-Modulation and Series Routing</a>.</li>
+<li><strong>Low-pass gate and drive.</strong> The low-pass gate, when on, acts straight after the engine. The layer's Drive saturates the sound before the filters.</li>
+<li><strong>Filters.</strong> Filter 1, then Filter 2, each with its own type. Then the global filter from the GLOBAL page, when it is on. See <a href="filters.html">Filters</a>.</li>
+<li><strong>Amp.</strong> The layer's amp envelope, and the global amp envelope when it is on, shape the note's level. See <a href="envelopes.html">Envelopes and the Low-Pass Gate</a>.</li>
+<li><strong>Layer bus.</strong> The voices of a layer are summed with its Level and Pan, and run through the layer's three insert effects.</li>
+<li><strong>Sends and auxes.</strong> After its inserts, each layer sends to Aux A and Aux B (Send A, Send B). Each aux has two effect slots, a delay and a reverb to begin with, and a return level.</li>
+<li><strong>Master.</strong> The layers and the auxes' returns are summed and run through the master's four insert effects and the Master level. See <a href="mix-page.html">The MIX Page</a>.</li>
+</ol>
+
+<h2 id="modulation">Modulation</h2>
+<p>Modulation acts on the path at every point. Each voice carries its own per-voice modulators (envelopes, LFOs, drawn shapes, random values) and its MIDI sources (velocity, the note, aftertouch, MPE). Global modulators, the macros and the morph pad run once for the whole instrument. The matrix connects any source to any destination: an engine's Position, a filter's cutoff, a value on a model's EDIT page, a player's knob or an effect's parameter. See <a href="modulators.html">Modulators</a> and <a href="matrix.html">The Matrix and Right-Click Routing</a>.</p>
+
+<h2 id="voices-and-polyphony">Voices and Polyphony</h2>
+<p><strong>Voices</strong> on the GLOBAL page sets how many notes sound at once, from 1 to 32. A note uses one voice whatever number of layers it plays. With Voices at 1 the instrument is monophonic, and each layer's Trigger and Glide decide how one note follows another. See <a href="voices.html">Voices, Trigger and Glide</a>.</p>
+
+<h2 id="multis">Multis</h2>
+<p>A Multi plays up to eight complete Tesseract patches as parts, each with its own MIDI channel, key and velocity range, and its own strip on the Multi's mixer. Everything on this page then happens inside each part. See <a href="multi.html">Multis</a>.</p>
+
+<h2 id="silence">Silence</h2>
+<p>A layer that is off, or that no note is playing, costs nothing. Once the last voice has ended and every effect's tail has died away, Tesseract does no work at all until the next note. See <a href="cpu.html">CPU and Memory</a>.</p>

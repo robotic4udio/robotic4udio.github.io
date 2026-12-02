@@ -1,0 +1,80 @@
+<p class="lead">The Sampler engine plays a layer's sample map: recorded sounds spread over the keys and velocities, played as samples, as slices or scrubbed through a stretcher. This page covers the engine on the layer page: its display and its PLAYBACK controls.</p>
+
+<h2 id="choosing">Choosing the Sampler</h2>
+<p>Pick <strong>Sampler</strong> in the ENGINE card's engine menu, in its Samples group (with Granular). Every layer has a sample map of its own; the Sampler and <a href="granular.html">Granular</a> both play it, so switching between the two keeps the samples.</p>
+<p>There are faster ways in:</p>
+<ul>
+  <li>Drop samples from <a href="browser.html">the browser</a> or your file manager on a layer's tab or page. A layer that plays no samples becomes a Sampler and is switched on.</li>
+  <li>Drop one short sound (under 4 s) on an empty layer: Tesseract makes a playable instrument of it at once, pitched, spread over the keys and sustained. See <a href="auto-sampler.html#one-shot-instruments">One-Shot Instruments</a>.</li>
+  <li>Render a layer or the whole patch into samples with <a href="resample.html">RESAMPLE</a>.</li>
+  <li>Record another instrument note by note with the <a href="auto-sampler.html">auto-sampler</a>.</li>
+</ul>
+<p>Samples you drop or choose are copied into your Samples folder (beside your user presets), so a patch keeps finding them when the originals move. A set of samples gets a folder of its own there.</p>
+
+<h2 id="display">The Display</h2>
+<p>While the layer plays the Sampler, the ENGINE card's display shows the take the newest note plays:</p>
+<figure><img src="images/sampler.jpg" alt="A Sampler layer: the display showing Cello Haze's waveform with its start and play head, the PLAY keys, the knobs and the ENDS keys"><figcaption>A Sampler layer playing Cello Haze: its take in the display, PLAYBACK's PLAY keys, knobs and ENDS keys.</figcaption></figure>
+<ul>
+  <li>Its whole sample as a waveform, with the part that plays (Start to End) lit.</li>
+  <li>Its fades, and its loop shaded. <em>LOOP (WHOLE)</em> marks a take that has no loop of its own but loops whole because ENDS is set to LOOP.</li>
+  <li>Its slices, fainter where they crowd. In SLICES and LOOP the slice playing is lit, and the top right reads e.g. <em>SLICES 3/8</em>.</li>
+  <li>A triangle under the waveform at Start, and a dashed line at Position as the newest voice scrubs it.</li>
+  <li>The play head as a lit scanline while the take sounds.</li>
+  <li>The take's root key and name in its title, and at the right how it ends (ONE-SHOT, GATE or LOOP) in NORMAL.</li>
+</ul>
+<p>The display follows the newest note. Before any note has played, while the map is empty, or after the map has changed (unless the same place still holds the same sample), it shows the compact map instead: the zones over the keys. Double-click the display, or click <strong>EDIT MAP</strong> in the card's title, to open <a href="sample-map.html">the sample map editor</a>.</p>
+
+<h2 id="playback">PLAYBACK</h2>
+<p>In the Sampler, the knobs beside the display are a PLAYBACK section: the PLAY keys along the top, two rows of knobs, and the ENDS keys along the bottom. Controls that NORMAL does not use are dimmed; they stay editable and are heard once a slice mode is on.</p>
+
+<h3 id="play-keys">The PLAY Keys</h3>
+<p>The PLAY keys choose how the Sampler plays its takes (the host parameter Slice Mode). <a href="sampler-playback.html">Slices, Loops and Scrub</a> describes each mode in depth.</p>
+<dl class="params">
+  <dt>NORMAL</dt><dd>The takes played as samples, each from its Start at the key's pitch, ending as ENDS says.</dd>
+  <dt>SLICES</dt><dd>A slice a key from C1 (MIDI note 36), each at its own pitch, its speed and pitch apart through the stretcher.</dd>
+  <dt>LOOP</dt><dd>The take round and round in time with the song, from the slice that <strong>Slice</strong> sets, its speed and pitch apart.</dd>
+  <dt>SCRUB</dt><dd>The whole take at the note's pitch, its head where <strong>Position</strong> puts it. <strong>Smooth</strong> glides it there; Speed 0 holds it.</dd>
+  <dt>STRETCH / TAPE</dt><dd>At the right of the row. It is lit while SLICES, LOOP or SCRUB plays through the stretcher, which keeps speed and pitch apart. Click it for tape: the pitch follows the speed, and the key reads TAPE. Click again for the stretcher. Dimmed in NORMAL.</dd>
+</dl>
+
+<h3 id="knobs">The Knobs</h3>
+<dl class="params">
+  <dt>Start</dt><dd>Where each note begins in its take, from its start to its end. The triangle under the display marks it. Taken at each note's start, so modulation by velocity or a random value gives every note its own start. <span class="range">0–100 %</span></dd>
+  <dt>Position</dt><dd>SCRUB's place in the take (the dashed line), from its start to its end. In SLICES and LOOP it offsets the head. <span class="range">0–100 %</span></dd>
+  <dt>Speed</dt><dd>How fast SLICES, LOOP and SCRUB read the take: 1 is its own speed (or the song's, with SYNC), 0 freezes it, below 0 plays backwards. <span class="range">−2 to 2</span></dd>
+  <dt>Pitch</dt><dd>Semitones on top of the key's, the speed kept (the stretcher's Stretch Pitch). <span class="range">−24 to +24 st</span></dd>
+  <dt>Slice</dt><dd>The slice LOOP starts from. Moved while it plays, the loop jumps there in time. Dimmed outside LOOP. <span class="range">1–64</span></dd>
+  <dt>Smooth</dt><dd>Shown in Slice's place in SCRUB: how long the head takes to follow Position, so a jump glides there without a click. <span class="range">1 ms – 2 s, default 50 ms</span></dd>
+  <dt>Release</dt><dd>How long gate takes and loops fade after their key is let go, under the layer's amp envelope. <span class="range">20 ms – 4 s</span></dd>
+  <dt>Oct, Semi, Fine</dt><dd>The layer's tuning, as on every engine.</dd>
+  <dt>Drive</dt><dd>The layer's drive before its filters, as on every engine (<a href="filters.html">Filters</a>).</dd>
+</dl>
+
+<h3 id="ends-keys">The ENDS Keys</h3>
+<p>The ENDS keys set how the Sampler's notes end over every zone at once (the host parameter Note End), without changing the map. They act in NORMAL only: the slice modes and SCRUB end with the layer's amp envelope, so ENDS is dimmed there. Click a lit key again to go back to MAPPED.</p>
+<dl class="params">
+  <dt>MAPPED</dt><dd>Each zone ends as the map sets it: its own One Shot or Gate and its own loop.</dd>
+  <dt>ONE-SHOT</dt><dd>Every take plays to its end whatever the key does. The amp envelope lets go once the take has ended, so the layer rings out.</dd>
+  <dt>GATE</dt><dd>Every take fades over Release when its key is let go.</dd>
+  <dt>LOOP</dt><dd>Every take is held while its key is: its own loop where it has one, else its whole part looped with a short crossfade.</dd>
+  <dt>HQ</dt><dd>At the right of the row, shown in SCRUB: Stretch Quality High, for smoother scrubbing and far stretches at about half as much CPU again. Off is Fast.</dd>
+</dl>
+
+<h2 id="one-take">One Take a Note</h2>
+<p>The Sampler has no unison: one take a note. Unison, Detune and Spread are hidden while a layer plays it. Velocity picks the takes (each zone has a velocity range); how loud a note plays is the layer's <strong>Velocity</strong> knob in the MIX card (<a href="layer-mix.html">MIX, RANGE and OUTPUT</a>).</p>
+<p>The layer's filters, envelopes, drive, low-pass gate, cross-modulation and effects all work on the Sampler as on any engine. With the amp envelope switched off, a layer holds the sound as it comes; set ENDS to ONE-SHOT for drums and hits so they play out past the key.</p>
+
+<h2 id="modulation">The Sampler on the Matrix</h2>
+<p>Right-click Start, Position, Speed, Pitch or Slice to route a modulation source to it; each is also listed under the layer in the matrix's destinations while the layer plays the Sampler. A ring round the knob shows the newest note's reach. See <a href="matrix.html">The Matrix and Right-Click Routing</a>.</p>
+<ul>
+  <li>Start is read when a note begins. Random to Start gives every note a different place in the take; Velocity to Start plays harder notes further in.</li>
+  <li>Position moves SCRUB's head continuously: an LFO or a drawn envelope on it scans the take while the note holds.</li>
+  <li>Slice moved by a step sequencer or a random source jumps LOOP from slice to slice in time.</li>
+</ul>
+<h2 id="tips">Tips</h2>
+<ul>
+  <li>A drum loop: drop it, choose SLICES, and play the slices from C1 up. TOOLS in the map finds the slices at the hits; Tesseract also finds them itself the first time a take without slices is sliced.</li>
+  <li>A loop in time: choose LOOP, set the take's Beats in the map's SOUND tab and keep SYNC on. Speed 1 then plays it at the song's tempo, whatever key you hold.</li>
+  <li>A pad from any sound: choose SCRUB, set Speed to 0 and move Position with an LFO or by hand.</li>
+  <li>For a layer of only resampled or auto-sampled takes, keep Filter 1 off and the amp envelope fast, as RESAMPLE leaves it, so the takes play as recorded.</li>
+</ul>

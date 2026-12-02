@@ -1,0 +1,31 @@
+<p class="lead">Each layer has an amp envelope, which shapes every note's level, and a filter envelope, which moves Filter 1's cutoff. The low-pass gate can take the amp envelope's place as a vactrol's natural decay.</p>
+
+<h2 id="amp-envelope">AMP ENVELOPE</h2>
+<p>The card's cube switches the envelope on and off. The graph shows attack, decay, sustain and release; drag its points, or turn the knobs under it. A dot shows where the newest note is.</p>
+<dl class="params">
+<dt>A</dt><dd>Attack: how long the note takes to rise to full level. <span class="range">0.5 ms – 20 s, 3 ms to start</span></dd>
+<dt>D</dt><dd>Decay: how long it takes to fall to the sustain level. <span class="range">0.5 ms – 20 s, 0.6 s to start</span></dd>
+<dt>S</dt><dd>Sustain: the level held while the key is down. <span class="range">0–100 %, 80 % to start</span></dd>
+<dt>R</dt><dd>Release: how long the note takes to fade after the key is let go. <span class="range">0.5 ms – 20 s, 0.3 s to start</span></dd>
+</dl>
+<h3 id="amp-envelope-off">With the Amp Envelope Off</h3>
+<p>Switched off, the envelope stops shaping the sound: the note sounds as the engine makes it. A physical model then rings out by itself as the real instrument does: let go of a key and the model's own release happens (the dampers fall, the bow lifts, the breath stops), and the note ends when the model has fallen silent. An oscillator (or the Organ) stops within 5 ms of the key coming up. Most physical presets and starting points switch the amp envelope off for this reason. Turn it on to impose a shape a real instrument doesn't have.</p>
+<p>A Sampler layer whose release is at its longest (20 s) lets its samples play out as recorded after the key is let go.</p>
+
+<h2 id="filter-envelope">FILTER ENVELOPE</h2>
+<p>The same four stages and ranges, with its own cube. It moves Filter 1's cutoff by as many octaves as the FILTER card's <strong>ENV</strong> knob says, up or down. It starts as a quick pluck: attack 3 ms, decay 0.5 s, sustain 0, release 0.3 s. Switched off, it moves nothing and the filters stay at their cutoffs.</p>
+<p>Both envelopes are also modulation sources ("A Amp Env", "A Filter Env") for anything on the matrix. For further envelopes of any shape, use the modulator slots. See <a href="modulators.html">Modulators</a>.</p>
+
+<h2 id="low-pass-gate">The Low-Pass Gate</h2>
+<p><strong>LPG</strong> in the AMP ENVELOPE card's title puts a low-pass gate straight after the engine, before the drive and the filters. It models a vactrol: an LED lighting a photocell that is at once the gain and the corner of a low-pass. So the sound closes darker as it fades, and pinged by a note it "bonks". While it is on, the card is titled <strong>LOW PASS GATE</strong> and shows the gate: the LED glowing as it is driven, the cell lit as it opens, and the controls:</p>
+<dl class="params">
+<dt>Source</dt><dd>What lights the LED. <strong>Ping</strong>: a pulse at each note, the classic bonk, shaped by Strike and Decay. <strong>Gate</strong>: the key held. <strong>Envelope</strong>: the layer's filter envelope.</dd>
+<dt>Mode</dt><dd><strong>Combo</strong>: gain and low-pass together, the gate's own sound. <strong>VCA</strong>: the gain alone. <strong>Low Pass</strong>: the low-pass alone.</dd>
+<dt>Strike</dt><dd>The LED's current at full velocity: how brightly a note opens the gate. Velocity scales it.</dd>
+<dt>Decay</dt><dd>How long the drive holds a ping before the vactrol's own slow fall (0: the bare bonk; up to 2 s). With Gate, it rounds the release.</dd>
+<dt>ENV</dt><dd>Shows the amp envelope's knobs instead of the gate's, as the amp envelope still shapes the note after the gate.</dd>
+</dl>
+<p>For the pure gate sound, switch the amp envelope and Filter 1 off. The factory presets Cinematic Vactrol Pluck, LPG Woodpluck, FM Bongo Gate, Marimba Ping and Vactrol Rain are made this way.</p>
+
+<h2 id="global-envelopes">Global Envelopes</h2>
+<p>The GLOBAL page has an amp envelope over every layer of a note together, and a filter envelope for the global filter. See <a href="global.html">The GLOBAL Page</a>.</p>

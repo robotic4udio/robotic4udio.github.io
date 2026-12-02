@@ -1,0 +1,145 @@
+<p class="lead">The MOD page's MODULATORS card holds up to sixteen modulation sources, Mod 1 to Mod 16. Each slot can be any type (an LFO, an envelope, a step sequencer, random, chaos, Tal code, a curve), run per note or once for the whole patch. This page describes the slots, every type and its editor.</p>
+<figure><img src="images/mod.jpg" alt="The MOD page with Mod 1, a drawn envelope, selected, the matrix, the morph pad and the macros below"><figcaption>The MOD page: the modulator slots at the top (here Mod 1, a drawn envelope), the matrix, MORPH and MACROS below.</figcaption></figure>
+
+
+<h2 id="mod-page">The MOD Page</h2>
+<p>Click <strong>MOD</strong> in the page tabs. The upper part is the <strong>MODULATORS</strong> card; below it are the <strong>MATRIX</strong> (<a href="matrix.html">The Matrix and Right-Click Routing</a>), <strong>MORPH</strong> and <strong>MACROS</strong> (<a href="morph-macros.html">Morph and Macros</a>).</p>
+<p>Besides the slots, each layer has an amp and a filter envelope of its own, fixed to it (<a href="envelopes.html">Envelopes and the Low-Pass Gate</a>); they are sources in the matrix too, named A Amp Env, A Filter Env and so on.</p>
+
+<h2 id="slots">Slots</h2>
+<p>The card's top row is a tab per slot, <strong>MOD 1</strong>, <strong>MOD 2</strong> and so on, each in its type's colour with a live trace of its output. Click a tab to edit that slot; click <strong>+</strong> after the last tab to show another, up to 16.</p>
+<p>A new patch has twelve slots: Mod 1 to Mod 4 are Drawn Envelopes, Mod 5 to Mod 8 LFOs (1, 2, 3 and 4 Hz), and Mod 9 to Mod 12 Tal Modulators without code. Under the tabs:</p>
+<dl class="params">
+  <dt>TYPE menu</dt><dd>What the slot is, in groups: Envelopes (ADSR, Drawn Envelope), Oscillators (LFO), Steps (Pattern, Steps), Random (Random, Chaos), Followers (Follower), Code (Tal Modulator), Curves (Macro Curve), and Empty. The key shows the type's name. Changing a slot's type keeps its routes, so a route from Mod 3 to a cutoff carries on with whatever Mod 3 now is; switch back and the slot's earlier settings for that type return.</dd>
+  <dt>PER VOICE / GLOBAL</dt><dd>PER VOICE: each note runs its own copy, started with the note (an envelope per note, an LFO whose phase starts at each note). GLOBAL: one copy for the whole patch, running free. Click to switch. Not every type offers both.</dd>
+  <dt>CLEAR</dt><dd>Empties the slot. Its routes stay, giving nothing, until it gets a type again.</dd>
+</dl>
+<p>Below them is the slot's editor, and at the foot a line of its <strong>ROUTES</strong>: each destination it moves and by how much. An unrouted slot reads <em>ROUTES: none (right-click any knob and pick Mod 3)</em>.</p>
+<p>Slot settings are saved with the preset. They are not host parameters: to automate one, route a macro to it (every continuous field of a slot is a matrix destination, e.g. Mod 5's Rate) and automate the macro.</p>
+
+<h3 id="routing">Routing a Slot</h3>
+<p>Right-click any knob that can be modulated, pick <strong>Mod 5</strong> (for example) in its list of sources, then set the amount. Or choose the slot as a Source in a matrix row. The slot's own knobs marked as targets can be modulated the same way, by another slot, a macro or a MIDI source: right-click them.</p>
+<p>Global slots run while they are routed somewhere or while the MOD page shows their traces; per-voice slots run in each sounding note that uses them.</p>
+
+<h2 id="types">The Types</h2>
+<p>Each slot can be any of these types. The pictures show each in Mod 1 on the MOD page.</p>
+<div class="cards">
+  <div class="card"><a class="pic" href="#lfo"><img src="images/mod-lfo.jpg" alt="Mod 1 as LFO on the MOD page" loading="lazy"></a><div class="name"><a href="#lfo">LFO</a></div><p>A repeating wave, free in Hz or in time with the song, from sine to random drift.</p></div>
+  <div class="card"><a class="pic" href="#adsr"><img src="images/mod-adsr.jpg" alt="Mod 1 as ADSR on the MOD page" loading="lazy"></a><div class="name"><a href="#adsr">ADSR</a></div><p>The classic attack, decay, sustain and release, with three curves.</p></div>
+  <div class="card"><a class="pic" href="#drawn-envelope"><img src="images/mod-drawn-envelope.jpg" alt="Mod 1 as Drawn Envelope on the MOD page" loading="lazy"></a><div class="name"><a href="#drawn-envelope">Drawn Envelope</a></div><p>A shape you draw, played once, looped while held or in time with the song.</p></div>
+  <div class="card"><a class="pic" href="#pattern"><img src="images/mod-pattern.jpg" alt="Mod 1 as Pattern on the MOD page" loading="lazy"></a><div class="name"><a href="#pattern">Pattern</a></div><p>Ready-made movements (wobble, gate, euclid, pump, growl...) with three controls and a seed.</p></div>
+  <div class="card"><a class="pic" href="#steps"><img src="images/mod-steps.jpg" alt="Mod 1 as Steps on the MOD page" loading="lazy"></a><div class="name"><a href="#steps">Steps</a></div><p>A step sequence of values, up to 16, gliding or stepping.</p></div>
+  <div class="card"><a class="pic" href="#random"><img src="images/mod-random.jpg" alt="Mod 1 as Random on the MOD page" loading="lazy"></a><div class="name"><a href="#random">Random</a></div><p>A new random value at a rate, held or smoothed.</p></div>
+  <div class="card"><a class="pic" href="#chaos"><img src="images/mod-chaos.jpg" alt="Mod 1 as Chaos on the MOD page" loading="lazy"></a><div class="name"><a href="#chaos">Chaos</a></div><p>A chaotic system, smooth and wandering or jumping.</p></div>
+  <div class="card"><a class="pic" href="#follower"><img src="images/mod-follower.jpg" alt="Mod 1 as Follower on the MOD page" loading="lazy"></a><div class="name"><a href="#follower">Follower</a></div><p>An envelope follower (global only); Tesseract feeds it no input yet.</p></div>
+  <div class="card"><a class="pic" href="#tal-modulator"><img src="images/mod-tal-modulator.jpg" alt="Mod 1 as Tal Modulator on the MOD page" loading="lazy"></a><div class="name"><a href="#tal-modulator">Tal Modulator</a></div><p>A modulator written in Tal: any curve or logic as code.</p></div>
+  <div class="card"><a class="pic" href="#macro-curve"><img src="images/mod-macro-curve.jpg" alt="Mod 1 as Macro Curve on the MOD page" loading="lazy"></a><div class="name"><a href="#macro-curve">Macro Curve</a></div><p>A macro or controller reshaped by a drawn curve.</p></div>
+</div>
+
+<h3 id="lfo">LFO</h3>
+<p>A low-frequency oscillator, bipolar. Its graph shows two cycles and the phase playing.</p>
+<figure><img src="images/lfo.jpg" alt="The MOD page with Mod 5 selected, an LFO: its sine drawn, Rate, Free and Sine"><figcaption>Mod 1 as an LFO: its wave drawn, RATE, the sync menu and the shape menu.</figcaption></figure>
+
+<dl class="params">
+  <dt>Rate</dt><dd>Its speed while Sync is Free. <span class="range">0.01–20 Hz, default 1 Hz</span></dd>
+  <dt>Sync</dt><dd>Free, or locked to the tempo: Note steps through every note value; Straight, Dotted and Triplet through their own. With Sync on, the Rate knob becomes the note value.</dd>
+  <dt>Shape</dt><dd>Sine, Triangle, Saw Up, Saw Down, Square, Random, Drift, Line Once, Curve Once. The last two run once and stop: a ramp per note.</dd>
+</dl>
+
+<h3 id="adsr">ADSR</h3>
+<p>An attack-decay-sustain-release envelope started by each note, drawn as a graph to drag. Global, it restarts when a key goes down after silence.</p>
+<dl class="params">
+  <dt>Attack</dt><dd><span class="range">0.5 ms – 20 s, default 10 ms</span></dd>
+  <dt>Decay</dt><dd><span class="range">1 ms – 20 s, default 400 ms</span></dd>
+  <dt>Sustain</dt><dd><span class="range">0–100 %, default 60 %</span></dd>
+  <dt>Release</dt><dd><span class="range">1 ms – 20 s, default 500 ms</span></dd>
+  <dt>Curve</dt><dd>How the segments bend: Soft, Linear or Punchy.</dd>
+</dl>
+
+<h3 id="drawn-envelope">Drawn Envelope</h3>
+<p>A shape you draw, played by each note: once, looping while the key is held, or in time with the song. The editor is the suite's envelope editor: draw with its tools, pick classic shapes (ADSR, AHDSR, AD, AHD, AR) from its menu's Envelope submenu, set a sustain point or a held loop region from its Sustain submenu, and GENERATE random rhythms, melodies, organic or wobble shapes; the grid is set in the menu too (<strong>Grid</strong>). The loop's start and end, and a held sustain point, are small tabs at the bottom of their lines inside the drawing: drag one sideways to move it (hovering over it says which it is and where). Right-click the drawing for the menu.</p>
+<dl class="params">
+  <dt>On</dt><dd>Off, it outputs nothing.</dd>
+  <dt>Bipolar</dt><dd>Swings both ways round the drawing's middle, for pitch-like modulation.</dd>
+  <dt>Attack, Attack On</dt><dd>A fade-in at the note's start, over the drawn shape. <span class="range">1 ms – 5 s, default 5 ms</span></dd>
+  <dt>Release, Release On</dt><dd>A fade-out after the note ends, while the shape plays on. Off, the shape's last value is held instead. <span class="range">5 ms – 5 s, default 600 ms</span></dd>
+  <dt>Rate</dt><dd>How fast the shape plays with Sync Free: at 1x the whole shape takes 2 s. <span class="range">0.1–10x</span></dd>
+  <dt>Sync, Sync Rate</dt><dd>Free (Rate sets the speed) or locked to the tempo: the whole shape lasts the note value chosen.</dd>
+  <dt>Drift, Drift On</dt><dd>A smooth random wobble added to the output. <span class="range">0–100 %</span></dd>
+  <dt>Loop Start, Loop End</dt><dd>Where the held loop starts and ends, across the shape. <span class="range">0–100 %</span></dd>
+  <dt>Loop Mode</dt><dd>Off plays the shape once and holds its end; Forward, Backward or Palindrome loop between Loop Start and Loop End while the note is held.</dd>
+  <dt>Trigger</dt><dd>Trig restarts with every note; Legato only when no other note is held (a note over a held one carries on from where the held note's envelope is); Tempo follows the song's position, like a tempo-synced LFO.</dd>
+</dl>
+
+<h3 id="pattern">Pattern</h3>
+<p>An algorithmic pattern in time with the song, or with each note.</p>
+<dl class="params">
+  <dt>Pattern</dt><dd>Wobble, Gate, Euclid, Stutter, Arp Steps, Acid Slides, Drift, Bounce, Breath, Riser, Neuro Growl, Pump, Note Follower.</dd>
+  <dt>A, B, C</dt><dd>The pattern's three controls; what each does depends on the pattern. All three are matrix targets. <span class="range">0–100 %</span></dd>
+  <dt>Seed</dt><dd>Which variation a random pattern plays. <span class="range">1–999</span></dd>
+  <dt>Bars</dt><dd>How long the pattern runs before it repeats: 1, 2, 4 or 8.</dd>
+  <dt>Bipolar</dt><dd>Swings both ways round the middle.</dd>
+  <dt>Follow</dt><dd>Song: the pattern follows the song's position. Note: it starts with each note.</dd>
+</dl>
+
+<h3 id="steps">Steps</h3>
+<p>A step sequencer: up to 16 values in turn. Draw the steps' heights in its bar graph (drag across the bars); the step playing is lit.</p>
+<dl class="params">
+  <dt>Rate, Sync</dt><dd>Steps a second while Sync is Free, else a note value. <span class="range">0.05–50 a second</span></dd>
+  <dt>Steps</dt><dd>How many steps before it repeats. <span class="range">1–16, default 8</span></dd>
+  <dt>Glide</dt><dd>0 steps from value to value; higher glides between them. <span class="range">0–100 %</span></dd>
+  <dt>Bipolar</dt><dd>Swings both ways round the middle.</dd>
+</dl>
+
+<h3 id="random">Random</h3>
+<p>Sample and hold: a new random value each step.</p>
+<dl class="params">
+  <dt>Rate, Sync</dt><dd>How often it picks a new value. <span class="range">0.01–50 Hz, default 4 Hz</span></dd>
+  <dt>Smooth</dt><dd>0 holds each value; higher glides to it over that share of the step. <span class="range">0–100 %</span></dd>
+  <dt>Bipolar</dt><dd>On by default.</dd>
+</dl>
+
+<h3 id="chaos">Chaos</h3>
+<p>A chaotic system that never repeats, bipolar.</p>
+<dl class="params">
+  <dt>Model</dt><dd>Lorenz (smooth, wandering), Logistic or Henon (jumping).</dd>
+  <dt>Rate</dt><dd><span class="range">0.01–20 Hz, default 1 Hz</span></dd>
+  <dt>Chaos</dt><dd>From nearly ordered to wild. <span class="range">0–100 %, default 70 %</span></dd>
+  <dt>Smooth</dt><dd>Softens its jumps. <span class="range">0–100 %, default 30 %</span></dd>
+</dl>
+
+<h3 id="follower">Follower</h3>
+<p>An envelope follower, global only: the level of an input as a source, with <strong>Attack</strong> (0.1–500 ms), <strong>Release</strong> (1 ms – 5 s) and <strong>Gain</strong> (−24 to +24 dB). Tesseract does not feed it an input yet, so in Tesseract it stays at zero.</p>
+
+<h3 id="tal-modulator">Tal Modulator</h3>
+<p>A curve written in Tal, the suite's audio language (<a href="tal-engine.html">Tal</a>, <a href="tal-reference.html">Tal Reference</a>). The code gives one value from −1 to 1 with <code>out.mod (1, value)</code> (or <code>out = value</code>), worked out every 32 samples. Everything Tal has works: LFOs, envelopes, smoothing, random values on the beat, sequences.</p>
+<pre><code>// A sine that fades in after the note starts.
+param rate = 2 [0.05, 20] "Hz" "how fast it moves"
+param fade = 500 [0, 4000] "ms" "how long it takes to fade in"
+level = adsr (voice.gate, a: fade, d: 1ms, s: 1, r: 1ms)
+out.mod (1, level * lfo ("Sine", rate))</code></pre>
+<ul>
+  <li><strong>Per Note</strong>: each note runs its own copy from its start, with <code>voice.note</code>, <code>voice.gate</code>, <code>voice.velocity</code> and <code>voice.pressure</code>. <strong>Global</strong>: one copy running all the time, <code>voice.gate</code> meaning any key held. Both read the song (<code>song.tempo</code>, <code>song.beat</code>, <code>song.playing</code>) and the mod wheel.</li>
+  <li>Each <code>param</code> line (up to eight) becomes a knob, Knob 1 to Knob 8, and a matrix target.</li>
+  <li>The editor shows the code with completion and help, a preset bar (code and knobs together; SAVE refuses code that doesn't run), the Mode menu, and a graph of the curve the code draws for a note held 2 s and let go (global: 3 s running), with the value playing over it.</li>
+  <li><strong>&gt;_</strong> opens a chat in which the AI writes and changes the code with you, sets its knobs and reads the curve it draws (<a href="ai-chat.html">Talking to the AI</a>).</li>
+</ul>
+<p>The patch's <strong>Fate</strong> on the PLAY page changes the random draws in every Tal modulator too (<a href="play-page.html">The PLAY Page</a>).</p>
+
+<h3 id="macro-curve">Macro Curve</h3>
+<p>A macro or MIDI controller through a drawn curve: the input across, the output up. Use it to give a knob a response of its own: a mod wheel that does nothing for its first half, a velocity that only matters at the top.</p>
+<dl class="params">
+  <dt>Input</dt><dd>Macro 1 to Macro 8, Mod Wheel, Aftertouch, Pitch Bend, Velocity, Note, CC A, CC B.</dd>
+  <dt>Smooth</dt><dd>Glides the output. <span class="range">0–100 %</span></dd>
+</dl>
+
+<h2 id="targets">A Slot's Own Targets</h2>
+<p>The fields a slot's type has in common are matrix destinations named after the slot: Mod 3 Rate, Mod 3 Attack, Mod 3 Decay, Mod 3 Sustain, Mod 3 Release, Mod 3 A, B and C, Mod 3 Glide, Mod 3 Smooth, Mod 3 Chaos, Mod 3 Gain, and Mod 3 Knob 1 to Knob 8. A route to a field the slot's type doesn't have sleeps until the type has one.</p>
+<p>Examples: the mod wheel on an LFO's Rate (vibrato that speeds up), Velocity on an ADSR's Decay (harder notes ring longer), a macro on a Tal Modulator's knob.</p>
+
+<h2 id="tips">Tips</h2>
+<ul>
+  <li>For vibrato that comes in after the note starts, use an LFO routed to a layer's Pitch, Via a Drawn Envelope or ADSR with a slow attack (<a href="matrix.html#matrix-card">The MATRIX Card</a>).</li>
+  <li>For a wobble locked to the song, use an LFO with Sync on Straight, or a Pattern set to Wobble.</li>
+  <li>For a patch that moves differently every note, route Random set to PER VOICE, or the matrix's Random source.</li>
+</ul>

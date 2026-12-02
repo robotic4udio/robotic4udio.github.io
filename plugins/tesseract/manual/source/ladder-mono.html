@@ -1,0 +1,86 @@
+<p class="modelled-on">Modelled on Moog Minimoog Model D</p>
+<p class="modelled">Moog, Minimoog and Model D are trademarks of Moog Music Inc. They are used only to identify the instrument studied; Robotic Audio is not affiliated with, sponsored or endorsed by Moog Music Inc.</p>
+<p class="lead">Ladder Mono is a three-oscillator mono synth modelled as its circuits: three voltage-controlled oscillators into a mixer and a four-pole transistor ladder, with a feedback loop for growl. This page lists its front panel and its EDIT page value by value.</p>
+
+<h2 id="what-it-is">What It Is</h2>
+<p>The original is a portable 1970s mono synth: three oscillators, a mixer with noise and an external input, a four-pole transistor ladder filter and two contour generators, all on one panel above the keys. Its fat, overdriven bass and leads became a reference sound for the analog mono synth.</p>
+<p>Tesseract computes each oscillator as a sawtooth core whose reset and temperature move its tuning, with six waveshapers. The ladder loses bass as its resonance rises and overdrives when the mixer is turned up. <strong>Feedback</strong> patches the output back into the mixer, as players did with a cable into the external input. Oscillator 3 can leave the keyboard and become the modulation wheel's LFO.</p>
+<p>The layer's filter envelope is the filter contour and its amp envelope the VCA. What every classic synth shares is described on <a href="analog-models.html">The Analog Models</a>.</p>
+<figure><img src="images/classic.jpg" alt="Ladder Mono's EDIT page: the instrument's panel drawn with its keyboard, the signal path below, and the OSCILLATORS section's menus"><figcaption>Ladder Mono's EDIT page for Thick Lead: THE PANEL drawn, its signal path (oscillators, mixer, ladder, drift) below, the OSCILLATORS section at the right.</figcaption></figure>
+
+<h2 id="controls">Its Controls</h2>
+<p>The layer's front panel, in two rows (<a href="analog-models.html#front-panel">the classic front panel</a>):</p>
+<dl class="params">
+<dt>FREQ</dt><dd>The ladder's cutoff, 20 Hz to 20 kHz (the layer's Position).</dd>
+<dt>RES</dt><dd>The ladder's resonance (the layer's Shape). The bass thins as it rises; at the top the ladder oscillates and sings a sine at the cutoff.</dd>
+<dt>ENV</dt><dd>Contour: how far the filter envelope opens the ladder, up to six octaves; below the middle it closes it. <span class="range">−100–100 %</span></dd>
+<dt>KEY</dt><dd>How far the cutoff follows the keys. <span class="range">0–100 %, 67 % by default</span></dd>
+<dt>DRIVE</dt><dd>The mixer's level into the ladder, a quarter to four times. Past the middle it overdrives the ladder's input pair.</dd>
+<dt>GLIDE</dt><dd>The portamento, about 2 ms to 2 s. On a mono layer, a note played while another is held is legato.</dd>
+<dt>OCT, SEMI, FINE</dt><dd>The layer's tuning.</dd>
+<dt>Osc 1, Osc 2, Osc 3</dt><dd>The three oscillators' levels in the mixer. With Osc 3 Control set to Free, oscillator 3 is the wheel's modulator and its level can stay at 0.</dd>
+<dt>Noise</dt><dd>The noise generator's level (white or pink on the EDIT page).</dd>
+<dt>Beat</dt><dd>Pulls oscillator 2 up and oscillator 3 down from oscillator 1, for beating and width.</dd>
+<dt>Mod</dt><dd>The modulation wheel's amount: oscillator 3, noise or both into the pitch, the filter or both (Mod Source, Osc Mod and Filter Mod on the EDIT page).</dd>
+<dt>UNISON, DETUNE, SPREAD</dt><dd>Whole voices stacked on a key, spread up to 25 cents and panned.</dd>
+</dl>
+
+<h2 id="edit-page">Its EDIT Page</h2>
+<p>Press <strong>EDIT</strong> on the layer. The frame (curves, <strong>SNAPSHOTS</strong>, <strong>RESET</strong>, <strong>DONE</strong>) is described on <a href="analog-models.html#edit-page">The Analog Models</a>. Ladder Mono has four sections.</p>
+<h3 id="edit-oscillators">OSCILLATORS</h3>
+<dl class="params">
+<dt>Osc 1 Range, Osc 2 Range, Osc 3 Range</dt><dd>Each oscillator's footage: LO (a sub-audio range), 32', 16', 8', 4', 2'. <span class="range">8' by default</span></dd>
+<dt>Osc 1 Wave, Osc 2 Wave, Osc 3 Wave</dt><dd>Each oscillator's waveshaper: Triangle, Shark, Saw, Square, Wide Pulse, Narrow Pulse. Oscillator 3's wave is also the modulation's shape. <span class="range">Saw by default</span></dd>
+<dt>Osc 2 Tune, Osc 3 Tune</dt><dd>Oscillators 2 and 3 against oscillator 1. Beat spreads them further. <span class="range">−7 to +7 st</span></dd>
+<dt>Osc 3 Control</dt><dd><strong>Keyboard</strong>: oscillator 3 follows the keys. <strong>Free</strong>: it keeps its own pitch from C4, and in LO it is the modulation's LFO.</dd>
+<dt>Rounding</dt><dd>How round the triangle shaper's transistors make its peaks. <span class="range">0–100 %, 35 % by default</span></dd>
+<dt>Reset</dt><dd>The sawtooth core's reset time (<a href="analog-models.html#drift-and-slop">Drift, Temperature and Trims</a>). <span class="range">0–10 µs, 4 µs by default</span></dd>
+<dt>HF Trim</dt><dd>How much of the reset's flattening is made up. <span class="range">0–100 %, 85 % by default</span></dd>
+</dl>
+<p>The section also holds the front's Detune (Beat) and Glide.</p>
+<h3 id="edit-mixer">MIXER</h3>
+<dl class="params">
+<dt>Feedback</dt><dd>The output patched back into the mixer's external input: grit and bite, then growl. <span class="range">0–100 %</span></dd>
+<dt>Noise</dt><dd>The noise generator's colour: White or Pink.</dd>
+<dt>Mod Source</dt><dd>What the front's Mod mixes in: Osc 3, Noise or Both.</dd>
+<dt>Osc Mod</dt><dd>The modulation into the oscillators' pitch (vibrato, trills). <span class="range">Off, On; On by default</span></dd>
+<dt>Filter Mod</dt><dd>The modulation into the cutoff (growls, wah). <span class="range">Off, On</span></dd>
+</dl>
+<p>The section also holds the front's Drive and Mod.</p>
+<h3 id="edit-filter">FILTER</h3>
+<dl class="params">
+<dt>Headroom</dt><dd>How large the signals in the ladder are before it saturates. Below 1 the mixer overdrives it sooner. <span class="range">0.5–2 x</span></dd>
+</dl>
+<p>The section also holds Cutoff, Resonance and Contour.</p>
+<h3 id="edit-drift">DRIFT</h3>
+<dl class="params">
+<dt>Drift</dt><dd>Each oscillator's slow wander. <span class="range">0–20 ct, 3 ct by default</span></dd>
+<dt>Temperature</dt><dd>The case's temperature off the one it was tuned at. <span class="range">−10–30 C</span></dd>
+<dt>Tempco</dt><dd>How much of the temperature's error the compensating resistors make up. <span class="range">0–100 %, 90 % by default</span></dd>
+</dl>
+<h3 id="edit-snapshots">Snapshots</h3>
+<p><strong>SNAPSHOTS</strong>: As Built, Fat Lead, Fifths, Overdriven Loop (Feedback and less headroom), Osc 3 LFO (oscillator 3 free in LO as a triangle), Cold Studio, Warmed Up, Tight.</p>
+
+<h2 id="how-it-differs">How It Differs</h2>
+<p>Ladder Mono is the only classic synth with three keyed oscillators and the feedback loop. Its ladder is darker and heavier in the bass than the OTA filters of <a href="dco-poly.html">DCO Poly</a> and <a href="poly-mod.html">Poly Mod</a>, and it thins further as resonance rises. <a href="pedal-bass.html">Pedal Bass</a> uses the same ladder on two oscillators with pedal envelopes; <a href="semi-modular.html">Semi-Modular</a> has a related ladder with ring modulation and sample and hold. Choose Ladder Mono for thick mono basses, leads and brass.</p>
+
+<h2 id="starting-points">Starting Points and Presets</h2>
+<h3 id="engine-menu">In the Engine Menu</h3>
+<p>The engine menu's <strong>Ladder Mono</strong> submenu starts with <strong>Ladder Mono (as set)</strong>, which chooses the engine and keeps its settings as they are, then lists its starting points under these headings:</p>
+<table>
+  <thead><tr><th>Category</th><th>Starting points</th></tr></thead>
+  <tbody>
+    <tr><td>Bass</td><td>Ladder Bass, Loop Growl</td></tr>
+    <tr><td>Lead</td><td>Fat Lead, Wheel Vibrato Lead</td></tr>
+    <tr><td>Brass</td><td>Ladder Brass</td></tr>
+    <tr><td>Keys</td><td>Resonant Pluck</td></tr>
+  </tbody>
+</table>
+<p>Factory presets (category Analog): Thick Lead, Seventies Bass, Loop Growl Bass, Prog Brass, each mono.</p>
+
+<h2 id="tips">Tips</h2>
+<ul>
+<li>For a vibrato on the wheel, set Osc 3 Control to Free and Osc 3 Range to LO, then raise Mod: the Osc 3 LFO snapshot does this.</li>
+<li>Feedback with Headroom below 1 gives the overdriven loop sound without raising DRIVE to the top.</li>
+<li>Set the layer to Voices 1 and GLIDE above 0 for legato slides that keep the envelopes running.</li>
+</ul>

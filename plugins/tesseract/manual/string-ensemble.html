@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>String Ensemble · Tesseract User Manual</title>
+<link rel="stylesheet" href="manual.css">
+</head>
+<body>
+<header class="topbar">
+  <button class="menu" aria-label="Contents">☰</button>
+  <a class="brand" href="index.html"><svg class="mark" viewBox="0 0 153.33 100" aria-hidden="true"><defs><linearGradient id="ra-mark" x1="0" y1="0" x2="1" y2="0.09"><stop offset="0" style="stop-color:var(--mark-from,#ff3b0a)"/><stop offset="1" style="stop-color:var(--mark-to,#ffb23e)"/></linearGradient></defs><path fill="url(#ra-mark)" fill-rule="evenodd" d="M0 50L0 0L34.55 0C71.85 0 71.3 -0.02 75.69 1.48C81.41 3.43 85.99 6.97 89.8 12.36C90.88 13.89 93.34 17.33 95.28 20C101.56 28.67 124.77 60.64 126.25 62.64C127.04 63.71 128.99 66.4 130.6 68.61C132.21 70.83 137.98 78.74 143.43 86.2C148.88 93.66 153.33 99.82 153.33 99.89C153.33 99.95 133.18 99.97 108.54 99.93L63.75 99.86L61.1 98.56C56.36 96.24 56.3 96.18 31.86 70.02C23.41 60.97 23.19 60.62 23.19 55.97C23.19 53.06 23.24 52.81 24.12 51.03C25.71 47.79 28.53 45.52 32.09 44.59C33.47 44.23 36.3 44.17 50.13 44.16C68.18 44.16 68.75 44.11 71.97 42.49C74.42 41.25 76.87 38.73 78.15 36.11C82.26 27.75 77.44 17.6 68.47 15.7C66.84 15.35 62.45 15.29 40.9 15.28L15.28 15.28L15.28 57.64L15.28 100L7.64 100L0 100L0 50ZM123.89 85.97C123.89 85.86 116.91 76.19 108.75 65C106.82 62.36 103.07 57.17 97.4 49.31C95.31 46.4 93.31 43.66 92.96 43.2L92.32 42.38L91.43 44.04C88.58 49.37 83.12 54.37 77.63 56.65C72.85 58.64 72.42 58.7 60 58.87C51.79 58.99 48.59 59.12 48.15 59.37C46.04 60.58 46.1 61.85 48.4 64.4C53.32 69.86 67.88 84.71 68.7 85.1C69.22 85.34 69.94 85.66 70.31 85.81C70.99 86.08 123.89 86.24 123.89 85.97Z"/></svg><span class="words"><span class="ra">ROBOTIC AUDIO</span><span class="product">Tesseract</span></span><span class="doc">User Manual</span></a>
+  <div class="search"><input id="search" type="search" placeholder="Search the manual" autocomplete="off" spellcheck="false" aria-label="Search the manual"><kbd>/</kbd><div class="results" hidden></div></div>
+</header>
+<div class="layout">
+<nav class="sidebar" aria-label="Contents"><ol class="chapters"><li class="chapter"><button class="chapter-title" aria-expanded="false"><span class="num">1</span>Introduction</button><ol class="pages"><li><a href="index.html">Welcome to Tesseract</a></li><li><a href="conventions.html">About This Manual</a></li></ol></li><li class="chapter"><button class="chapter-title" aria-expanded="false"><span class="num">2</span>Getting Started</button><ol class="pages"><li><a href="install.html">Installing Tesseract</a></li><li><a href="licence.html">Licence, Trial and Updates</a></li><li><a href="first-sound.html">A First Sound</a></li><li><a href="signal-flow.html">How Tesseract Makes Sound</a></li></ol></li><li class="chapter"><button class="chapter-title" aria-expanded="false"><span class="num">3</span>The Window</button><ol class="pages"><li><a href="window-overview.html">The Window and Its Pages</a></li><li><a href="header-menu.html">The Header and Its Menu</a></li><li><a href="looks.html">Looks and Zoom</a></li><li><a href="controls.html">Controls, Typed Values and Tooltips</a></li><li><a href="browser.html">The Browser</a></li><li><a href="presets.html">Presets and Searching</a></li><li><a href="undo.html">Undo</a></li></ol></li><li class="chapter"><button class="chapter-title" aria-expanded="false"><span class="num">4</span>SYNTH</button><ol class="pages"><li><a href="layers.html">The Four Layers</a></li><li><a href="engines.html">Choosing an Engine</a></li><li><a href="oscillator.html">The ENGINE Card</a></li><li><a href="sample-map.html">The Sample Map Editor</a></li><li><a href="sampler-playback.html">Slices, Loops and Scrub</a></li><li><a href="auto-sampler.html">Auto-Sampling and One-Shot Instruments</a></li><li><a href="filters.html">Filters</a></li><li><a href="envelopes.html">Envelopes and the Low-Pass Gate</a></li><li><a href="layer-mix.html">MIX, RANGE and OUTPUT</a></li><li><a href="cross-modulation.html">Cross-Modulation and Series Routing</a></li><li><a href="resample.html">Resampling</a></li></ol></li><li class="chapter"><button class="chapter-title" aria-expanded="false"><span class="num">5</span>Synthesis</button><ol class="pages"><li><a href="synthesis-engines.html">The Synthesis Engines</a></li><li><a href="additive.html">Additive</a></li><li><a href="chaos.html">Chaos</a></li><li><a href="drum-machine.html">Drum Machine</a></li><li><a href="fm.html">FM</a></li><li><a href="formant.html">Formant</a></li><li><a href="noise.html">Noise</a></li><li><a href="phase-dist.html">Phase Dist</a></li><li><a href="spectral.html">Spectral</a></li><li><a href="speech.html">Speech</a></li><li><a href="supersaw.html">Supersaw</a></li><li><a href="virtual-analog.html">Virtual Analog</a></li><li><a href="wavetable.html">Wavetable</a></li></ol></li><li class="chapter"><button class="chapter-title" aria-expanded="false"><span class="num">6</span>Samples</button><ol class="pages"><li><a href="granular.html">Granular</a></li><li><a href="sampler.html">Sampler</a></li></ol></li><li class="chapter"><button class="chapter-title" aria-expanded="false"><span class="num">7</span>Physical</button><ol class="pages"><li><a href="physical-models.html">Physical Models and EDIT Pages</a></li><li><a href="brass.html">Brass</a></li><li><a href="choir.html">Choir</a></li><li><a href="drum-model.html">Drum Model</a></li><li><a href="electric-keys.html">Electric Keys</a></li><li><a href="electric-piano.html">Electric Piano</a></li><li><a href="free-reeds.html">Free Reeds</a></li><li><a href="harp.html">Harp &amp; Dulcimer</a></li><li><a href="mallets.html">Mallets</a></li><li><a href="objects.html">Objects</a></li><li><a href="organ.html">Organ</a></li><li><a href="percussion.html">Percussion</a></li><li><a href="physical-string.html">Physical String</a></li><li><a href="piano.html">Piano</a></li><li><a href="plucked.html">Plucked</a></li><li><a href="tine-piano.html">Tine Piano</a></li><li><a href="strings.html">Strings</a></li><li><a href="woodwinds.html">Woodwinds</a></li></ol></li><li class="chapter open"><button class="chapter-title" aria-expanded="true"><span class="num">8</span>Analog</button><ol class="pages"><li><a href="analog-models.html">The Analog Models</a></li><li><a href="acid-line.html">Acid Line</a></li><li><a href="dco-poly.html">DCO Poly</a></li><li><a href="divide-down-poly.html">Divide-Down Poly</a></li><li><a href="dual-layer-poly.html">Dual Layer Poly</a></li><li><a href="duo-mono.html">Duo Mono</a></li><li><a href="ladder-mono.html">Ladder Mono</a></li><li><a href="modular.html">Modular</a></li><li><a href="pedal-bass.html">Pedal Bass</a></li><li><a href="poly-mod.html">Poly Mod</a></li><li><a href="screaming-mono.html">Screaming Mono</a></li><li><a href="semi-modular.html">Semi-Modular</a></li><li><a href="stack-poly.html">Stack Poly</a></li><li><a href="state-variable.html">State Variable</a></li><li><a href="twin-poly-8.html">Twin Poly 8</a></li><li><a href="wave-scanner.html">Wave Scanner</a></li><li class="active"><a href="string-ensemble.html">String Ensemble</a><ol class="sections"><li><a href="#what-it-is">What It Is</a></li><li><a href="#controls">Its Controls</a></li><li><a href="#edit-page">Its EDIT Page</a></li><li><a href="#how-it-differs">How It Differs</a></li><li><a href="#starting-points">Starting Points and Presets</a></li><li><a href="#tips">Tips</a></li></ol></li><li><a href="tape-replay.html">Tape Replay</a></li><li><a href="theremin.html">Theremin</a></li><li><a href="ondes-martenot.html">Ondes Martenot</a></li></ol></li><li class="chapter"><button class="chapter-title" aria-expanded="false"><span class="num">9</span>Chip</button><ol class="pages"><li><a href="chip.html">The Chip Engine</a></li><li><a href="chip-sid-6581.html">SID 6581</a></li><li><a href="chip-sid-8580.html">SID 8580</a></li><li><a href="chip-nes-2a03.html">NES 2A03</a></li><li><a href="chip-game-boy.html">Game Boy</a></li><li><a href="chip-ay-3-8910.html">AY-3-8910</a></li><li><a href="chip-ym2149.html">YM2149</a></li><li><a href="chip-pokey.html">POKEY</a></li><li><a href="chip-paula.html">Paula (Amiga)</a></li><li><a href="chip-ym2612.html">YM2612 (FM)</a></li></ol></li><li class="chapter"><button class="chapter-title" aria-expanded="false"><span class="num">10</span>Tal</button><ol class="pages"><li><a href="tal-engine.html">Tal</a></li></ol></li><li class="chapter"><button class="chapter-title" aria-expanded="false"><span class="num">11</span>GLOBAL</button><ol class="pages"><li><a href="global.html">The GLOBAL Page</a></li><li><a href="voices.html">Voices, Trigger and Glide</a></li></ol></li><li class="chapter"><button class="chapter-title" aria-expanded="false"><span class="num">12</span>MOD</button><ol class="pages"><li><a href="modulators.html">Modulators</a></li><li><a href="matrix.html">The Matrix and Right-Click Routing</a></li><li><a href="morph-macros.html">Morph and Macros</a></li></ol></li><li class="chapter"><button class="chapter-title" aria-expanded="false"><span class="num">13</span>MIX</button><ol class="pages"><li><a href="mix-page.html">The MIX Page</a></li><li><a href="effects.html">Inserts, Auxes and Effect Editors</a></li><li><a href="effect-list.html">The Effects</a></li></ol></li><li class="chapter"><button class="chapter-title" aria-expanded="false"><span class="num">14</span>PLAY</button><ol class="pages"><li><a href="play-page.html">The PLAY Page</a></li><li><a href="players.html">Players</a></li><li><a href="ensemble-player.html">The Ensemble Player</a></li><li><a href="mpe.html">MIDI, MPE and Keyswitches</a></li></ol></li><li class="chapter"><button class="chapter-title" aria-expanded="false"><span class="num">15</span>MULTI</button><ol class="pages"><li><a href="multi.html">Multis</a></li></ol></li><li class="chapter"><button class="chapter-title" aria-expanded="false"><span class="num">16</span>The AI</button><ol class="pages"><li><a href="ai-chat.html">Talking to the AI</a></li><li><a href="mcp.html">Your Own AI App (MCP)</a></li></ol></li><li class="chapter"><button class="chapter-title" aria-expanded="false"><span class="num">17</span>Reference</button><ol class="pages"><li><a href="cpu.html">CPU and Memory</a></li><li><a href="shortcuts.html">Keys and Mouse</a></li><li><a href="specifications.html">Specifications</a></li><li><a href="glossary.html">Glossary</a></li><li><a href="tal-reference.html">Tal Reference</a></li><li><a href="trademarks.html">Trademarks</a></li></ol></li></ol></nav>
+<main>
+<article>
+<div class="crumbs"><a href="index.html">Tesseract Manual</a><span>›</span>Analog</div>
+<h1>String Ensemble<span class="modelled-on"> — Modelled on Eminent Solina String Ensemble and ARP String Ensemble</span></h1>
+<p class="modelled">ARP is a trademark of Korg Inc.; Eminent and Solina of their respective owners. They are used only to identify the instruments studied; Robotic Audio is not affiliated with, sponsored or endorsed by any of them.</p>
+<p class="lead">String Ensemble is a divide-down string machine modelled as its circuits: one master clock divided down to every key, six registers voiced by filter networks, one envelope for the whole section, and a three-line bucket-brigade ensemble that makes the sound move.</p>
+
+<h2 id="what-it-is">What It Is</h2>
+<p>String machines of the 1970s played every key at once from one oscillator divided down, as organs did, then made the thin tone sound like a section with a chorus of delay lines swept by slow and fast LFOs. Their warm, swirling strings sit under much of the pop and film music of the decade.</p>
+<p>In Tesseract every note comes from one top-octave generator: a crystal clock divided into the twelve notes of the top octave, then halved by flip-flops for each octave below. So every key, octave and footage is locked to the same count, and the tuning is the dividers' own, a few cents off equal temperament here and there.</p>
+<p>Each key's tone is a staircase: its flip-flop summed with the three above it into a sixteen-step sawtooth. The six registers take this tone through networks of their own (a high-pass, a tuned formant and a low-pass) to give each section its character. The tone control and the ensemble follow.</p>
+<ul>
+<li>One clock serves every key. The layer's <strong>OCT</strong> and <strong>SEMI</strong> move the key; <strong>FINE</strong> and the pitch bend retune the clock, moving every note together. Per-note pitch (MPE bends, the matrix's Pitch) doesn't reach it.</li>
+<li>There is one source a key: <strong>UNISON</strong>, <strong>DETUNE</strong> and <strong>SPREAD</strong> are hidden.</li>
+<li>The keyers and the section's envelope end a note. The amp envelope is off in every starting point and preset, and velocity is off in the presets: the originals had none.</li>
+</ul>
+<p>To play it, choose <strong>Analog › String Ensemble</strong> from the layer's engine menu. The other analog engines are listed on <a href="analog-models.html">The Analog Models</a>.</p>
+<figure><img src="images/string-ensemble-edit.jpg" alt="The String Ensemble EDIT page: the instrument's panel with crescendo, sustain and six register tabs over its keyboard, the flip-flops, keyers, networks and three BBD lines below; the GENERATOR section"><figcaption>The STRING ENSEMBLE page for String Machine Dream: THE PANEL (VIOLIN and VIOLA on), the top-octave generator and flip-flops, the keyers, the register networks and the ENSEMBLE's three BBD lines; the GENERATOR section.</figcaption></figure>
+
+<h2 id="controls">Its Controls</h2>
+<dl class="params">
+<dt>Envelope</dt><dd>In the ENGINE card's title. <strong>Section</strong>: one envelope for the whole section, as the originals had. A key joining a held chord comes in at the chord's level without swelling again, and lifted keys ring on with the section until a new key begins. <strong>Per Note</strong>: each key its own crescendo and sustain.</dd>
+<dt>ENSEMBLE</dt><dd>How much of the sound passes through the ensemble's three bucket-brigade lines. 100 % is all of it, as built; 0 is the dividers dry. (The layer's Position.)</dd>
+<dt>TONE</dt><dd>The output's tone control, an RC low-pass from dark (800 Hz) to open (12.8 kHz). (The layer's Shape.)</dd>
+<dt>CRESCENDO</dt><dd>The attack slider: how slowly the strings swell in. <span class="range">5 ms–3 s</span></dd>
+<dt>SUSTAIN</dt><dd>The release slider: how long the strings ring on after the keys are lifted. <span class="range">40 ms–8 s</span></dd>
+<dt>OCT, SEMI, FINE</dt><dd>The layer's tuning (see above).</dd>
+</dl>
+<h3 id="registers">The Register Tabs</h3>
+<p>Six tabs, three by two as on the panel, switch the registers in. Any number can sound together.</p>
+<table>
+<thead><tr><th>Tab</th><th>What it is</th></tr></thead>
+<tbody>
+<tr><td><strong>VIOLIN</strong></td><td>The 8' and 4' through the violins' network: bright and thin, a formant near 2.3 kHz.</td></tr>
+<tr><td><strong>VIOLA</strong></td><td>The 8' through the violas' network: a fifth darker, a formant near 1.6 kHz.</td></tr>
+<tr><td><strong>CELLO</strong></td><td>The 8' and a little 16' through the cellos' network: round, a formant near 730 Hz.</td></tr>
+<tr><td><strong>BASS</strong></td><td>The 16' through the contrabass's network: a rumble under 720 Hz.</td></tr>
+<tr><td><strong>HORN</strong></td><td>The dividers' own square through a mellow network: hollow, a formant near 1.1 kHz.</td></tr>
+<tr><td><strong>TRUMPET</strong></td><td>The 8' staircase through a nasal network: a strong formant near 1.6 kHz.</td></tr>
+</tbody>
+</table>
+
+<h2 id="edit-page">Its EDIT Page</h2>
+<p>Press <strong>EDIT</strong> on the layer for the machine's voicing, in the frame shared with the other modelled engines (<a href="physical-models.html#edit-page">the EDIT page</a>). The drawing shows the panel with its tabs and sliders, the top-octave chip and its flip-flops, the keyers, the six networks, and the three bucket-brigade chips with their buckets moving as the LFOs sweep them.</p>
+<h3 id="edit-generator">GENERATOR</h3>
+<dl class="params">
+<dt>Master</dt><dd>The master clock; every note's pitch moves with it. <span class="range">1.90–2.10 MHz</span></dd>
+<dt>Drift</dt><dd>The master oscillator's slow wander, all notes together. <span class="range">0–20 ct</span></dd>
+<dt>Steps</dt><dd>How many dividers above a key its staircase sums: 1 is the flip-flop's square, 4 a sixteen-step sawtooth. <span class="range">1–4</span></dd>
+</dl>
+<h3 id="edit-keying">KEYING</h3>
+<dl class="params">
+<dt>Key Click</dt><dd>The keyers' RC: how softly a key's contact switches its tone.</dd>
+</dl>
+<p>The section also holds Crescendo and Sustain.</p>
+<h3 id="edit-registers">REGISTERS</h3>
+<dl class="params">
+<dt>Formants</dt><dd>The formant coils retuned: up, brighter and smaller instruments. <span class="range">0.5–2 x</span></dd>
+<dt>Resonance</dt><dd>The formants' Q: up, more nasal. <span class="range">0.5–2 x</span></dd>
+<dt>Upper</dt><dd>The violins and violas against the others. <span class="range">−12–12 dB</span></dd>
+<dt>Lower</dt><dd>The cellos and contrabass. <span class="range">−12–12 dB</span></dd>
+<dt>Brass</dt><dd>The horn and trumpet. <span class="range">−12–12 dB</span></dd>
+</dl>
+<p>The section also holds Tone.</p>
+<h3 id="edit-ensemble">ENSEMBLE</h3>
+<dl class="params">
+<dt>Slow Rate, Slow Depth</dt><dd>The slow LFO sweeping the three lines: the swell. <span class="range">0.1–2 Hz; 0–3 ms</span></dd>
+<dt>Fast Rate, Fast Depth</dt><dd>The fast LFO: the shimmer. <span class="range">2–12 Hz; 0–1 ms</span></dd>
+<dt>Delay</dt><dd>The lines' centre delay. <span class="range">2–10 ms</span></dd>
+<dt>Width</dt><dd>The three lines left, centre and right; 0 sums them in mono, as the originals' one output.</dd>
+<dt>Hiss</dt><dd>The chips' own noise, only while sound comes.</dd>
+</dl>
+<p>The section also holds Ensemble.</p>
+<h3 id="edit-curves">Curves and Snapshots</h3>
+<p><strong>ACROSS THE KEYS</strong> has the Level curve. <strong>SNAPSHOTS</strong>: As Built, Mellow Ensemble, Bright Strings, Slow Swirl, Fast Shimmer, Mono Output, Square Dividers, Tired Master. <strong>RESET</strong> returns the machine as built; <strong>DONE</strong> goes back to the layer's page.</p>
+
+<h2 id="how-it-differs">How It Differs</h2>
+<p>String Ensemble is a section, not a set of voices: one envelope for all the keys and one ensemble over them. <a href="divide-down-poly.html">Divide-Down Poly</a> uses the same kind of dividers but gives every key its own filter and envelopes. For a bowed string modelled as a string, use <a href="strings.html">Strings</a>; for the strings recorded onto tape strips, <a href="tape-replay.html">Tape Replay</a>, which can record this engine as its String Machine source. Choose String Ensemble for warm, moving string pads and brass-and-string beds.</p>
+
+<h2 id="starting-points">Starting Points and Presets</h2>
+<h3 id="engine-menu">In the Engine Menu</h3>
+<p>The engine menu's <strong>String Ensemble</strong> submenu starts with <strong>String Ensemble (as set)</strong>, which chooses the engine and keeps its settings as they are, then lists its starting points under these headings:</p>
+<table>
+  <thead><tr><th>Category</th><th>Starting points</th></tr></thead>
+  <tbody>
+    <tr><td>Strings</td><td>String Ensemble, Violins, Violas, Cellos, Cello Ensemble, Full Strings, Slow Strings, Strings Per Note</td></tr>
+    <tr><td>Brass</td><td>Horn Section, Trumpets, Brass and Strings</td></tr>
+    <tr><td>Character</td><td>Dry Dividers, Swirling Ensemble, Mono Ensemble, Square Organ</td></tr>
+  </tbody>
+</table>
+<p>Factory presets (category Analog, each with a reverb in the layer's rack): String Machine Dream (soft, a slow crescendo and a deep slow sweep), Strings 1979, Cello Ensemble, Slow Swell (per note), Brass Machine, Full Machine.</p>
+
+<h2 id="tips">Tips</h2>
+<ul>
+<li>With Envelope on Section, play legato chords: new keys join without swelling again, as on the originals.</li>
+<li>Per Note suits melodies whose notes should each swell in.</li>
+<li>Width at 0 gives the mono output of the originals; Mono Output sets it.</li>
+</ul>
+
+<nav class="pager"><a class="prev" href="wave-scanner.html"><span>Previous</span>Wave Scanner</a><a class="next" href="tape-replay.html"><span>Next</span>Tape Replay</a></nav>
+</article>
+<footer>Tesseract 0.1.0 User Manual · Robotic Audio</footer>
+</main>
+<aside class="onpage"><div class="label">On this page</div><ol><li class="l2"><a href="#what-it-is">What It Is</a></li><li class="l2"><a href="#controls">Its Controls</a></li><li class="l3"><a href="#registers">The Register Tabs</a></li><li class="l2"><a href="#edit-page">Its EDIT Page</a></li><li class="l3"><a href="#edit-generator">GENERATOR</a></li><li class="l3"><a href="#edit-keying">KEYING</a></li><li class="l3"><a href="#edit-registers">REGISTERS</a></li><li class="l3"><a href="#edit-ensemble">ENSEMBLE</a></li><li class="l3"><a href="#edit-curves">Curves and Snapshots</a></li><li class="l2"><a href="#how-it-differs">How It Differs</a></li><li class="l2"><a href="#starting-points">Starting Points and Presets</a></li><li class="l3"><a href="#engine-menu">In the Engine Menu</a></li><li class="l2"><a href="#tips">Tips</a></li></ol></aside>
+</div>
+<script src="search-index.js"></script>
+<script src="manual.js"></script>
+</body>
+</html>

@@ -1,0 +1,338 @@
+<p class="lead">The Choir engine sings: each singer is a voice of their own, vocal folds and a vocal tract shaped into vowels, and up to sixteen sing each note. This page covers what the engine computes, its controls, its EDIT page and its starting points, then each voice type of the <strong>VOICE</strong> menu in a section of its own.</p>
+
+<h2 id="what-it-is">What It Is</h2>
+<p>Each singer has a glottis, the vocal folds opening and closing on every period, and the sound passes through a vocal tract from the folds to the lips, with a nose beside it. The tract's shape makes the vowel; its length makes the voice type. Breath, the folds' tension, a little unevenness from period to period and a vibrato that blooms on held notes come from the model, so nothing is a recording and no two singers are alike.</p>
+<p>The singers are grouped into up to four sections, each with a tract of its own and its own place across the stereo. A choir stays at the same loudness whatever its size.</p>
+<p>Choose the engine from the <strong>Physical</strong> group of the engine menu (see <a href="physical-models.html#engine-menu">Physical Models and EDIT Pages</a>), then the voice type from the <strong>VOICE</strong> menu.</p>
+<figure><img src="images/choir.jpg" alt="The Choir's EDIT page: a singer's head with the vocal tract lit, twelve singers, the vibrato trace, and the GLOTTIS section's knobs"><figcaption>The Choir's EDIT page for Cinematic Aahs: THE VOICE (the tract from glottis to lips, the twelve singers, their vibrato) and the GLOTTIS section on its VOICE tab.</figcaption></figure>
+
+<h2 id="controls">Its Controls</h2>
+<p>The <strong>VOICE</strong> menu and the <strong>EXPRESSION</strong> menu sit in the ENGINE card's title row, with <strong>EDIT</strong> at its right end.</p>
+<dl class="params">
+  <dt>VOICE</dt><dd>Who sings: Soprano, Alto, Tenor, Bass or Boy. Each voice type has its own tract length, range, breathiness and vibrato. See <a href="#instruments">Its Instruments</a>.</dd>
+  <dt>VOWEL</dt><dd>The tract's shape (the layer's Position): Mm, Ooh, Oh, Aah, Eh and Ee from 0 to 100 %, blended smoothly between neighbours. Mm is a hum with the lips shut. <span class="range">0 % Mm, 20 % Ooh, 40 % Oh, 60 % Aah, 80 % Eh, 100 % Ee</span></dd>
+  <dt>BREATH</dt><dd>The folds apart (the layer's Shape): a breathier, purer voice as it rises. <span class="range">0–100 %</span></dd>
+  <dt>OCT, SEMI, FINE</dt><dd>The layer's tuning. See <a href="oscillator.html">The ENGINE Card</a>.</dd>
+  <dt>SINGERS</dt><dd>How many sing each note (the layer's Unison): 1 is a soloist, up to 16, each their own voice, pitch, entry and vibrato. <span class="range">1–16</span></dd>
+  <dt>TUNING</dt><dd>The intonation (the layer's Detune): how far apart the singers' pitches are, each drifting round their own. 30 % is about 10 cents, a good choir's. <span class="range">0–100 %</span></dd>
+  <dt>SEATING</dt><dd>How wide the singers stand across the stereo (the layer's Spread). Their layout is on the EDIT page's ENSEMBLE card. <span class="range">0–100 %</span></dd>
+  <dt>VIBRATO</dt><dd>The vibrato's depth. Its rate and delay are on the EDIT page. <span class="range">0–100 %</span></dd>
+  <dt>GLIDE</dt><dd>A slurred note's slide, from about 20 to 320 ms. <span class="range">0–100 %</span></dd>
+</dl>
+<p>The amp envelope is off in the starting points: each singer's breath shapes the note's start and end. A note ends once every singer's breath has died away.</p>
+
+<h3 id="playing">Playing It</h3>
+<p>Velocity sets how loud and how quickly each note comes in: soft notes swell in over the voicing's Rise Soft, hard ones over Rise Hard. Louder singing is a little brighter, as the folds press together. The <strong>EXPRESSION</strong> menu chooses what moves the dynamics while a note is held (Velocity, Mod Wheel, Aftertouch, CC A, Slide or Dynamics); see <a href="mpe.html#expression">MIDI, MPE and Keyswitches</a> for each choice.</p>
+<p>Set <strong>Voices</strong> to 1 on the GLOBAL page to sing legato: a note played while the previous key is held glides there over the GLIDE time with the breath kept. See <a href="voices.html#glide">Voices, Trigger and Glide</a>.</p>
+<p>VOWEL is a destination on the matrix like any Position knob: route an LFO, the mod wheel or a macro to it to move the choir through its vowels. See <a href="matrix.html">The Matrix and Right-Click Routing</a>. The voicing's Morph moves each held note towards a second vowel by itself.</p>
+
+<h2 id="edit-page">Its EDIT Page</h2>
+<p><strong>EDIT</strong> opens the choir's voicing. The drawing shows a head in profile with the vocal tract inside it as the model has it: the tube up the throat and forward to the lips, its width the vowel's shape and morphing with VOWEL, the nose above it as open as the velum. Beside the head stands the choir, a figure for each singer (two rows past eight), as wide as Seating, with the vibrato's wave over them. While notes play, the tract, the nose and the figures light. Click the folds, the tract, the lips, the figures or the wave to open their section. The frame is described on <a href="physical-models.html#edit-page">Physical Models and EDIT Pages</a>.</p>
+
+<h3 id="edit-glottis">GLOTTIS</h3>
+<dl class="params">
+  <dt>Breath</dt><dd>The front's BREATH knob.</dd>
+  <dt>Open Quotient</dt><dd>How much of each period the folds stand open, against the voice type's own. 0 uses the voice type's own; more is softer, breathier and purer. <span class="range">0.30–0.90 x</span></dd>
+  <dt>Skew</dt><dd>How much of the open phase the folds take to open. More: a sharper closing, brighter. <span class="range">0.50–0.90, 0.70 as built</span></dd>
+  <dt>Return</dt><dd>How gently the folds close, as a share of the period. More: darker, softer. <span class="range">0.002–0.150, 0.007 as built</span></dd>
+  <dt>Tension</dt><dd>How much singing louder presses the folds: a pressed, brighter voice. <span class="range">0–100 %, 50 % as built</span></dd>
+  <dt>Aspiration</dt><dd>The turbulence at the glottis at full Breath. <span class="range">0.000–0.400, 0.080 as built</span></dd>
+  <dt>Leak</dt><dd>The air that passes while the folds are shut: breath all through the period. <span class="range">0–100 %, 30 % as built</span></dd>
+  <dt>Jitter</dt><dd>How unevenly each period's length comes. <span class="range">0–30 ct, 5 ct as built</span></dd>
+  <dt>Shimmer</dt><dd>How unevenly each period's strength comes. <span class="range">0–30 %, 4 % as built</span></dd>
+  <dt>Glottal Echo</dt><dd>How much of the tract's wave the glottis sends back. More: sharper formants. <span class="range">40–95 %, 75 % as built</span></dd>
+</dl>
+
+<h3 id="edit-tract">VOCAL TRACT</h3>
+<dl class="params">
+  <dt>Vowel</dt><dd>The front's VOWEL knob.</dd>
+  <dt>Length</dt><dd>The tract's length against the voice type's. Longer: darker, lower formants. <span class="range">0.85–1.15 x</span></dd>
+  <dt>Walls</dt><dd>How little the soft walls take from the wave. Less: wider formants. <span class="range">0.99500–0.99995, 0.99950 as built</span></dd>
+  <dt>Articulation</dt><dd>How fast the tongue, jaw and lips move between vowels. <span class="range">0.01–0.40 s, 0.06 s as built</span></dd>
+  <dt>Nasality</dt><dd>The velum's opening into the nose on every vowel. <span class="range">0.00–1.50 cm², 0 as built</span></dd>
+  <dt>Nose Walls</dt><dd>How little the nose's walls take from the wave. <span class="range">0.9800–0.9999, 0.9960 as built</span></dd>
+  <dt>Morph To</dt><dd>The vowel each note moves to as it is held, on the same scale as VOWEL (Mm, Ooh, Oh, Aah, Eh, Ee). <span class="range">0.00–1.00, 0.60 (Aah) as built</span></dd>
+  <dt>Morph</dt><dd>How far each note moves towards it. 0: it stays on its vowel. <span class="range">0–100 %</span></dd>
+  <dt>Morph Time</dt><dd>How long that takes. <span class="range">0.1–10 s, 2 s as built</span></dd>
+</dl>
+
+<h3 id="edit-onset">ONSET</h3>
+<dl class="params">
+  <dt>Glide</dt><dd>The front's GLIDE knob.</dd>
+  <dt>Onset</dt><dd>The consonant each note starts on: None, M, N, D (a closure let go) or H (breath first). <span class="range">None, M, N, D, H</span></dd>
+  <dt>Onset Time</dt><dd>How long the consonant is held before the vowel. <span class="range">0.02–0.40 s, 0.09 s as built</span></dd>
+  <dt>Rise Soft</dt><dd>How long a soft note's breath takes to come in. <span class="range">0.05–2.00 s, 0.40 s as built</span></dd>
+  <dt>Rise Hard</dt><dd>How long a hard note's takes. <span class="range">0.01–0.40 s, 0.06 s as built</span></dd>
+  <dt>Release</dt><dd>How long the breath takes to die away at key up. <span class="range">0.05–3.00 s, 0.40 s as built</span></dd>
+  <dt>Scoop</dt><dd>How far under the note a voice starts and slides up. <span class="range">0–100 ct, 20 ct as built</span></dd>
+  <dt>Scoop Time</dt><dd>How long that slide takes. <span class="range">0.02–0.50 s, 0.12 s as built</span></dd>
+</dl>
+
+<h3 id="edit-ensemble">ENSEMBLE</h3>
+<dl class="params">
+  <dt>Singers, Intonation, Seating</dt><dd>The front's SINGERS, TUNING and SEATING knobs.</dd>
+  <dt>Sections</dt><dd>How many groups of singers, each with its own tract and place across the stereo. More: a wider, richer choir; each section costs a tract. <span class="range">1–4, 4 as built</span></dd>
+  <dt>Drift Rate</dt><dd>How fast each singer's pitch wanders round their own. <span class="range">0.05–3.00 Hz, 0.50 Hz as built</span></dd>
+  <dt>Looseness</dt><dd>How far apart the singers come in. <span class="range">0–100 %, 30 % as built</span></dd>
+  <dt>Vibrato Sync</dt><dd>0: each singer's own vibrato rate and phase; 100: all together. <span class="range">0–100 %</span></dd>
+  <dt>Variation</dt><dd>How different each singer's own voice is: their folds' opening, breathiness and vibrato depth. <span class="range">0–100 %, 40 % as built</span></dd>
+  <dt>Seating</dt><dd>The layout across the stereo. <span class="range">Even, Centre Out, Left Side, Right Side, Back Row</span></dd>
+</dl>
+<p>The first singer is the lead: in tune, on time and without variation. See <a href="physical-models.html#ensemble">Physical Models and EDIT Pages</a>.</p>
+
+<h3 id="edit-vibrato">VIBRATO</h3>
+<dl class="params">
+  <dt>Vibrato, Rate, Delay</dt><dd>The vibrato's depth, its speed and how long a note is held before it blooms. <span class="range">Rate 3–8 Hz, Delay 0–2 s</span></dd>
+  <dt>Vib Depth</dt><dd>The vibrato's depth either way at full Vibrato, scaled by the voice type's own. <span class="range">0–150 ct, 60 ct as built</span></dd>
+  <dt>Rate Spread</dt><dd>How different each singer's vibrato rate is. <span class="range">0–30 %, 8 % as built</span></dd>
+  <dt>Bloom</dt><dd>How long the vibrato takes to bloom after its delay. <span class="range">0.05–2.00 s, 0.60 s as built</span></dd>
+  <dt>Wander</dt><dd>How much each vibrato's rate wanders as it goes. <span class="range">0–50 %, 15 % as built</span></dd>
+  <dt>Vib Breath</dt><dd>How much the vibrato moves the breath's strength too. <span class="range">0–30 %, 8 % as built</span></dd>
+</dl>
+
+<h3 id="edit-curves">Curves and Snapshots</h3>
+<p>The curves (see <a href="physical-models.html#across-the-keys">ACROSS THE KEYS</a>):</p>
+<dl class="params">
+  <dt>LEVEL</dt><dd>Each note's loudness. <span class="range">−12 to +12 dB</span></dd>
+  <dt>CLOSURE</dt><dd>How sharply the folds close, note by note. Up: brighter. <span class="range">−1.5 to +1.5 oct</span></dd>
+  <dt>TUNE</dt><dd>Each note a little sharp or flat. <span class="range">−30 to +30 ct</span></dd>
+</dl>
+<p><strong>SNAPSHOTS</strong> offers As Built, Cathedral (slower, looser, more varied), Chamber Choir (tighter, less vibrato), Close Harmony (two sections, tight, synchronised vibrato, brighter) and Whisper.</p>
+
+<h2 id="how-it-differs">How It Differs</h2>
+<p>The Choir is the engine that sings: vowels from a glottis and a vocal tract, a section of singers on each note. It sings the vowels and the onsets M, N, D and H; it does not sing words (the <a href="speech.html">Speech</a> engine speaks them).</p>
+<p>A layer sings one voice type, so a mixed choir is two to four layers, or the parts of a Multi. See <a href="layers.html">The Four Layers</a> and <a href="multi.html">Multis</a>. Outside its range a voice strains as a singer does: breathier below, pressed above.</p>
+
+<h2 id="instruments">Its Instruments</h2>
+<p>The <strong>VOICE</strong> menu's voice types, each with a section of its own below:</p>
+<table>
+  <thead><tr><th>Voice</th><th>Range</th><th>Character</th></tr></thead>
+  <tbody>
+    <tr><td><a href="#choir-soprano">Soprano</a></td><td>C3–C5</td><td>The shortest adult tract: the highest formants, a full vibrato.</td></tr>
+    <tr><td><a href="#choir-alto">Alto</a></td><td>F2–F4</td><td>A lower women's voice: a longer tract, lower formants, a little less vibrato.</td></tr>
+    <tr><td><a href="#choir-tenor">Tenor</a></td><td>C2–C4</td><td>A high men's voice: the middle of the choir.</td></tr>
+    <tr><td><a href="#choir-bass">Bass</a></td><td>E1–E3</td><td>The longest tract: the darkest voice, the least vibrato of the adults.</td></tr>
+    <tr><td><a href="#choir-boy">Boy</a></td><td>C3–A4</td><td>A treble: a short tract, a pure, breathy, nearly straight tone.</td></tr>
+  </tbody>
+</table>
+
+<h2 id="choir-soprano">Soprano</h2>
+<p>Soprano is the Choir's highest adult voice: the shortest of the women's tracts, the fullest vibrato, a range from middle C up two octaves.html">Choir</a> page.</p>
+
+<h3 id="choir-soprano-what-it-is">What It Is</h3>
+<p>The soprano is the top line of a mixed choir, sung by women. Its vowels sit highest of the adult voices because the tract from the folds to the lips is shortest, so every formant lies higher on the same vowel shape. A trained soprano sings with a wide, even vibrato and a clear, open tone.</p>
+<p>Tesseract's soprano has a 14.6 cm tract (a bass's is 18.6 cm), folds that stand open for a fairly large share of each period, a little more breath than the men's voices, and the full vibrato depth that the other voice types are scaled against. Its range is C3 to C5: below C3 the voice turns breathier, above C5 it presses, as a singer's does.</p>
+<p>The EDIT page is pictured under <a href="#what-it-is">What It Is</a> above.</p>
+
+<h3 id="choir-soprano-controls">Its Controls</h3>
+<p>Every control works as under <a href="#controls">Its Controls</a> above. What is the soprano's own:</p>
+<dl class="params">
+  <dt>VIBRATO</dt><dd>The deepest of the five voice types at the same setting: the EDIT page's Vib Depth is taken whole.</dd>
+  <dt>VOWEL</dt><dd>The same six vowels as every voice type, on the shortest adult tract: Ee and Eh are at their brightest here.</dd>
+  <dt>OCT</dt><dd>Keep the played notes between C3 and C5; an octave over a tenor line puts the sopranos in their range.</dd>
+</dl>
+
+<h3 id="choir-soprano-edit-page">Its EDIT Page</h3>
+<ul>
+  <li><strong>Open Quotient</strong> at 0 uses the soprano's own opening; raise it for a softer, purer, breathier top.</li>
+  <li><strong>Length</strong> lengthens the tract towards an alto's (about 1.07 x) or shortens it towards a boy's.</li>
+  <li><strong>Vib Depth</strong> and <strong>Bloom</strong> shape the soprano's most audible feature, the vibrato on held notes.</li>
+</ul>
+
+<h3 id="choir-soprano-how-it-differs">How It Differs</h3>
+<p>Against the <a href="#choir-alto">Alto</a> it is a fourth higher and brighter, with a little more vibrato. Against the <a href="#choir-boy">Boy</a>, which sings nearly the same notes, it has a longer tract (fuller, lower formants), less breath and a real vibrato where the boy sings almost straight. Choose it for the top line of a choir, for aahs and oohs over a pad, and for a breathy soloist.</p>
+
+<h3 id="choir-soprano-starting-points">Starting Points and Presets</h3>
+<ul>
+  <li>Starting points: <strong>Ooh Choir</strong> (twelve singers on Ooh), <strong>Ooh to Aah</strong> (each held note morphs from Ooh to Aah over 3 s) and <strong>Breathy Solo</strong> (one singer, BREATH at 55 %, a scoop into each note).</li>
+  <li>Factory presets: <strong>Cinematic Aahs</strong> (sopranos over tenors an octave down) and <strong>Breathy Soloist</strong> (one singer, legato).</li>
+</ul>
+
+<h3 id="choir-soprano-tips">Tips</h3>
+<ul>
+  <li>Pair the sopranos with a <a href="#choir-tenor">Tenor</a> layer an octave down for a wide choir, as Cinematic Aahs does.</li>
+  <li>For a soloist that slides between notes, set Voices to 1 on the GLOBAL page and raise GLIDE.</li>
+  <li>Above C5 the soprano presses and brightens; raise BREATH or Open Quotient there to keep it soft.</li>
+</ul>
+
+<h2 id="choir-alto">Alto</h2>
+<p>Alto is the Choir's lower women's voice: a tract a centimetre longer than the soprano's, a range from F2 to F4, a slightly narrower vibrato.html">Choir</a> page.</p>
+
+<h3 id="choir-alto-what-it-is">What It Is</h3>
+<p>The alto sings the second line from the top in a mixed choir: the inner voice that fills the chord under the sopranos. Its tone is rounder and darker than a soprano's on the same vowel, because its tract is longer and its formants lower.</p>
+<p>Tesseract's alto has a 15.6 cm tract, folds open for a slightly smaller share of each period than the soprano's, nearly the same breath, and nine tenths of the soprano's vibrato depth. Its range is F2 to F4: under F2 it turns breathier, over F4 it presses.</p>
+<p>The EDIT page is pictured under <a href="#what-it-is">What It Is</a> above.</p>
+
+<h3 id="choir-alto-controls">Its Controls</h3>
+<p>Every control works as under <a href="#controls">Its Controls</a> above. On the alto:</p>
+<dl class="params">
+  <dt>VOWEL</dt><dd>The six vowels on a longer tract than the soprano's: the open vowels (Oh, Aah) sit lower and rounder.</dd>
+  <dt>BREATH</dt><dd>High settings give a whispered section; Whisper Choir sets it to 90 %.</dd>
+  <dt>VIBRATO</dt><dd>Nine tenths of the soprano's depth at the same setting.</dd>
+</dl>
+
+<h3 id="choir-alto-edit-page">Its EDIT Page</h3>
+<ul>
+  <li><strong>Aspiration</strong> and <strong>Leak</strong> in GLOTTIS make the altos breathy and whispered (Whisper Choir: 0.25 and 70 %).</li>
+  <li><strong>Rise Soft</strong> and <strong>Release</strong> in ONSET give the slow swells of a pad; the Ooh Pad preset's altos use 0.9 s and 1.2 s.</li>
+  <li><strong>Length</strong> below 1.00 x moves the alto's colour towards a soprano's without changing its range.</li>
+</ul>
+
+<h3 id="choir-alto-how-it-differs">How It Differs</h3>
+<p>Against the <a href="#choir-soprano">Soprano</a> it is a fourth lower and darker. Against the <a href="#choir-tenor">Tenor</a> it is a fourth higher, with a shorter tract, more breath and folds open for longer. Choose it for soft women's aahs and oohs in the middle of the keyboard, for pads and for the whispered choir.</p>
+
+<h3 id="choir-alto-starting-points">Starting Points and Presets</h3>
+<ul>
+  <li>Starting points: <strong>Soft Aahs</strong> (twelve altos on Aah, slow swells) and <strong>Whisper Choir</strong> (BREATH at 90 %, more aspiration and leak).</li>
+  <li>Factory preset: <strong>Ooh Pad</strong> (altos over basses, both on Ooh).</li>
+</ul>
+
+<h3 id="choir-alto-tips">Tips</h3>
+<ul>
+  <li>Altos over a <a href="#choir-bass">Bass</a> layer make a dark, wide pad without a top line; add sopranos on a third layer for more light.</li>
+  <li>The Cathedral snapshot (slower, looser, more varied) suits altos on long chords.</li>
+</ul>
+
+<h2 id="choir-tenor">Tenor</h2>
+<p>Tenor is the Choir's high men's voice: a 17.2 cm tract, a range from C2 to C4, the voice in the middle of the keyboard.html">Choir</a> page.</p>
+
+<h3 id="choir-tenor-what-it-is">What It Is</h3>
+<p>The tenor is the higher of the men's voices: the line that carries a men's choir and, in a mixed choir, sits under the altos. A longer tract than the women's gives it lower formants, and its folds stand open for less of each period, so its tone is fuller and less breathy.</p>
+<p>Tesseract's tenor has a 17.2 cm tract, a narrower opening of the folds than the women's voices, the ordinary breath of the adult voices and 85 % of the soprano's vibrato depth. It sings C2 to C4: below C2 it turns breathier, above C4 it presses.</p>
+<p>The EDIT page is pictured under <a href="#what-it-is">What It Is</a> above.</p>
+
+<h3 id="choir-tenor-controls">Its Controls</h3>
+<p>Every control works as under <a href="#controls">Its Controls</a> above. On the tenor:</p>
+<dl class="params">
+  <dt>VOWEL</dt><dd>Mm at 0 % is a men's hum, the start of Mm Hum and Deep Hum.</dd>
+  <dt>SINGERS</dt><dd>One tenor is a soloist (Tenor Solo); ten make the men's section of the starting points.</dd>
+  <dt>OCT</dt><dd>Under a soprano layer, set the tenor's OCT one down so both sing in their ranges.</dd>
+</dl>
+
+<h3 id="choir-tenor-edit-page">Its EDIT Page</h3>
+<ul>
+  <li><strong>Onset</strong> M with an <strong>Onset Time</strong> of 0.25 s and a <strong>Morph</strong> to Aah give the hum opening into a vowel of Mm to Ah Swell.</li>
+  <li><strong>Scoop</strong> (25 ct in Tenor Solo) slides each note up from under its pitch.</li>
+  <li><strong>Tension</strong> sets how much a loud note presses and brightens.</li>
+</ul>
+
+<h3 id="choir-tenor-how-it-differs">How It Differs</h3>
+<p>Against the <a href="#choir-bass">Bass</a> it is a fourth higher and brighter, with more vibrato. Against the <a href="#choir-alto">Alto</a> it is fuller and less breathy. Choose it for men's aahs, hums, a solo line in the middle of the keyboard and the lower layer of a mixed choir.</p>
+
+<h3 id="choir-tenor-starting-points">Starting Points and Presets</h3>
+<ul>
+  <li>Starting points: <strong>Mm Hum</strong> (ten tenors humming), <strong>Men Aah</strong>, <strong>Tenor Solo</strong> (one singer, a scoop) and <strong>Mm to Ah Swell</strong> (an M onset opening into Aah).</li>
+  <li>Factory presets: <strong>Cinematic Aahs</strong> (tenors an octave under sopranos) and <strong>Deep Hum</strong> (tenors over basses, humming).</li>
+</ul>
+
+<h3 id="choir-tenor-tips">Tips</h3>
+<ul>
+  <li>For a men's choir, put tenors and basses on two layers; Deep Hum is that on Mm.</li>
+  <li>A macro on VOWEL from 0 % to 60 % opens a hum into Aah by hand.</li>
+</ul>
+
+<h2 id="choir-bass">Bass</h2>
+<p>Bass is the Choir's lowest voice: the longest tract, a range from E1 to E3, the darkest tone and the least vibrato of the adult voices.html">Choir</a> page.</p>
+
+<h3 id="choir-bass-what-it-is">What It Is</h3>
+<p>The bass sings the foundation of a choir. Its long tract puts every formant lowest, so its vowels are dark and round, and its folds stay closed for much of each period. Basses carry long held notes and drones under the rest of the choir.</p>
+<p>Tesseract's bass has an 18.6 cm tract, the narrowest opening of the folds of the five voice types and three quarters of the soprano's vibrato depth. It sings E1 to E3: below E1 it turns breathier, above E3 it presses. It is a little louder than the other voice types at the same settings.</p>
+<p>The EDIT page is pictured under <a href="#what-it-is">What It Is</a> above.</p>
+
+<h3 id="choir-bass-controls">Its Controls</h3>
+<p>Every control works as under <a href="#controls">Its Controls</a> above. On the bass:</p>
+<dl class="params">
+  <dt>VOWEL</dt><dd>Ooh (20 %) and Oh (40 %) are the darkest colours; Bass Drone sings Oh.</dd>
+  <dt>VIBRATO</dt><dd>Three quarters of the soprano's depth: a low line stays steady at the same setting.</dd>
+  <dt>OCT</dt><dd>Play it from E1 to E3, the lowest part of the keyboard the choir uses.</dd>
+</dl>
+
+<h3 id="choir-bass-edit-page">Its EDIT Page</h3>
+<ul>
+  <li><strong>Rise Soft</strong> and <strong>Release</strong> lengthen the swells; Bass Drone uses 0.9 s and 1.3 s.</li>
+  <li><strong>Length</strong> above 1.00 x darkens it further.</li>
+  <li><strong>Nasality</strong> adds a little nose to every vowel, a hum-like colour without closing the lips.</li>
+</ul>
+
+<h3 id="choir-bass-how-it-differs">How It Differs</h3>
+<p>Against the <a href="#choir-tenor">Tenor</a> it is a fourth lower, darker and steadier. Choose it for drones, for the bottom of a pad (under altos in Ooh Pad) and for hums under tenors.</p>
+
+<h3 id="choir-bass-starting-points">Starting Points and Presets</h3>
+<ul>
+  <li>Starting point: <strong>Bass Drone</strong> (eight basses on Oh, slow swells).</li>
+  <li>Factory presets: <strong>Ooh Pad</strong> (basses under altos) and <strong>Deep Hum</strong> (basses under tenors, humming).</li>
+</ul>
+
+<h3 id="choir-bass-tips">Tips</h3>
+<ul>
+  <li>Six to eight singers keep a bass line clear; sixteen make a dense drone.</li>
+  <li>Hold one low note with a slow Morph from Mm to Oh for a drone that opens by itself.</li>
+</ul>
+
+<h2 id="choir-boy">Boy</h2>
+<p>Boy is the Choir's treble: the shortest tract of all, a range from C3 to A4, a breathy, pure and nearly straight tone.html">Choir</a> page.</p>
+
+<h3 id="choir-boy-what-it-is">What It Is</h3>
+<p>A boy treble sings the top line in a cathedral or chapel choir before his voice breaks. The sound is clear and light, with little or no vibrato and the slight breathiness of a young voice.</p>
+<p>Tesseract's boy has a 12.8 cm tract, the widest opening of the folds and the most breath of the five voice types, and a quarter of the soprano's vibrato depth. He sings C3 to A4: below C3 the voice turns breathier, above A4 it presses.</p>
+<p>The EDIT page is pictured under <a href="#what-it-is">What It Is</a> above.</p>
+
+<h3 id="choir-boy-controls">Its Controls</h3>
+<p>Every control works as under <a href="#controls">Its Controls</a> above. On the boy:</p>
+<dl class="params">
+  <dt>VIBRATO</dt><dd>A quarter of the soprano's depth: even at 100 % the boys sing nearly straight.</dd>
+  <dt>BREATH</dt><dd>The boy is already the breathiest voice; low settings keep the tone clear.</dd>
+  <dt>VOWEL</dt><dd>The shortest tract puts every vowel highest; Oh and Aah give the open treble sound.</dd>
+</dl>
+
+<h3 id="choir-boy-edit-page">Its EDIT Page</h3>
+<ul>
+  <li><strong>Open Quotient</strong> at 0 keeps the boy's own wide opening; a lower value gives a firmer, brighter voice.</li>
+  <li><strong>Looseness</strong> and <strong>Vibrato Sync</strong> in ENSEMBLE decide how tight the section is.</li>
+  <li><strong>Vib Depth</strong> raised towards 150 ct gives the boys a slight vibrato.</li>
+</ul>
+
+<h3 id="choir-boy-how-it-differs">How It Differs</h3>
+<p>Against the <a href="#choir-soprano">Soprano</a>, which sings nearly the same notes, the boy has a shorter tract, more breath and almost no vibrato: purer and lighter. Choose it for a church choir's top line and for clear, still pads.</p>
+
+<h3 id="choir-boy-starting-points">Starting Points and Presets</h3>
+<ul>
+  <li>Starting point: <strong>Boys' Choir</strong> (twelve boys near Aah).</li>
+  <li>Factory preset: <strong>Boys' Choir</strong> (fourteen boys, a reverb on the layer's inserts).</li>
+</ul>
+
+<h3 id="choir-boy-tips">Tips</h3>
+<ul>
+  <li>Under the boys, a <a href="#choir-tenor">Tenor</a> or <a href="#choir-bass">Bass</a> layer gives a choir of men and boys.</li>
+  <li>Keep VIBRATO low and TUNING near 20 % for a disciplined treble line, as the starting point does.</li>
+</ul>
+
+<h2 id="starting-points">Starting Points and Presets</h2>
+<h3 id="engine-menu">In the Engine Menu</h3>
+<p>The engine menu's <strong>Choir</strong> submenu starts with <strong>Choir (as set)</strong>, which chooses the engine and keeps its settings as they are, then lists its starting points under these headings:</p>
+<p>The Choir submenu of the engine menu's starting points:</p>
+<table>
+  <thead><tr><th>Category</th><th>Starting points</th></tr></thead>
+  <tbody>
+    <tr><td>Choirs</td><td>Soft Aahs, Ooh Choir, Mm Hum, Boys' Choir, Bass Drone, Men Aah, Ooh to Aah (a morph)</td></tr>
+    <tr><td>Solo</td><td>Breathy Solo, Tenor Solo</td></tr>
+    <tr><td>Character</td><td>Whisper Choir, Mm to Ah Swell (an M onset and a morph)</td></tr>
+  </tbody>
+</table>
+<p>Each sets the voice type, vowel, breath, singers, vibrato, glide, some of the voicing and the amp envelope (off).</p>
+<p>The factory presets in the Choir category, each with a reverb on its layers' inserts:</p>
+<ul>
+  <li><strong>Cinematic Aahs</strong>: sopranos over tenors an octave down.</li>
+  <li><strong>Ooh Pad</strong>: altos over basses.</li>
+  <li><strong>Deep Hum</strong>: basses and tenors humming.</li>
+  <li><strong>Boys' Choir</strong>.</li>
+  <li><strong>Breathy Soloist</strong>: one singer, one voice, legato.</li>
+</ul>
+
+<h2 id="tips">Tips</h2>
+<ul>
+  <li>For a full choir, put a voice type on each of two to four layers and set each layer's octave so the parts sit in their ranges, as Cinematic Aahs does.</li>
+  <li>A slow LFO or the mod wheel on VOWEL moves the singers between Ooh and Aah while the chord is held.</li>
+  <li>For a soloist, set SINGERS to 1, TUNING and SEATING to 0, and Voices to 1 on the GLOBAL page for legato.</li>
+  <li>Fewer Sections on the EDIT page cost less processing; one section still sings every singer, through one tract.</li>
+</ul>

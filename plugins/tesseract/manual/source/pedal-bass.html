@@ -1,0 +1,80 @@
+<p class="modelled-on">Modelled on Moog Taurus</p>
+<p class="modelled">Moog and Taurus are trademarks of Moog Music Inc. They are used only to identify the instrument studied; Robotic Audio is not affiliated with, sponsored or endorsed by Moog Music Inc.</p>
+<p class="lead">Pedal Bass is a pedalboard bass synth: two VCOs at a footage below the key, on the lowest key held, into a transistor ladder, with envelopes of its own and a lift under 80 Hz. This page lists its front panel and its EDIT page value by value.</p>
+
+<h2 id="what-it-is">What It Is</h2>
+<p>The original is a 1970s bass synth played with the feet: an octave of pedals, two oscillators, a ladder filter and simple envelopes, built for deep, sustained bass under a band. Its long-decaying low notes sat under many rock bands of the decade.</p>
+<p>In Tesseract two VCOs sit at a footage below the key and play the lowest key held, as a pedalboard plays. They pass through a transistor ladder with envelopes of its own for the filter and the VCA, and a lift under 80 Hz at the output. When a pedal is let go, both envelopes fall at the Decay's pace, for the pedals' long tails, or in 12 ms with Decay On Release off.</p>
+<p>The filter and VCA envelopes are the model's own, set on the EDIT page and by the front's Decay and Sustain. What every classic synth shares is on <a href="analog-models.html">The Analog Models</a>.</p>
+<figure><img src="images/pedal-edit.jpg" alt="Pedal Bass's EDIT page: the knob panel and keyboard, the path of two VCOs, VCF and VCA envelopes, ladder and drift; the OSCILLATORS section with footage"><figcaption>Pedal Bass's page for Stadium Pedals: THE PANEL and its path (VCO 1 / 2, VCF / VCA, LADDER, DRIFT), the OSCILLATORS section with FOOTAGE 16'.</figcaption></figure>
+
+<h2 id="controls">Its Controls</h2>
+<dl class="params">
+<dt>FREQ</dt><dd>The ladder's cutoff, 20 Hz to 20 kHz (the layer's Position).</dd>
+<dt>RES</dt><dd>Emphasis: the ladder's resonance (the layer's Shape).</dd>
+<dt>ENV</dt><dd>Contour: the pedals' filter envelope into the cutoff. <span class="range">−100–100 %</span></dd>
+<dt>KEY</dt><dd>The filter following the keys. <span class="range">0–100 %, 67 % by default</span></dd>
+<dt>DRIVE</dt><dd>The VCOs' level into the ladder, a quarter to four times.</dd>
+<dt>GLIDE</dt><dd>The portamento, about 2 ms to 2 s.</dd>
+<dt>OCT, SEMI, FINE</dt><dd>The layer's tuning.</dd>
+<dt>VCO 1, VCO 2</dt><dd>Their levels; VCO 2 sits at its interval (the EDIT page).</dd>
+<dt>Decay</dt><dd>The VCA's decay, and its release with Decay On Release. <span class="range">50 ms–5 s</span></dd>
+<dt>Beat</dt><dd>VCO 2 against VCO 1.</dd>
+<dt>Sustain</dt><dd>The VCA's sustain.</dd>
+<dt>UNISON, DETUNE, SPREAD</dt><dd>Whole voices stacked on a key, spread and panned.</dd>
+</dl>
+<p>There is no Noise knob.</p>
+
+<h2 id="edit-page">Its EDIT Page</h2>
+<p>The frame is described on <a href="analog-models.html#edit-page">The Analog Models</a>. Pedal Bass has four sections.</p>
+<h3 id="edit-oscillators">OSCILLATORS</h3>
+<dl class="params">
+<dt>Footage</dt><dd>Where the pedals sound: 32' two octaves under the key, 16' one, 8' as played. <span class="range">16' by default</span></dd>
+<dt>VCO 2</dt><dd>VCO 2 against VCO 1: Unison (the Beat apart), Fifth or Octave up.</dd>
+<dt>Low Note</dt><dd>On, the lowest key held plays, as the pedals do; off, the newest. <span class="range">Off, On; On by default</span></dd>
+</dl>
+<p>The section also holds VCO 1, VCO 2, Beat and Glide.</p>
+<h3 id="edit-envelopes">ENVELOPES</h3>
+<dl class="params">
+<dt>VCF Attack</dt><dd>The filter envelope's attack. <span class="range">1 ms–3 s</span></dd>
+<dt>VCF Decay</dt><dd>Its decay to its sustain. <span class="range">20 ms–6 s, 0.6 s by default</span></dd>
+<dt>VCF Sustain</dt><dd>Its sustain. <span class="range">0–100 %, 30 % by default</span></dd>
+<dt>VCA Attack</dt><dd>The VCA's attack (its decay is the front's Decay, its sustain Sustain). <span class="range">1 ms–3 s</span></dd>
+<dt>Decay On Release</dt><dd>On, a pedal let go decays at the Decay time; off, it stops short. <span class="range">Off, On; On by default</span></dd>
+</dl>
+<p>The section also holds Decay, Sustain and Contour.</p>
+<h3 id="edit-filter">FILTER</h3>
+<dl class="params">
+<dt>Low Boost</dt><dd>The output stage's lift under 80 Hz. <span class="range">0–9 dB, 3 dB by default</span></dd>
+<dt>Headroom</dt><dd>The ladder's signal scale: below 1 it overdrives sooner. <span class="range">0.5–2 x, 1.2 by default</span></dd>
+</dl>
+<p>The section also holds Cutoff, Emphasis and Drive.</p>
+<h3 id="edit-drift">DRIFT</h3>
+<dl class="params">
+<dt>Drift</dt><dd>Each VCO's slow wander. <span class="range">0–20 ct, 2 ct by default</span></dd>
+<dt>Reset</dt><dd>The sawtooth core's reset time (<a href="analog-models.html#drift-and-slop">Drift, Temperature and Trims</a>). <span class="range">0–10 µs, 4 µs by default</span></dd>
+<dt>HF Trim</dt><dd>How much of the reset's flattening is made up. <span class="range">0–100 %, 85 % by default</span></dd>
+</dl>
+<h3 id="edit-snapshots">Snapshots</h3>
+<p><strong>SNAPSHOTS</strong>: As Built, Deepest (32' with more Low Boost), Fifths, Short Release, Slow Swell.</p>
+
+<h2 id="how-it-differs">How It Differs</h2>
+<p>Pedal Bass uses the transistor ladder of <a href="ladder-mono.html">Ladder Mono</a>, but with two oscillators set below the key, envelopes of its own with a long release, and the lowest held key always sounding. It is made for bass alone. Choose it for deep, sustained bass under chords, drones and swelling pedal notes; choose Ladder Mono for a bass that also needs a third oscillator, feedback or a lead.</p>
+
+<h2 id="starting-points">Starting Points and Presets</h2>
+<h3 id="engine-menu">In the Engine Menu</h3>
+<p>The engine menu's <strong>Pedal Bass</strong> submenu starts with <strong>Pedal Bass (as set)</strong>, which chooses the engine and keeps its settings as they are, then lists its starting points under these headings:</p>
+<table>
+  <thead><tr><th>Category</th><th>Starting points</th></tr></thead>
+  <tbody>
+    <tr><td>Bass</td><td>Pedal Bass, Fifth Pedals, Deep Pedal Drone, Pedal Swell, Pedal Pluck</td></tr>
+  </tbody>
+</table>
+<p>Factory presets (category Analog): Stadium Pedals, Fifth Pedal Bass, Subterranean Pedals, Pedal Swell Bass, Plucked Pedals. Their macros are Cutoff, Emphasis, Sweep and Low Boost.</p>
+
+<h2 id="tips">Tips</h2>
+<ul>
+<li>Put Pedal Bass on its own layer under a pad: with Low Note on, a chord played on both layers gives the pad all its notes and the bass only the lowest.</li>
+<li>Decay On Release off gives short, separated bass notes.</li>
+<li>Footage 32' with Low Boost above 6 dB reaches the lowest register; check it on a system that plays it.</li>
+</ul>

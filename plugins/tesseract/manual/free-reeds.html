@@ -1,0 +1,456 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Free Reeds · Tesseract User Manual</title>
+<link rel="stylesheet" href="manual.css">
+</head>
+<body>
+<header class="topbar">
+  <button class="menu" aria-label="Contents">☰</button>
+  <a class="brand" href="index.html"><svg class="mark" viewBox="0 0 153.33 100" aria-hidden="true"><defs><linearGradient id="ra-mark" x1="0" y1="0" x2="1" y2="0.09"><stop offset="0" style="stop-color:var(--mark-from,#ff3b0a)"/><stop offset="1" style="stop-color:var(--mark-to,#ffb23e)"/></linearGradient></defs><path fill="url(#ra-mark)" fill-rule="evenodd" d="M0 50L0 0L34.55 0C71.85 0 71.3 -0.02 75.69 1.48C81.41 3.43 85.99 6.97 89.8 12.36C90.88 13.89 93.34 17.33 95.28 20C101.56 28.67 124.77 60.64 126.25 62.64C127.04 63.71 128.99 66.4 130.6 68.61C132.21 70.83 137.98 78.74 143.43 86.2C148.88 93.66 153.33 99.82 153.33 99.89C153.33 99.95 133.18 99.97 108.54 99.93L63.75 99.86L61.1 98.56C56.36 96.24 56.3 96.18 31.86 70.02C23.41 60.97 23.19 60.62 23.19 55.97C23.19 53.06 23.24 52.81 24.12 51.03C25.71 47.79 28.53 45.52 32.09 44.59C33.47 44.23 36.3 44.17 50.13 44.16C68.18 44.16 68.75 44.11 71.97 42.49C74.42 41.25 76.87 38.73 78.15 36.11C82.26 27.75 77.44 17.6 68.47 15.7C66.84 15.35 62.45 15.29 40.9 15.28L15.28 15.28L15.28 57.64L15.28 100L7.64 100L0 100L0 50ZM123.89 85.97C123.89 85.86 116.91 76.19 108.75 65C106.82 62.36 103.07 57.17 97.4 49.31C95.31 46.4 93.31 43.66 92.96 43.2L92.32 42.38L91.43 44.04C88.58 49.37 83.12 54.37 77.63 56.65C72.85 58.64 72.42 58.7 60 58.87C51.79 58.99 48.59 59.12 48.15 59.37C46.04 60.58 46.1 61.85 48.4 64.4C53.32 69.86 67.88 84.71 68.7 85.1C69.22 85.34 69.94 85.66 70.31 85.81C70.99 86.08 123.89 86.24 123.89 85.97Z"/></svg><span class="words"><span class="ra">ROBOTIC AUDIO</span><span class="product">Tesseract</span></span><span class="doc">User Manual</span></a>
+  <div class="search"><input id="search" type="search" placeholder="Search the manual" autocomplete="off" spellcheck="false" aria-label="Search the manual"><kbd>/</kbd><div class="results" hidden></div></div>
+</header>
+<div class="layout">
+<nav class="sidebar" aria-label="Contents"><ol class="chapters"><li class="chapter"><button class="chapter-title" aria-expanded="false"><span class="num">1</span>Introduction</button><ol class="pages"><li><a href="index.html">Welcome to Tesseract</a></li><li><a href="conventions.html">About This Manual</a></li></ol></li><li class="chapter"><button class="chapter-title" aria-expanded="false"><span class="num">2</span>Getting Started</button><ol class="pages"><li><a href="install.html">Installing Tesseract</a></li><li><a href="licence.html">Licence, Trial and Updates</a></li><li><a href="first-sound.html">A First Sound</a></li><li><a href="signal-flow.html">How Tesseract Makes Sound</a></li></ol></li><li class="chapter"><button class="chapter-title" aria-expanded="false"><span class="num">3</span>The Window</button><ol class="pages"><li><a href="window-overview.html">The Window and Its Pages</a></li><li><a href="header-menu.html">The Header and Its Menu</a></li><li><a href="looks.html">Looks and Zoom</a></li><li><a href="controls.html">Controls, Typed Values and Tooltips</a></li><li><a href="browser.html">The Browser</a></li><li><a href="presets.html">Presets and Searching</a></li><li><a href="undo.html">Undo</a></li></ol></li><li class="chapter"><button class="chapter-title" aria-expanded="false"><span class="num">4</span>SYNTH</button><ol class="pages"><li><a href="layers.html">The Four Layers</a></li><li><a href="engines.html">Choosing an Engine</a></li><li><a href="oscillator.html">The ENGINE Card</a></li><li><a href="sample-map.html">The Sample Map Editor</a></li><li><a href="sampler-playback.html">Slices, Loops and Scrub</a></li><li><a href="auto-sampler.html">Auto-Sampling and One-Shot Instruments</a></li><li><a href="filters.html">Filters</a></li><li><a href="envelopes.html">Envelopes and the Low-Pass Gate</a></li><li><a href="layer-mix.html">MIX, RANGE and OUTPUT</a></li><li><a href="cross-modulation.html">Cross-Modulation and Series Routing</a></li><li><a href="resample.html">Resampling</a></li></ol></li><li class="chapter"><button class="chapter-title" aria-expanded="false"><span class="num">5</span>Synthesis</button><ol class="pages"><li><a href="synthesis-engines.html">The Synthesis Engines</a></li><li><a href="additive.html">Additive</a></li><li><a href="chaos.html">Chaos</a></li><li><a href="drum-machine.html">Drum Machine</a></li><li><a href="fm.html">FM</a></li><li><a href="formant.html">Formant</a></li><li><a href="noise.html">Noise</a></li><li><a href="phase-dist.html">Phase Dist</a></li><li><a href="spectral.html">Spectral</a></li><li><a href="speech.html">Speech</a></li><li><a href="supersaw.html">Supersaw</a></li><li><a href="virtual-analog.html">Virtual Analog</a></li><li><a href="wavetable.html">Wavetable</a></li></ol></li><li class="chapter"><button class="chapter-title" aria-expanded="false"><span class="num">6</span>Samples</button><ol class="pages"><li><a href="granular.html">Granular</a></li><li><a href="sampler.html">Sampler</a></li></ol></li><li class="chapter open"><button class="chapter-title" aria-expanded="true"><span class="num">7</span>Physical</button><ol class="pages"><li><a href="physical-models.html">Physical Models and EDIT Pages</a></li><li><a href="brass.html">Brass</a></li><li><a href="choir.html">Choir</a></li><li><a href="drum-model.html">Drum Model</a></li><li><a href="electric-keys.html">Electric Keys</a></li><li><a href="electric-piano.html">Electric Piano</a></li><li class="active"><a href="free-reeds.html">Free Reeds</a><ol class="sections"><li><a href="#what-it-is">What It Is</a></li><li><a href="#controls">Its Controls</a></li><li><a href="#edit-page">Its EDIT Page</a></li><li><a href="#how-it-differs">How It Differs</a></li><li><a href="#instruments">Its Instruments</a></li><li><a href="#free-reeds-accordion">Accordion</a></li><li><a href="#free-reeds-harmonium">Harmonium</a></li><li><a href="#free-reeds-reed-organ">Reed Organ</a></li><li><a href="#free-reeds-melodica">Melodica</a></li><li><a href="#free-reeds-bandoneon">Bandoneon</a></li><li><a href="#free-reeds-concertina">Concertina</a></li><li><a href="#free-reeds-harmonica">Harmonica</a></li><li><a href="#starting-points">Starting Points and Presets</a></li><li><a href="#tips">Tips</a></li></ol></li><li><a href="harp.html">Harp &amp; Dulcimer</a></li><li><a href="mallets.html">Mallets</a></li><li><a href="objects.html">Objects</a></li><li><a href="organ.html">Organ</a></li><li><a href="percussion.html">Percussion</a></li><li><a href="physical-string.html">Physical String</a></li><li><a href="piano.html">Piano</a></li><li><a href="plucked.html">Plucked</a></li><li><a href="tine-piano.html">Tine Piano</a></li><li><a href="strings.html">Strings</a></li><li><a href="woodwinds.html">Woodwinds</a></li></ol></li><li class="chapter"><button class="chapter-title" aria-expanded="false"><span class="num">8</span>Analog</button><ol class="pages"><li><a href="analog-models.html">The Analog Models</a></li><li><a href="acid-line.html">Acid Line</a></li><li><a href="dco-poly.html">DCO Poly</a></li><li><a href="divide-down-poly.html">Divide-Down Poly</a></li><li><a href="dual-layer-poly.html">Dual Layer Poly</a></li><li><a href="duo-mono.html">Duo Mono</a></li><li><a href="ladder-mono.html">Ladder Mono</a></li><li><a href="modular.html">Modular</a></li><li><a href="pedal-bass.html">Pedal Bass</a></li><li><a href="poly-mod.html">Poly Mod</a></li><li><a href="screaming-mono.html">Screaming Mono</a></li><li><a href="semi-modular.html">Semi-Modular</a></li><li><a href="stack-poly.html">Stack Poly</a></li><li><a href="state-variable.html">State Variable</a></li><li><a href="twin-poly-8.html">Twin Poly 8</a></li><li><a href="wave-scanner.html">Wave Scanner</a></li><li><a href="string-ensemble.html">String Ensemble</a></li><li><a href="tape-replay.html">Tape Replay</a></li><li><a href="theremin.html">Theremin</a></li><li><a href="ondes-martenot.html">Ondes Martenot</a></li></ol></li><li class="chapter"><button class="chapter-title" aria-expanded="false"><span class="num">9</span>Chip</button><ol class="pages"><li><a href="chip.html">The Chip Engine</a></li><li><a href="chip-sid-6581.html">SID 6581</a></li><li><a href="chip-sid-8580.html">SID 8580</a></li><li><a href="chip-nes-2a03.html">NES 2A03</a></li><li><a href="chip-game-boy.html">Game Boy</a></li><li><a href="chip-ay-3-8910.html">AY-3-8910</a></li><li><a href="chip-ym2149.html">YM2149</a></li><li><a href="chip-pokey.html">POKEY</a></li><li><a href="chip-paula.html">Paula (Amiga)</a></li><li><a href="chip-ym2612.html">YM2612 (FM)</a></li></ol></li><li class="chapter"><button class="chapter-title" aria-expanded="false"><span class="num">10</span>Tal</button><ol class="pages"><li><a href="tal-engine.html">Tal</a></li></ol></li><li class="chapter"><button class="chapter-title" aria-expanded="false"><span class="num">11</span>GLOBAL</button><ol class="pages"><li><a href="global.html">The GLOBAL Page</a></li><li><a href="voices.html">Voices, Trigger and Glide</a></li></ol></li><li class="chapter"><button class="chapter-title" aria-expanded="false"><span class="num">12</span>MOD</button><ol class="pages"><li><a href="modulators.html">Modulators</a></li><li><a href="matrix.html">The Matrix and Right-Click Routing</a></li><li><a href="morph-macros.html">Morph and Macros</a></li></ol></li><li class="chapter"><button class="chapter-title" aria-expanded="false"><span class="num">13</span>MIX</button><ol class="pages"><li><a href="mix-page.html">The MIX Page</a></li><li><a href="effects.html">Inserts, Auxes and Effect Editors</a></li><li><a href="effect-list.html">The Effects</a></li></ol></li><li class="chapter"><button class="chapter-title" aria-expanded="false"><span class="num">14</span>PLAY</button><ol class="pages"><li><a href="play-page.html">The PLAY Page</a></li><li><a href="players.html">Players</a></li><li><a href="ensemble-player.html">The Ensemble Player</a></li><li><a href="mpe.html">MIDI, MPE and Keyswitches</a></li></ol></li><li class="chapter"><button class="chapter-title" aria-expanded="false"><span class="num">15</span>MULTI</button><ol class="pages"><li><a href="multi.html">Multis</a></li></ol></li><li class="chapter"><button class="chapter-title" aria-expanded="false"><span class="num">16</span>The AI</button><ol class="pages"><li><a href="ai-chat.html">Talking to the AI</a></li><li><a href="mcp.html">Your Own AI App (MCP)</a></li></ol></li><li class="chapter"><button class="chapter-title" aria-expanded="false"><span class="num">17</span>Reference</button><ol class="pages"><li><a href="cpu.html">CPU and Memory</a></li><li><a href="shortcuts.html">Keys and Mouse</a></li><li><a href="specifications.html">Specifications</a></li><li><a href="glossary.html">Glossary</a></li><li><a href="tal-reference.html">Tal Reference</a></li><li><a href="trademarks.html">Trademarks</a></li></ol></li></ol></nav>
+<main>
+<article>
+<div class="crumbs"><a href="index.html">Tesseract Manual</a><span>›</span>Physical</div>
+<h1>Free Reeds</h1>
+<p class="lead">The Free Reeds engine models instruments whose sound is a metal tongue swinging through a slot: accordion, harmonium, reed organ, melodica, bandoneon, concertina and harmonica. This page covers what the engine computes, the registers, the bellows, its controls, its EDIT page and its starting points, then each instrument in a section of its own.</p>
+
+<h2 id="what-it-is">What It Is</h2>
+<p>Each key opens a pallet and lets air from the bellows (or the player's breath) through one or more reeds. A reed speaks once the pressure passes its threshold: little air makes it late and pure, more makes it quicker, louder and buzzier. Where the tongue rests against its slot decides the timbre: an accordion's reed rests inside the slot and buzzes, a harmonium's rests above it and sounds mellower.</p>
+<p>The bellows are modelled for the whole layer. A stroke lasts a few seconds, then the bellows turn: the pressure dips for a moment and the reeds of the other direction speak, as on a real accordion. The pumped instruments have a reservoir with a slight ripple; the mouth-blown ones take a breath.</p>
+<p>Choose the engine from the <strong>Physical</strong> group of the engine menu (see <a href="physical-models.html#engine-menu">Physical Models and EDIT Pages</a>), then the instrument from the menu beside it.</p>
+<figure><img src="images/reeds-edit.jpg" alt="The Free Reeds EDIT page: an accordion from the front with keys and bellows, one reed in its plate over the cell and pallet, the musette's three reeds; the REEDS section's knobs"><figcaption>The FREE REEDS page for Musette Accordion: THE INSTRUMENT (keys, bellows pulled, one reed's tongue, plate, cell and pallet, the register MUSETTE (MMM)) and the REEDS section.</figcaption></figure>
+
+<h2 id="controls">Its Controls</h2>
+<p>The instrument menu and the <strong>EXPRESSION</strong> menu sit in the ENGINE card's title row, with <strong>EDIT</strong> at its right end. The <strong>REGISTER</strong> menu sits beside the starting points' bar above the display.</p>
+<dl class="params">
+  <dt>CHAMBER</dt><dd>The cassotto (the layer's Position): the 8' and 16' reeds sounding through a chamber, rounder and further away as it rises. <span class="range">0–100 %</span></dd>
+  <dt>SET</dt><dd>How far the reeds rest above their slots (the layer's Shape). Higher: later to speak, a bigger swing, mellower. <span class="range">0–100 %, 50 % as built</span></dd>
+  <dt>BELLOWS</dt><dd>The bellows' pressure, or the breath's on a melodica or harmonica. Little air: late and pure. More: quicker and buzzing. 50 % is the instrument's playing pressure. <span class="range">0–100 %</span></dd>
+  <dt>OCT, SEMI, FINE</dt><dd>The layer's tuning. See <a href="oscillator.html">The ENGINE Card</a>.</dd>
+  <dt>MUSETTE</dt><dd>How fast the musette reeds beat against the 8', in Hz at middle C and a little faster up the keys: 0 dry, 1–2 a light tremolo, 3–4 the French musette, 6 and over wild. Only the registers with two or more 8' reeds use it. <span class="range">0–10 Hz, 3.5 Hz as built</span></dd>
+  <dt>PLAYERS, TUNING, SEATING</dt><dd>Doubling: 1 to 3 instruments on each note, tuned slightly apart and seated across the stereo. See <a href="#doubling">Doubling</a>.</dd>
+</dl>
+<p>The melodica and the harmonica have one reed a key: on them the REGISTER menu and MUSETTE are hidden. The amp envelope is off in the starting points and presets: the reeds start and stop by themselves. A note rests about a third of a second after its key comes up.</p>
+
+<h3 id="registers">Registers</h3>
+<p>The <strong>REGISTER</strong> menu chooses which ranks of reeds speak on each key, named as an accordion's switches are:</p>
+<table>
+  <thead><tr><th>Register</th><th>Ranks</th></tr></thead>
+  <tbody>
+    <tr><td>Clarinet (M)</td><td>The 8' alone.</td></tr>
+    <tr><td>Bassoon (L)</td><td>The 16' alone: an octave down.</td></tr>
+    <tr><td>Piccolo (H)</td><td>The 4' alone: an octave up.</td></tr>
+    <tr><td>Violin (MM)</td><td>Two 8' reeds beating against each other.</td></tr>
+    <tr><td>Musette (MMM)</td><td>The 8' with musette reeds tuned sharp and flat: the beating musette sound.</td></tr>
+    <tr><td>Oboe (LM)</td><td>16' and 8'.</td></tr>
+    <tr><td>Organ (LH)</td><td>16' and 4'.</td></tr>
+    <tr><td>Harmonium (LMH)</td><td>16', 8' and 4'.</td></tr>
+    <tr><td>Master (LMMMH)</td><td>Every rank.</td></tr>
+    <tr><td>Bandoneon (MH)</td><td>8' and 4': octaves.</td></tr>
+  </tbody>
+</table>
+<p>Every register is available on the accordion, harmonium, reed organ, bandoneon and concertina. The ranks sit across the stereo as reed blocks do: the 16' to the left, the 4' to the right, the musette reeds either side.</p>
+
+<h3 id="expression">Expression as the Bellows</h3>
+<p>The <strong>EXPRESSION</strong> menu pushes the bellows. With <strong>Velocity</strong>, each note's own velocity sets its pressure. With a controller (Mod Wheel, Aftertouch, CC A, Slide or Dynamics), the controller presses the bellows while notes are held, and 0 is silence: swells and accents come from the controller as from a player's arm. See <a href="mpe.html#expression">MIDI, MPE and Keyswitches</a> for the list and for learning a controller.</p>
+
+<h3 id="bellows-turns">Bellows Turns and the Pedal</h3>
+<p>On the accordion, bandoneon and concertina a phrase starts on a fresh push. After the stroke's length (6 s as built, sooner the more notes are held) the bellows turn: the pressure dips and the pull reeds start again. The sustain pedal (CC 64) turns them by hand: down pulls, up pushes. On the melodica and harmonica the stroke is a breath, and a turn is a breath taken. On the harmonium and reed organ the pump's ripple moves the level gently instead.</p>
+<p>On the bellows instruments every rank has a reed for each direction, the pull reed tuned slightly apart from the push reed. Notes play at the same pitch both ways.</p>
+
+<h3 id="doubling">Doubling</h3>
+<p>The layer's Unison doubles the instrument: <strong>PLAYERS</strong> 1 to 3, each with its own set, bellows and musette, tuned once (no drift) up to 6 cents apart at full <strong>TUNING</strong>, and coming in within 30 ms of each other at full Looseness. <strong>SEATING</strong> spreads them. See <a href="physical-models.html#ensemble">Physical Models and EDIT Pages</a>.</p>
+
+<h2 id="edit-page">Its EDIT Page</h2>
+<p><strong>EDIT</strong> opens the free reeds' voicing. The drawing shows the instrument: the bellows instruments from the front with their keys or buttons and the folds drawn out as the layer's bellows are (PUSH or PULL), the harmonium's and reed organ's case and stops, the melodica with its tube, the harmonica's holes. Beside it one reed is drawn from the side, swinging at its Set while it speaks, with its cell and pallet and the cassotto when Chamber is up, and the register's sign as an accordion shows it. Click a part to open its section. The frame is described on <a href="physical-models.html#edit-page">Physical Models and EDIT Pages</a>. Multipliers (x) scale the instrument's own value.</p>
+
+<h3 id="edit-reeds">REEDS</h3>
+<dl class="params">
+  <dt>Set</dt><dd>The front's SET knob.</dd>
+  <dt>Threshold</dt><dd>The pressure at which the reeds start to speak. Up: later, louder when they do. <span class="range">0.25–4.00 x</span></dd>
+  <dt>Losses</dt><dd>The reeds' own losses. Up: slower to speak, quicker to stop. <span class="range">0.25–4.00 x</span></dd>
+  <dt>Rest</dt><dd>Where each tongue rests above its slot's middle under playing pressure. Up: further out, mellower, later to speak. <span class="range">0.25–4.00 x</span></dd>
+  <dt>Plate</dt><dd>The reed plate's thickness, the slot's depth. Up: the flow chopped longer, more buzz. <span class="range">0.50–2.00 x</span></dd>
+  <dt>Clearance</dt><dd>The gap beside the tongue in its slot. Up: leakier, breathier, softer edges. <span class="range">0.25–4.00 x</span></dd>
+  <dt>Mass</dt><dd>The tongues' mass, and so their stiffness at their pitch: heavier ones are pushed less by the pressure. <span class="range">0.50–2.00 x</span></dd>
+</dl>
+
+<h3 id="edit-air">AIR</h3>
+<dl class="params">
+  <dt>Drag</dt><dd>The air's drag on the swinging tongue, which holds its swing. Up: smaller, softer. <span class="range">0.25–4.00 x</span></dd>
+  <dt>Jet</dt><dd>The jet's length through the slot, its inertia. Up: the flow's edges rounder, darker. <span class="range">0.3–5.0 mm, 1.5 mm as built</span></dd>
+  <dt>Cell</dt><dd>The resonance of the air cell under each reed, against the instrument's own. <span class="range">0.50–2.00 x</span></dd>
+  <dt>Pallet</dt><dd>How quickly a key's pallet opens (and a little quicker, closes). <span class="range">1–30 ms, 6 ms as built</span></dd>
+</dl>
+
+<h3 id="edit-tuning">TUNING</h3>
+<dl class="params">
+  <dt>Musette</dt><dd>The front's MUSETTE knob.</dd>
+  <dt>Beat Curve</dt><dd>How the musette's beat grows up the keys: 0 the same Hz everywhere, 1 the same cents. <span class="range">0.00–1.50, 0.50 as built</span></dd>
+  <dt>Pull Tuning</dt><dd>The pull reeds against the push reeds. <span class="range">−10.0 to +10.0 ct, 1.5 ct as built</span></dd>
+</dl>
+
+<h3 id="edit-bellows">BELLOWS</h3>
+<dl class="params">
+  <dt>Bellows</dt><dd>The front's BELLOWS knob.</dd>
+  <dt>Stroke</dt><dd>How long a bellows stroke (or a breath) lasts before it turns. 0: never. More notes turn it sooner. <span class="range">0–20 s, 6 s as built</span></dd>
+  <dt>Reversal</dt><dd>How long the bellows take to turn, or a breath to be taken: the pressure's dip. <span class="range">20–300 ms, 90 ms as built</span></dd>
+  <dt>Pedal Turns</dt><dd>On: the sustain pedal turns the bellows (down: pull, up: push). <span class="range">Off, On</span></dd>
+  <dt>Pump</dt><dd>The pumped reservoir's ripple on the harmonium and reed organ. 0 is a full reservoir. <span class="range">0–30 %, 5 % as built</span></dd>
+  <dt>Pump Rate</dt><dd>The pumping's strokes. <span class="range">0.30–3.00 Hz, 1.10 Hz as built</span></dd>
+  <dt>Tube</dt><dd>The resonance of the breath's way in: the melodica's tube, and the harmonica's breath too. <span class="range">150–800 Hz, 380 Hz as built</span></dd>
+</dl>
+
+<h3 id="edit-body">BODY</h3>
+<dl class="params">
+  <dt>Chamber</dt><dd>The front's CHAMBER knob.</dd>
+  <dt>Cassotto</dt><dd>The cassotto's corner at full Chamber. Lower: rounder, further away. <span class="range">500–3000 Hz, 1100 Hz as built</span></dd>
+  <dt>Open</dt><dd>Its corner as Chamber starts: the grille's. <span class="range">2000–12000 Hz, 6000 Hz as built</span></dd>
+  <dt>Box</dt><dd>The box's air resonance against the instrument's own. <span class="range">−12 to +12 dB</span></dd>
+  <dt>Presence</dt><dd>The grille's (or holes') presence against the instrument's own. <span class="range">−12 to +12 dB</span></dd>
+  <dt>Top</dt><dd>Where the box's top end falls away. <span class="range">0.50–2.00 x</span></dd>
+  <dt>Spread</dt><dd>How far apart the ranks' reed blocks sit in the stereo. <span class="range">0.00–2.00 x</span></dd>
+</dl>
+
+<h3 id="edit-ensemble">ENSEMBLE</h3>
+<p>Players, Intonation and Seating, then Looseness (10 % as built), Vibrato Sync, Variation (30 %) and the Seating layout. See <a href="physical-models.html#ensemble-card">Physical Models and EDIT Pages</a>.</p>
+
+<h3 id="edit-curves">Curves and Snapshots</h3>
+<p>The curves (see <a href="physical-models.html#across-the-keys">ACROSS THE KEYS</a>):</p>
+<dl class="params">
+  <dt>LEVEL</dt><dd>Each key's loudness. <span class="range">−12 to +12 dB</span></dd>
+  <dt>TUNE</dt><dd>Each key a little sharp or flat. <span class="range">−30 to +30 ct</span></dd>
+  <dt>BEAT</dt><dd>The musette's beat by key. <span class="range">−2 to +2 oct</span></dd>
+  <dt>THRESH</dt><dd>Each key's speaking threshold. <span class="range">−2 to +2 oct</span></dd>
+</dl>
+<p><strong>SNAPSHOTS</strong> offers As Built, Soft Set, Hard Set, Worn Reeds, Tight Reeds, Long Bellows, Short Strokes, Pumped Hard and Deep Cassotto.</p>
+
+<h2 id="how-it-differs">How It Differs</h2>
+<p>Free Reeds is the engine for the bellows and the breath: the reeds start late or early with the pressure, buzz as they are pushed, beat in the musette and dip as the bellows turn. For a pipe organ's or tonewheel organ's sustained sound, see <a href="organ.html">Organ</a>; for blown reeds that sit on a mouthpiece, <a href="woodwinds.html">Woodwinds</a>.</p>
+<p>Some features of the real instruments are not modelled: the harmonica's bends, a bandoneon's different notes on push and pull and the accordion's bass buttons.</p>
+
+<h2 id="instruments">Its Instruments</h2>
+<table>
+  <thead><tr><th>Instrument</th><th>Air</th><th>Character</th></tr></thead>
+  <tbody>
+    <tr><td><a href="#free-reeds-accordion">Accordion</a></td><td>Bellows, both ways</td><td>Reeds inside the slot: bright and buzzing; every register.</td></tr>
+    <tr><td><a href="#free-reeds-harmonium">Harmonium</a></td><td>Pumped reservoir</td><td>Reeds resting above the slot: mellower.</td></tr>
+    <tr><td><a href="#free-reeds-reed-organ">Reed Organ</a></td><td>Pumped reservoir</td><td>An American reed organ: soft and round.</td></tr>
+    <tr><td><a href="#free-reeds-melodica">Melodica</a></td><td>Breath through a tube</td><td>One reed a key.</td></tr>
+    <tr><td><a href="#free-reeds-bandoneon">Bandoneon</a></td><td>Bellows, both ways</td><td>Its own reeds on the push and the pull; a darker top.</td></tr>
+    <tr><td><a href="#free-reeds-concertina">Concertina</a></td><td>Bellows, both ways</td><td>A small English concertina.</td></tr>
+    <tr><td><a href="#free-reeds-harmonica">Harmonica</a></td><td>Breath</td><td>One reed a key.</td></tr>
+  </tbody>
+</table>
+
+<h2 id="free-reeds-accordion">Accordion</h2>
+<p>The Accordion is the Free Reeds engine's piano accordion: the treble side's steel reeds, every register from a single reed to the full Master, the musette's beat and bellows that turn.html">Free Reeds</a> page.</p>
+
+<h3 id="free-reeds-accordion-what-it-is">What It Is</h3>
+<p>A piano accordion has a keyboard for the right hand and bellows between its two halves. Each key opens a pallet over a set of reed blocks, and the register switches choose which blocks speak: a single reed, an octave below or above, or two and three reeds at the same pitch tuned slightly apart, which beat against each other in the musette sound of French dance music.</p>
+<p>The model is the treble side: steel tongues on light plates, each resting inside its slot, so the air opens past both sides of the tongue on every swing. That is the accordion's bright buzz. Each rank has a reed for the push and one for the pull, tuned a little apart. Its keys run from F2 to A5; notes outside them play with the nearest reed's physics. The bass buttons are not modelled.</p>
+<p>The EDIT page pictured under <a href="#what-it-is">What It Is</a> above has the accordion loaded.</p>
+
+<h3 id="free-reeds-accordion-controls">Its Controls</h3>
+<dl class="params">
+  <dt>REGISTER</dt><dd>All ten registers. Clarinet (M) is the single 8' reed; Violin (MM) and Musette (MMM) beat; Oboe (LM), Organ (LH) and Master (LMMMH) add the 16' and 4'. See <a href="#registers">Registers</a>.</dd>
+  <dt>MUSETTE</dt><dd>The beat of the registers with two or three 8' reeds: about 1–2 Hz for a gentle swing (Swing Musette: 1.6 Hz), 3.5–4 Hz for the French musette (Musette Accordion: 3.9 Hz).</dd>
+  <dt>CHAMBER</dt><dd>The cassotto: the accordion's tone chamber, which puts the 16' and 8' reeds behind a wall. Up, the sound is rounder and further away.</dd>
+  <dt>BELLOWS</dt><dd>The bellows' pressure. Low settings speak late and soft; high ones quick and buzzing.</dd>
+</dl>
+<p>The bellows turn after each stroke (6 s as built) and with the sustain pedal; see <a href="#bellows-turns">Bellows Turns and the Pedal</a>. Pump, Pump Rate and Tube on the EDIT page do nothing on the accordion.</p>
+
+<h3 id="free-reeds-accordion-edit-page">Its EDIT Page</h3>
+<ul>
+  <li><strong>Beat Curve</strong> and the <strong>BEAT</strong> curve shape how the musette quickens up the keys.</li>
+  <li><strong>Pull Tuning</strong> sets how far the pull reeds stand from the push reeds: the slight change of colour at each bellows turn.</li>
+  <li><strong>Cassotto</strong> and the snapshot <strong>Deep Cassotto</strong> set how dark the chamber makes it.</li>
+  <li><strong>Stroke</strong> and <strong>Reversal</strong> set how often the bellows turn and how deep the dip is; Long Bellows and Short Strokes are snapshots of both.</li>
+</ul>
+
+<h3 id="free-reeds-accordion-how-it-differs">How It Differs</h3>
+<p>The accordion is the brightest of the bellows instruments and the only one with the musette reeds and the full Master. The <a href="#free-reeds-bandoneon">Bandoneon</a> is darker at the top, the <a href="#free-reeds-concertina">Concertina</a> smaller and lighter. Against the pumped <a href="#free-reeds-harmonium">Harmonium</a> it buzzes more and turns its bellows. Choose it for musette, folk and dance music, and for any part that breathes with the bellows.</p>
+
+<h3 id="free-reeds-accordion-starting-points">Starting Points and Presets</h3>
+<ul>
+  <li>Starting points: <strong>Accordion</strong> (Clarinet (M)), <strong>Musette Accordion</strong> (Musette (MMM), 3.9 Hz), <strong>Swing Musette</strong> (Violin (MM), 1.6 Hz), <strong>Cassotto Accordion</strong> (Oboe (LM), CHAMBER 75 %), <strong>Master Accordion</strong> (every rank), <strong>Organ Register</strong> (Organ (LH)), <strong>Soft Bellows</strong> (low bellows, a softer set, half chamber) and <strong>Two Accordions</strong> (two players).</li>
+  <li>Factory presets: <strong>Musette Accordion</strong> and <strong>Cassotto Accordion</strong>.</li>
+</ul>
+
+<h3 id="free-reeds-accordion-tips">Tips</h3>
+<ul>
+  <li>For a waltz, use Musette (MMM) with MUSETTE near 3.5 Hz and let the sustain pedal turn the bellows on the bar line.</li>
+  <li>For a darker, chamber-music accordion, use Oboe (LM) with CHAMBER above 60 %.</li>
+  <li>Two players a few cents apart (Two Accordions) widen a Violin (MM) register further.</li>
+</ul>
+
+<h2 id="free-reeds-harmonium">Harmonium</h2>
+<p>The Harmonium is the Free Reeds engine's pressure harmonium: broad brass reeds resting above their slots, a reservoir pumped by the feet or hand, a mellow and steady sound.html">Free Reeds</a> page.</p>
+
+<h3 id="free-reeds-harmonium-what-it-is">What It Is</h3>
+<p>A harmonium is a keyboard instrument of free reeds fed from a reservoir of air that the player keeps full with pedals or a hand bellows. Its stops bring in ranks of reeds at different pitches. It was a parlour and chapel instrument, and a hand-pumped harmonium accompanies singing in much of South Asia.</p>
+<p>The model's reeds are broad and heavy, with large cells under them, and they rest above their slots rather than inside, so the air opens past them once each swing: a rounder, mellower tone than the accordion's. The reservoir keeps the pressure nearly steady, with a gentle ripple from the pumping. Its keys run from C1 to F5; notes outside them play with the nearest reed's physics.</p>
+<p>The EDIT page is pictured under <a href="#what-it-is">What It Is</a> above.</p>
+
+<h3 id="free-reeds-harmonium-controls">Its Controls</h3>
+<dl class="params">
+  <dt>REGISTER</dt><dd>Every register, named as the accordion's: Harmonium (LMH) sounds 16', 8' and 4' together; Oboe (LM) is the softer pair; Violin (MM) two 8' reeds beating, a celeste.</dd>
+  <dt>MUSETTE</dt><dd>The beat of Violin (MM), Musette (MMM) and Master: about 1 Hz in the starting points, a slow celeste.</dd>
+  <dt>BELLOWS</dt><dd>The reservoir's pressure. The harmonium speaks at a lower pressure than the accordion.</dd>
+</dl>
+<p>The harmonium has no bellows turns: Stroke, Reversal, Pedal Turns and Pull Tuning do nothing on it, and neither does Tube.</p>
+
+<h3 id="free-reeds-harmonium-edit-page">Its EDIT Page</h3>
+<ul>
+  <li><strong>Pump</strong> sets the reservoir's ripple (5 % as built; 0 is a full reservoir) and <strong>Pump Rate</strong> the pumping's strokes. Pumped Harmonium uses 15 % at 1.4 Hz; the snapshot Pumped Hard does much the same.</li>
+  <li><strong>Rest</strong> and <strong>Threshold</strong> set how slowly the heavy reeds speak; the Soft Set snapshot lowers both.</li>
+  <li><strong>Box</strong> and <strong>Top</strong> shape the case: a strong air resonance low down, the top falling away early.</li>
+</ul>
+
+<h3 id="free-reeds-harmonium-how-it-differs">How It Differs</h3>
+<p>Against the <a href="#free-reeds-accordion">Accordion</a> it is mellower, steadier and without bellows turns. The <a href="#free-reeds-reed-organ">Reed Organ</a> is softer and rounder still and reaches lower. Choose the harmonium for drones, hymns and sustained chords under voices.</p>
+
+<h3 id="free-reeds-harmonium-starting-points">Starting Points and Presets</h3>
+<ul>
+  <li>Starting points: <strong>Harmonium</strong> (Harmonium (LMH)), <strong>Soft Harmonium</strong> (Oboe (LM), half chamber, low bellows), <strong>Harmonium Celeste</strong> (Violin (MM)) and <strong>Pumped Harmonium</strong> (a strong pump ripple).</li>
+  <li>Factory preset: <strong>Soft Harmonium</strong> (Oboe (LM), BELLOWS 35 %, CHAMBER 55 %, a large hall).</li>
+</ul>
+
+<h3 id="free-reeds-harmonium-tips">Tips</h3>
+<ul>
+  <li>For a drone, hold a fifth in the bass with Harmonium (LMH); nothing in the model turns or runs out.</li>
+  <li>Raise Pump for the swell of a hand-pumped harmonium.</li>
+</ul>
+
+<h2 id="free-reeds-reed-organ">Reed Organ</h2>
+<p>The Reed Organ is the Free Reeds engine's American reed organ: curved brass tongues voiced mellow, tone chambers over the cells, the softest and roundest of the seven, with the lowest keys.html">Free Reeds</a> page.</p>
+
+<h3 id="free-reeds-reed-organ-what-it-is">What It Is</h3>
+<p>The reed organ, or pump organ, was the household and small-church keyboard of the nineteenth century in America: a cabinet of free reeds fed by the player's feet on two treadles. Its makers curved and twisted the tongues and set them in tone chambers to voice them soft and round, nearer a small pipe organ than an accordion.</p>
+<p>The model has the heaviest reeds of the engine, resting furthest above their slots over the thickest plates, with a low air resonance in the case and a top that falls away early. The air comes from a pumped reservoir, as on the harmonium, at the lowest playing pressure of the seven. Its keys run from F0 to F5, the widest range of the engine; notes outside them play with the nearest reed's physics.</p>
+<p>The EDIT page is pictured under <a href="#what-it-is">What It Is</a> above.</p>
+
+<h3 id="free-reeds-reed-organ-controls">Its Controls</h3>
+<dl class="params">
+  <dt>REGISTER</dt><dd>Every register. Clarinet (M) is the plain reed organ, Oboe (LM) a fuller diapason, Violin (MM) a celeste.</dd>
+  <dt>CHAMBER</dt><dd>Rounds the 16' and 8' further; the starting points use 30–50 %.</dd>
+  <dt>SET</dt><dd>The reeds already rest far out; higher settings make them slower to speak.</dd>
+</dl>
+<p>As on the harmonium there are no bellows turns: Stroke, Reversal, Pedal Turns, Pull Tuning and Tube do nothing. Pump and Pump Rate move the level gently.</p>
+
+<h3 id="free-reeds-reed-organ-edit-page">Its EDIT Page</h3>
+<ul>
+  <li><strong>Pump</strong> and <strong>Pump Rate</strong>: the treadles' ripple.</li>
+  <li><strong>Box</strong>, <strong>Presence</strong> and <strong>Top</strong>: the cabinet's colour; Top above 1.00 x opens up the dark top end.</li>
+  <li><strong>Threshold</strong> and the <strong>THRESH</strong> curve: how slowly the low reeds speak, the reed organ's soft onset in the bass.</li>
+</ul>
+
+<h3 id="free-reeds-reed-organ-how-it-differs">How It Differs</h3>
+<p>Against the <a href="#free-reeds-harmonium">Harmonium</a> it is softer, rounder and reaches lower, with a slower start in the bass. Against the <a href="#free-reeds-accordion">Accordion</a> it has none of the buzz. Choose it for warm pads, hymn chords and low sustained notes.</p>
+
+<h3 id="free-reeds-reed-organ-starting-points">Starting Points and Presets</h3>
+<ul>
+  <li>Starting points: <strong>Reed Organ</strong> (Clarinet (M)), <strong>Reed Organ Diapason</strong> (Oboe (LM), half chamber) and <strong>Reed Organ Celeste</strong> (Violin (MM), a slow beat).</li>
+  <li>Factory preset: <strong>Reed Organ Pad</strong> (two reed organs on Oboe (LM) in a hall).</li>
+</ul>
+
+<h3 id="free-reeds-reed-organ-tips">Tips</h3>
+<ul>
+  <li>Two players (PLAYERS 2) with TUNING near 25 % widen it into a pad, as Reed Organ Pad does.</li>
+  <li>Played low, the reed organ speaks slowly; raise BELLOWS for a quicker start.</li>
+</ul>
+
+<h2 id="free-reeds-melodica">Melodica</h2>
+<p>The Melodica is the Free Reeds engine's mouth-blown keyboard: one small brass reed a key, the player's breath through a short tube.html">Free Reeds</a> page.</p>
+
+<h3 id="free-reeds-melodica-what-it-is">What It Is</h3>
+<p>A melodica is a small keyboard in a plastic body, blown through a mouthpiece or a tube. Each key opens a valve over its own reed. It is a school instrument and a familiar voice in reggae and dub, where its reedy, slightly breathy tone carries a melody.</p>
+<p>The model has one small reed a key, resting inside its slot on a thin plate, and needs about twice the accordion's pressure. The breath passes through a tube whose air resonance colours the start of each note. A breath lasts a stroke and is then taken again: a short dip. Its keys run from F2 to F5; notes outside them play with the nearest reed's physics.</p>
+<p>The EDIT page is pictured under <a href="#what-it-is">What It Is</a> above.</p>
+
+<h3 id="free-reeds-melodica-controls">Its Controls</h3>
+<dl class="params">
+  <dt>BELLOWS</dt><dd>The breath's pressure. Low settings play near the threshold: breathy and quiet (Breathy Melodica: 30 %). High ones are loud and buzzing (Loud Melodica: 58 %).</dd>
+  <dt>SET</dt><dd>Higher: later to speak, softer.</dd>
+  <dt>REGISTER, MUSETTE</dt><dd>Hidden: one reed a key.</dd>
+</dl>
+<p>EXPRESSION on a breath controller (CC A) blows the melodica as a player does. Pump, Pump Rate, Pull Tuning and Pedal Turns do nothing on it.</p>
+
+<h3 id="free-reeds-melodica-edit-page">Its EDIT Page</h3>
+<ul>
+  <li><strong>Tube</strong> sets the breath tube's resonance (380 Hz as built).</li>
+  <li><strong>Stroke</strong> is the length of a breath, <strong>Reversal</strong> half the time a breath takes; Stroke at 0 never breathes in.</li>
+  <li><strong>Clearance</strong> up makes it leakier and breathier; Breathy Melodica uses 1.8 x.</li>
+</ul>
+
+<h3 id="free-reeds-melodica-how-it-differs">How It Differs</h3>
+<p>Against the <a href="#free-reeds-harmonica">Harmonica</a>, the other mouth-blown instrument, it is fuller and lower, played from keys. Against the bellows instruments it has one reed a key, no registers and no musette. Choose it for melodies, reggae and dub lines, and breathy leads.</p>
+
+<h3 id="free-reeds-melodica-starting-points">Starting Points and Presets</h3>
+<ul>
+  <li>Starting points: <strong>Melodica</strong>, <strong>Breathy Melodica</strong> (near its threshold, quiet) and <strong>Loud Melodica</strong>.</li>
+  <li>Factory preset: <strong>Melodica</strong>.</li>
+</ul>
+
+<h3 id="free-reeds-melodica-tips">Tips</h3>
+<ul>
+  <li>Set EXPRESSION to a breath controller or the mod wheel and ride it for swells within a note.</li>
+  <li>A tape echo on the layer's inserts suits a dub melodica; see <a href="effects.html">Effects</a>.</li>
+</ul>
+
+<h2 id="free-reeds-bandoneon">Bandoneon</h2>
+<p>The Bandoneon is the Free Reeds engine's square-ended button instrument of the tango: two reeds an octave apart in a wooden box, its own reeds on the push and the pull, a darker top than the accordion's.html">Free Reeds</a> page.</p>
+
+<h3 id="free-reeds-bandoneon-what-it-is">What It Is</h3>
+<p>The bandoneon is a button instrument with bellows, made in Germany for church and folk music and taken up in Argentina and Uruguay, where it became the voice of the tango. Each button sounds two reeds an octave apart; its tone is darker and more veiled than an accordion's, and players use the bellows for sharp accents and long swells.</p>
+<p>The model has steel reeds on zinc plates in a wooden box, with a lower air resonance than the accordion's and a top that falls away at about 3 kHz. It has a reed for each direction on every rank. On a real bandoneon many buttons play different notes on the push and the pull; in the model a key plays the same note both ways. Its keys run from A0 to B5; notes outside them play with the nearest reed's physics.</p>
+<p>The EDIT page is pictured under <a href="#what-it-is">What It Is</a> above.</p>
+
+<h3 id="free-reeds-bandoneon-controls">Its Controls</h3>
+<dl class="params">
+  <dt>REGISTER</dt><dd>Bandoneon (MH), the 8' and 4' in octaves, is its own sound; Oboe (LM) gives a lower, fuller one (Bandoneon Low).</dd>
+  <dt>BELLOWS</dt><dd>Higher settings give the hard, pressed tango attack (Bandoneon Tango: 65 %).</dd>
+  <dt>MUSETTE</dt><dd>0 in its starting points: the bandoneon is played dry.</dd>
+</dl>
+<p>The bellows turn after each stroke and with the sustain pedal; see <a href="#bellows-turns">Bellows Turns and the Pedal</a>. Pump, Pump Rate and Tube do nothing on it.</p>
+
+<h3 id="free-reeds-bandoneon-edit-page">Its EDIT Page</h3>
+<ul>
+  <li><strong>Stroke</strong> short (3 s in Bandoneon Tango) makes the bellows turns frequent and audible, as in tango phrasing; the snapshot Short Strokes does the same.</li>
+  <li><strong>Reversal</strong> sets how deep and long each turn's dip is.</li>
+  <li><strong>Top</strong> above 1.00 x opens the dark top; below makes it more veiled.</li>
+</ul>
+
+<h3 id="free-reeds-bandoneon-how-it-differs">How It Differs</h3>
+<p>Against the <a href="#free-reeds-accordion">Accordion</a> it is darker and drier, its octave register its signature. Against the <a href="#free-reeds-concertina">Concertina</a> it is larger and lower. Choose it for tango, for dark, accented lines and for low reed chords.</p>
+
+<h3 id="free-reeds-bandoneon-starting-points">Starting Points and Presets</h3>
+<ul>
+  <li>Starting points: <strong>Bandoneon</strong> (Bandoneon (MH)), <strong>Bandoneon Tango</strong> (more pressure, short strokes) and <strong>Bandoneon Low</strong> (Oboe (LM), a little chamber).</li>
+  <li>Factory preset: <strong>Bandoneon Tango</strong> (short strokes, so its bellows turns are heard).</li>
+</ul>
+
+<h3 id="free-reeds-bandoneon-tips">Tips</h3>
+<ul>
+  <li>Play with a controller on EXPRESSION for the bandoneon's sharp swells and accents.</li>
+  <li>Turn the bellows with the sustain pedal on the phrase's accents instead of leaving it to the stroke.</li>
+</ul>
+
+<h2 id="free-reeds-concertina">Concertina</h2>
+<p>The Concertina is the Free Reeds engine's English concertina: steel reeds in a small hexagonal box, light and bright, with bellows that turn.html">Free Reeds</a> page.</p>
+
+<h3 id="free-reeds-concertina-what-it-is">What It Is</h3>
+<p>The concertina is a small bellows instrument held between the hands, with buttons on both hexagonal ends. The English concertina, invented in London in the 1820s, plays the same note on the push and the pull, and was used in parlours, bands and folk music, especially in England and Ireland.</p>
+<p>The model has steel reeds resting inside their slots, as an accordion's do, in a small box with a higher air resonance and a bright presence. Its reeds stand closer together in the stereo than an accordion's. It has a reed for each direction on every rank, and notes play at the same pitch both ways, as on the real English concertina. Its keys run from G2 to C6; notes outside them play with the nearest reed's physics.</p>
+<p>The EDIT page is pictured under <a href="#what-it-is">What It Is</a> above.</p>
+
+<h3 id="free-reeds-concertina-controls">Its Controls</h3>
+<dl class="params">
+  <dt>REGISTER</dt><dd>Clarinet (M) is the plain concertina; Bandoneon (MH) adds the octave (Concertina Octaves). The other registers are available too.</dd>
+  <dt>BELLOWS</dt><dd>The concertina plays at a little more pressure than the accordion.</dd>
+</dl>
+<p>The bellows turn after each stroke and with the sustain pedal; see <a href="#bellows-turns">Bellows Turns and the Pedal</a>. Pump, Pump Rate and Tube do nothing on it.</p>
+
+<h3 id="free-reeds-concertina-edit-page">Its EDIT Page</h3>
+<ul>
+  <li><strong>Box</strong> and <strong>Presence</strong>: the small box's colour.</li>
+  <li><strong>Stroke</strong>: shorten it for the frequent turns of a small instrument's bellows.</li>
+  <li><strong>Spread</strong> in BODY widens the ranks apart if the concertina sounds too narrow.</li>
+</ul>
+
+<h3 id="free-reeds-concertina-how-it-differs">How It Differs</h3>
+<p>Against the <a href="#free-reeds-accordion">Accordion</a> it is smaller, lighter and narrower; against the <a href="#free-reeds-bandoneon">Bandoneon</a> brighter and higher. Choose it for folk tunes, sea songs and light melodic lines.</p>
+
+<h3 id="free-reeds-concertina-starting-points">Starting Points and Presets</h3>
+<ul>
+  <li>Starting points: <strong>Concertina</strong> (Clarinet (M)) and <strong>Concertina Octaves</strong> (Bandoneon (MH)).</li>
+  <li>No factory preset uses the concertina.</li>
+</ul>
+
+<h3 id="free-reeds-concertina-tips">Tips</h3>
+<ul>
+  <li>For a reel or jig, keep BELLOWS near 50 % and let velocity accent the notes.</li>
+  <li>Concertina Octaves fills out a single melodic line without a second layer.</li>
+</ul>
+
+<h2 id="free-reeds-harmonica">Harmonica</h2>
+<p>The Harmonica is the Free Reeds engine's diatonic harmonica: small brass blow reeds over a comb's chambers, the player's breath and cupped hands, one reed a key.html">Free Reeds</a> page.</p>
+
+<h3 id="free-reeds-harmonica-what-it-is">What It Is</h3>
+<p>The harmonica is a mouth organ: a comb of chambers, each with reeds that sound on the blow and the draw. The ten-hole diatonic harmonica is the instrument of blues, folk and country, where players bend notes by shaping their mouth and cup their hands round it to colour the tone.</p>
+<p>The model plays the blow reeds: small, light brass tongues, the player's mouth upstream and the hands' cup round the holes. It needs more pressure than the bellows instruments, and it sits in the centre of the stereo. Bends are not modelled: they come from the player's vocal tract, which the model leaves out. Every key plays a reed, so the harmonica here is chromatic across its keys, C3 to C6; notes outside them play with the nearest reed's physics.</p>
+<p>The EDIT page is pictured under <a href="#what-it-is">What It Is</a> above.</p>
+
+<h3 id="free-reeds-harmonica-controls">Its Controls</h3>
+<dl class="params">
+  <dt>BELLOWS</dt><dd>The breath's pressure. Low settings play near the threshold: soft and quiet (Soft Harmonica: 30 %).</dd>
+  <dt>SET</dt><dd>Higher: softer and later to speak (Soft Harmonica: 60 %).</dd>
+  <dt>REGISTER, MUSETTE</dt><dd>Hidden: one reed a key.</dd>
+</dl>
+<p>EXPRESSION on a breath controller (CC A) blows it as a player does. Pump, Pump Rate, Pull Tuning and Pedal Turns do nothing on it.</p>
+
+<h3 id="free-reeds-harmonica-edit-page">Its EDIT Page</h3>
+<ul>
+  <li><strong>Stroke</strong> and <strong>Reversal</strong>: the length of a breath and the time to take one.</li>
+  <li><strong>Tube</strong>: the resonance of the breath's way in.</li>
+  <li><strong>Presence</strong> and <strong>Top</strong>: the hands' cup; lower Top for a closed, muffled hand.</li>
+</ul>
+
+<h3 id="free-reeds-harmonica-how-it-differs">How It Differs</h3>
+<p>Against the <a href="#free-reeds-melodica">Melodica</a> it is smaller, brighter and higher. Choose it for blues and folk lines, and for a reedy lead near the top of the keyboard.</p>
+
+<h3 id="free-reeds-harmonica-starting-points">Starting Points and Presets</h3>
+<ul>
+  <li>Starting points: <strong>Harmonica</strong> and <strong>Soft Harmonica</strong> (near its threshold, quiet).</li>
+  <li>No factory preset uses the harmonica.</li>
+</ul>
+
+<h3 id="free-reeds-harmonica-tips">Tips</h3>
+<ul>
+  <li>Bend notes with the pitch bend wheel to imitate a player's bends.</li>
+  <li>A breath controller on EXPRESSION gives the harmonica its swells and quick accents.</li>
+</ul>
+
+<h2 id="starting-points">Starting Points and Presets</h2>
+<h3 id="engine-menu">In the Engine Menu</h3>
+<p>The engine menu's <strong>Free Reeds</strong> submenu starts with <strong>Free Reeds (as set)</strong>, which chooses the engine and keeps its settings as they are, then lists its starting points under these headings:</p>
+<p>The Free Reeds submenu of the engine menu's starting points:</p>
+<table>
+  <thead><tr><th>Category</th><th>Starting points</th></tr></thead>
+  <tbody>
+    <tr><td>Accordion</td><td>Accordion, Musette Accordion, Swing Musette, Cassotto Accordion, Master Accordion, Organ Register, Soft Bellows, Two Accordions</td></tr>
+    <tr><td>Harmonium</td><td>Harmonium, Soft Harmonium, Harmonium Celeste, Pumped Harmonium</td></tr>
+    <tr><td>Reed Organ</td><td>Reed Organ, Reed Organ Diapason, Reed Organ Celeste</td></tr>
+    <tr><td>Melodica</td><td>Melodica, Breathy Melodica, Loud Melodica</td></tr>
+    <tr><td>Bandoneon</td><td>Bandoneon, Bandoneon Tango, Bandoneon Low</td></tr>
+    <tr><td>Concertina</td><td>Concertina, Concertina Octaves</td></tr>
+    <tr><td>Harmonica</td><td>Harmonica, Soft Harmonica</td></tr>
+  </tbody>
+</table>
+<p>Each sets the instrument, the register, the front knobs, Expression to Velocity and the amp envelope (off). Breathy Melodica and Soft Harmonica play near their threshold and are quiet.</p>
+<p>The factory presets in the Free Reeds category, each with a reverb on its layer's inserts: Soft Harmonium, Musette Accordion, Bandoneon Tango (short strokes, so its bellows turns are heard), Melodica, Reed Organ Pad (two reed organs in a hall) and Cassotto Accordion.</p>
+
+<h2 id="tips">Tips</h2>
+<ul>
+  <li>Set EXPRESSION to the Mod Wheel or a breath controller on CC A and ride it: the bellows then swell and accent the chord as a player's arm does.</li>
+  <li>Hold the sustain pedal to pull and let it up to push, to place the bellows turns where the phrase breathes (Pedal Turns on).</li>
+  <li>Stroke at 0 on the EDIT page never turns the bellows: a steady drone.</li>
+  <li>If a note speaks late or not at all, raise BELLOWS or lower SET; a reed under its threshold stays silent.</li>
+</ul>
+
+<nav class="pager"><a class="prev" href="electric-piano.html"><span>Previous</span>Electric Piano</a><a class="next" href="harp.html"><span>Next</span>Harp &amp; Dulcimer</a></nav>
+</article>
+<footer>Tesseract 0.1.0 User Manual · Robotic Audio</footer>
+</main>
+<aside class="onpage"><div class="label">On this page</div><ol><li class="l2"><a href="#what-it-is">What It Is</a></li><li class="l2"><a href="#controls">Its Controls</a></li><li class="l3"><a href="#registers">Registers</a></li><li class="l3"><a href="#expression">Expression as the Bellows</a></li><li class="l3"><a href="#bellows-turns">Bellows Turns and the Pedal</a></li><li class="l3"><a href="#doubling">Doubling</a></li><li class="l2"><a href="#edit-page">Its EDIT Page</a></li><li class="l3"><a href="#edit-reeds">REEDS</a></li><li class="l3"><a href="#edit-air">AIR</a></li><li class="l3"><a href="#edit-tuning">TUNING</a></li><li class="l3"><a href="#edit-bellows">BELLOWS</a></li><li class="l3"><a href="#edit-body">BODY</a></li><li class="l3"><a href="#edit-ensemble">ENSEMBLE</a></li><li class="l3"><a href="#edit-curves">Curves and Snapshots</a></li><li class="l2"><a href="#how-it-differs">How It Differs</a></li><li class="l2"><a href="#instruments">Its Instruments</a></li><li class="l2"><a href="#free-reeds-accordion">Accordion</a></li><li class="l3"><a href="#free-reeds-accordion-what-it-is">What It Is</a></li><li class="l3"><a href="#free-reeds-accordion-controls">Its Controls</a></li><li class="l3"><a href="#free-reeds-accordion-edit-page">Its EDIT Page</a></li><li class="l3"><a href="#free-reeds-accordion-how-it-differs">How It Differs</a></li><li class="l3"><a href="#free-reeds-accordion-starting-points">Starting Points and Presets</a></li><li class="l3"><a href="#free-reeds-accordion-tips">Tips</a></li><li class="l2"><a href="#free-reeds-harmonium">Harmonium</a></li><li class="l3"><a href="#free-reeds-harmonium-what-it-is">What It Is</a></li><li class="l3"><a href="#free-reeds-harmonium-controls">Its Controls</a></li><li class="l3"><a href="#free-reeds-harmonium-edit-page">Its EDIT Page</a></li><li class="l3"><a href="#free-reeds-harmonium-how-it-differs">How It Differs</a></li><li class="l3"><a href="#free-reeds-harmonium-starting-points">Starting Points and Presets</a></li><li class="l3"><a href="#free-reeds-harmonium-tips">Tips</a></li><li class="l2"><a href="#free-reeds-reed-organ">Reed Organ</a></li><li class="l3"><a href="#free-reeds-reed-organ-what-it-is">What It Is</a></li><li class="l3"><a href="#free-reeds-reed-organ-controls">Its Controls</a></li><li class="l3"><a href="#free-reeds-reed-organ-edit-page">Its EDIT Page</a></li><li class="l3"><a href="#free-reeds-reed-organ-how-it-differs">How It Differs</a></li><li class="l3"><a href="#free-reeds-reed-organ-starting-points">Starting Points and Presets</a></li><li class="l3"><a href="#free-reeds-reed-organ-tips">Tips</a></li><li class="l2"><a href="#free-reeds-melodica">Melodica</a></li><li class="l3"><a href="#free-reeds-melodica-what-it-is">What It Is</a></li><li class="l3"><a href="#free-reeds-melodica-controls">Its Controls</a></li><li class="l3"><a href="#free-reeds-melodica-edit-page">Its EDIT Page</a></li><li class="l3"><a href="#free-reeds-melodica-how-it-differs">How It Differs</a></li><li class="l3"><a href="#free-reeds-melodica-starting-points">Starting Points and Presets</a></li><li class="l3"><a href="#free-reeds-melodica-tips">Tips</a></li><li class="l2"><a href="#free-reeds-bandoneon">Bandoneon</a></li><li class="l3"><a href="#free-reeds-bandoneon-what-it-is">What It Is</a></li><li class="l3"><a href="#free-reeds-bandoneon-controls">Its Controls</a></li><li class="l3"><a href="#free-reeds-bandoneon-edit-page">Its EDIT Page</a></li><li class="l3"><a href="#free-reeds-bandoneon-how-it-differs">How It Differs</a></li><li class="l3"><a href="#free-reeds-bandoneon-starting-points">Starting Points and Presets</a></li><li class="l3"><a href="#free-reeds-bandoneon-tips">Tips</a></li><li class="l2"><a href="#free-reeds-concertina">Concertina</a></li><li class="l3"><a href="#free-reeds-concertina-what-it-is">What It Is</a></li><li class="l3"><a href="#free-reeds-concertina-controls">Its Controls</a></li><li class="l3"><a href="#free-reeds-concertina-edit-page">Its EDIT Page</a></li><li class="l3"><a href="#free-reeds-concertina-how-it-differs">How It Differs</a></li><li class="l3"><a href="#free-reeds-concertina-starting-points">Starting Points and Presets</a></li><li class="l3"><a href="#free-reeds-concertina-tips">Tips</a></li><li class="l2"><a href="#free-reeds-harmonica">Harmonica</a></li><li class="l3"><a href="#free-reeds-harmonica-what-it-is">What It Is</a></li><li class="l3"><a href="#free-reeds-harmonica-controls">Its Controls</a></li><li class="l3"><a href="#free-reeds-harmonica-edit-page">Its EDIT Page</a></li><li class="l3"><a href="#free-reeds-harmonica-how-it-differs">How It Differs</a></li><li class="l3"><a href="#free-reeds-harmonica-starting-points">Starting Points and Presets</a></li><li class="l3"><a href="#free-reeds-harmonica-tips">Tips</a></li><li class="l2"><a href="#starting-points">Starting Points and Presets</a></li><li class="l3"><a href="#engine-menu">In the Engine Menu</a></li><li class="l2"><a href="#tips">Tips</a></li></ol></aside>
+</div>
+<script src="search-index.js"></script>
+<script src="manual.js"></script>
+</body>
+</html>

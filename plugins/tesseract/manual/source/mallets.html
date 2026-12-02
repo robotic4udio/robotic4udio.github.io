@@ -1,0 +1,595 @@
+<p class="lead">Mallets models struck bars, tines, plates, tubes and pans, twelve instruments in all. This page covers what the engine does, its controls on the layer page, its EDIT page and its doublings once for all of them, then each instrument in a section of its own.</p>
+
+<h2 id="what-it-is">What It Is</h2>
+<p>Each note is a bar (or tine, plate, tube or note field) struck by a mallet. The bar rings in its own modes: up to five partials tuned as that instrument's bars are, each with its own decay. Where the mallet lands decides which modes wake, and how hard the mallet is decides how high they reach. Under the bar, a tube can add a resonance at the note; on the vibraphone, fans turning in the tubes make its tremolo.</p>
+<p>The bars ring and die by themselves. Every starting point and factory preset switches the layer's amp envelope off (see <a href="envelopes.html#amp-envelope">Envelopes</a>), so a note sounds for as long as the bar rings, not as long as the key is held. Low bars ring longer than high ones, and every bar's upper modes die sooner than its fundamental. Each bar differs a little from its neighbours in tuning and ring, the same way every time.</p>
+<p>Choose Mallets from the <strong>Physical</strong> group of the engine menu (see <a href="engines.html#the-engine-menu">Choosing an Engine</a>), then the instrument from the <strong>MALLET</strong> menu beside it.</p>
+
+<h2 id="controls">Its Controls</h2>
+<p>In the ENGINE card (see <a href="oscillator.html">The ENGINE Card</a>) the display becomes the instrument's drawing, and the knobs become the mallet's:</p>
+<dl class="params">
+  <dt>MALLET</dt><dd>The instrument: Marimba, Vibraphone, Xylophone, Glockenspiel, Kalimba, Celesta, Tubular Bells, Steel Pan, Handpan, Crotales, Gamelan or Music Box. Each has its own modes, its own ring and its own mallet.</dd>
+  <dt>Strike</dt><dd>Where the bar is struck, from its centre to its end. The centre leaves out the modes that have a node there, so it sounds purer; towards the end the upper modes come in. How much it changes depends on the instrument: a lot on the bars, little on the tubular bells and pans. The layer's Position. <span class="range">0–100 %</span></dd>
+  <dt>Mallet</dt><dd>How hard the mallet is: soft yarn (a long, gentle contact, a round tone) to hard (a short contact, a bright tone). Each instrument has its own scale: a xylophone's mallets and a music box's pins are short, the handpan's hands long. A harder blow shortens the contact a little, so loud notes are brighter. The layer's Shape. <span class="range">0–100 %</span></dd>
+  <dt>Decay</dt><dd>How long the bars ring, from a third of the instrument's own to three times it. The middle is the instrument's own; low notes always ring longer than high ones. <span class="range">0–100 %, default 50 %</span></dd>
+  <dt>Resonator</dt><dd>The tubes (or box) under the bars: the fundamental's warm bloom. The glockenspiel, the tubular bells and the crotales have none, so it does nothing on them. <span class="range">0–100 %, default 60 %</span></dd>
+  <dt>Motor</dt><dd>The vibraphone's fans turning in the tubes: its tremolo, from off to fast. Every bar's fans turn together, as on the real instrument. The fans work on the resonator, so Motor does nothing where Resonator does nothing. <span class="range">0–9 Hz, default off</span></dd>
+  <dt>Players, Tuning, Seating</dt><dd>Doublings: up to four instruments playing each note together, how far apart they are tuned and how wide they sit. The layer's Unison, Detune and Spread. See <a href="#doublings">Doublings</a>.</dd>
+</dl>
+<p>Noise (the mallet's knock), Spread (how different each bar is) and Damper (what key up does) are on the EDIT page.</p>
+
+<h3 id="playing">Playing It</h3>
+<ul>
+  <li><strong>Velocity</strong> is the blow: a harder stroke is louder and reaches higher modes. The EDIT page's Touch sets how velocity maps to the blow.</li>
+  <li><strong>Key up</strong> does nothing while Damper is at 0, as on a marimba. On the vibraphone, celesta and tubular bells the starting points set Damper up, so key up stops the bar.</li>
+  <li><strong>The sustain pedal</strong> (CC 64) holds the dampers off, as the vibraphone's pedal does: hold it to let damped bars ring.</li>
+  <li>Strike and Mallet are matrix destinations: an LFO or the mod wheel on Strike moves the mallet across the bar from note to note. See <a href="matrix.html">The Matrix</a>.</li>
+</ul>
+
+<h2 id="edit-page">Its EDIT Page</h2>
+<p><strong>EDIT</strong> in the ENGINE card's title (or a double-click on the drawing) opens the MALLETS page; the frame is described in <a href="physical-models.html#edit-page">Physical Models and EDIT Pages</a>. Its drawing, THE INSTRUMENT, shows the chosen instrument: two rows of bars over their tubes (with the vibraphone's fan shaft and motor and the damper bar where it has them), the kalimba's or music box's tines on their box, the tubular bells hanging, the steel pan's or handpan's note fields, the crotales' discs, and a pair of mallets (harder mallets have smaller, paler heads). Sounding bars light up, their tubes glowing as far as Resonator reaches. Click a part to open its section.</p>
+<figure><img src="images/mallets-edit.jpg" alt="The Mallets EDIT page: a vibraphone's bars over their resonator tubes with two mallets and the motor, the sounding bar lit; the BARS section's nine knobs"><figcaption>The MALLETS page for Jazz Vibes: THE INSTRUMENT (bars, mallets, resonators, damper and motor) and the BARS section, with MALLET, RESONATORS, DAMPER and ENSEMBLE beside it.</figcaption></figure>
+<p>Values marked × multiply the instrument's own (1.00 is as built).</p>
+
+<h3 id="bars">BARS</h3>
+<dl class="params">
+  <dt>Decay</dt><dd>The layer page's Decay.</dd>
+  <dt>Spread</dt><dd>How different each bar is: its tuning (up to ±3 cents) and ring. <span class="range">0–100 %</span></dd>
+  <dt>Ring</dt><dd>How long the bars ring (middle C's; the rest follow by register). <span class="range">0.25–4.00 ×</span></dd>
+  <dt>Low Ring</dt><dd>How much longer the low bars ring than the high. <span class="range">0–3.00 ×</span></dd>
+  <dt>Mode Damping</dt><dd>How much shorter each bar's upper modes ring. <span class="range">0–3.00 ×</span></dd>
+  <dt>2nd Mode</dt><dd>The second mode's strength (the bar's undercut tuning: four times the note on a marimba). <span class="range">0–3.00 ×</span></dd>
+  <dt>3rd Mode</dt><dd>The third mode's strength. <span class="range">0–3.00 ×</span></dd>
+  <dt>Upper Modes</dt><dd>The fourth and fifth modes' strength: the sparkle. <span class="range">0–3.00 ×</span></dd>
+  <dt>Overtone Tune</dt><dd>The upper modes tuned sharp or flat against the note, as if the bar's undercut were retuned. <span class="range">−50 to +50 ct, default 0</span></dd>
+</dl>
+
+<h3 id="mallet">MALLET</h3>
+<dl class="params">
+  <dt>Strike, Mallet, Noise</dt><dd>The layer's Strike and Mallet, and Noise: the mallet's knock. <span class="range">0–100 %</span></dd>
+  <dt>Contact</dt><dd>How long the mallet's head stays on the bar (longer: softer, rounder). <span class="range">0.25–4.00 ×</span></dd>
+  <dt>Touch</dt><dd>The curve from velocity to blow: higher makes soft notes gentler. <span class="range">0.80–3.00, default 1.40</span></dd>
+  <dt>Knock</dt><dd>The knock's strength at full Noise. <span class="range">0–2.00, default 0.60</span></dd>
+  <dt>Knock Length</dt><dd>How long the knock lasts. <span class="range">0.0005–0.02 s, default 0.003 s</span></dd>
+</dl>
+
+<h3 id="resonators">RESONATORS</h3>
+<dl class="params">
+  <dt>Resonator, Motor</dt><dd>The layer's Resonator and Motor.</dd>
+  <dt>Tube</dt><dd>How much of the fundamental the tube under the bar adds. <span class="range">0–3.00 ×</span></dd>
+  <dt>Tube Q</dt><dd>How sharply the tube resonates (higher: a longer bloom). <span class="range">5–100, default 25</span></dd>
+  <dt>Fans Closed</dt><dd>How much of the tube the vibraphone's fans leave open when they are shut: the tremolo's depth (lower: deeper). <span class="range">0–100 %, default 12 %</span></dd>
+</dl>
+
+<h3 id="damper">DAMPER</h3>
+<dl class="params">
+  <dt>Damper</dt><dd>What key up does: 0 lets the bar ring on (a marimba), higher stops it with a felt. The sustain pedal holds it off. <span class="range">0–100 %</span></dd>
+  <dt>Felt Stop</dt><dd>How fast the damper stops a bar at full Damper. <span class="range">0.02–0.50 s, default 0.06 s</span></dd>
+  <dt>Felt Land</dt><dd>How long the damper takes to come down. <span class="range">0.002–0.100 s, default 0.020 s</span></dd>
+</dl>
+
+<h3 id="ensemble-card">ENSEMBLE</h3>
+<p>Players, Intonation and Seating (the layer's Unison, Detune and Spread), with Looseness, Vibrato Sync, Variation and the Seating layout: see <a href="physical-models.html#ensemble">Physical Models and EDIT Pages</a>. Looseness starts at 15 % here.</p>
+
+<h3 id="curves">ACROSS THE KEYS</h3>
+<p>Three curves set values bar by bar (see <a href="physical-models.html#across-the-keys">ACROSS THE KEYS</a>):</p>
+<dl class="params">
+  <dt>LEVEL</dt><dd>Each bar's loudness. <span class="range">−12 to +12 dB</span></dd>
+  <dt>RING</dt><dd>How long each bar rings. <span class="range">−2 to +2 oct</span></dd>
+  <dt>TUNE</dt><dd>Each bar a little sharp or flat. <span class="range">−30 to +30 ct</span></dd>
+</dl>
+
+<h3 id="snapshots">SNAPSHOTS</h3>
+<dl class="params">
+  <dt>As Built</dt><dd>The instrument as built.</dd>
+  <dt>Rosewood Concert</dt><dd>A longer ring, a stronger second mode, fuller and longer-blooming tubes.</dd>
+  <dt>Synthetic Bars</dt><dd>A long ring with less damping of the upper modes and more sparkle; less tube.</dd>
+  <dt>Felt Mallets</dt><dd>A long contact, little knock, gentle soft notes.</dd>
+  <dt>Out of Tune</dt><dd>Sharp overtones and every bar a few cents off.</dd>
+</dl>
+
+<h3 id="doublings">Doublings</h3>
+<p><strong>Players</strong> sets how many instruments play each note: 1 is one instrument, up to 4. Each extra instrument strikes at its own moment (within 40 ms at full Looseness), a little elsewhere on the bar, with its own mallet and knock. <strong>Tuning</strong> sets how far apart the instruments are tuned (up to 12 cents at full); they stay where they are tuned and do not drift. <strong>Seating</strong> spreads them across the stereo. The factory preset Double Marimba is two soft-yarn marimbas, wide.</p>
+
+<h2 id="instruments">Its Instruments</h2>
+<p>The <strong>MALLET</strong> menu's instruments, each with a section of its own below:</p>
+<table>
+  <thead><tr><th>Instrument</th><th>Character</th></tr></thead>
+  <tbody>
+    <tr><td><a href="#mallets-marimba">Marimba</a></td><td>Rosewood bars tuned 1 : 4 : 10 over tubes: warm, the fundamental blooming, about 2 s at middle C.</td></tr>
+    <tr><td><a href="#mallets-vibraphone">Vibraphone</a></td><td>Aluminium bars, a long ring (about 9 s at middle C), tubes with fans, a damper bar.</td></tr>
+    <tr><td><a href="#mallets-xylophone">Xylophone</a></td><td>Bars tuned 1 : 3 : 6, hard mallets, a short dry ring.</td></tr>
+    <tr><td><a href="#mallets-glockenspiel">Glockenspiel</a></td><td>Steel bars with a free bar's inharmonic modes, bright and long, no tubes.</td></tr>
+    <tr><td><a href="#mallets-kalimba">Kalimba</a></td><td>Steel tines fixed at one end on a wooden box, plucked by a thumb.</td></tr>
+    <tr><td><a href="#mallets-celesta">Celesta</a></td><td>Steel plates over wooden boxes, felt hammers, dampers.</td></tr>
+    <tr><td><a href="#mallets-tubular-bells">Tubular Bells</a></td><td>Hanging chimes heard at their strike note; a damper stops them.</td></tr>
+    <tr><td><a href="#mallets-steel-pan">Steel Pan</a></td><td>Hammered note fields tuned 1 : 2 : 3, the octave strong.</td></tr>
+    <tr><td><a href="#mallets-handpan">Handpan</a></td><td>The same tuning on a closed steel shell, played with the hands: softer and rounder.</td></tr>
+    <tr><td><a href="#mallets-crotales">Crotales</a></td><td>Small bronze discs, high and bright, ringing for seconds.</td></tr>
+    <tr><td><a href="#mallets-gamelan">Gamelan</a></td><td>Bronze keys sounding in pairs tuned a hair apart, so every note beats.</td></tr>
+    <tr><td><a href="#mallets-music-box">Music Box</a></td><td>A steel comb's teeth plucked by pins: hard and short.</td></tr>
+  </tbody>
+</table>
+
+<h2 id="mallets-marimba">Marimba</h2>
+<p>The Marimba in the Mallets engine: rosewood bars over tuned tubes, warm and woody, struck with yarn mallets.</p>
+
+<h3 id="mallets-marimba-what-it-is">What It Is</h3>
+<p>The marimba is a keyboard of rosewood bars, each with a resonator tube hanging under it. Its bars are cut away underneath (undercut) so that their second mode sits two octaves above the note and the third at ten times it. That tuning, and the tube that reinforces the fundamental, give the marimba its round, woody tone, with a soft bloom after each stroke.</p>
+<p>Tesseract plays each bar as its modes tuned 1 : 4 : 10 (a fourth near 17 times the note), struck where Strike says, with a tube under every bar. A note at middle C rings about 2 s; a low C about 4 s, a high one about 1.3 s. Its upper modes die fast, so a note starts bright and settles to its fundamental. Key up does nothing: the marimba has no damper.</p>
+<p>The engine page's picture shows the EDIT page with a vibraphone; the marimba's looks the same, rosewood bars over their tubes, without the fan shaft and damper bar. See <a href="#edit-page">Its EDIT Page</a>.</p>
+
+<h3 id="mallets-marimba-controls">Its Controls</h3>
+<dl class="params">
+  <dt>Strike</dt><dd>At the centre the bar's second mode (two octaves up) is silent, as it has a node there, and the tone is at its purest. Moving out brings it in, and the third mode fades near a third of the way. The starting points sit at 10–25 %.</dd>
+  <dt>Mallet</dt><dd>The marimba's full yarn scale: soft yarn at the bottom for a round, almost sine-like note, hard mallets at the top for a clear attack.</dd>
+  <dt>Resonator</dt><dd>Strong on the marimba: the tube's bloom is a large part of its tone. The starting points use 60–85 %.</dd>
+  <dt>Motor</dt><dd>Works through the tubes, as on a vibraphone, though a marimba has no fans. Leave it off for a marimba.</dd>
+  <dt>Damper</dt><dd>On the EDIT page; 0 on every marimba starting point and preset.</dd>
+</dl>
+
+<h3 id="mallets-marimba-edit-page">Its EDIT Page</h3>
+<ul>
+  <li><strong>2nd Mode</strong> (BARS) is the two-octave partial that makes a marimba a marimba: raise it for a woodier, more hollow tone, lower it for a purer one.</li>
+  <li><strong>Tube</strong> and <strong>Tube Q</strong> (RESONATORS) set the bloom; the <strong>Rosewood Concert</strong> snapshot raises both, with a longer ring and a stronger second mode.</li>
+  <li><strong>Low Ring</strong> sets how much longer the bass bars ring than the treble.</li>
+  <li><strong>Contact</strong> and the <strong>Felt Mallets</strong> snapshot make the softest yarn sounds.</li>
+</ul>
+
+<h3 id="mallets-marimba-how-it-differs">How It Differs</h3>
+<p>The <a href="#mallets-xylophone">Xylophone</a> is the marimba's bright, short cousin, its bars tuned to the twelfth instead of the double octave, played with hard mallets. The <a href="#mallets-vibraphone">Vibraphone</a> has the same tuning in metal: it rings four times as long, has a damper and a motor. Choose the marimba for warm, rhythmic parts and soft chords. The <a href="drum-model.html#drum-model-marimba">Drum Model's Marimba</a> is a drum synth's version, without tubes.</p>
+
+<h3 id="mallets-marimba-starting-points">Starting Points and Presets</h3>
+<p>Starting points (Mallets › Marimba): <strong>Marimba</strong>, <strong>Marimba Soft Yarn</strong> (struck near the centre with soft yarn, a fuller tube), <strong>Marimba Hard</strong>.</p>
+<p>Factory presets: <strong>Concert Marimba</strong>, <strong>Soft Yarn Marimba</strong>, <strong>Bright Marimba</strong> and <strong>Double Marimba</strong> (two soft-yarn marimbas doubling each note, wide; see <a href="#doublings">Doublings</a>). Concert Marimba also plays in the Ensemble preset Cinematic Pulse and the Multi Modelled Orchestra.</p>
+
+<h3 id="mallets-marimba-tips">Tips</h3>
+<ul>
+  <li>Repeated strokes on one bar sound alike apart from their velocity. For a played roll, set Players to 2: each stroke then comes from two instruments striking at their own moments and places.</li>
+  <li>For a deeper bass register, raise Low Ring rather than Decay, so the treble stays crisp.</li>
+  <li>Soft yarn with Strike near 0 and Resonator high gives a near-pure tone that sits under a pad without clutter.</li>
+</ul>
+
+<h2 id="mallets-vibraphone">Vibraphone</h2>
+<p>The Vibraphone in the Mallets engine: aluminium bars with a long ring, tubes whose turning fans make its tremolo, and a damper bar under the pedal.</p>
+
+<h3 id="mallets-vibraphone-what-it-is">What It Is</h3>
+<p>The vibraphone is a metal cousin of the marimba: aluminium bars tuned the same way, over resonator tubes. At the top of each tube a small fan turns on a shaft driven by a motor, opening and closing the tube many times a second; that is its tremolo. A felt damper bar rests against the bars and is lifted by a pedal, so the player chooses how long notes ring.</p>
+<p>Tesseract tunes each bar's modes 1 : 4 : 9.9 (a fourth near 16 times the note) and lets it ring about 9 s at middle C, its upper modes lasting longer than a marimba's. The tubes are the strongest of any instrument in the engine. One motor turns every bar's fans together, as on the real instrument, so a chord pulses as one. The vibraphone starting points set Damper up, so key up brings the felt down; the sustain pedal (CC 64) lifts it.</p>
+<p>Its EDIT page is pictured on the engine's page, with the Jazz Vibes preset loaded: see <a href="#edit-page">Its EDIT Page</a>. The drawing shows the fan shaft and motor and the damper bar.</p>
+
+<h3 id="mallets-vibraphone-controls">Its Controls</h3>
+<dl class="params">
+  <dt>Motor</dt><dd>The fans' speed: off, or up to 9 Hz. The Vibraphone starting point uses 4.5 Hz, Vibraphone Soft 3 Hz; Vibraphone Hard leaves it off. <span class="range">0–9 Hz</span></dd>
+  <dt>Resonator</dt><dd>How much the tubes add. The tremolo works on the tubes alone, so with Resonator at 0 Motor does nothing; higher Resonator makes the tremolo deeper as well as the bloom fuller.</dd>
+  <dt>Strike</dt><dd>As on the marimba: the centre leaves out the two-octave mode. The starting points sit at 15–30 %.</dd>
+  <dt>Mallet</dt><dd>Yarn mallets on the same scale as the marimba's: soft for a glassy, round tone, hard for a bright ping.</dd>
+  <dt>Damper</dt><dd>On the EDIT page. The starting points use 85 % (50 % on Vibraphone Soft): key up stops the bar at once, the pedal lets it ring.</dd>
+</dl>
+
+<h3 id="mallets-vibraphone-edit-page">Its EDIT Page</h3>
+<ul>
+  <li><strong>Fans Closed</strong> (RESONATORS) is the tremolo's depth: how much of the tube stays open when the fans shut. The default 12 % is a deep tremolo; raise it for a gentler one.</li>
+  <li><strong>Felt Stop</strong> and <strong>Felt Land</strong> (DAMPER) set how fast the damper bar silences the bars and how softly it lands: longer values give the half-damped, singing release of a careful player.</li>
+  <li><strong>Ring</strong> (BARS) shortens or lengthens the ring with the pedal down.</li>
+</ul>
+
+<h3 id="mallets-vibraphone-how-it-differs">How It Differs</h3>
+<p>The <a href="#mallets-marimba">Marimba</a> has the same tuning in wood: shorter, warmer, no damper, no motor. The <a href="#mallets-celesta">Celesta</a> is also damped and pedalled, but its plates have a free bar's inharmonic modes and a sweeter, bell-like tone. The <a href="#mallets-glockenspiel">Glockenspiel</a> rings almost as long, higher and brighter, without tubes. For a bowed vibraphone bar, see the Objects engine's <a href="objects.html#objects-bowed-vibraphone">Bowed Vibraphone</a>; the <a href="drum-model.html#drum-model-vibraphone">Drum Model's Vibraphone</a> is a drum synth's version without the motor.</p>
+
+<h3 id="mallets-vibraphone-starting-points">Starting Points and Presets</h3>
+<p>Starting points (Mallets › Vibraphone): <strong>Vibraphone</strong>, <strong>Vibraphone Soft</strong>, <strong>Vibraphone Hard</strong>.</p>
+<p>Factory presets: <strong>Jazz Vibes</strong> (motor at 4.5 Hz, damped on key up), <strong>Vibes Motor Off</strong>, <strong>Dreamy Vibes</strong> (soft mallets, a long decay, a slow motor, a light damper and a bigger room).</p>
+
+<h3 id="mallets-vibraphone-tips">Tips</h3>
+<ul>
+  <li>Play it as a vibraphonist does: hold the sustain pedal through a chord, let it up on the change.</li>
+  <li>Turn Motor up during a held chord: the fans start on the bars already ringing, as when a vibraphonist switches the motor on mid-phrase.</li>
+  <li>For a ballad sound, use Vibraphone Soft and raise Fans Closed so the tremolo is a slow shimmer rather than a throb.</li>
+</ul>
+
+<h2 id="mallets-xylophone">Xylophone</h2>
+<p>The Xylophone in the Mallets engine: hard wooden bars tuned to the twelfth, struck with hard mallets, bright and short.</p>
+
+<h3 id="mallets-xylophone-what-it-is">What It Is</h3>
+<p>The orchestral xylophone has rosewood or synthetic bars like the marimba's, but cut so that the bar's second mode sits a twelfth (three times the note) above the fundamental instead of two octaves. It is played with hard mallets, usually written an octave below where it sounds, and its notes are short and penetrating: it cuts through a full orchestra.</p>
+<p>Tesseract tunes each bar's modes 1 : 3 : 6 (a fourth near 10.5 times the note), with small tubes under the bars. A note at middle C rings under a second (about 0.9 s), and the upper modes are strong. Its striker's contact is half a marimba mallet's at the same Mallet setting, so even the middle of the knob is a hard mallet. There is no damper.</p>
+<p>It has no picture of its own: the EDIT page is pictured on the engine's page (see <a href="#edit-page">Its EDIT Page</a>).</p>
+
+<h3 id="mallets-xylophone-controls">Its Controls</h3>
+<dl class="params">
+  <dt>Mallet</dt><dd>Hard throughout: the bottom of the knob is about as soft as a marimba's middle. The starting points use 40 % (Xylophone Soft) and 80 %.</dd>
+  <dt>Strike</dt><dd>As on the marimba, the centre leaves out the second mode; the starting points strike at 20–30 %.</dd>
+  <dt>Decay</dt><dd>Short by nature; raising it to the top gives about three times the ring, still well under the marimba's.</dd>
+  <dt>Resonator</dt><dd>The xylophone's tubes are smaller than the marimba's: they add a little body, not a bloom.</dd>
+  <dt>Motor</dt><dd>Not part of a xylophone; leave it off.</dd>
+</dl>
+
+<h3 id="mallets-xylophone-edit-page">Its EDIT Page</h3>
+<ul>
+  <li><strong>2nd Mode</strong> sets the twelfth's strength: the xylophone's hard, hollow edge.</li>
+  <li><strong>Upper Modes</strong> adds or takes away the click of the top partials.</li>
+  <li><strong>Knock</strong> and <strong>Knock Length</strong> (MALLET) shape the hard mallet's tick on the wood.</li>
+</ul>
+
+<h3 id="mallets-xylophone-how-it-differs">How It Differs</h3>
+<p>Choose the xylophone over the <a href="#mallets-marimba">Marimba</a> for fast, bright lines that need to cut, and the marimba for warmth. The <a href="#mallets-glockenspiel">Glockenspiel</a> is higher and rings for seconds; the xylophone is gone almost at once. The <a href="drum-model.html#drum-model-xylophone">Drum Model's Xylophone</a> is a drum synth's version.</p>
+
+<h3 id="mallets-xylophone-starting-points">Starting Points and Presets</h3>
+<p>Starting points (Mallets › Bright Bars): <strong>Xylophone</strong>, <strong>Xylophone Soft</strong>.</p>
+<p>Factory preset: <strong>Xylophone</strong>.</p>
+
+<h3 id="mallets-xylophone-tips">Tips</h3>
+<ul>
+  <li>Play it an octave above the written part, as the orchestral xylophone sounds.</li>
+  <li>For a woodier, less piercing tone, try Xylophone Soft and lower Upper Modes on the EDIT page.</li>
+  <li>Its short ring keeps fast repeated notes and rapid figures clear, where the longer-ringing instruments blur.</li>
+</ul>
+
+<h2 id="mallets-glockenspiel">Glockenspiel</h2>
+<p>The Glockenspiel in the Mallets engine: small steel bars with a free bar's bright, inharmonic modes, ringing for seconds, with no tubes.</p>
+
+<h3 id="mallets-glockenspiel-what-it-is">What It Is</h3>
+<p>The glockenspiel (orchestral bells) is a set of small steel bars laid out like a keyboard and struck with hard mallets of brass, plastic or rubber. Its bars are not undercut, so their overtones fall where a plain free bar puts them, far from the harmonic series: a glassy, bell-like ring high above the orchestra.</p>
+<p>Tesseract gives each bar five modes at 1 : 2.76 : 5.40 : 8.93 : 13.34 times the note and lets it ring about 5 s at middle C. The upper modes die slowly compared with the wooden bars, so the shimmer lasts. There are no tubes. Its mallets are hard, with a contact well under half a marimba mallet's.</p>
+<p>It has no picture of its own: the EDIT page is pictured on the engine's page (see <a href="#edit-page">Its EDIT Page</a>).</p>
+
+<h3 id="mallets-glockenspiel-controls">Its Controls</h3>
+<dl class="params">
+  <dt>Resonator, Motor</dt><dd>Do nothing: the glockenspiel has no tubes. Its starting points and presets leave Resonator at 0.</dd>
+  <dt>Strike</dt><dd>The centre leaves out the second and fourth modes and keeps the fifth. Moving out brings the second and fourth in while the fifth fades, gone near 28 %. The starting points strike at 10–20 %.</dd>
+  <dt>Mallet</dt><dd>Hard throughout. Glockenspiel Soft uses 35 % for a round ping; the Glockenspiel starting point uses 80 % for a sharp one.</dd>
+  <dt>Decay</dt><dd>The middle is the instrument's own long ring.</dd>
+</dl>
+
+<h3 id="mallets-glockenspiel-edit-page">Its EDIT Page</h3>
+<ul>
+  <li><strong>Upper Modes</strong> sets the sparkle of the fourth and fifth modes, strong on the glockenspiel.</li>
+  <li><strong>Mode Damping</strong> sets how much sooner the upper modes die; lower values keep the ring glassy longer.</li>
+  <li><strong>Overtone Tune</strong> moves the inharmonic modes against the note, from more bell-like to more metallic.</li>
+</ul>
+
+<h3 id="mallets-glockenspiel-how-it-differs">How It Differs</h3>
+<p>The <a href="#mallets-celesta">Celesta</a> has the same steel bars' modes, but struck by felt hammers over wooden boxes, with dampers: sweeter and shorter. The <a href="#mallets-crotales">Crotales</a> are higher still, bronze discs with their own modes. The <a href="#mallets-vibraphone">Vibraphone</a> rings longer, lower and rounder with its tubes. Choose the glockenspiel for a bright line that floats on top. The <a href="drum-model.html#drum-model-glockenspiel">Drum Model's Glockenspiel</a> is a drum synth's version.</p>
+
+<h3 id="mallets-glockenspiel-starting-points">Starting Points and Presets</h3>
+<p>Starting points (Mallets › Bright Bars): <strong>Glockenspiel</strong>, <strong>Glockenspiel Soft</strong>.</p>
+<p>Factory presets: <strong>Glockenspiel</strong>, <strong>Music Box Glock</strong> (struck near the centre with a medium mallet, a shorter decay: a toy-like tone).</p>
+
+<h3 id="mallets-glockenspiel-tips">Tips</h3>
+<ul>
+  <li>The glockenspiel sounds two octaves above its written part; play it high.</li>
+  <li>Double a melody an octave or two above a piano or strings layer for the classic orchestral sparkle.</li>
+  <li>If a fast passage gets crowded, lower Decay; the RING curve on the EDIT page can shorten only the top bars.</li>
+</ul>
+
+<h2 id="mallets-kalimba">Kalimba</h2>
+<p>The Kalimba in the Mallets engine: steel tines fixed at one end over a wooden box, plucked by the thumbs.</p>
+
+<h3 id="mallets-kalimba-what-it-is">What It Is</h3>
+<p>The kalimba is a thumb piano, a modern form of the African mbira: a row of flat steel tines clamped over a bridge on a wooden board or box, their free ends plucked down by the thumbs. Each tine is a cantilever, so its overtones lie far above the note and far from the harmonic series; they fade fast, leaving a soft, round fundamental.</p>
+<p>Tesseract gives each tine three modes at 1 : 6.27 : 17.55 times the note and lets it ring about 2.5 s at middle C, its overtones dying fast. A small box under the tines adds a little body. The thumb's contact is short, a third of a yarn mallet's at the same setting: the tine is let go rather than struck. There is no damper.</p>
+<p>It has no picture of its own: the EDIT page is pictured on the engine's page (see <a href="#edit-page">Its EDIT Page</a>). The drawing shows the tines on their box.</p>
+
+<h3 id="mallets-kalimba-controls">Its Controls</h3>
+<dl class="params">
+  <dt>Strike</dt><dd>Where the thumb plucks along the tine. Near 0 all three modes sound. As Strike rises, the third mode fades out (gone near 47 %), then the second (near 78 %), leaving the fundamental. The starting points pluck at 15–20 %.</dd>
+  <dt>Mallet</dt><dd>The thumb: lower is a softer, longer contact and a rounder note (Kalimba Soft Thumb uses 25 %), higher a sharper pluck with more of the overtones.</dd>
+  <dt>Resonator</dt><dd>The box under the tines: a little of the fundamental's body. The starting points use 50–60 %.</dd>
+  <dt>Motor</dt><dd>Works through the box, as a tremolo on its share of the sound; the starting points leave it off.</dd>
+</dl>
+
+<h3 id="mallets-kalimba-edit-page">Its EDIT Page</h3>
+<ul>
+  <li><strong>2nd Mode</strong> and <strong>3rd Mode</strong> set the metallic overtones, the kalimba's buzz-like edge.</li>
+  <li><strong>Mode Damping</strong> is high on the kalimba: lower it for a more ringing, metallic tine.</li>
+  <li><strong>Noise</strong> and <strong>Knock</strong> (MALLET) give the thumb's contact on the tine.</li>
+</ul>
+
+<h3 id="mallets-kalimba-how-it-differs">How It Differs</h3>
+<p>The <a href="#mallets-music-box">Music Box</a> uses the same tine modes, plucked hard and short by pins, with much stronger overtones: brighter and more mechanical. The kalimba is softer and rounder. Against the <a href="#mallets-marimba">Marimba</a> it is plucked metal rather than struck wood, with a clearer fundamental and a quick metallic edge. The <a href="tine-piano.html">Tine Piano</a> strikes tines with hammers and reads them through a pickup.</p>
+
+<h3 id="mallets-kalimba-starting-points">Starting Points and Presets</h3>
+<p>Starting points (Mallets › World): <strong>Kalimba</strong>, <strong>Kalimba Soft Thumb</strong>.</p>
+<p>Factory presets: <strong>Kalimba</strong>, <strong>Kalimba Lullaby</strong> (a soft thumb, a longer decay and a bigger room).</p>
+
+<h3 id="mallets-kalimba-tips">Tips</h3>
+<ul>
+  <li>A kalimba is tuned to one scale: parts kept within a key, with neighbouring notes left to ring together, sound most like one.</li>
+  <li>Spread on the EDIT page above 50 % gives each tine a little more of its own tuning, as on a hand-made instrument.</li>
+  <li>Arpeggiated patterns with Decay a little above the middle let the notes overlap into a soft wash.</li>
+</ul>
+
+<h2 id="mallets-celesta">Celesta</h2>
+<p>The Celesta in the Mallets engine: steel plates over wooden boxes, struck by felt hammers from a keyboard, with dampers and a pedal.</p>
+
+<h3 id="mallets-celesta-what-it-is">What It Is</h3>
+<p>The celesta looks like a small upright piano. Its keys drive felt hammers up against steel plates, each mounted over a wooden resonator box, and dampers rest on the plates until a key or the pedal lifts them. Its tone is a sweet, soft bell: the steel's bright overtones are there for a moment and then gone, leaving a pure, gentle note.</p>
+<p>Tesseract gives each plate four modes at a free bar's 1 : 2.76 : 5.40 : 8.93 times the note, as the glockenspiel's, but its upper modes die much sooner, and the felt hammer's contact is close to a yarn mallet's. A note at middle C rings about 4 s with the pedal down. The wooden boxes add the fundamental's warmth. The celesta starting point sets Damper to 85 %, so key up stops the note; the sustain pedal (CC 64) holds the dampers off.</p>
+<p>It has no picture of its own: the EDIT page is pictured on the engine's page (see <a href="#edit-page">Its EDIT Page</a>). The drawing shows the plates with their damper bar.</p>
+
+<h3 id="mallets-celesta-controls">Its Controls</h3>
+<dl class="params">
+  <dt>Mallet</dt><dd>The felt hammers: low values are the instrument's soft, round touch (the starting point uses 35 %), high values a brighter, harder blow.</dd>
+  <dt>Resonator</dt><dd>The wooden boxes: high on the celesta (80–90 % in the starting point and presets).</dd>
+  <dt>Strike</dt><dd>The centre leaves out the plate's second mode; moving out brings it in, and the third mode fades near a third of the way. The starting point strikes at 20 %.</dd>
+  <dt>Motor</dt><dd>Not part of a celesta; leave it off.</dd>
+  <dt>Damper</dt><dd>On the EDIT page: 85 % on the starting point, 60 % on Sugar Plum Celesta, which lets notes fade a little more slowly.</dd>
+</dl>
+
+<h3 id="mallets-celesta-edit-page">Its EDIT Page</h3>
+<ul>
+  <li><strong>Mode Damping</strong> (BARS) is why the celesta sounds sweet: its overtones die fast. Lower it for a brighter, more glockenspiel-like plate.</li>
+  <li><strong>Felt Stop</strong> and <strong>Felt Land</strong> (DAMPER) set how fast the dampers silence a note.</li>
+  <li><strong>Tube</strong> (RESONATORS) sets how much the wooden boxes add.</li>
+</ul>
+
+<h3 id="mallets-celesta-how-it-differs">How It Differs</h3>
+<p>The <a href="#mallets-glockenspiel">Glockenspiel</a> has the same steel bars' modes struck by hard mallets, with no boxes and no dampers: brighter, longer and harder. The <a href="#mallets-vibraphone">Vibraphone</a> is also damped and pedalled, but lower, longer and with a tremolo. Choose the celesta for a delicate, damped bell line played like a keyboard.</p>
+
+<h3 id="mallets-celesta-starting-points">Starting Points and Presets</h3>
+<p>Starting point (Mallets › Bright Bars): <strong>Celesta</strong>.</p>
+<p>Factory presets: <strong>Celesta</strong>, <strong>Sugar Plum Celesta</strong> (softer hammers, a longer decay, a lighter damper and a bigger room).</p>
+
+<h3 id="mallets-celesta-tips">Tips</h3>
+<ul>
+  <li>Hold the sustain pedal on the celesta presets to let notes ring into each other; let it up for crisp staccato.</li>
+  <li>The celesta sounds an octave above its written part: play it high.</li>
+  <li>Layer it softly over strings or a piano an octave up for a sweet top line.</li>
+</ul>
+
+<h2 id="mallets-tubular-bells">Tubular Bells</h2>
+<p>The Tubular Bells in the Mallets engine: hanging metal tubes struck at the top, heard at a strike note that is not one of their modes, with a damper.</p>
+
+<h3 id="mallets-tubular-bells-what-it-is">What It Is</h3>
+<p>Tubular bells (chimes) are a row of metal tubes hung in a frame and struck near the top edge with a rawhide or plastic hammer; a pedal-operated damper bar stops them. They are the orchestra's church bells. Their pitch is an illusion: the tube's fourth, fifth and sixth modes lie close to 2 : 3 : 4, and the ear hears the missing fundamental of that series, the strike note, an octave under the fourth mode.</p>
+<p>Tesseract tunes each tube so that the strike note is the key: its five modes sit at 0.62, 1.21, 2.0, 2.99 and 4.17 times the note, the 2.0 strongest. They ring long (about 9 s at middle C), the low tubes only a little longer than the high, and the upper modes nearly as long as the lower. There is no resonator. The starting points set Damper to 80 %, so key up stops the bell; the sustain pedal (CC 64) lets it ring.</p>
+<p>It has no picture of its own: the EDIT page is pictured on the engine's page (see <a href="#edit-page">Its EDIT Page</a>). The drawing shows the tubes hanging.</p>
+
+<h3 id="mallets-tubular-bells-controls">Its Controls</h3>
+<dl class="params">
+  <dt>Strike</dt><dd>Changes the tube's tone only slightly: a bell is struck at the top, and every mode sounds from there.</dd>
+  <dt>Mallet</dt><dd>The hammer: the starting points use 50 % and 75 % (Tubular Bells Hard). Harder is more clangorous.</dd>
+  <dt>Resonator, Motor</dt><dd>Do nothing: the tubes hang free.</dd>
+  <dt>Decay</dt><dd>The middle is the bells' own long ring; lower it for chimes that do not pile up.</dd>
+</dl>
+
+<h3 id="mallets-tubular-bells-edit-page">Its EDIT Page</h3>
+<ul>
+  <li><strong>Overtone Tune</strong> moves the modes against the note (all but the one at 1.21): small amounts make a bell sound older or out of true.</li>
+  <li><strong>2nd Mode</strong>, <strong>3rd Mode</strong> and <strong>Upper Modes</strong> balance the partials that make up the strike note.</li>
+  <li><strong>Felt Stop</strong> (DAMPER) sets how fast the damper stops them.</li>
+</ul>
+
+<h3 id="mallets-tubular-bells-how-it-differs">How It Differs</h3>
+<p>The other mallet instruments are heard at their lowest mode; the tubular bells at a note their modes imply. Choose them for orchestral bells and slow, tolling figures. The <a href="#mallets-crotales">Crotales</a> are small bells high up; the <a href="#mallets-gamelan">Gamelan</a> is bronze with a beating shimmer. For a struck gong, see the Percussion engine's <a href="percussion.html#percussion-gong">Gong</a>.</p>
+
+<h3 id="mallets-tubular-bells-starting-points">Starting Points and Presets</h3>
+<p>Starting points (Mallets › Bells): <strong>Tubular Bells</strong>, <strong>Tubular Bells Hard</strong>.</p>
+<p>Factory preset: <strong>Tubular Bells</strong> (a large room). Hold the sustain pedal to let it ring.</p>
+
+<h3 id="mallets-tubular-bells-tips">Tips</h3>
+<ul>
+  <li>Play single notes or octaves, as a bell part is written; full chords of tubular bells soon turn to a wash.</li>
+  <li>For tolling, leave space between strokes and hold the pedal so each bell rings into the next.</li>
+  <li>Players at 2 with a little Tuning sounds like two bells of a tower struck together.</li>
+</ul>
+
+<h2 id="mallets-steel-pan">Steel Pan</h2>
+<p>The Steel Pan in the Mallets engine: hammered note fields on a steel drum, each tuned with its octave and twelfth, struck with rubber-tipped sticks.</p>
+
+<h3 id="mallets-steel-pan-what-it-is">What It Is</h3>
+<p>The steel pan comes from Trinidad and Tobago, where oil drums were sunk, hammered and tuned into instruments. Each note is a small field of the drum's surface, shaped by the tuner so that its first overtones fall on the octave and the twelfth above the note. Played with rubber-tipped sticks, it has a bright, singing tone with a strong octave.</p>
+<p>Tesseract gives each note field four modes at 1 : 2 : 3 : 4.02 times the note, the octave louder than the fundamental. A note at middle C rings about 2.2 s. The sticks' contact is a little under half a yarn mallet's. A small share of resonance stands for the drum's skirt. There is no damper.</p>
+<p>It has no picture of its own: the EDIT page is pictured on the engine's page (see <a href="#edit-page">Its EDIT Page</a>). The drawing shows the pan with its note fields.</p>
+
+<h3 id="mallets-steel-pan-controls">Its Controls</h3>
+<dl class="params">
+  <dt>Strike</dt><dd>Changes the tone only a little: further out softens the upper modes slightly. The starting point strikes at 30 %.</dd>
+  <dt>Mallet</dt><dd>The rubber tips: lower is rounder, higher brings out the octave and twelfth. The starting point uses 40 %, the preset 50 %.</dd>
+  <dt>Resonator</dt><dd>The drum's body; the starting point uses 40 %.</dd>
+  <dt>Motor</dt><dd>Not part of a pan; leave it off.</dd>
+</dl>
+
+<h3 id="mallets-steel-pan-edit-page">Its EDIT Page</h3>
+<ul>
+  <li><strong>2nd Mode</strong> is the octave, the pan's strongest partial: lower it for a purer, rounder note.</li>
+  <li><strong>3rd Mode</strong> is the twelfth; <strong>Upper Modes</strong> the double octave above it.</li>
+  <li><strong>Overtone Tune</strong> detunes the octave and twelfth against the note, as a pan going out of tune does.</li>
+</ul>
+
+<h3 id="mallets-steel-pan-how-it-differs">How It Differs</h3>
+<p>The <a href="#mallets-handpan">Handpan</a> has the same tuning on a closed shell, played with the hands: softer, rounder and longer. The pan is brighter and more percussive. Its harmonic overtones set it apart from the bar instruments, whose overtones lie far from the harmonic series. For a pan's oil-drum origins struck as percussion, see the Percussion engine's <a href="percussion.html#percussion-oil-barrel">Oil Barrel</a>.</p>
+
+<h3 id="mallets-steel-pan-starting-points">Starting Points and Presets</h3>
+<p>Starting point (Mallets › World): <strong>Steel Pan</strong>.</p>
+<p>Factory preset: <strong>Steel Pan</strong>.</p>
+
+<h3 id="mallets-steel-pan-tips">Tips</h3>
+<ul>
+  <li>Pan players roll sustained notes with fast repeated strokes: repeat the note rather than holding it.</li>
+  <li>Players at 2 with a little Tuning gives the full sound of two pans playing in unison, as in a steel band.</li>
+  <li>Keep Decay near the middle for melodies; a long decay blurs the fast runs pans are known for.</li>
+</ul>
+
+<h2 id="mallets-handpan">Handpan</h2>
+<p>The Handpan in the Mallets engine: note fields on a closed steel shell, played with the hands, soft and round with the shell singing under them.</p>
+
+<h3 id="mallets-handpan-what-it-is">What It Is</h3>
+<p>The handpan is a recent instrument: two steel shells joined at the rim, the top one hammered with a ring of tuned note fields around a central dome, the bottom one open at a port. It rests on the player's lap and is played with the fingers and palms. Its note fields are tuned like a steel pan's, with the octave and twelfth, but the hand's soft contact and the closed body make it gentler and more resonant.</p>
+<p>Tesseract gives each note three modes at 1 : 2 : 3 times the note, the octave a little stronger than the fundamental, and lets it ring about 3.5 s at middle C. The hand's contact is the longest in the engine, 1.6 times a yarn mallet's at the same setting, so the tone is round even with Mallet high. The shell under the notes adds the fundamental's body. There is no damper.</p>
+<p>It has no picture of its own: the EDIT page is pictured on the engine's page (see <a href="#edit-page">Its EDIT Page</a>). The drawing shows the shell with its note fields.</p>
+
+<h3 id="mallets-handpan-controls">Its Controls</h3>
+<dl class="params">
+  <dt>Mallet</dt><dd>The hand: the fingertips' softer or firmer touch. Low values give a nearly pure note (the starting point uses 20 %, the preset 30 %); higher values bring the octave and twelfth forward.</dd>
+  <dt>Strike</dt><dd>Changes the tone only a little; the starting point strikes at 20 %.</dd>
+  <dt>Resonator</dt><dd>The shell's body under the notes; 60 % in the starting point and preset.</dd>
+  <dt>Motor</dt><dd>Works through the shell's resonance; the starting point leaves it off.</dd>
+</dl>
+
+<h3 id="mallets-handpan-edit-page">Its EDIT Page</h3>
+<ul>
+  <li><strong>2nd Mode</strong> sets the octave: the handpan's shimmer above the note.</li>
+  <li><strong>Contact</strong> (MALLET) lengthens or shortens the hand's touch further.</li>
+  <li><strong>Noise</strong> and <strong>Knock</strong> give the slap of the hand on the steel.</li>
+</ul>
+
+<h3 id="mallets-handpan-how-it-differs">How It Differs</h3>
+<p>The <a href="#mallets-steel-pan">Steel Pan</a> has the same tuning, played with rubber-tipped sticks: brighter, shorter and more percussive. Choose the handpan for slow, meditative patterns and the pan for lively melodies. The <a href="#mallets-kalimba">Kalimba</a> is another soft, round plucked or struck metal with a calm character, but its overtones lie far from the harmonic series.</p>
+
+<h3 id="mallets-handpan-starting-points">Starting Points and Presets</h3>
+<p>Starting point (Mallets › World): <strong>Handpan</strong>.</p>
+<p>Factory preset: <strong>Handpan</strong> (a large room).</p>
+
+<h3 id="mallets-handpan-tips">Tips</h3>
+<ul>
+  <li>Handpans are tuned to one scale around a low central note: a part in a single minor or modal scale, with a low note under it, sounds most like one.</li>
+  <li>Let notes overlap: Decay a little above the middle and a long room give the instrument's ringing wash.</li>
+  <li>Velocity changes the brightness as well as the loudness; vary it within a pattern for a hand-played feel.</li>
+</ul>
+
+<h2 id="mallets-crotales">Crotales</h2>
+<p>The Crotales in the Mallets engine: small tuned bronze discs, struck with hard mallets, high, bright and long-ringing.</p>
+
+<h3 id="mallets-crotales-what-it-is">What It Is</h3>
+<p>Crotales (antique cymbals) are small, thick bronze discs, each tuned to a note and mounted in two rows like a keyboard. Struck with hard mallets they give a clear, piercing ping that rings for many seconds; they sound two octaves above their written range, at the very top of the orchestra.</p>
+<p>Tesseract gives each disc five modes at 1 : 2.08 : 3.66 : 5.65 : 8.0 times the note, a disc's own bright, inharmonic set, and lets it ring about 7 s at middle C. The upper modes ring nearly as long as the fundamental and the low discs only a little longer than the high. The mallets are hard, with about a third of a yarn mallet's contact. There is no resonator and no damper.</p>
+<p>It has no picture of its own: the EDIT page is pictured on the engine's page (see <a href="#edit-page">Its EDIT Page</a>). The drawing shows the discs.</p>
+
+<h3 id="mallets-crotales-controls">Its Controls</h3>
+<dl class="params">
+  <dt>Strike</dt><dd>From the disc's centre outwards; further out softens the upper modes. The starting point strikes at 20 %.</dd>
+  <dt>Mallet</dt><dd>Hard throughout; the starting point uses 80 %.</dd>
+  <dt>Resonator, Motor</dt><dd>Do nothing: the discs have no tubes.</dd>
+  <dt>Decay</dt><dd>The middle is the discs' own long ring.</dd>
+</dl>
+
+<h3 id="mallets-crotales-edit-page">Its EDIT Page</h3>
+<ul>
+  <li><strong>Upper Modes</strong> sets the shimmer of the fourth and fifth modes.</li>
+  <li><strong>Mode Damping</strong> is low on the crotales: raise it to let the highs fade sooner and leave a purer tone.</li>
+  <li><strong>Knock</strong> (MALLET) adds the hard mallet's tick.</li>
+</ul>
+
+<h3 id="mallets-crotales-how-it-differs">How It Differs</h3>
+<p>The <a href="#mallets-glockenspiel">Glockenspiel</a> is the nearest: steel bars rather than bronze discs, with a different set of overtones and a shorter ring. The crotales ring longer. The <a href="#mallets-tubular-bells">Tubular Bells</a> are low, heavy bells; the crotales are tiny ones. For the Percussion engine's struck metal, see the <a href="percussion.html#percussion-triangle">Triangle</a>.</p>
+
+<h3 id="mallets-crotales-starting-points">Starting Points and Presets</h3>
+<p>Starting point (Mallets › Bright Bars): <strong>Crotales</strong>.</p>
+<p>Factory preset: <strong>Crotales</strong>.</p>
+
+<h3 id="mallets-crotales-tips">Tips</h3>
+<ul>
+  <li>Play them high and sparingly: a single crotale note over a pad carries a long way.</li>
+  <li>Their long ring makes them a good layer for the attack of a soft synth pad or piano.</li>
+  <li>Lower Decay for fast figures, so the notes do not pile up.</li>
+</ul>
+
+<h2 id="mallets-gamelan">Gamelan</h2>
+<p>The Gamelan in the Mallets engine: bronze keys over resonators, each note sounding as a pair tuned a hair apart, so every note shimmers with a slow beat.</p>
+
+<h3 id="mallets-gamelan-what-it-is">What It Is</h3>
+<p>A gamelan is an ensemble of Indonesia, mostly of bronze metallophones and gongs. In Balinese gamelan the instruments come in pairs, one tuned slightly higher than the other, so that when both play the same note it beats: the shimmering, pulsing tone called ombak. The metallophones' keys are bronze bars over bamboo resonators.</p>
+<p>Tesseract plays each note as such a pair: two copies of the fundamental 1.2 % apart (at A4 about five beats a second, slower lower down, faster higher up), with a free bar's modes at 2.76 and 5.4 times the note above them. A note at middle C rings about 4.5 s. The resonators add body, and the mallets are a little harder than yarn. There is no damper.</p>
+<p>It has no picture of its own: the EDIT page is pictured on the engine's page (see <a href="#edit-page">Its EDIT Page</a>).</p>
+
+<h3 id="mallets-gamelan-controls">Its Controls</h3>
+<dl class="params">
+  <dt>Strike</dt><dd>The pair are struck together and alike. The centre leaves out the mode at 2.76; moving out brings it in, and the mode at 5.4 fades near a third of the way. The starting point strikes at 45 %, the preset at 30 %.</dd>
+  <dt>Mallet</dt><dd>The starting point uses 30 %, the preset 60 %.</dd>
+  <dt>Resonator</dt><dd>The bamboo resonators. The Gamelan starting point leaves it at 0 for a bare bronze ring; the preset uses 60 % for the fuller tone.</dd>
+  <dt>Motor</dt><dd>Not part of a gamelan; its beat comes from the pair's tuning, not a fan.</dd>
+</dl>
+
+<h3 id="mallets-gamelan-edit-page">Its EDIT Page</h3>
+<ul>
+  <li><strong>2nd Mode</strong> sets the second key of the pair: lower it to hear the beat less, raise it for a stronger one.</li>
+  <li><strong>Overtone Tune</strong> moves the pair's second key too, so it changes the beat's speed: a few cents either way make it slower or faster.</li>
+  <li><strong>3rd Mode</strong> and <strong>Upper Modes</strong> set the bronze's overtones.</li>
+  <li><strong>Ring</strong> and <strong>Low Ring</strong> shape the long, slowly beating tail.</li>
+</ul>
+
+<h3 id="mallets-gamelan-how-it-differs">How It Differs</h3>
+<p>No other instrument in the engine beats by itself. Doublings (Players and Tuning) can make any instrument beat, but between separate instruments; the gamelan's pair is inside each note. Against the <a href="#mallets-glockenspiel">Glockenspiel</a>, whose overtones are similar, the gamelan is warmer, with its resonators, and pulses. For a gong to go with it, see the Percussion engine's <a href="percussion.html#percussion-gong">Gong</a>, a bossed gong of the same family.</p>
+
+<h3 id="mallets-gamelan-starting-points">Starting Points and Presets</h3>
+<p>Starting point (Mallets › World): <strong>Gamelan</strong>.</p>
+<p>Factory preset: <strong>Gamelan</strong> (a large room).</p>
+
+<h3 id="mallets-gamelan-tips">Tips</h3>
+<ul>
+  <li>Gamelan music uses its own five- and seven-note tunings; within the twelve notes, a pentatonic scale comes closest.</li>
+  <li>Interlocking parts are the style: two layers playing alternate notes of one line sound like two players.</li>
+  <li>The beat is faster in the high notes: for a calm shimmer, keep the part in the middle and low register.</li>
+</ul>
+
+<h2 id="mallets-music-box">Music Box</h2>
+<p>The Music Box in the Mallets engine: a steel comb's teeth plucked by the pins of a turning cylinder, hard, short and bright.</p>
+
+<h3 id="mallets-music-box-what-it-is">What It Is</h3>
+<p>A music box plays a tune from a cylinder or disc whose pins pluck the teeth of a tuned steel comb. Each tooth is a tiny cantilever, like a kalimba's tine, but it is plucked by a hard pin and let go at once, and its comb is screwed to a small box. The result is a bright, clear, slightly metallic plink that dies within a couple of seconds.</p>
+<p>Tesseract gives each tooth the same three modes as the kalimba's tines (1 : 6.27 : 17.55 times the note), with much stronger overtones, and lets it ring about 2.2 s at middle C. The pin's contact is the shortest in the engine, a sixth of a yarn mallet's at the same setting. A small box adds a little body. There is no damper.</p>
+<p>It has no picture of its own: the EDIT page is pictured on the engine's page (see <a href="#edit-page">Its EDIT Page</a>). The drawing shows the comb's teeth on their box.</p>
+
+<h3 id="mallets-music-box-controls">Its Controls</h3>
+<dl class="params">
+  <dt>Strike</dt><dd>Where the pin catches the tooth. Near 0 all three modes sound; as Strike rises the third fades out (near 47 %), then the second (near 78 %). The starting point plucks at 20 %.</dd>
+  <dt>Mallet</dt><dd>The pin: hard throughout. The starting point uses 70 %.</dd>
+  <dt>Resonator</dt><dd>The small box; the starting point uses 20 %.</dd>
+  <dt>Motor</dt><dd>Works through the box; the starting point leaves it off.</dd>
+</dl>
+
+<h3 id="mallets-music-box-edit-page">Its EDIT Page</h3>
+<ul>
+  <li><strong>2nd Mode</strong> and <strong>3rd Mode</strong> are the music box's bright metallic overtones: lower them for a softer, more kalimba-like tone.</li>
+  <li><strong>Spread</strong> (BARS) gives each tooth a little of its own tuning, as on an old comb; the starting point uses 60 %.</li>
+  <li>The <strong>Out of Tune</strong> snapshot makes a worn, detuned box.</li>
+</ul>
+
+<h3 id="mallets-music-box-how-it-differs">How It Differs</h3>
+<p>The <a href="#mallets-kalimba">Kalimba</a> has the same tine modes plucked by a thumb: softer, rounder, its overtones weaker. The Glockenspiel's preset Music Box Glock is a different instrument, a glockenspiel struck softly for a toy-like tone (see <a href="#mallets-glockenspiel">Glockenspiel</a>). Choose the Music Box for its plucked, mechanical character.</p>
+
+<h3 id="mallets-music-box-starting-points">Starting Points and Presets</h3>
+<p>Starting point (Mallets › Bright Bars): <strong>Music Box</strong>.</p>
+<p>Factory preset: <strong>Music Box</strong>.</p>
+
+<h3 id="mallets-music-box-tips">Tips</h3>
+<ul>
+  <li>Play it high: a music box comb sits in the treble.</li>
+  <li>Keep velocities even, as pins pluck every tooth alike; a small velocity range sounds most mechanical.</li>
+  <li>A slow arpeggio or a tune quantised to a steady grid sounds most like a cylinder turning.</li>
+</ul>
+
+<h2 id="how-it-differs">How It Differs</h2>
+<p>Mallets plays tuned, struck instruments a note a key, with a resonator and the vibraphone's motor. Other engines strike things too:</p>
+<ul>
+  <li><a href="drum-model.html">Drum Model</a> has a marimba, vibraphone, glockenspiel and xylophone among its struck models, as a drum synth with an exciter, Color, Accent and Body, without tubes or a motor.</li>
+  <li><a href="percussion.html">Percussion</a> plays the orchestra's drums, cymbals and gongs, with rolls and articulations.</li>
+  <li><a href="objects.html">Objects</a> bows and rubs: its <a href="objects.html#objects-bowed-vibraphone">Bowed Vibraphone</a> is a vibraphone bar under a bow.</li>
+  <li><a href="tine-piano.html">Tine Piano</a> strikes tines from a keyboard with a hammer and reads them through a pickup.</li>
+</ul>
+
+<h2 id="starting-points">Starting Points and Presets</h2>
+<h3 id="engine-menu">In the Engine Menu</h3>
+<p>The engine menu's <strong>Mallets</strong> submenu starts with <strong>Mallets (as set)</strong>, which chooses the engine and keeps its settings as they are, then lists its starting points under these headings:</p>
+<p>The Mallets submenu of the engine menu lists these, by category. Each sets the instrument, Strike, Mallet, Decay, Resonator, Motor, Noise, Spread and Damper, and switches the amp envelope off.</p>
+<table>
+  <thead><tr><th>Category</th><th>Starting points</th></tr></thead>
+  <tbody>
+    <tr><td>Marimba</td><td>Marimba, Marimba Soft Yarn, Marimba Hard</td></tr>
+    <tr><td>Vibraphone</td><td>Vibraphone, Vibraphone Soft, Vibraphone Hard</td></tr>
+    <tr><td>Bright Bars</td><td>Xylophone, Xylophone Soft, Glockenspiel, Glockenspiel Soft, Celesta, Crotales, Music Box</td></tr>
+    <tr><td>World</td><td>Kalimba, Kalimba Soft Thumb, Steel Pan, Handpan, Gamelan</td></tr>
+    <tr><td>Bells</td><td>Tubular Bells, Tubular Bells Hard</td></tr>
+  </tbody>
+</table>
+<p>The factory presets of the Mallets category: Concert Marimba, Soft Yarn Marimba, Bright Marimba, Jazz Vibes, Vibes Motor Off, Dreamy Vibes, Xylophone, Glockenspiel, Music Box Glock, Kalimba, Kalimba Lullaby, Celesta, Sugar Plum Celesta, Tubular Bells, Steel Pan, Handpan, Crotales, Gamelan, Music Box and Double Marimba. Each has a room on the layer's inserts and a long amp release so the bars ring out. Concert Marimba also plays in the Ensemble preset Cinematic Pulse and in the Multi Modelled Orchestra (see <a href="ensemble-player.html">The Ensemble Player</a> and <a href="multi.html">Multis</a>).</p>
+
+<h2 id="tips">Tips</h2>
+<ul>
+  <li>Hold the sustain pedal on the vibraphone, celesta and tubular bells presets to let them ring; let it up to damp them as a player would.</li>
+  <li>Put a slow LFO on Strike for a part that changes colour from note to note without changing loudness.</li>
+  <li>Players at 2 with a little Tuning turns any instrument into a doubled section; keep Tuning low on the bright instruments, where a few cents already beat.</li>
+  <li>The EDIT page's Overtone Tune and the Out of Tune snapshot make bars that sound old or home-made.</li>
+</ul>

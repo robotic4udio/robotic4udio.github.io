@@ -1,0 +1,44 @@
+<p class="modelled-on">Modelled on Commodore Amiga's Paula</p>
+<p class="modelled">Commodore, Amiga and Paula are trademarks of their respective owners. They are used only to identify the chip studied; Robotic Audio is not affiliated with, sponsored or endorsed by them.</p>
+<p class="lead">The Paula (Amiga) chip type plays the sample chip of a mid-1980s 16-bit home computer: 8-bit samples read at the chip's own rates, held step by step without smoothing, through the machine's output filter. It plays built-in waves and drums or a file of your own. The controls shared by every chip are on <a href="chip.html">The Chip Engine</a>.</p>
+
+<h2 id="what-it-is">What It Is</h2>
+<p>Paula played four channels of 8-bit samples, each read at a rate set by a period counter and held from one value to the next with no interpolation. Those steps and their images, softened by the computer's output filter, are the sound of its tracker music: tiny looped waves for basses and leads, short drum samples, and longer sounds made gritty by 8 bits.</p>
+<p>Tesseract reads the sample as the chip did: 8-bit values at a rate of the clock divided by the period, held between steps, at a 6-bit volume, looped from a loop point or played once. Samples play at their own rate on MIDI note 60, about 16.6 kHz, and higher notes read them faster, up to the chip's limit of about 28.6 kHz. The held steps are band-limited, so the output is the chip's staircase without further aliasing. Then the machine's filter, as <strong>AMIGA</strong> in the MACHINE card sets it.</p>
+<p>See the <a href="chip.html#what-it-is">Chip engine's picture</a> and <a href="chip.html#edit-page">its EDIT CHIP page</a>.</p>
+
+<h2 id="controls">Its Controls</h2>
+<p>On Paula, the layer's Position is <strong>Sample</strong>; Shape does nothing and is greyed:</p>
+<dl class="params">
+<dt>Sample (Position)</dt><dd>Steps through the built-in samples either side of the one set; at 50 % the one set plays. It does not change a File.</dd>
+</dl>
+<p>The <strong>PAULA CHANNEL</strong> card:</p>
+<dl class="params">
+<dt>SAMPLE</dt><dd>What Paula plays: the tracker tunes' tiny looped waves, a few one-shot drums, or File, a sound of your own. <span class="range">Saw, Square, Pulse 25, Triangle, Sine, Organ, Chip Choir, Hollow, Kick, Snare, Hat, File</span></dd>
+<dt>LOAD</dt><dd>With File chosen: choose an audio file (WAV, AIFF, FLAC, MP3 or Ogg) to play through Paula. Its first 10 seconds are made 8-bit. You can also drop a file on the card. The name shows beside it (NO FILE: LOAD OR DROP ONE until there is one).</dd>
+<dt>LOOP</dt><dd>With File chosen: the file sustains by looping its second half while the note is held; off, it plays once.</dd>
+</dl>
+<p>The macros' fourth lane is <strong>SAMPLE</strong>: the built-in sample step by step.</p>
+
+<h2 id="edit-page">Its EDIT Page</h2>
+<p><strong>AMIGA</strong> in the MACHINE card sets the output filter for every Paula layer: <strong>A500</strong> has a fixed low-pass near 4.4 kHz (dull), <strong>A1200</strong> has none (brighter), and either with <strong>LED</strong> adds a 12 dB low-pass near 3.1 kHz, the filter the power light switched (<a href="chip.html#machine">MACHINE</a>). The file chosen is kept with the preset.</p>
+
+<h2 id="how-it-differs">How It Differs</h2>
+<p>Paula is the only chip type that plays samples. Against the <a href="chip-game-boy.html">Game Boy</a>'s 32-step, four-bit wave, its waves are 8-bit and its drums real samples. Against the <a href="sampler.html">Sampler</a> engine, it plays one sample at the chip's rates and 8 bits, held without smoothing: deliberately rough. Choose Paula for tracker basses and leads, chip choirs and organs, and for making any sound 8-bit.</p>
+
+<h2 id="starting-points">Starting Points and Presets</h2>
+<p>The Paula (Amiga) group of the starting points (12), each + AMP ENV:</p>
+<ul>
+<li>Basses: Paula Saw Bass, Paula Square Bass.</li>
+<li>Leads: Paula Organ Lead, Paula Glide Lead (Pulse 25), Paula Haunted Organ.</li>
+<li>Arpeggios: Paula Saw Arp, Paula Organ Arp, Paula Choir Arp (Chip Choir).</li>
+<li>Drums: Paula Kick, Paula Pitched Kick, Paula Snare, Paula Hat.</li>
+</ul>
+<p>No factory preset of the Chip category uses Paula.</p>
+
+<h2 id="tips">Tips</h2>
+<ul>
+<li>Drop a vocal or a drum loop on the card with File chosen: Paula makes it 8-bit and plays it across the keyboard at the chip's rates.</li>
+<li>Try AMIGA A1200 for a brighter sound, A500 LED for the dullest.</li>
+<li>Paula Choir Arp draws its chord in the ARP macro; play single notes.</li>
+</ul>

@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Slices, Loops and Scrub · Tesseract User Manual</title>
+<link rel="stylesheet" href="manual.css">
+</head>
+<body>
+<header class="topbar">
+  <button class="menu" aria-label="Contents">☰</button>
+  <a class="brand" href="index.html"><svg class="mark" viewBox="0 0 153.33 100" aria-hidden="true"><defs><linearGradient id="ra-mark" x1="0" y1="0" x2="1" y2="0.09"><stop offset="0" style="stop-color:var(--mark-from,#ff3b0a)"/><stop offset="1" style="stop-color:var(--mark-to,#ffb23e)"/></linearGradient></defs><path fill="url(#ra-mark)" fill-rule="evenodd" d="M0 50L0 0L34.55 0C71.85 0 71.3 -0.02 75.69 1.48C81.41 3.43 85.99 6.97 89.8 12.36C90.88 13.89 93.34 17.33 95.28 20C101.56 28.67 124.77 60.64 126.25 62.64C127.04 63.71 128.99 66.4 130.6 68.61C132.21 70.83 137.98 78.74 143.43 86.2C148.88 93.66 153.33 99.82 153.33 99.89C153.33 99.95 133.18 99.97 108.54 99.93L63.75 99.86L61.1 98.56C56.36 96.24 56.3 96.18 31.86 70.02C23.41 60.97 23.19 60.62 23.19 55.97C23.19 53.06 23.24 52.81 24.12 51.03C25.71 47.79 28.53 45.52 32.09 44.59C33.47 44.23 36.3 44.17 50.13 44.16C68.18 44.16 68.75 44.11 71.97 42.49C74.42 41.25 76.87 38.73 78.15 36.11C82.26 27.75 77.44 17.6 68.47 15.7C66.84 15.35 62.45 15.29 40.9 15.28L15.28 15.28L15.28 57.64L15.28 100L7.64 100L0 100L0 50ZM123.89 85.97C123.89 85.86 116.91 76.19 108.75 65C106.82 62.36 103.07 57.17 97.4 49.31C95.31 46.4 93.31 43.66 92.96 43.2L92.32 42.38L91.43 44.04C88.58 49.37 83.12 54.37 77.63 56.65C72.85 58.64 72.42 58.7 60 58.87C51.79 58.99 48.59 59.12 48.15 59.37C46.04 60.58 46.1 61.85 48.4 64.4C53.32 69.86 67.88 84.71 68.7 85.1C69.22 85.34 69.94 85.66 70.31 85.81C70.99 86.08 123.89 86.24 123.89 85.97Z"/></svg><span class="words"><span class="ra">ROBOTIC AUDIO</span><span class="product">Tesseract</span></span><span class="doc">User Manual</span></a>
+  <div class="search"><input id="search" type="search" placeholder="Search the manual" autocomplete="off" spellcheck="false" aria-label="Search the manual"><kbd>/</kbd><div class="results" hidden></div></div>
+</header>
+<div class="layout">
+<nav class="sidebar" aria-label="Contents"><ol class="chapters"><li class="chapter"><button class="chapter-title" aria-expanded="false"><span class="num">1</span>Introduction</button><ol class="pages"><li><a href="index.html">Welcome to Tesseract</a></li><li><a href="conventions.html">About This Manual</a></li></ol></li><li class="chapter"><button class="chapter-title" aria-expanded="false"><span class="num">2</span>Getting Started</button><ol class="pages"><li><a href="install.html">Installing Tesseract</a></li><li><a href="licence.html">Licence, Trial and Updates</a></li><li><a href="first-sound.html">A First Sound</a></li><li><a href="signal-flow.html">How Tesseract Makes Sound</a></li></ol></li><li class="chapter"><button class="chapter-title" aria-expanded="false"><span class="num">3</span>The Window</button><ol class="pages"><li><a href="window-overview.html">The Window and Its Pages</a></li><li><a href="header-menu.html">The Header and Its Menu</a></li><li><a href="looks.html">Looks and Zoom</a></li><li><a href="controls.html">Controls, Typed Values and Tooltips</a></li><li><a href="browser.html">The Browser</a></li><li><a href="presets.html">Presets and Searching</a></li><li><a href="undo.html">Undo</a></li></ol></li><li class="chapter open"><button class="chapter-title" aria-expanded="true"><span class="num">4</span>SYNTH</button><ol class="pages"><li><a href="layers.html">The Four Layers</a></li><li><a href="engines.html">Choosing an Engine</a></li><li><a href="oscillator.html">The ENGINE Card</a></li><li><a href="sample-map.html">The Sample Map Editor</a></li><li class="active"><a href="sampler-playback.html">Slices, Loops and Scrub</a><ol class="sections"><li><a href="#modes">The Four Modes</a></li><li><a href="#normal">NORMAL</a></li><li><a href="#slices">SLICES</a></li><li><a href="#loop">LOOP</a></li><li><a href="#scrub">SCRUB</a></li><li><a href="#stretch-tape">Stretch, Tape and Formants</a></li><li><a href="#map-title-row">The Map Editor&#x27;s Title Row</a></li><li><a href="#take-loops">A Take&#x27;s Own Loops</a></li><li><a href="#cpu">CPU</a></li></ol></li><li><a href="auto-sampler.html">Auto-Sampling and One-Shot Instruments</a></li><li><a href="filters.html">Filters</a></li><li><a href="envelopes.html">Envelopes and the Low-Pass Gate</a></li><li><a href="layer-mix.html">MIX, RANGE and OUTPUT</a></li><li><a href="cross-modulation.html">Cross-Modulation and Series Routing</a></li><li><a href="resample.html">Resampling</a></li></ol></li><li class="chapter"><button class="chapter-title" aria-expanded="false"><span class="num">5</span>Synthesis</button><ol class="pages"><li><a href="synthesis-engines.html">The Synthesis Engines</a></li><li><a href="additive.html">Additive</a></li><li><a href="chaos.html">Chaos</a></li><li><a href="drum-machine.html">Drum Machine</a></li><li><a href="fm.html">FM</a></li><li><a href="formant.html">Formant</a></li><li><a href="noise.html">Noise</a></li><li><a href="phase-dist.html">Phase Dist</a></li><li><a href="spectral.html">Spectral</a></li><li><a href="speech.html">Speech</a></li><li><a href="supersaw.html">Supersaw</a></li><li><a href="virtual-analog.html">Virtual Analog</a></li><li><a href="wavetable.html">Wavetable</a></li></ol></li><li class="chapter"><button class="chapter-title" aria-expanded="false"><span class="num">6</span>Samples</button><ol class="pages"><li><a href="granular.html">Granular</a></li><li><a href="sampler.html">Sampler</a></li></ol></li><li class="chapter"><button class="chapter-title" aria-expanded="false"><span class="num">7</span>Physical</button><ol class="pages"><li><a href="physical-models.html">Physical Models and EDIT Pages</a></li><li><a href="brass.html">Brass</a></li><li><a href="choir.html">Choir</a></li><li><a href="drum-model.html">Drum Model</a></li><li><a href="electric-keys.html">Electric Keys</a></li><li><a href="electric-piano.html">Electric Piano</a></li><li><a href="free-reeds.html">Free Reeds</a></li><li><a href="harp.html">Harp &amp; Dulcimer</a></li><li><a href="mallets.html">Mallets</a></li><li><a href="objects.html">Objects</a></li><li><a href="organ.html">Organ</a></li><li><a href="percussion.html">Percussion</a></li><li><a href="physical-string.html">Physical String</a></li><li><a href="piano.html">Piano</a></li><li><a href="plucked.html">Plucked</a></li><li><a href="tine-piano.html">Tine Piano</a></li><li><a href="strings.html">Strings</a></li><li><a href="woodwinds.html">Woodwinds</a></li></ol></li><li class="chapter"><button class="chapter-title" aria-expanded="false"><span class="num">8</span>Analog</button><ol class="pages"><li><a href="analog-models.html">The Analog Models</a></li><li><a href="acid-line.html">Acid Line</a></li><li><a href="dco-poly.html">DCO Poly</a></li><li><a href="divide-down-poly.html">Divide-Down Poly</a></li><li><a href="dual-layer-poly.html">Dual Layer Poly</a></li><li><a href="duo-mono.html">Duo Mono</a></li><li><a href="ladder-mono.html">Ladder Mono</a></li><li><a href="modular.html">Modular</a></li><li><a href="pedal-bass.html">Pedal Bass</a></li><li><a href="poly-mod.html">Poly Mod</a></li><li><a href="screaming-mono.html">Screaming Mono</a></li><li><a href="semi-modular.html">Semi-Modular</a></li><li><a href="stack-poly.html">Stack Poly</a></li><li><a href="state-variable.html">State Variable</a></li><li><a href="twin-poly-8.html">Twin Poly 8</a></li><li><a href="wave-scanner.html">Wave Scanner</a></li><li><a href="string-ensemble.html">String Ensemble</a></li><li><a href="tape-replay.html">Tape Replay</a></li><li><a href="theremin.html">Theremin</a></li><li><a href="ondes-martenot.html">Ondes Martenot</a></li></ol></li><li class="chapter"><button class="chapter-title" aria-expanded="false"><span class="num">9</span>Chip</button><ol class="pages"><li><a href="chip.html">The Chip Engine</a></li><li><a href="chip-sid-6581.html">SID 6581</a></li><li><a href="chip-sid-8580.html">SID 8580</a></li><li><a href="chip-nes-2a03.html">NES 2A03</a></li><li><a href="chip-game-boy.html">Game Boy</a></li><li><a href="chip-ay-3-8910.html">AY-3-8910</a></li><li><a href="chip-ym2149.html">YM2149</a></li><li><a href="chip-pokey.html">POKEY</a></li><li><a href="chip-paula.html">Paula (Amiga)</a></li><li><a href="chip-ym2612.html">YM2612 (FM)</a></li></ol></li><li class="chapter"><button class="chapter-title" aria-expanded="false"><span class="num">10</span>Tal</button><ol class="pages"><li><a href="tal-engine.html">Tal</a></li></ol></li><li class="chapter"><button class="chapter-title" aria-expanded="false"><span class="num">11</span>GLOBAL</button><ol class="pages"><li><a href="global.html">The GLOBAL Page</a></li><li><a href="voices.html">Voices, Trigger and Glide</a></li></ol></li><li class="chapter"><button class="chapter-title" aria-expanded="false"><span class="num">12</span>MOD</button><ol class="pages"><li><a href="modulators.html">Modulators</a></li><li><a href="matrix.html">The Matrix and Right-Click Routing</a></li><li><a href="morph-macros.html">Morph and Macros</a></li></ol></li><li class="chapter"><button class="chapter-title" aria-expanded="false"><span class="num">13</span>MIX</button><ol class="pages"><li><a href="mix-page.html">The MIX Page</a></li><li><a href="effects.html">Inserts, Auxes and Effect Editors</a></li><li><a href="effect-list.html">The Effects</a></li></ol></li><li class="chapter"><button class="chapter-title" aria-expanded="false"><span class="num">14</span>PLAY</button><ol class="pages"><li><a href="play-page.html">The PLAY Page</a></li><li><a href="players.html">Players</a></li><li><a href="ensemble-player.html">The Ensemble Player</a></li><li><a href="mpe.html">MIDI, MPE and Keyswitches</a></li></ol></li><li class="chapter"><button class="chapter-title" aria-expanded="false"><span class="num">15</span>MULTI</button><ol class="pages"><li><a href="multi.html">Multis</a></li></ol></li><li class="chapter"><button class="chapter-title" aria-expanded="false"><span class="num">16</span>The AI</button><ol class="pages"><li><a href="ai-chat.html">Talking to the AI</a></li><li><a href="mcp.html">Your Own AI App (MCP)</a></li></ol></li><li class="chapter"><button class="chapter-title" aria-expanded="false"><span class="num">17</span>Reference</button><ol class="pages"><li><a href="cpu.html">CPU and Memory</a></li><li><a href="shortcuts.html">Keys and Mouse</a></li><li><a href="specifications.html">Specifications</a></li><li><a href="glossary.html">Glossary</a></li><li><a href="tal-reference.html">Tal Reference</a></li><li><a href="trademarks.html">Trademarks</a></li></ol></li></ol></nav>
+<main>
+<article>
+<div class="crumbs"><a href="index.html">Tesseract Manual</a><span>›</span>SYNTH</div>
+<h1>Slices, Loops and Scrub</h1>
+<p class="lead">Beyond playing takes as samples, the Sampler can play a take's slices from the keys, loop it in time with the song, or scrub through it with a stretcher that keeps speed and pitch apart. This page describes the four PLAY modes in depth, the stretcher and tape, and the loops a take can have.</p>
+
+<h2 id="modes">The Four Modes</h2>
+<p>The PLAY keys on the layer page (<a href="sampler.html#play-keys">The PLAY Keys</a>), and the SLICES menu in the map editor's title, choose one of four modes. They are one host parameter per layer, Slice Mode, with the choices Off, Keys, Loop and Scrub, shown on the keys as NORMAL, SLICES, LOOP and SCRUB.</p>
+<table>
+  <thead><tr><th>Key</th><th>What a note plays</th><th>Pitch</th><th>How it ends</th></tr></thead>
+  <tbody>
+    <tr><td>NORMAL</td><td>The zone's take from Start, as a sample</td><td>The key against the zone's root</td><td>As ENDS sets it</td></tr>
+    <tr><td>SLICES</td><td>One slice of a take, a slice a key from C1</td><td>The slice's own; Pitch moves it</td><td>With the layer's amp envelope</td></tr>
+    <tr><td>LOOP</td><td>The take round and round from the slice Slice sets</td><td>The key against the zone's root, plus Pitch</td><td>With the layer's amp envelope</td></tr>
+    <tr><td>SCRUB</td><td>The whole take, its head at Position</td><td>The key against the zone's root, plus Pitch</td><td>With the layer's amp envelope</td></tr>
+  </tbody>
+</table>
+<p>SLICES, LOOP and SCRUB read the take through the stretcher (or as tape, below), so their speed is free of their pitch. ENDS and Release are NORMAL's; the other modes end as the layer's amp envelope does (<a href="envelopes.html">Envelopes and the Low-Pass Gate</a>).</p>
+
+<h2 id="normal">NORMAL</h2>
+<p>Each note picks its zone by key and velocity (round robins in turn) and plays the take from Start to End, transposed by how far the key is from the zone's root. Speed, Pitch and Slice are not used and are dimmed. How the note ends is the zone's own (One Shot or Gate, its loop) unless the ENDS keys override it.</p>
+
+<h2 id="slices">SLICES</h2>
+<p>SLICES turns a take into a set of short sounds, one a key, for chopping drum loops and phrases. The take on the zone at C1 (MIDI note 36) is used: C1 plays its first slice, C#1 its second, and so on. A key past the last slice plays nothing. Each slice plays at its own pitch, whatever its key; Pitch transposes them all.</p>
+<p>Slices are marks on a take, made in the map editor:</p>
+<ul>
+  <li>TOOLS › Find Slices cuts the selected take at its hits.</li>
+  <li>TOOLS › Slice into 2, 4, 8, 16, 32 or 64 cuts it into even slices.</li>
+  <li><kbd>Alt</kbd>-click on the waveform adds a slice; drag a slice's line to move it; right-click it to take it off. TOOLS › Clear Slices removes them all.</li>
+</ul>
+<p>A take without slices is cut at its hits by Tesseract itself the first time it plays in a slice mode. A take has at most 64 slices.</p>
+<p>Speed sets how fast each slice plays: 0.5 plays it at half speed at the same pitch, −1 backwards. A slice plays to its end, then stops.</p>
+<p>To spread a loop's slices over separate zones instead, so each can be tuned, filtered by velocity or given its own choke group, use TOOLS › Slice to Keys. TOOLS › Save Slices as MIDI… writes a MIDI file that plays the slices in their original order and timing; play it into the layer and the loop comes back, ready to rearrange.</p>
+
+<h2 id="loop">LOOP</h2>
+<p>LOOP plays the zone the key picks round and round, starting from the slice <strong>Slice</strong> sets. Move Slice while it plays and the loop jumps there in time, so a step sequencer or a random source on Slice remixes a loop as it runs.</p>
+<p>With <strong>SYNC</strong> on (the default), Speed 1 plays the take at the song's tempo: the take's length over its <strong>Beats</strong> (the map's SOUND tab) gives its own tempo, and the stretcher brings it to the host's. Without Beats, or with SYNC off, Speed 1 is the take's own speed. Notes above or below the zone's root transpose it without changing its speed.</p>
+
+<h2 id="scrub">SCRUB</h2>
+<p>SCRUB plays the whole take with its head where <strong>Position</strong> puts it, 0 at the take's start to 100 % at its end. The head glides to a new Position over <strong>Smooth</strong> (1 ms to 2 s), so a jump never clicks; set it long for slow, drifting moves.</p>
+<p><strong>Speed</strong> still moves the head on from where Position put it: at 1 the take plays on from there, at 0 the head stays put and the note sustains the sound at that point for as long as it is held. At Speed 0 the stretcher holds the sound from a moment (about 50 ms) ahead of where the head last was.</p>
+<p><strong>HQ</strong> (Stretch Quality High) gives smoother scrubbing and cleaner far stretches, for about half as much CPU again; off, the stretcher is Fast. Each quality is made the first time a layer needs it.</p>
+<p>Ways to move Position:</p>
+<ul>
+  <li>By hand or by automation in the host.</li>
+  <li>From the matrix: an LFO, a drawn envelope or Random on the layer's Position (<a href="matrix.html">The Matrix</a>). The display's dashed line shows where the newest note's head is.</li>
+  <li>From a macro, to sweep a sound with one knob (<a href="morph-macros.html">Morph and Macros</a>).</li>
+</ul>
+
+<h2 id="stretch-tape">Stretch, Tape and Formants</h2>
+<dl class="params">
+  <dt>STRETCH</dt><dd>The default in the slice modes: speed and pitch apart. The key at the right of the PLAY row is lit while the stretcher plays.</dd>
+  <dt>TAPE</dt><dd>Click STRETCH and it reads TAPE: the pitch follows the speed, as tape does. Speed 0.5 plays an octave down; a speed falling to 0 is a tape stop. In the map's title, the TAPE switch is the same setting.</dd>
+  <dt>FORMANTS</dt><dd>In the map's title: formants are kept as the pitch moves, so a voice stays a voice rather than turning small or large. Off by default.</dd>
+</dl>
+
+<h2 id="map-title-row">The Map Editor's Title Row</h2>
+<p>The map editor's title row repeats these settings, so they can be set while the slices are edited:</p>
+<dl class="params">
+  <dt>Quality menu</dt><dd>Fast or High: the stretcher's quality (the layer page's HQ).</dd>
+  <dt>SLICES menu</dt><dd>Off, Keys, Loop or Scrub: the PLAY mode.</dd>
+  <dt>SYNC</dt><dd>Speed 1 is the take's Beats at the song's tempo; off, its own speed. On by default.</dd>
+  <dt>FORMANTS</dt><dd>Formants kept as the pitch moves.</dd>
+  <dt>TAPE</dt><dd>The pitch follows the speed.</dd>
+  <dt>SPEED, PITCH, SLICE, SMOOTH</dt><dd>The layer page's Speed, Pitch, Slice and Smooth, as small knobs.</dd>
+</dl>
+
+<h2 id="take-loops">A Take's Own Loops</h2>
+<p>Separate from LOOP mode, each take can have a sustain loop, set in the map editor's LOOP tab (<a href="sample-map.html#tab-loop">LOOP</a>) and played in NORMAL. A looped take holds while its key is down, for sustained instruments from short recordings.</p>
+<ul>
+  <li><strong>Loop</strong>: Off, Forward or Ping-Pong, between the loop markers on the waveform.</li>
+  <li><strong>Loop Fade</strong> blends the loop's end into the sound before its start so the join doesn't click; drag the diamond at the loop's start for the same.</li>
+  <li><strong>Release</strong> sets what happens at key up: keep looping while the sound fades, play to the end, or loop a separate release region (the REL markers).</li>
+  <li>TOOLS › Loop the Selected Take finds a forward loop in the take's sustain and sets it to Gate; TOOLS › Find the Loop moves an existing loop to where it joins most smoothly.</li>
+</ul>
+<p>The layer's ENDS keys can loop every take at once: LOOP holds each take while its key is, with its own loop or, where it has none, its whole part looped with a short crossfade (marked <em>LOOP (WHOLE)</em> on the display). ONE-SHOT and GATE switch the loops off.</p>
+
+<h2 id="cpu">CPU</h2>
+<p>Each note through the stretcher costs more than a plain take, and HQ costs more again. A layer that never leaves NORMAL makes no stretchers at all; the first time a layer plays a slice mode, Tesseract prepares a stretcher for each of its voices, which takes a moment.</p>
+
+<nav class="pager"><a class="prev" href="sample-map.html"><span>Previous</span>The Sample Map Editor</a><a class="next" href="auto-sampler.html"><span>Next</span>Auto-Sampling and One-Shot Instruments</a></nav>
+</article>
+<footer>Tesseract 0.1.0 User Manual · Robotic Audio</footer>
+</main>
+<aside class="onpage"><div class="label">On this page</div><ol><li class="l2"><a href="#modes">The Four Modes</a></li><li class="l2"><a href="#normal">NORMAL</a></li><li class="l2"><a href="#slices">SLICES</a></li><li class="l2"><a href="#loop">LOOP</a></li><li class="l2"><a href="#scrub">SCRUB</a></li><li class="l2"><a href="#stretch-tape">Stretch, Tape and Formants</a></li><li class="l2"><a href="#map-title-row">The Map Editor&#x27;s Title Row</a></li><li class="l2"><a href="#take-loops">A Take&#x27;s Own Loops</a></li><li class="l2"><a href="#cpu">CPU</a></li></ol></aside>
+</div>
+<script src="search-index.js"></script>
+<script src="manual.js"></script>
+</body>
+</html>

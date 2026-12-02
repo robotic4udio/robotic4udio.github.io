@@ -1,0 +1,57 @@
+<p class="lead">The GLOBAL page holds what acts on every layer of a note at once: an amp envelope over the whole note, a filter after each layer's own with an envelope of its own, and the voice count, pitch-bend range and master level.</p>
+<figure><img src="images/global.jpg" alt="The GLOBAL page: global amp envelope, global filter, global filter envelope and the VOICE card"><figcaption>The GLOBAL page.</figcaption></figure>
+
+
+<h2 id="overview">The Page</h2>
+<p>Click <strong>GLOBAL</strong> in the page tabs. Four cards: <strong>GLOBAL AMP ENVELOPE</strong> and <strong>GLOBAL FILTER</strong> along the top, <strong>GLOBAL FILTER ENVELOPE</strong> and <strong>VOICE</strong> below.</p>
+<p>The global amp envelope and the global filter are off in a new patch. Each card's title holds a cube that switches it on; off, the patch plays exactly as if the stage weren't there. Both work per note: every note has its own global envelope and its own global filter on each of its layers, on top of the layers' own envelopes and filters (<a href="envelopes.html">Envelopes and the Low-Pass Gate</a>, <a href="filters.html">Filters</a>).</p>
+
+<h2 id="global-amp">GLOBAL AMP ENVELOPE</h2>
+<p>An attack-decay-sustain-release envelope over every layer of a note together. The note ends when it does: let go of a key and every layer fades over the global Release, however long the layers' own releases are. The layers' own amp envelopes still shape each layer underneath it.</p>
+<p>Use it to give a stack of layers one shape: a pad whose four layers swell and fade together, or a patch that cuts off cleanly however its layers end. Its graph shows the shape; drag its points, or turn the knobs under it. A dot follows the newest note.</p>
+<dl class="params">
+  <dt>Cube</dt><dd>The Global Amp Envelope on or off. Off by default.</dd>
+  <dt>Attack</dt><dd>The rise from silence. <span class="range">0.5 ms – 20 s, default 3 ms</span></dd>
+  <dt>Decay</dt><dd>The fall from the top to Sustain. <span class="range">0.5 ms – 20 s, default 600 ms</span></dd>
+  <dt>Sustain</dt><dd>The level held while the key is down. <span class="range">0–100 %, default 100 %</span></dd>
+  <dt>Release</dt><dd>The fade after the key is let go. <span class="range">0.5 ms – 20 s, default 300 ms</span></dd>
+</dl>
+
+<h2 id="global-filter">GLOBAL FILTER</h2>
+<p>A filter on each layer's sound after that layer's own filters, the same type and settings on every layer. It sweeps a whole patch with one set of knobs, where the layers' own filters stay as voiced. The graph draws its response with a dot on the cutoff as the newest note plays it, modulation included.</p>
+<dl class="params">
+  <dt>Cube</dt><dd>The Global Filter on or off, with its envelope. Off by default.</dd>
+  <dt>Type menu</dt><dd>In the card's title: the filter's type, grouped as in the layers' filter menus (<a href="filters.html">Filters</a>). The knobs below are named after what they do in the type chosen.</dd>
+  <dt>Cutoff</dt><dd>The cutoff frequency (or the type's own first control). <span class="range">20 Hz – 20 kHz, default 20 kHz</span></dd>
+  <dt>Reso</dt><dd>The resonance (or the type's second control). <span class="range">0–100 %, default 10 %</span></dd>
+  <dt>Morph</dt><dd>Shown only for types that use a third control. <span class="range">0–100 %, default 50 %</span></dd>
+  <dt>Env</dt><dd>How far the global filter envelope moves the cutoff, either way. <span class="range">−8 to +8 oct</span></dd>
+  <dt>Key</dt><dd>How far the cutoff follows the key played: higher notes open the filter further. <span class="range">0–100 %</span></dd>
+</dl>
+<p>Right-click Cutoff or Reso to route a modulation source to it; the matrix lists them as Global Cutoff and Global Resonance (<a href="matrix.html">The Matrix and Right-Click Routing</a>). With the cutoff at 20 kHz and a low-pass type, the filter is open: lower it, or give Env a negative amount, to hear it.</p>
+
+<h2 id="global-filter-envelope">GLOBAL FILTER ENVELOPE</h2>
+<p>The global filter's own envelope, per note, moving the cutoff by Env. Its cube is the global filter's: the envelope is on whenever the filter is.</p>
+<dl class="params">
+  <dt>Attack</dt><dd><span class="range">0.5 ms – 20 s, default 3 ms</span></dd>
+  <dt>Decay</dt><dd><span class="range">0.5 ms – 20 s, default 500 ms</span></dd>
+  <dt>Sustain</dt><dd><span class="range">0–100 %, default 0 %</span></dd>
+  <dt>Release</dt><dd><span class="range">0.5 ms – 20 s, default 300 ms</span></dd>
+</dl>
+<p>With the defaults, a positive Env gives each note a pluck of brightness that falls away over half a second.</p>
+
+<h2 id="voice">VOICE</h2>
+<dl class="params">
+  <dt>Voices</dt><dd>How many notes can sound at once, for the whole patch. A new note past the limit takes a silent voice if there is one, else the oldest released, else the oldest, from where its envelope is, so nothing clicks. <span class="range">1–32, default 16</span></dd>
+  <dt>Bend</dt><dd>The pitch wheel's range, up and down. With MPE on, this is channel 1's range; each note's own is Note Bend on the PLAY page (<a href="mpe.html">MIDI, MPE and Keyswitches</a>). <span class="range">0–24 st, default 2</span></dd>
+  <dt>Master</dt><dd>The output level. <span class="range">−60 to +6 dB</span></dd>
+</dl>
+<p>Voices, Bend and Master are also on the MIX page's master strip (<a href="mix-page.html">The MIX Page</a>).</p>
+<p>Voices counts notes, not layers: a note playing all four layers takes one voice. Many engines are polyphonic inside a note too (a section of players, a unison stack), so a low Voices setting does not make every layer mono. For a mono layer, see the layer's Trigger and Glide in <a href="voices.html">Voices, Trigger and Glide</a>.</p>
+
+<h2 id="tips">Tips</h2>
+<ul>
+  <li>Set Voices to 1 for a mono patch across all four layers; with a layer's Trigger set to Legato, a note played over a held one restarts nothing, and its Glide slides into it.</li>
+  <li>A short global Release cuts every layer off together, whatever their own releases: useful for tight, gated chords.</li>
+  <li>A macro on Global Cutoff opens or closes the whole patch from one knob (<a href="morph-macros.html">Morph and Macros</a>).</li>
+</ul>

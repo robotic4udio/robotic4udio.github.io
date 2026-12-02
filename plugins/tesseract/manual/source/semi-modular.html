@@ -1,0 +1,89 @@
+<p class="modelled-on">Modelled on ARP 2600</p>
+<p class="modelled">ARP and 2600 are trademarks of Korg Inc. They are used only to identify the instrument studied; Robotic Audio is not affiliated with, sponsored or endorsed by Korg Inc.</p>
+<p class="lead">Semi-Modular is a semi-modular voice with its patches normalled: two VCOs and a third for modulation, a ring modulator, a sample and hold and a four-pole ladder. This page lists its front panel and its EDIT page value by value.</p>
+
+<h2 id="what-it-is">What It Is</h2>
+<p>The original is an early-1970s semi-modular synth: its modules are wired together inside, and patch cords override those connections. Three oscillators, a ring modulator, a sample and hold and a ladder filter on one panel made it a teaching instrument and a source of bleeps, bells and effects as much as basses and leads.</p>
+<p>Tesseract models the voice with four of its normalled routings, chosen by <strong>Patch</strong>: the sample and hold into the filter or the pitch, VCO 3 into the VCOs' frequency, or the ring modulator past the filter. VCO 3 can run as an LFO off the keyboard or as a third keyed oscillator. The filter is the early four-pole ladder or the later revision with more headroom and less bass lost.</p>
+<p>The layer's filter envelope is the filter contour and the amp envelope the VCA. What every classic synth shares is on <a href="analog-models.html">The Analog Models</a>.</p>
+<figure><img src="images/semimod-edit.jpg" alt="Semi-Modular's EDIT page: the slider panel and keyboard, the signal path of three VCOs, patch, VCF and drift; the VCOS section's menus and knobs"><figcaption>Semi-Modular's page for S&amp;H Burble: THE PANEL and its path (VCO x3, PATCH set to S&amp;H FILTER, VCF, DRIFT), the VCOS section.</figcaption></figure>
+
+<h2 id="controls">Its Controls</h2>
+<dl class="params">
+<dt>FREQ</dt><dd>The ladder's cutoff, 20 Hz to 20 kHz (the layer's Position).</dd>
+<dt>RES</dt><dd>Its resonance (the layer's Shape); at the top it oscillates.</dd>
+<dt>ENV</dt><dd>Contour: the filter envelope into the cutoff, up to six octaves either way. <span class="range">−100–100 %</span></dd>
+<dt>KEY</dt><dd>The filter following the keys. <span class="range">0–100 %, 67 % by default</span></dd>
+<dt>DRIVE</dt><dd>The mixer's level into the filter, a quarter to four times.</dd>
+<dt>GLIDE</dt><dd>The portamento, about 2 ms to 2 s.</dd>
+<dt>OCT, SEMI, FINE</dt><dd>The layer's tuning.</dd>
+<dt>VCO 1, VCO 2</dt><dd>The two keyed VCOs' levels in the filter's mixer.</dd>
+<dt>Ring</dt><dd>The ring modulator, VCO 1 times VCO 2.</dd>
+<dt>Noise</dt><dd>The noise.</dd>
+<dt>Beat</dt><dd>VCO 2 against VCO 1.</dd>
+<dt>S&amp;H</dt><dd>The sample and hold (or VCO 3) through the patch chosen on the EDIT page.</dd>
+<dt>UNISON, DETUNE, SPREAD</dt><dd>Whole voices stacked on a key, spread and panned.</dd>
+</dl>
+
+<h2 id="edit-page">Its EDIT Page</h2>
+<p>The frame is described on <a href="analog-models.html#edit-page">The Analog Models</a>. Semi-Modular has four sections.</p>
+<h3 id="edit-vcos">VCOS</h3>
+<dl class="params">
+<dt>VCO 1 Wave</dt><dd>VCO 1's output into the mixer: Saw or Square.</dd>
+<dt>VCO 2 Wave</dt><dd>VCO 2's output: Triangle, Saw, Sine (shaped from its triangle) or Pulse. <span class="range">Saw by default</span></dd>
+<dt>VCO 2 Width</dt><dd>VCO 2's pulse width. <span class="range">5–95 %</span></dd>
+<dt>VCO 2 Tune</dt><dd>VCO 2's coarse tuning against VCO 1: a fifth or a ninth away gives bells with the ring modulator. <span class="range">−24 to +24 st</span></dd>
+<dt>VCO 3 Wave</dt><dd>VCO 3's output: Saw or Pulse.</dd>
+<dt>VCO 3 Level</dt><dd>VCO 3 into the filter's mixer, as a keyed oscillator. <span class="range">0–100 %</span></dd>
+<dt>VCO 3 LFO</dt><dd>VCO 3 off the keyboard at its own low rate, the modulator. <span class="range">Off, On; On by default</span></dd>
+<dt>VCO 3 Rate</dt><dd>VCO 3's rate off the keyboard. <span class="range">0.1–20 Hz, 5 Hz by default</span></dd>
+<dt>VCO 3 Tune</dt><dd>VCO 3 against the keys, when on the keyboard. <span class="range">−24 to +24 st</span></dd>
+<dt>Reset</dt><dd>The VCOs' reset time. <span class="range">0–10 µs, 3 µs by default</span></dd>
+<dt>HF Trim</dt><dd>Their high-frequency trim. <span class="range">0–100 %, 80 % by default</span></dd>
+</dl>
+<p>The section also holds Detune (Beat).</p>
+<h3 id="edit-modulation">MODULATION</h3>
+<dl class="params">
+<dt>Patch</dt><dd>The normalled patch the front's S&amp;H drives: <strong>S&amp;H Filter</strong>, <strong>S&amp;H Pitch</strong>, <strong>VCO 3 FM</strong> (VCO 3 into the VCOs' frequency) or <strong>Ring to VCA</strong> (the ring modulator past the filter).</dd>
+<dt>S&amp;H Clock</dt><dd>The sample and hold's internal clock. <span class="range">0.5–30 Hz, 8 Hz by default</span></dd>
+<dt>S&amp;H Source</dt><dd>What it samples: Noise or VCO 2.</dd>
+<dt>S&amp;H Lag</dt><dd>Its output's slew. <span class="range">0–50 ms</span></dd>
+<dt>Ring Leak</dt><dd>How much of each input passes the ring modulator. <span class="range">−80 to −20 dB, −46 dB by default</span></dd>
+</dl>
+<p>The section also holds Ring and S&amp;H.</p>
+<h3 id="edit-filter">FILTER</h3>
+<dl class="params">
+<dt>Filter</dt><dd><strong>4012 Ladder</strong>, a transistor ladder, or <strong>4072</strong>, cleaner with more headroom and less bass lost.</dd>
+</dl>
+<p>The section also holds Cutoff, Resonance and Contour.</p>
+<h3 id="edit-drift">DRIFT</h3>
+<dl class="params">
+<dt>Drift</dt><dd>Each VCO's slow wander. <span class="range">0–20 ct, 4 ct by default</span></dd>
+<dt>Temperature</dt><dd>The case's temperature off its tuning (<a href="analog-models.html#drift-and-slop">Drift, Temperature and Trims</a>). <span class="range">−10–30 C</span></dd>
+</dl>
+<h3 id="edit-snapshots">Snapshots</h3>
+<p><strong>SNAPSHOTS</strong>: As Built, Random Bleeps, Ring Bells, VCO 3 Vibrato, Audio FM (VCO 3 on the keys a fifth up into the VCOs), 4072 Filter, Slow S&amp;H, Cold.</p>
+
+<h2 id="how-it-differs">How It Differs</h2>
+<p>Semi-Modular is the classic synth for random patterns, ring-modulated bells and audio FM: only it combines a ring modulator, a sample and hold with its own clock and a third VCO as modulator. <a href="duo-mono.html">Duo Mono</a> has ring and sample and hold too, but plays two keys at once and clocks its sample and hold from its LFO. For a patch beyond the four routings, use <a href="modular.html">Modular</a>. Spring reverb, part of the original, is the layer's rack's Spring Reverb in its presets.</p>
+
+<h2 id="starting-points">Starting Points and Presets</h2>
+<h3 id="engine-menu">In the Engine Menu</h3>
+<p>The engine menu's <strong>Semi-Modular</strong> submenu starts with <strong>Semi-Modular (as set)</strong>, which chooses the engine and keeps its settings as they are, then lists its starting points under these headings:</p>
+<table>
+  <thead><tr><th>Category</th><th>Starting points</th></tr></thead>
+  <tbody>
+    <tr><td>Bass</td><td>Patch Bass</td></tr>
+    <tr><td>Keys</td><td>Ring Bells</td></tr>
+    <tr><td>FX</td><td>Sample and Hold, Random Bleeps</td></tr>
+    <tr><td>Lead</td><td>Semi-Modular Lead</td></tr>
+  </tbody>
+</table>
+<p>Factory presets (category Analog): Spring Ring Bells, S&amp;H Burble (both with the rack's Spring Reverb), Patch Bass.</p>
+
+<h2 id="tips">Tips</h2>
+<ul>
+<li>Patch S&amp;H Pitch with S&amp;H Source on Noise gives random bleeps; raise S&amp;H Lag to make them glide.</li>
+<li>For bells, set Patch to Ring to VCA and VCO 2 Tune to 7 or 14 st, then raise Ring.</li>
+<li>VCO 3 LFO off with VCO 3 Level up makes a third keyed oscillator for a thicker lead.</li>
+</ul>

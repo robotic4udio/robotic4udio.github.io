@@ -1,0 +1,187 @@
+<p class="lead">Players are the note effects of the PLAY page's chains. Each turns the notes coming in into other notes: patterns, chords, harmonies, echoes, sequences, or anything written in Tal. This page describes every player and its controls; how chains work is on <a href="play-page.html">The PLAY Page</a>.</p>
+
+<h2 id="overview">The Players</h2>
+<div class="cards">
+  <div class="card"><a class="pic" href="#arpeggiator"><img src="images/play-arpeggiator.jpg" alt="Arpeggiator" loading="lazy"></a><div class="name"><a href="#arpeggiator">Arpeggiator</a></div><p>The held keys played as a pattern of steps.</p></div>
+  <div class="card"><a class="pic" href="#harmonia"><img src="images/play-harmonia.jpg" alt="Harmonia" loading="lazy"></a><div class="name"><a href="#harmonia">Harmonia</a></div><p>Harmonies for every note: intervals, in key, or a chord.</p></div>
+  <div class="card"><a class="pic" href="#chord"><img src="images/play-chord.jpg" alt="Chord" loading="lazy"></a><div class="name"><a href="#chord">Chord</a></div><p>A chord on every note, by name.</p></div>
+  <div class="card"><a class="pic" href="#scale"><img src="images/play-scale.jpg" alt="Scale" loading="lazy"></a><div class="name"><a href="#scale">Scale</a></div><p>Notes kept to a key and scale.</p></div>
+  <div class="card"><a class="pic" href="#note-echo"><img src="images/play-note-echo.jpg" alt="Note Echo" loading="lazy"></a><div class="name"><a href="#note-echo">Note Echo</a></div><p>Each note repeated in time, softer, climbing.</p></div>
+  <div class="card"><a class="pic" href="#strum"><img src="images/play-strum.jpg" alt="Strum" loading="lazy"></a><div class="name"><a href="#strum">Strum</a></div><p>A chord's notes spread out like a strummed guitar.</p></div>
+  <div class="card"><a class="pic" href="#repeat"><img src="images/play-repeat.jpg" alt="Repeat" loading="lazy"></a><div class="name"><a href="#repeat">Repeat</a></div><p>Held notes repeated: ratchets and rolls.</p></div>
+  <div class="card"><a class="pic" href="#humanize"><img src="images/play-humanize.jpg" alt="Humanize" loading="lazy"></a><div class="name"><a href="#humanize">Humanize</a></div><p>A little looseness in timing and velocity.</p></div>
+  <div class="card"><a class="pic" href="#velocity"><img src="images/play-velocity.jpg" alt="Velocity" loading="lazy"></a><div class="name"><a href="#velocity">Velocity</a></div><p>Velocities reshaped: curve, range, fixed, random.</p></div>
+  <div class="card"><a class="pic" href="#transpose"><img src="images/play-transpose.jpg" alt="Transpose" loading="lazy"></a><div class="name"><a href="#transpose">Transpose</a></div><p>Notes moved; an octave above or below added.</p></div>
+  <div class="card"><a class="pic" href="#random-gate"><img src="images/play-random-gate.jpg" alt="Random Gate" loading="lazy"></a><div class="name"><a href="#random-gate">Random Gate</a></div><p>Each note plays by chance.</p></div>
+  <div class="card"><a class="pic" href="#note-length"><img src="images/play-note-length.jpg" alt="Note Length" loading="lazy"></a><div class="name"><a href="#note-length">Note Length</a></div><p>Notes of a set length, from the key or its release.</p></div>
+  <div class="card"><a class="pic" href="#bass-line"><img src="images/play-bass-line.jpg" alt="Bass Line" loading="lazy"></a><div class="name"><a href="#bass-line">Bass Line</a></div><p>A bass-line machine's sequencer: notes, accents, slides.</p></div>
+  <div class="card"><a class="pic" href="#tracker"><img src="images/play-tracker.jpg" alt="Tracker" loading="lazy"></a><div class="name"><a href="#tracker">Tracker</a></div><p>A tracker's patterns: rows of notes and effect columns.</p></div>
+  <div class="card"><a class="pic" href="#tal-player"><img src="images/play-tal-player.jpg" alt="Tal Player" loading="lazy"></a><div class="name"><a href="#tal-player">Tal Player</a></div><p>A player written in Tal: algorithmic patterns, sequences, generators.</p></div>
+  <div class="card"><a class="pic" href="ensemble-player.html"><img src="images/play-ensemble.jpg" alt="Ensemble" loading="lazy"></a><div class="name"><a href="ensemble-player.html">Ensemble</a></div><p>Chords played as an arrangement of parts, each on its own layers. SHARED chain only.</p></div>
+</div>
+<p>Every control can be dragged or typed (click it, type, press Return), and hovering over one shows what it does. Players that play later than the key (Note Echo, Strum, Repeat, Humanize, Note Length) never move a note earlier than played.</p>
+
+<h3 id="sync">Sync and Rate</h3>
+<p>Players with a time (Arpeggiator, Note Echo, Repeat, Note Length, Bass Line) have a <strong>Sync</strong> menu. <strong>Free</strong> sets the time in Hz or ms. In time with the song, <strong>Straight</strong>, <strong>Dotted</strong> and <strong>Triplet</strong> step the time through note values from 1/64 to 8/1; <strong>Note</strong> offers every value, straight, dotted and triplet, by length. Without a host's tempo, 120 BPM is used.</p>
+
+<h2 id="arpeggiator">Arpeggiator</h2>
+<dl class="params">
+<dt>Mode</dt><dd>The order the held notes play in: Up, Down, Up-Down, Down-Up, Up &amp; Down, Converge, Diverge, Pinky, Thumb, As Played, Random, Walk, Chord (all at once).</dd>
+<dt>Octaves</dt><dd>How many octaves the pattern climbs through. <span class="range">1–4</span></dd>
+<dt>Sync, Rate</dt><dd>A step's length; 1/16 by default. Free: steps per second. <span class="range">0.5–40 Hz</span></dd>
+<dt>Gate</dt><dd>How much of each step a note lasts. Over 100 % the notes overlap, legato. <span class="range">5–200 %, 75 % by default</span></dd>
+<dt>Swing</dt><dd>Every second step later, up to 3:1. <span class="range">0–100 %</span></dd>
+<dt>Steps</dt><dd>How many of the pattern's steps play before it starts over. <span class="range">16 by default</span></dd>
+<dt>Restart</dt><dd>Where the steps count from: <strong>Song</strong> (the song's bars), <strong>New Chord</strong> (the default) or <strong>Every Key</strong>.</dd>
+<dt>Key Vel</dt><dd>How much the keys' velocity counts; at 0 only the steps' own velocities. <span class="range">0–100 %</span></dd>
+<dt>Human</dt><dd>A little looseness in timing and velocity. <span class="range">0–100 %</span></dd>
+<dt>Latch</dt><dd>The pattern plays on after the keys are let go, until a new chord.</dd>
+</dl>
+<h3 id="arp-steps">The Steps</h3>
+<p>Beside the controls, the step editor draws the pattern in lanes. Click a lane's name to show it; a dot by a name marks a lane changed from its default.</p>
+<dl class="params">
+<dt>VEL</dt><dd>How hard each step plays (times the key's velocity, as much as Key Vel says): accents and ghost notes.</dd>
+<dt>GATE</dt><dd>How much of its step each note lasts, times the Gate knob.</dd>
+<dt>OCT</dt><dd>The step's note moved up or down whole octaves. <span class="range">−2–2</span></dd>
+<dt>PITCH</dt><dd>The step's note moved in semitones (+7 a fifth). <span class="range">−12–12 st</span></dd>
+<dt>RATCH</dt><dd>The step played that many times, evenly across it: rolls and stutters. <span class="range">x1–x4</span></dd>
+<dt>CHANCE</dt><dd>The probability the step plays at all.</dd>
+</dl>
+<p>Drag across a lane to draw it; double-click a step for its default. Click a step's number to rest it (or drag along the numbers). Drag the bar after the last step to change how many play. Click under a step to tie it into the next: legato, so a mono voice slides. <strong>PATTERNS</strong> loads ready-made steps (accents, gallops, gates, acid slides, ratchet rolls, euclidean rhythms); the mode, rate and octaves stay. <strong>RANDOM</strong> rolls new steps. <strong>...</strong> (or right-click a lane) resets, shifts, reverses or rolls the whole pattern or one lane.</p>
+
+<h2 id="harmonia">Harmonia</h2>
+<p>Up to three more notes for every note played.</p>
+<dl class="params">
+<dt>Mode</dt><dd><strong>Intervals</strong>: each voice a fixed number of semitones away. <strong>In Key</strong> (the default): each voice steps along the scale (+2 a third, +4 a fifth). <strong>Chord</strong>: a chord built on every note.</dd>
+<dt>Voice 1–3</dt><dd>In Intervals, semitones from the note (−24 to +24; Off: none); in In Key, steps of the scale (−14 to +14). By default a fifth and an octave, or a third and a fifth.</dd>
+<dt>Key, Scale</dt><dd>The scale the voices step along (In Key). Major by default.</dd>
+<dt>Chord</dt><dd>The chord built on every note (Chord): Major, Minor, 7, Major 7, Minor 7, Sus 2, Sus 4, Power, Octaves, Add 9, 6, Minor 6, Diminished, Augmented, 9, Minor 9, Major 9, 7 Sus 4.</dd>
+<dt>Voicing</dt><dd><strong>Close</strong>, <strong>Drop 2</strong> (the second note from the top an octave down), <strong>Spread</strong> (every other note an octave up) or <strong>Below</strong> (the harmony under the note).</dd>
+<dt>Velocity</dt><dd>The harmony notes' velocity, as a share of the note played. <span class="range">0–100 %, 80 % by default</span></dd>
+</dl>
+
+<h2 id="chord">Chord</h2>
+<dl class="params">
+<dt>Chord</dt><dd>The chord every note plays, built on it. Thirty shapes: Major, Minor, 7, Major 7, Minor 7, Sus 2, Sus 4, Power, Octaves, Add 9, 6, Minor 6, Diminished, Diminished 7, Half Diminished, Augmented, 9, Minor 9, Major 9, 7 Sus 4, Minor 11, Major 13, Quartal, So What, Fifths, Cluster, Minor Add 9, Major 7 #11, 7 #9, 6/9.</dd>
+<dt>Inversion</dt><dd>The lowest notes moved up an octave (+) or the highest down (−), one each. <span class="range">−4–4</span></dd>
+<dt>Voicing</dt><dd><strong>Close</strong>, <strong>Open</strong> (the middle note an octave up), <strong>Drop 2</strong> or <strong>Spread</strong>.</dd>
+<dt>Octave</dt><dd>The whole chord moved by octaves. <span class="range">−3–3</span></dd>
+<dt>Velocity</dt><dd>The added notes' velocity as a share of the key's.</dd>
+<dt>Root</dt><dd>The key's own note plays too. Off: only the chord's other notes.</dd>
+</dl>
+<p>The chord's shape is fixed when the key goes down. Modulation the same for every voice (a global LFO, a macro, pitch bend, the morph) moves its notes together; a per-voice source (velocity, key tracking, a voice's own envelope or random) moves each note on its own and bends the shape. For chords that follow a key as their root moves, use Harmonia in In Key, or a Tal Player.</p>
+
+<h2 id="scale">Scale</h2>
+<dl class="params">
+<dt>Key, Scale</dt><dd>The notes allowed. Major by default.</dd>
+<dt>Outside</dt><dd>What a note outside the scale does: <strong>Nearest</strong> (a tie goes down), <strong>Up</strong>, <strong>Down</strong>, or <strong>Leave Out</strong> (not played).</dd>
+<dt>Steps</dt><dd>Every note moved this many notes along the scale (+2 a third up, +7 an octave in a seven-note scale). <span class="range">−14–14</span></dd>
+</dl>
+
+<h2 id="note-echo">Note Echo</h2>
+<dl class="params">
+<dt>Sync, Time</dt><dd>The time between echoes; 1/8 by default. Free: <span class="range">10–2000 ms</span></dd>
+<dt>Repeats</dt><dd>How many echoes each note makes. <span class="range">1–16</span></dd>
+<dt>Feedback</dt><dd>Each echo's velocity as a share of the one before; echoes too soft to hear end it. <span class="range">0–100 %, 70 % by default</span></dd>
+<dt>Pitch</dt><dd>Each echo this many semitones from the one before (+12: climbing octaves). <span class="range">−24–24 st</span></dd>
+<dt>Gate</dt><dd>Each echo's length, as a share of the time between them.</dd>
+<dt>Dry</dt><dd>The note played sounds too. Off: only its echoes.</dd>
+</dl>
+
+<h2 id="strum">Strum</h2>
+<p>Notes struck at the same moment are a chord; Strum spreads them out.</p>
+<dl class="params">
+<dt>Time</dt><dd>Between one string and the next. <span class="range">0–250 ms, 30 ms by default</span></dd>
+<dt>Direction</dt><dd><strong>Up</strong> (low to high), <strong>Down</strong>, <strong>Alternate</strong> (the two in turn) or <strong>Random</strong>.</dd>
+<dt>Tilt</dt><dd>Each later note louder (+) or softer (−), up to half again by the last. <span class="range">−100–100 %</span></dd>
+</dl>
+
+<h2 id="repeat">Repeat</h2>
+<dl class="params">
+<dt>Sync, Rate</dt><dd>The time between repeats; 1/16 by default. Free: <span class="range">1–50 Hz</span></dd>
+<dt>Gate</dt><dd>Each repeat's length, as a share of the time between them.</dd>
+<dt>Fade</dt><dd>Each repeat's velocity as a share of the one before (100 %: all alike).</dd>
+<dt>Times</dt><dd>How many notes each key plays; <strong>Held</strong>: on and on while it's held. <span class="range">Held, 1–16</span></dd>
+</dl>
+
+<h2 id="humanize">Humanize</h2>
+<dl class="params">
+<dt>Timing</dt><dd>Each note up to this much late, at random; its note-off as late. <span class="range">0–50 ms</span></dd>
+<dt>Velocity</dt><dd>Each note's velocity varied by up to half this much either way. <span class="range">0–100 %</span></dd>
+</dl>
+
+<h2 id="velocity">Velocity</h2>
+<dl class="params">
+<dt>Curve</dt><dd>Soft playing made louder (+) or softer (−), the loudest staying. <span class="range">−100–100 %</span></dd>
+<dt>Low, High</dt><dd>The velocities the softest and hardest playing give. <span class="range">1–127</span></dd>
+<dt>Fixed, Value</dt><dd>Every note at one velocity (Value, shown while Fixed is on).</dd>
+<dt>Random</dt><dd>Each note's velocity up to this much higher or lower, at random. <span class="range">0–64</span></dd>
+</dl>
+
+<h2 id="transpose">Transpose</h2>
+<dl class="params">
+<dt>Semitones, Octaves</dt><dd>Every note moved. <span class="range">−24–24 st, −4–4 oct</span></dd>
+<dt>Octave Down, Octave Up</dt><dd>An octave below or above each note added.</dd>
+<dt>Added Vel</dt><dd>The added octaves' velocity as a share of the note's.</dd>
+<dt>Note</dt><dd>The (moved) note itself plays. Off: only the added octaves.</dd>
+</dl>
+
+<h2 id="random-gate">Random Gate</h2>
+<dl class="params">
+<dt>Chance</dt><dd>How likely each note is to play. <span class="range">0–100 %, 75 % by default</span></dd>
+</dl>
+
+<h2 id="note-length">Note Length</h2>
+<dl class="params">
+<dt>Trigger</dt><dd>Each note starts with its key (<strong>Note On</strong>) or when its key is let go (<strong>Note Off</strong>: a release sound).</dd>
+<dt>Sync, Length</dt><dd>Each note's length. Free by default: <span class="range">5 ms–10 s</span></dd>
+<dt>Gate</dt><dd>The length scaled. <span class="range">1–200 %</span></dd>
+<dt>Balance</dt><dd>With Note Off: how much the release's velocity counts against the key's (100 %: the release's alone).</dd>
+<dt>Decay</dt><dd>With Note Off: the longer the key was held, the softer its note, silent after this long. <span class="range">Off, up to 10 s</span></dd>
+</dl>
+
+<h2 id="bass-line">Bass Line</h2>
+<p>A bass-line machine's sequencer: eight patterns of up to sixteen steps, each step a note with its octave, accent and slide. It pairs with the <a href="acid-line.html">Acid Line</a>, whose accent and slide follow it.</p>
+<dl class="params">
+<dt>Pattern</dt><dd>Which of the eight patterns plays. <span class="range">1–8</span></dd>
+<dt>Play</dt><dd><strong>Keys</strong>: while a key is held, transposed by it (the pattern's C an octave under the key). <strong>Song</strong>: while the song plays, from Root.</dd>
+<dt>Sync, Rate</dt><dd>A step's length; 1/16 by default.</dd>
+<dt>Gate</dt><dd>How much of a step a note lasts. A sliding step holds on to the next. <span class="range">10–100 %</span></dd>
+<dt>Swing</dt><dd>Every second step later.</dd>
+<dt>Accent Vel, Velocity</dt><dd>An accented step's velocity (127 by default) and the other steps' (90).</dd>
+<dt>Root</dt><dd>The pattern's C while the song plays it (Play: Song). <span class="range">C0–C4, C1 by default</span></dd>
+</dl>
+<p>The steps editor: drag a step's bar for its note (C to the top C); <strong>OCT</strong> moves it down or up an octave; <strong>ACCENT</strong> and <strong>SLIDE</strong> switch; <strong>NOTE</strong> cycles note, rest and tie. A tie holds the note before. A slide holds its note into the next one, which starts before it ends, so a mono voice glides. Right-click a step for <strong>Length</strong> (end the pattern there), <strong>Clear</strong> and <strong>Start From</strong> (one of four ready lines).</p>
+
+<h2 id="tracker">Tracker</h2>
+<p>A tracker's patterns: sixteen patterns of up to 64 rows and four tracks, with a song order of up to 32 entries.</p>
+<dl class="params">
+<dt>Select</dt><dd>Which pattern plays: <strong>Menu</strong> (the Pattern control), <strong>Keys</strong> (each pattern's keys start it), <strong>CC</strong> (Select CC's value: 0–7 the first, 8–15 the second...), <strong>Program</strong> (a program change) or <strong>Order</strong> (the song order, patterns in turn). Menu, CC and Program switch at the pattern's end.</dd>
+<dt>Pattern</dt><dd>The pattern played (Select Menu) or edited. <span class="range">1–16</span></dd>
+<dt>Play</dt><dd><strong>Keys</strong>: while a key is held, transposed from Root. <strong>Song</strong>: while the song plays; keys still transpose and select.</dd>
+<dt>Root</dt><dd>The key that plays the patterns as written. A fixed pattern never moves. <span class="range">C0–C6, C3 by default</span></dd>
+<dt>Gate, Velocity</dt><dd>A note's length and velocity when its row gives none.</dd>
+<dt>Select CC</dt><dd>The controller that picks the pattern under Select CC. <span class="range">20 by default</span></dd>
+<dt>Macro CC</dt><dd>The controller a row's macro value is sent as (1: the mod wheel).</dd>
+</dl>
+<h3 id="tracker-editor">The Tracker Editor</h3>
+<p>The bar above the rows: <strong>PATTERN</strong> (copy to, clear), <strong>ROWS</strong>, <strong>SPEED</strong> (rows a beat), <strong>SWING</strong>, <strong>TRACKS</strong>, <strong>EDIT</strong> (the track edited), <strong>KEYS</strong> (the lowest and highest key that start the pattern, transposed or fixed) and <strong>ORDER</strong> (add, remove, clear).</p>
+<p>Each row has the columns <strong>ROW NOTE VEL LEN SLD RTG ARP DLY VOL PRB MAC</strong>: the note (or a note-off), velocity, length in rows, slide, ratchets, an arpeggio (the note, then two intervals above, in thirds of the row), a delay into the row, volume, probability and a macro value. The tracks sit side by side where there is room; narrower, each shows NOTE VEL RTG DLY PRB, or EDIT's menu shows one track alone.</p>
+<ul>
+<li>Drag a cell up or down to set it (a note by semitones, <kbd>Shift</kbd> by octaves); click an empty note to write the last note used; click SLD for a slide; double-click to clear.</li>
+<li>Right-click a row for <strong>Note Off</strong>, clearing a cell or row, and inserting or deleting rows.</li>
+<li>The arrow keys move, + and − change a value, <kbd>Delete</kbd> clears.</li>
+<li>The row playing is lit and followed; each beat's first row is shaded.</li>
+</ul>
+<p>A slide starts the next note a moment before the last one ends, so a mono layer (Voices 1, Trigger Legato) glides. The factory preset Tracker Line plays it.</p>
+
+<h2 id="tal-player">Tal Player</h2>
+<p>A player whose behaviour is Tal code that sends notes (<code>out.note</code>): Euclidean rhythms, walks, generated sequences. It makes no sound of its own; the layers play its notes. Its PLAYER card has a preset bar, <strong>Voices</strong>, <strong>Thru</strong>, the code with completion and an error line, a control for each of the code's knob params, and <strong>&gt;_</strong>, where the AI writes and changes the code with you and reads back what it plays (<a href="ai-chat.html">Talking to the AI</a>).</p>
+<dl class="params">
+<dt>Voices</dt><dd><strong>Per Key</strong>: a copy of the code for each key held, each knowing its own key and its place among the keys held; it runs on for its tail after its key. <strong>One</strong>: one copy for every key (the last held), running while a key is held or the song plays.</dd>
+<dt>Thru</dt><dd>The keys pass on too, beside the notes the code sends.</dd>
+<dt>Knob 1–8</dt><dd>The code's first eight params, named and ranged by the code.</dd>
+</dl>
+<p>In the SHARED chain its notes can be addressed to layers: <code>out.note (gate, note, velocity, to: "B")</code>. See <a href="play-page.html#tal-players-and-layers">Tal Players and the Layers' Keys</a>. The patch's <a href="play-page.html#fate">Fate</a> sets its random draws.</p>
+<p>Factory codes: Default, Euclidean, Arpeggio, Scale Walk, Chord Pulse, Song Sequence. Your own are saved from its preset bar and listed in the browser under Tal Player. The language: <a href="tal-engine.html">Tal</a> and the <a href="tal-reference.html">Tal Reference</a>.</p>
+<div class="note"><p>Older patches with a Luau Script player load it as a Tal Player that is switched off, the old code kept as comments: rewrite it in Tal to play it again.</p></div>

@@ -1,0 +1,81 @@
+<p class="lead">The Speech engine makes a layer talk. A sound, a word or your own sample, is analysed once into the shapes of a vocal tract, frame by frame; each note then speaks those frames from its own source at the note's pitch, the way the talking chips of early computers and toys did.</p>
+
+<h2 id="what-it-is">What It Is</h2>
+<p>The engine separates a voice into two parts: the throat and mouth, which shape the sound, and the source that drives them. The analysis keeps only the shapes, as a series of frames. When you play, each note feeds those frames with its own excitation (a buzz, a saw, a square or noise) at the note's pitch. So the words keep their vowels and consonants while the pitch, the tone and the timing are yours.</p>
+<p>A Speech layer never ends a note by itself: the layer's amp envelope ends it. Its filters, drive, low-pass gate and effects follow as for any oscillator.</p>
+
+<h2 id="controls">Its Controls</h2>
+<p>Choose <strong>Speech</strong> from the engine menu's <strong>Synthesis</strong> group. The ENGINE card's title then holds the Sound and Excitation menus and a field for typed words; the card shows the frames and the knobs Scan, Formant, Speed, Bits, Oct, Semi and Fine. Speech has no unison.</p>
+<dl class="params">
+<dt>Sound</dt><dd>What the layer speaks. A word made of the engine's own phonemes, spoken by the Choir's vocal tract: <strong>Vowels</strong>, <strong>Yoi</strong>, <strong>Wow</strong>, <strong>Yeah</strong>, <strong>Talk</strong>, <strong>Speak</strong>, <strong>Robot</strong>, <strong>Hiss</strong>, <strong>Shout</strong>, <strong>Mmm</strong>, <strong>Ooh-Ee</strong> or <strong>Aah-Oh</strong>. Or <strong>Typed</strong>, your own phonemes from the field beside it. Or <strong>Sample Map</strong>, the first sample in the layer's <a href="sample-map.html">sample map</a>, analysed whole, up to 12 s. A new Speech layer says Yoi.</dd>
+<dt>Excitation</dt><dd>What speaks through the frames at the note's pitch. <strong>Buzz</strong>: the speech chips' pulse, the most speech-like. <strong>Saw</strong> and <strong>Square</strong>: the formants on a synth's tone, for talking basses and leads. <strong>Noise</strong>: a whisper.</dd>
+<dt>Words</dt><dd>The field for typed phonemes. Type them separated by spaces and press <kbd>Return</kbd>: the layer's Sound switches to Typed and speaks them. See <a href="#typed-words">Typed Words</a>.</dd>
+<dt>SCAN</dt><dd>The layer's Position: where in the sound each note starts reading. With Speed at 0, it is the frame held: move Scan to talk. <span class="range">0–100 %</span></dd>
+<dt>FORMANT</dt><dd>The layer's Shape: the throat moved, −12 to +12 st, while the pitch stays. Down, a giant's voice; up, a small creature's. The middle leaves it as analysed. <span class="range">0–100 %</span></dd>
+<dt>SPEED</dt><dd>How fast the frames are read from Scan: 1 as spoken, slower stretches the word, 0 holds the frame at Scan. <span class="range">0–4</span></dd>
+<dt>BITS</dt><dd>The resolution of the frames' coefficients, as the speech chips quantised them. 4 to 6 is the talking toy; 2 or 3 broken and grinding; at the top it reads <strong>Off</strong>, clean. <span class="range">2–16</span></dd>
+</dl>
+<p>The display draws the frames as a strip of formants with Scan and the newest note's reading head on it, the reading's level, and the tube at the head, from glottis to lips. While a sound is being analysed it reads <strong>ANALYSING THE SOUND</strong> and the layer is silent for a moment.</p>
+
+<h3 id="typed-words">Typed Words</h3>
+<p>The phonemes you can type:</p>
+<table>
+<thead><tr><th>Kind</th><th>Phonemes</th></tr></thead>
+<tbody>
+<tr><td>Vowels</td><td><code>Mm</code> <code>Ooh</code> <code>Oh</code> <code>Aah</code> <code>Eh</code> <code>Ee</code></td></tr>
+<tr><td>Hisses</td><td><code>S</code> <code>Sh</code> <code>F</code> <code>H</code></td></tr>
+<tr><td>Stops</td><td><code>T</code> <code>K</code> <code>P</code></td></tr>
+</tbody>
+</table>
+<p>Give a phoneme a length in seconds after a colon if you like: <code>S P Ee:0.4 K</code> speaks "speak" with a long vowel. The typed words are kept with the preset. They are spoken by the engine's own tract and consonants of shaped noise; nothing is recorded from anyone.</p>
+
+<h3 id="modulation">On the Matrix</h3>
+<p>Scan and Formant are the layer's Position and Shape. Speed and Bits are destinations in the layer's Speech group of <a href="matrix.html">the matrix</a>. With Speed at 0, an LFO, envelope or macro on Scan does the talking: the classic talking bass.</p>
+
+<h2 id="edit-page">Its EDIT Page</h2>
+<p><strong>EDIT</strong> in the ENGINE card's title opens the layer's Speech voicing: <strong>SPEECH / LAYER A</strong> (or the layer shown). It uses the same frame as the physical models' EDIT pages (see <a href="physical-models.html">Physical Models and EDIT Pages</a>): the drawing <strong>THE FRAMES</strong>, three sections of values, a curve across the keys, <strong>SNAPSHOTS</strong>, <strong>RESET</strong> and <strong>DONE</strong>. The page also has the layer's own Bits, Formant, Scan and Speed.</p>
+<figure><img src="images/speech-edit.jpg" alt="The Speech EDIT page: the word's frames as a spectrogram with the scan line, the pitch line below and the vocal tract from glottis to lips; the CODER section with Band and its knobs"><figcaption>The SPEECH page playing the word Yoi: THE FRAMES (the word's frames over time with SCAN and the newest voice's place, LOOP and SPEED, the pitch, THE TUBE from GLOTTIS to LIPS) and the CODER section.</figcaption></figure>
+<h3 id="coder">CODER</h3>
+<dl class="params">
+<dt>ORDER</dt><dd>The number of sections in the modelled tube. 10 is the speech chips'; 32 the finest the frames hold. <span class="range">8–32, as built 24</span></dd>
+<dt>BAND</dt><dd>The coder's bandwidth: 4 kHz, the chips' and the telephone's; 8 kHz, wideband speech; 12 kHz, brighter. Changing it analyses the sound again.</dd>
+<dt>FRAME RATE</dt><dd>Frames read a second. 100 reads every analysed frame; 40 is the chips'; under 20 it steps like a broken toy. <span class="range">5–200 /s</span></dd>
+<dt>SMOOTH</dt><dd>Each frame glided into (100 %) or stepped to at once (0). <span class="range">0–100 %</span></dd>
+</dl>
+<h3 id="voice">VOICE</h3>
+<dl class="params">
+<dt>BREATH</dt><dd>Noise under the excitation always: a whisper in the voice. <span class="range">0–100 %</span></dd>
+<dt>VOICED / UNVOICED</dt><dd>On, the frames the analysis heard as unvoiced (s, sh, f, t) are spoken from noise; off, everything is spoken from the excitation, which keeps a talking bass tonal throughout.</dd>
+<dt>PITCH GLIDE</dt><dd>How long a note takes to slide to its pitch. <span class="range">0–300 ms</span></dd>
+</dl>
+<h3 id="reading">READING</h3>
+<dl class="params">
+<dt>SCAN MODE</dt><dd>How the reading goes on from Scan at Speed: <strong>Loop</strong> round, <strong>Bounce</strong> back and forth, <strong>Once</strong> to the end and held, or <strong>Hold</strong> at Scan.</dd>
+<dt>LEVEL</dt><dd>The spoken sound's level. <span class="range">−24 to +12 dB</span></dd>
+</dl>
+<p>Across the keys, the <strong>LEVEL</strong> curve sets each register's loudness (±12 dB). The snapshots: <strong>As Built</strong>, <strong>Speech Chip</strong>, <strong>Hi-Fi</strong>, <strong>Stepped Robot</strong>, <strong>Whisper</strong> and <strong>Talking Bass</strong>.</p>
+<p>Every continuous voicing value is a matrix destination: an LFO on Frame Rate makes the speech stutter and smooth in turn.</p>
+
+<h2 id="how-it-differs">How It Differs</h2>
+<p>Speech keeps only the shape of the throat and mouth, so the words take any pitch, tone and timing, with the lo-fi grain of the early talking chips when Bits and Order are low. <a href="formant.html">Formant</a> sings vowels with no consonants; <a href="choir.html">Choir</a> models singers and their breath; <a href="spectral.html">Spectral</a> keeps a whole recorded sound. Choose Speech for talking basses and leads, robot voices and words played as a melody.</p>
+
+<h2 id="starting-points">Starting Points and Presets</h2>
+<p>Each sets the sound, the excitation, the four knobs, the voicing and a short amp envelope on this layer.</p>
+<table>
+<thead><tr><th>Category</th><th>Starting points</th></tr></thead>
+<tbody>
+<tr><td>Voices</td><td>Speech Chip (Speak, Buzz, 5 bits), Robot Words (Talk), Whisper (Hiss through noise), Vowel Scanner (Vowels held: move Scan)</td></tr>
+<tr><td>Basses</td><td>Talking Saw (Yoi on a saw, bouncing), Yoi Square, Wow Bass (Wow held: move Scan)</td></tr>
+<tr><td>Lo-fi</td><td>Broken Toy (Robot, 3 bits, 14 frames a second)</td></tr>
+</tbody>
+</table>
+
+<p>No factory preset uses Speech yet.</p>
+
+<h2 id="tips">Tips</h2>
+<ul>
+<li>For a wobble bass that talks, choose Yoi or Wow, Saw excitation, Speed 0, and put an LFO synced to the song on Scan.</li>
+<li>Formant down a few semitones and a low Order thicken a bass voice without changing its note.</li>
+<li>Drop a recording of your own voice into the layer's sample map and choose Sound: Sample Map; then speak it from a saw for a vocoded lead.</li>
+<li>The <a href="effect-list.html">effects</a> include a speech coder too, for running any layer's sound through the same kind of frames.</li>
+</ul>

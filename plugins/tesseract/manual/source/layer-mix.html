@@ -1,0 +1,27 @@
+<p class="lead">Three cards on the SYNTH page decide how loud a layer is and where it goes, which keys and velocities play it, and what it sounds like at its output.</p>
+
+<h2 id="mix">MIX</h2>
+<dl class="params">
+<dt>LEVEL</dt><dd>The layer's level, the same as the level bar on its tab and its fader on the MIX page. <span class="range">−inf to +6 dB, −6 dB to start</span></dd>
+<dt>PAN</dt><dd>The layer's place in the stereo field. <span class="range">100L – C – 100R</span></dd>
+<dt>VEL</dt><dd>How much the velocity sets the layer's level: at 0 every note is equally loud, at 100 % a soft note is much quieter than a hard one. Velocity also reaches the engines' own touch (a hammer, a pluck, a breath) whatever VEL says. <span class="range">0–100 %, 50 % to start</span></dd>
+<dt>CURVE</dt><dd>The velocity curve: how what you play becomes this layer's velocity. Turned up (<em>Light</em>), soft playing comes through stronger; turned down (<em>Hard</em>), it takes a harder blow; in the middle (<em>Linear</em>) as played. The small graph beside the sends draws it. <span class="range">Hard 100 % – Linear – Light 100 %</span></dd>
+<dt>GLIDE</dt><dd>The layer's portamento. See <a href="voices.html">Voices, Trigger and Glide</a>. <span class="range">Off – 2 s</span></dd>
+<dt>Trigger, Glide Mode</dt><dd>The two menus under the knobs: what a note played over a held one does. See <a href="voices.html">Voices, Trigger and Glide</a>.</dd>
+<dt>Keys</dt><dd>The third menu: whether the keys you hold play this layer beside the notes a Tal Player on the PLAY page sends it. <strong>Auto</strong>: not when a Tal Player in the main chain names this layer, else they do. <strong>Keys and Tal</strong>: always. <strong>Tal Only</strong>: only the Tal Player's notes. See <a href="players.html">Players</a>.</dd>
+<dt>SEND A, SEND B</dt><dd>How much of the layer goes to Aux A and Aux B, after its insert effects. The same as the sends on the MIX page. <span class="range">−inf to 0 dB</span></dd>
+</dl>
+
+<h2 id="range">RANGE</h2>
+<p>A layer plays only the notes inside its key range and velocity range. Splits (a bass below, a lead above) and velocity layers (a soft sound, a hard one) are made here. The picture draws the keyboard with the range lit; the bars under it are typed or dragged values.</p>
+<dl class="params">
+<dt>KEY LO, KEY HI</dt><dd>The lowest and highest key that plays the layer. Type a note (C2) or a number. <span class="range">C−2 – G8</span></dd>
+<dt>FADE (keys)</dt><dd>Semitones over which the layer fades out beyond its key range, for a crossfade between layers rather than a hard split. <span class="range">0–24 st</span></dd>
+<dt>VEL LO, VEL HI</dt><dd>The softest and hardest velocity that plays the layer. <span class="range">1–127</span></dd>
+<dt>FADE (velocity)</dt><dd>Velocity steps over which the layer fades out beyond its velocity range. <span class="range">0–64</span></dd>
+</dl>
+<p>A note outside a layer's range costs nothing in that layer.</p>
+
+<h2 id="output">OUTPUT</h2>
+<p>The OUTPUT card shows the layer's sound as a scope, triggered so a steady tone stands still. It draws only while you look at it.</p>
+<p><strong>RESAMPLE</strong> renders this layer, or the whole patch, into samples a layer can play again: a freeze of a heavy sound, a multisample across the keyboard, a source for Granular or Additive. See <a href="resample.html">Resampling</a>.</p>

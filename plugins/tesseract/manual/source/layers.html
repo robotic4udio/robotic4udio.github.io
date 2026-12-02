@@ -1,0 +1,34 @@
+<p class="lead">A Tesseract patch is four layers, A to D, played together. Each is a complete synthesizer voice of its own: an engine, two filters, two envelopes, a low-pass gate, a key and velocity range, cross-modulation, its own insert effects and its own note players.</p>
+
+<figure><img src="images/window.jpg" alt="The SYNTH page with four layers on: Virtual Analog, Supersaw and two more Virtual Analog layers"><figcaption>Four Piece Band: four layers on, each tab with its engine, waveform and level; layer A's cards below.</figcaption></figure>
+
+<h2 id="what-a-layer-has">What a Layer Has</h2>
+<table><thead><tr><th>Card</th><th>What it does</th><th>Page</th></tr></thead><tbody>
+<tr><td>ENGINE</td><td>The engine, its starting points, pitch, unison and drive.</td><td><a href="oscillator.html">The ENGINE Card</a></td></tr>
+<tr><td>FILTER</td><td>Filter 1 and Filter 2 and their response.</td><td><a href="filters.html">Filters</a></td></tr>
+<tr><td>AMP ENVELOPE, FILTER ENVELOPE</td><td>The note's level and Filter 1's movement over time; the low-pass gate.</td><td><a href="envelopes.html">Envelopes and the Low-Pass Gate</a></td></tr>
+<tr><td>MIX</td><td>Level, pan, velocity, glide, trigger and sends.</td><td><a href="layer-mix.html">MIX, RANGE and OUTPUT</a></td></tr>
+<tr><td>RANGE</td><td>The keys and velocities that play the layer.</td><td><a href="layer-mix.html#range">MIX, RANGE and OUTPUT</a></td></tr>
+<tr><td>X-MOD</td><td>Modulation from another layer, and series routing.</td><td><a href="cross-modulation.html">Cross-Modulation and Series Routing</a></td></tr>
+<tr><td>OUTPUT</td><td>The layer's scope and RESAMPLE.</td><td><a href="resample.html">Resampling</a></td></tr>
+</tbody></table>
+<p>Each layer also has three insert effects and two sends on the MIX page, and a chain of four note players on the PLAY page.</p>
+
+<h2 id="working-with-layers">Working with Layers</h2>
+<ul>
+<li><strong>Switching on.</strong> Only layer A is on in a new patch. The cube on a tab switches its layer on; a layer that is off costs nothing.</li>
+<li><strong>Selecting.</strong> A click on a tab shows its layer's cards. The layer shown is the one the browser's double-click, the AI's "this layer" and <strong>Open Tektonic Preset › Into Layer</strong> act on.</li>
+<li><strong>Balancing.</strong> Each tab's level bar, M (mute) and S (solo). While any layer is soloed, only soloed layers are heard.</li>
+<li><strong>Splitting.</strong> RANGE puts layers on parts of the keyboard or velocity range, with fades between them.</li>
+<li><strong>Blending.</strong> The morph pad on the MOD page blends the four layers by a dot moved between four corners, one layer in each. See <a href="morph-macros.html">Morph and Macros</a>.</li>
+<li><strong>Copying a layer from a preset.</strong> Open a preset in the browser and drag one of its layers onto a tab. See <a href="browser.html#using-and-dropping">Using and Dropping</a>.</li>
+</ul>
+
+<h2 id="layer-ideas">Ways to Use Four Layers</h2>
+<ul>
+<li><strong>Stack</strong> layers of different engines on every note: a modelled string section under a wavetable shimmer, a piano doubled by a soft pad.</li>
+<li><strong>Split</strong> the keyboard: a bass engine below C2, a lead above.</li>
+<li><strong>Velocity-switch</strong> between a soft and a hard sound with VEL LO and VEL HI and a velocity fade.</li>
+<li><strong>Layer as parts of one voice</strong>: two oscillators in series into one filter, or one layer modulating another by FM, ring or sync. See <a href="cross-modulation.html">Cross-Modulation and Series Routing</a>.</li>
+<li><strong>Play each layer differently</strong> from the PLAY page: an arpeggio on one layer, held chords on another. See <a href="play-page.html">The PLAY Page</a>.</li>
+</ul>

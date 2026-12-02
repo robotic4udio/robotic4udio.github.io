@@ -1,0 +1,47 @@
+<p class="modelled-on">Modelled on General Instrument AY-3-8910</p>
+<p class="modelled">General Instrument is a trademark of its respective owner. It is used only to identify the chip studied; Robotic Audio is not affiliated with, sponsored or endorsed by it.</p>
+<p class="lead">The AY-3-8910 chip type plays a programmable sound generator of the late 1970s and 1980s: square tones, a noise generator and a hardware envelope that, run at a note's own pitch, becomes the buzzing bass it is known for. The controls shared by every chip are on <a href="chip.html">The Chip Engine</a>.</p>
+
+<h2 id="what-it-is">What It Is</h2>
+<p>The AY-3-8910 had three square-wave channels, one noise generator and one hardware envelope, and was built into many home computers, arcade machines and game consoles. Its tones are plain squares, its volume a 4-bit level through a logarithmic converter. Its envelope could repeat as a saw or a triangle; run fast, at the note's own pitch, it turned the channel into the "buzzer", a gritty, synth-like bass and lead.</p>
+<p>Tesseract computes the square tone from its 12-bit period, the noise from the chip's 17-bit shift register, the two ANDed where the mixer lets them through, the envelope in its 16 levels a ramp, and the levels through the chip's logarithmic converter. Tone edges and envelope steps are band-limited.</p>
+<p>See the <a href="chip.html#what-it-is">Chip engine's picture</a> and <a href="chip.html#edit-page">its EDIT CHIP page</a>.</p>
+
+<h2 id="controls">Its Controls</h2>
+<p>On the AY, the layer's Position is <strong>Noise</strong> and its Shape <strong>Env Rate</strong>:</p>
+<dl class="params">
+<dt>Noise (Position)</dt><dd>The noise's pitch, high to low. All the way down, the channel's own Noise setting plays.</dd>
+<dt>Env Rate (Shape)</dt><dd>The free envelope up to 64 times faster.</dd>
+</dl>
+<p>The <strong>AY CHANNEL</strong> card:</p>
+<dl class="params">
+<dt>MIXER</dt><dd>What the channel lets through: its square tone, the chip's noise, both ANDed (a gritty, broken tone), or None: the volume or envelope alone, as the buzzer bass plays it. <span class="range">Tone, Noise, Tone+Noise, None</span></dd>
+<dt>ENVELOPE</dt><dd>The hardware envelope's shape. Off plays the fixed volume; Fall is a pluck, Rise a swell; the repeating Saw Down, Saw Up, Triangle and Triangle Up are the buzz and tremolo shapes; Fall Hold and Rise Hold ramp once and hold. <span class="range">Off, Fall, Rise, Saw Down, Triangle, Fall Hold, Saw Up, Rise Hold, Triangle Up</span></dd>
+<dt>RATE</dt><dd>Buzzer runs a repeating envelope at the note's own pitch; Free runs it at Env Rate. Only with an envelope shape. <span class="range">Buzzer, Free</span></dd>
+<dt>Env Rate</dt><dd>How fast the envelope runs in Free (or a shape that plays once), in ramps a second. <span class="range">0.1–50 Hz</span></dd>
+<dt>Noise</dt><dd>The noise's period: 1 a high hiss, 31 a low rumble. Only when the mixer lets noise through. <span class="range">1–31</span></dd>
+</dl>
+<p>The macros' fourth lane is <strong>MIXER</strong>: the mixer step by step, as the old tunes put a frame of noise on a note's attack.</p>
+
+<h2 id="edit-page">Its EDIT Page</h2>
+<p>The AY has no filter of its own and no SID FILTER button. The settings that shape it most are MIXER and ENVELOPE with RATE: Mixer None, a repeating shape such as Saw Down and RATE Buzzer give the buzzer bass; Mixer Tone with the envelope Off and the VOLUME macro gives a plain square lead. CLOCK and FRAMES in the MACHINE card set its tuning and how fast the macros step (<a href="chip.html#machine">MACHINE</a>).</p>
+
+<h2 id="how-it-differs">How It Differs</h2>
+<p>The <a href="chip-ym2149.html">YM2149</a> is the same chip in its other model: the envelope moves in 32 levels a ramp instead of 16, through a converter whose 32 levels are 1.5 dB apart, so its buzzer and envelope fades are smoother. The AY's coarser steps are grittier. Against the <a href="chip-nes-2a03.html">NES</a> and <a href="chip-game-boy.html">Game Boy</a>, the AY has only squares (no duties), but its buzzer envelope gives it basses neither has.</p>
+
+<h2 id="starting-points">Starting Points and Presets</h2>
+<p>The AY-3-8910 group of the starting points (10), each + AMP ENV:</p>
+<ul>
+<li>Basses and hits: AY Square Bass, AY Noise Punch.</li>
+<li>Leads: AY Lead, AY Trill Lead (a trill drawn in the ARP macro), AY Noise Attack Lead.</li>
+<li>Arpeggios: AY Minor Arp, AY Chord Arp.</li>
+<li>Drums: AY Kick, AY Snare, AY Hat.</li>
+</ul>
+<p>No factory preset of the Chip category uses the AY.</p>
+
+<h2 id="tips">Tips</h2>
+<ul>
+<li>For the buzzer bass: MIXER None, ENVELOPE Saw Down or Triangle, RATE Buzzer. The envelope's ramp becomes the wave, a saw or triangle in the chip's steps.</li>
+<li>Turn Shape (Env Rate) up with RATE Free and a repeating envelope for a tremolo that speeds into a buzz.</li>
+<li>Draw Tone+Noise in the first steps of the MIXER macro and Tone after them for a lead with a noisy attack.</li>
+</ul>

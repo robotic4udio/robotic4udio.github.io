@@ -1,0 +1,16 @@
+<p class="lead">The X-MOD card lets one layer modulate another within each note, and sends a layer's sound in series into another layer's filter instead of the mix.</p>
+
+<h2 id="x-mod">Cross-Modulation</h2>
+<dl class="params">
+<dt>X-Mod From</dt><dd>The first menu: the layer that modulates this one, within each note. <span class="range">Off, A, B, C, D</span></dd>
+<dt>X-Mod Type</dt><dd>The second menu. <strong>FM</strong> moves this layer's phase by the source's wave (frequency modulation between layers). <strong>Ring</strong> multiplies this layer by the source (ring modulation: sum and difference tones). <strong>Sync</strong> restarts this layer's wave each time the source's wave comes round (hard sync); Amount then raises this layer's pitch for the classic sync sweep.</dd>
+<dt>AMOUNT</dt><dd>How much the source modulates this layer. Dimmed while X-Mod From is Off. <span class="range">0–100 %, 30 % to start</span></dd>
+</dl>
+<p>The source layer modulates whether it is heard or not: switch it on, then mute it or set its OUT to another layer's filter if only its modulation is wanted. Both layers' pitches count: a source an octave or a fifth above gives harmonic FM tones, an unrelated interval clangorous ones. Put a modulator on AMOUNT (right-click it) for timbres that move.</p>
+
+<h2 id="series-routing">Series Routing</h2>
+<dl class="params">
+<dt>OUT</dt><dd>The third menu: where the layer's sound goes. <strong>Mix</strong>: through its inserts, sends and fader as usual. <strong>A Filter</strong> … <strong>D Filter</strong>: into that layer's Filter 1, after its drive, and heard only through that layer (its filters, amp envelope, effects and fader).</dd>
+</dl>
+<p>Series routing turns two layers into one voice: two oscillators through one filter, as on a classic synth; a noise burst striking a tuned comb or resonators; a modelled string exciting a vowel filter. The receiving layer's engine can be anything; for a filter that only rings what it is sent, give it a silent engine (a Sampler with no samples). See <a href="filters.html#striking-a-filter">Striking a Filter from Another Layer</a>.</p>
+<div class="note"><p>A layer sent in series still needs to be on and to play the note (its key and velocity range), and the receiving layer too. The sending layer's own amp envelope still shapes what it sends.</p></div>

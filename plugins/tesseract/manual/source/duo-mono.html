@@ -1,0 +1,88 @@
+<p class="modelled-on">Modelled on ARP Odyssey</p>
+<p class="modelled">ARP and Odyssey are trademarks of Korg Inc. They are used only to identify the instrument studied; Robotic Audio is not affiliated with, sponsored or endorsed by Korg Inc.</p>
+<p class="lead">Duo Mono is a duophonic mono synth: two VCOs that can play the lowest and the highest key held, their ring modulator and noise, a sample and hold, and a choice of three filter revisions followed by a high-pass. This page lists its front panel and its EDIT page value by value.</p>
+
+<h2 id="what-it-is">What It Is</h2>
+<p>The original is an early-1970s portable synth with two oscillators that could follow two keys at once, a ring modulator, a sample and hold and a high-pass after its filter. Its filter changed across revisions, from a two-pole to two four-pole designs, and each gives the instrument a different edge.</p>
+<p>In Tesseract, with <strong>Duophonic</strong> on (the default) and the layer set to Voices 1, VCO 1 plays the lowest key held and VCO 2 the highest; one key plays both. Bend, glide and the layer's tuning apply to both. A layer with its own PLAY chain plays its newest key on both VCOs instead. The sample and hold samples VCO 1's saw and noise at the LFO's rate, into the cutoff. The filter is one of three revisions, followed by a non-resonant high-pass.</p>
+<p>The layer's filter envelope is the filter contour and the amp envelope the VCA. What every classic synth shares is on <a href="analog-models.html">The Analog Models</a>.</p>
+<figure><img src="images/duo-edit.jpg" alt="Duo Mono's EDIT page: the slider panel and keyboard, the path of two VCOs, sample and hold with LFO, VCF and HPF, voices; the OSCILLATORS section"><figcaption>Duo Mono's page for Duophonic Lead: THE PANEL and its path (VCO 1 / 2, S&amp;H / LFO, VCF + HPF, VOICES), the OSCILLATORS section.</figcaption></figure>
+
+<h2 id="controls">Its Controls</h2>
+<dl class="params">
+<dt>FREQ</dt><dd>The filter's cutoff, 20 Hz to 20 kHz (the layer's Position).</dd>
+<dt>RES</dt><dd>Its resonance (the layer's Shape).</dd>
+<dt>ENV</dt><dd>The filter envelope into the cutoff, up to six octaves either way. <span class="range">−100–100 %</span></dd>
+<dt>KEY</dt><dd>The filter following the keys. <span class="range">0–100 %, 67 % by default</span></dd>
+<dt>DRIVE</dt><dd>The mixer's level into the filter, a quarter to four times.</dd>
+<dt>GLIDE</dt><dd>The portamento, about 2 ms to 2 s, for both VCOs.</dd>
+<dt>OCT, SEMI, FINE</dt><dd>The layer's tuning.</dd>
+<dt>VCO 1, VCO 2</dt><dd>Their levels: VCO 1 plays the lowest key, VCO 2 the highest.</dd>
+<dt>Ring</dt><dd>VCO 1 times VCO 2.</dd>
+<dt>Noise</dt><dd>The noise.</dd>
+<dt>Detune</dt><dd>VCO 2 against VCO 1, ±50 ct.</dd>
+<dt>S&amp;H</dt><dd>The sample and hold into the cutoff, up to 3 octaves.</dd>
+<dt>UNISON, DETUNE, SPREAD</dt><dd>Whole voices stacked on a key, spread and panned.</dd>
+</dl>
+
+<h2 id="edit-page">Its EDIT Page</h2>
+<p>The frame is described on <a href="analog-models.html#edit-page">The Analog Models</a>. Duo Mono has four sections.</p>
+<h3 id="edit-oscillators">OSCILLATORS</h3>
+<dl class="params">
+<dt>VCO 1 Wave, VCO 2 Wave</dt><dd>Saw or Pulse.</dd>
+<dt>VCO 2 Tune</dt><dd>VCO 2's coarse tuning against VCO 1. <span class="range">−24 to +24 st</span></dd>
+<dt>Sync</dt><dd>VCO 2 synced to VCO 1. <span class="range">Off, On</span></dd>
+<dt>Pulse Width</dt><dd>Both pulses' width. <span class="range">5–50 %</span></dd>
+<dt>PWM Source</dt><dd>What moves the width: LFO or Envelope (the filter envelope).</dd>
+<dt>PWM</dt><dd>How far it moves. <span class="range">0–100 %</span></dd>
+</dl>
+<p>The section also holds VCO 1, VCO 2, Ring, Detune and Noise.</p>
+<h3 id="edit-sh-lfo">S&amp;H / LFO</h3>
+<dl class="params">
+<dt>S&amp;H Mix</dt><dd>What the sample and hold samples: VCO 1's saw at 0 to noise at 100 %. <span class="range">0–100 %, 100 % by default</span></dd>
+<dt>S&amp;H Lag</dt><dd>Smoothing of its steps. <span class="range">0–0.3 s</span></dd>
+<dt>LFO Rate</dt><dd>The LFO: the vibrato and the sample and hold's clock. <span class="range">0.2–20 Hz, 5 Hz by default</span></dd>
+<dt>LFO Pitch</dt><dd>The LFO's vibrato. <span class="range">0–100 ct</span></dd>
+</dl>
+<p>The section also holds S&amp;H.</p>
+<h3 id="edit-filter">FILTER</h3>
+<dl class="params">
+<dt>Filter</dt><dd>The filter's revision: <strong>4023 2-Pole</strong> (the first), <strong>4035 4-Pole</strong> (a ladder) or <strong>4075 4-Pole</strong> (the later one). <span class="range">4023 2-Pole by default</span></dd>
+<dt>HPF</dt><dd>The non-resonant high-pass after the filter. <span class="range">16 Hz–2 kHz</span></dd>
+<dt>Headroom</dt><dd>The filter's signal scale: below 1 it overdrives sooner. <span class="range">0.5–2 x</span></dd>
+</dl>
+<p>The section also holds Cutoff, Resonance, Env and Drive.</p>
+<h3 id="edit-voices">VOICES</h3>
+<dl class="params">
+<dt>Duophonic</dt><dd>Two keys at once: VCO 1 the lowest held, VCO 2 the highest. Off, both play the newest key. <span class="range">Off, On; On by default</span></dd>
+<dt>Drift</dt><dd>Each VCO's slow wander. <span class="range">0–20 ct, 4 ct by default</span></dd>
+<dt>Reset</dt><dd>The sawtooth core's reset time (<a href="analog-models.html#drift-and-slop">Drift, Temperature and Trims</a>). <span class="range">0–10 µs, 4 µs by default</span></dd>
+<dt>HF Trim</dt><dd>How much of the reset's flattening is made up. <span class="range">0–100 %, 85 % by default</span></dd>
+</dl>
+<p>The section also holds Glide.</p>
+<h3 id="edit-snapshots">Snapshots</h3>
+<p><strong>SNAPSHOTS</strong>: As Built, Ladder Revision, Late Revision, Sync Lead, Thin Bass.</p>
+
+<h2 id="how-it-differs">How It Differs</h2>
+<p>Duo Mono is the only classic synth that plays two keys on one voice. It shares ring modulation and sample and hold with <a href="semi-modular.html">Semi-Modular</a>, but clocks the sample and hold from its LFO and adds sync and a high-pass after the filter. Its three filter revisions give three characters in one engine. Choose it for sync and duophonic leads, ring-modulated bells, random bubbles and thin, bright basses.</p>
+
+<h2 id="starting-points">Starting Points and Presets</h2>
+<h3 id="engine-menu">In the Engine Menu</h3>
+<p>The engine menu's <strong>Duo Mono</strong> submenu starts with <strong>Duo Mono (as set)</strong>, which chooses the engine and keeps its settings as they are, then lists its starting points under these headings:</p>
+<table>
+  <thead><tr><th>Category</th><th>Starting points</th></tr></thead>
+  <tbody>
+    <tr><td>Lead</td><td>Duo Lead, Sync Duo, PWM Duo</td></tr>
+    <tr><td>Bell</td><td>Ring Duo</td></tr>
+    <tr><td>Effect</td><td>S&amp;H Bubbles</td></tr>
+    <tr><td>Bass</td><td>Duo Bass</td></tr>
+  </tbody>
+</table>
+<p>Factory presets (category Analog): Duophonic Lead, Octave Sync Lead, Ring Duo Bells, Random Bubbles, Ladder Duo Bass. Their macros are Cutoff, Resonance, Vibrato and High-Pass.</p>
+
+<h2 id="tips">Tips</h2>
+<ul>
+<li>Hold a low note and play a melody above it: VCO 1 stays on the low key while VCO 2 follows the top.</li>
+<li>Raise HPF with the 4023 2-Pole for a thin, cutting bass; Thin Bass sets it to 120 Hz.</li>
+<li>For bubbles, raise S&amp;H with RES high and a fast LFO Rate.</li>
+</ul>

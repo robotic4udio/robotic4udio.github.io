@@ -1,0 +1,57 @@
+<p class="lead">What makes Tesseract use processor time and memory, what costs nothing, and how to lower the load when a project grows.</p>
+
+<h2 id="silence">Silence Costs Nothing</h2>
+<p>Tesseract works only while it makes sound. When no note sounds, no MIDI arrives and every effect has come to rest, it does almost no work at all, however large the patch.</p>
+<ul>
+  <li>A layer that is off costs nothing.</li>
+  <li>A layer whose notes have ended and whose inserts have come to rest is not calculated, metered or sent to the auxes.</li>
+  <li>A modelled instrument's layer (a piano, strings, brass and the other physical models) sleeps as soon as its last note has rung out.</li>
+  <li>In a section of players, each player rests once its own sound has died, and the note ends when all of them have.</li>
+  <li>An effect rests once its tail has died away, so a long reverb runs until its tail has faded and then stops. See <a href="effects.html#resting">Effects at Rest</a>.</li>
+</ul>
+<p>So a Tesseract on a track that is silent for most of a song costs almost nothing during the silent parts.</p>
+
+<h2 id="what-costs">What Costs the Most While Playing</h2>
+<p>While notes sound, the cost grows with the number of notes, the layers that play them and what each layer does. On a recent computer most factory presets use a few per cent of one processor core with sixteen notes held; the heaviest use several times as much.</p>
+<table>
+  <thead><tr><th>Part</th><th>Cost</th></tr></thead>
+  <tbody>
+    <tr><td>Layers</td><td>Each layer that is on plays every note in its key range. Four layers cost about four times one.</td></tr>
+    <tr><td>FM</td><td>Among the heaviest with many notes: each operator runs at twice the sample rate. The Chaos and through-zero settings cost about two to three times plain FM.</td></tr>
+    <tr><td>Additive</td><td>Up to 256 partials a note: more than a plain oscillator with many notes.</td></tr>
+    <tr><td>Tal and Modular</td><td>As much as the code or patch asks for: a short program is light, a long one with feedback loops is heavier.</td></tr>
+    <tr><td>Chip</td><td>Light for one voice; chord pads on several chips add up.</td></tr>
+    <tr><td>Physical models</td><td>One modelled instrument a note is moderate. Players in a section (Unison on the Woodwinds, Brass and Strings engines) each cost about one more note: eight players are close to eight notes. The Choir shares its singers' throats, so extra singers cost less than extra notes. A second piano (Unison 2 on the Piano) costs about a second piano.</td></tr>
+    <tr><td>Unison</td><td>On the oscillator engines, each copy costs nearly as much as the oscillator itself: Unison 7 is close to seven oscillators.</td></tr>
+    <tr><td>Granular</td><td>Usually less than a plucked string, even with many grains.</td></tr>
+    <tr><td>Effects</td><td>Reverbs, spectral effects and the whole plugins in inserts (Event Horizon and the others) cost the most; an insert that is off or empty costs nothing.</td></tr>
+  </tbody>
+</table>
+
+<h2 id="voices">Voices</h2>
+<p><strong>VOICES</strong> on the master strip (see <a href="mix-page.html#bars">The MIX Page</a>) sets how many notes can sound at once, from 1 to 32 (16 by default). Notes ringing in their release count, so a long release with a fast playing style holds many voices. Lowering Voices caps the cost of chords and long tails. See <a href="voices.html">Voices, Trigger and Glide</a>.</p>
+
+<h2 id="memory">Memory</h2>
+<p>Tesseract loads what a patch uses and leaves out what it does not:</p>
+<ul>
+  <li>A layer holds only what its engine needs. Choosing another engine loads its parts; what no layer has needed for a few seconds is freed. While an engine's parts are being made, the layer goes on playing what it played before for a moment.</li>
+  <li>Wavetables are shared: every layer, every copy of Tesseract and every part of a Multi that plays the same table holds it once.</li>
+  <li>An insert makes only the effect chosen in it, and a PLAY chain slot only the player chosen in it.</li>
+  <li>The Spectral engine keeps its analysed sounds only while a layer plays it.</li>
+</ul>
+<p>A Multi plays up to eight whole patches, so it uses up to eight times the memory and processor time of one. See <a href="multi.html">Multis</a>.</p>
+
+<h2 id="editor-cost">The Window</h2>
+<p>The window's drawing runs apart from the sound, but it uses the computer too. The SYNTH page's live displays and the MIX page's meters cost the most; a closed window costs nothing.</p>
+
+<h2 id="tips">Lowering the Load</h2>
+<ul>
+  <li>Switch off layers you do not hear, rather than turning their level down.</li>
+  <li>Lower <strong>VOICES</strong> for parts that never play many notes, and use 1 for monophonic lines.</li>
+  <li>Use Unison and section players where they are heard; on a pad under a full mix, fewer copies often sound the same.</li>
+  <li>Shorten long releases where the tail is lost in the mix.</li>
+  <li>Share effects: one reverb on an aux, fed by every layer's send, instead of a reverb on each layer.</li>
+  <li>Resample a heavy layer or the whole patch into a Sampler layer: it then plays as samples, at a fraction of the cost. See <a href="resample.html">Resampling</a>.</li>
+  <li>Freeze or bounce the track in your DAW once the part is final.</li>
+  <li>Close Tesseract's window while you play back a large project.</li>
+</ul>
