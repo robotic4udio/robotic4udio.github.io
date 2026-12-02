@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Inserts, Auxes and Effect Editors · Tesseract User Manual</title>
+<link rel="stylesheet" href="manual.css">
+</head>
+<body>
+<header class="topbar">
+  <button class="menu" aria-label="Contents">☰</button>
+  <a class="brand" href="index.html"><svg class="mark" viewBox="0 0 153.33 100" aria-hidden="true"><defs><linearGradient id="ra-mark" x1="0" y1="0" x2="1" y2="0.09"><stop offset="0" style="stop-color:var(--mark-from,#ff3b0a)"/><stop offset="1" style="stop-color:var(--mark-to,#ffb23e)"/></linearGradient></defs><path fill="url(#ra-mark)" fill-rule="evenodd" d="M0 50L0 0L34.55 0C71.85 0 71.3 -0.02 75.69 1.48C81.41 3.43 85.99 6.97 89.8 12.36C90.88 13.89 93.34 17.33 95.28 20C101.56 28.67 124.77 60.64 126.25 62.64C127.04 63.71 128.99 66.4 130.6 68.61C132.21 70.83 137.98 78.74 143.43 86.2C148.88 93.66 153.33 99.82 153.33 99.89C153.33 99.95 133.18 99.97 108.54 99.93L63.75 99.86L61.1 98.56C56.36 96.24 56.3 96.18 31.86 70.02C23.41 60.97 23.19 60.62 23.19 55.97C23.19 53.06 23.24 52.81 24.12 51.03C25.71 47.79 28.53 45.52 32.09 44.59C33.47 44.23 36.3 44.17 50.13 44.16C68.18 44.16 68.75 44.11 71.97 42.49C74.42 41.25 76.87 38.73 78.15 36.11C82.26 27.75 77.44 17.6 68.47 15.7C66.84 15.35 62.45 15.29 40.9 15.28L15.28 15.28L15.28 57.64L15.28 100L7.64 100L0 100L0 50ZM123.89 85.97C123.89 85.86 116.91 76.19 108.75 65C106.82 62.36 103.07 57.17 97.4 49.31C95.31 46.4 93.31 43.66 92.96 43.2L92.32 42.38L91.43 44.04C88.58 49.37 83.12 54.37 77.63 56.65C72.85 58.64 72.42 58.7 60 58.87C51.79 58.99 48.59 59.12 48.15 59.37C46.04 60.58 46.1 61.85 48.4 64.4C53.32 69.86 67.88 84.71 68.7 85.1C69.22 85.34 69.94 85.66 70.31 85.81C70.99 86.08 123.89 86.24 123.89 85.97Z"/></svg><span class="words"><span class="ra">ROBOTIC AUDIO</span><span class="product">Tesseract</span></span><span class="doc">User Manual</span></a>
+  <div class="search"><input id="search" type="search" placeholder="Search the manual" autocomplete="off" spellcheck="false" aria-label="Search the manual"><kbd>/</kbd><div class="results" hidden></div></div>
+</header>
+<div class="layout">
+<nav class="sidebar" aria-label="Contents"><ol class="chapters"><li class="chapter"><button class="chapter-title" aria-expanded="false"><span class="num">1</span>Introduction</button><ol class="pages"><li><a href="index.html">Welcome to Tesseract</a></li><li><a href="conventions.html">About This Manual</a></li></ol></li><li class="chapter"><button class="chapter-title" aria-expanded="false"><span class="num">2</span>Getting Started</button><ol class="pages"><li><a href="install.html">Installing Tesseract</a></li><li><a href="licence.html">Licence, Trial and Updates</a></li><li><a href="first-sound.html">A First Sound</a></li><li><a href="signal-flow.html">How Tesseract Makes Sound</a></li></ol></li><li class="chapter"><button class="chapter-title" aria-expanded="false"><span class="num">3</span>The Window</button><ol class="pages"><li><a href="window-overview.html">The Window and Its Pages</a></li><li><a href="header-menu.html">The Header and Its Menu</a></li><li><a href="looks.html">Looks and Zoom</a></li><li><a href="controls.html">Controls, Typed Values and Tooltips</a></li><li><a href="browser.html">The Browser</a></li><li><a href="presets.html">Presets and Searching</a></li><li><a href="undo.html">Undo</a></li></ol></li><li class="chapter"><button class="chapter-title" aria-expanded="false"><span class="num">4</span>SYNTH</button><ol class="pages"><li><a href="layers.html">The Four Layers</a></li><li><a href="engines.html">Choosing an Engine</a></li><li><a href="oscillator.html">The ENGINE Card</a></li><li><a href="sample-map.html">The Sample Map Editor</a></li><li><a href="sampler-playback.html">Slices, Loops and Scrub</a></li><li><a href="auto-sampler.html">Auto-Sampling and One-Shot Instruments</a></li><li><a href="filters.html">Filters</a></li><li><a href="envelopes.html">Envelopes and the Low-Pass Gate</a></li><li><a href="layer-mix.html">MIX, RANGE and OUTPUT</a></li><li><a href="cross-modulation.html">Cross-Modulation and Series Routing</a></li><li><a href="resample.html">Resampling</a></li></ol></li><li class="chapter"><button class="chapter-title" aria-expanded="false"><span class="num">5</span>Synthesis</button><ol class="pages"><li><a href="synthesis-engines.html">The Synthesis Engines</a></li><li><a href="additive.html">Additive</a></li><li><a href="chaos.html">Chaos</a></li><li><a href="drum-machine.html">Drum Machine</a></li><li><a href="fm.html">FM</a></li><li><a href="formant.html">Formant</a></li><li><a href="noise.html">Noise</a></li><li><a href="phase-dist.html">Phase Dist</a></li><li><a href="spectral.html">Spectral</a></li><li><a href="speech.html">Speech</a></li><li><a href="supersaw.html">Supersaw</a></li><li><a href="virtual-analog.html">Virtual Analog</a></li><li><a href="wavetable.html">Wavetable</a></li></ol></li><li class="chapter"><button class="chapter-title" aria-expanded="false"><span class="num">6</span>Samples</button><ol class="pages"><li><a href="granular.html">Granular</a></li><li><a href="sampler.html">Sampler</a></li></ol></li><li class="chapter"><button class="chapter-title" aria-expanded="false"><span class="num">7</span>Physical</button><ol class="pages"><li><a href="physical-models.html">Physical Models and EDIT Pages</a></li><li><a href="brass.html">Brass</a></li><li><a href="choir.html">Choir</a></li><li><a href="drum-model.html">Drum Model</a></li><li><a href="electric-keys.html">Electric Keys</a></li><li><a href="electric-piano.html">Electric Piano</a></li><li><a href="free-reeds.html">Free Reeds</a></li><li><a href="harp.html">Harp &amp; Dulcimer</a></li><li><a href="mallets.html">Mallets</a></li><li><a href="objects.html">Objects</a></li><li><a href="organ.html">Organ</a></li><li><a href="percussion.html">Percussion</a></li><li><a href="physical-string.html">Physical String</a></li><li><a href="piano.html">Piano</a></li><li><a href="plucked.html">Plucked</a></li><li><a href="tine-piano.html">Tine Piano</a></li><li><a href="strings.html">Strings</a></li><li><a href="woodwinds.html">Woodwinds</a></li></ol></li><li class="chapter"><button class="chapter-title" aria-expanded="false"><span class="num">8</span>Analog</button><ol class="pages"><li><a href="analog-models.html">The Analog Models</a></li><li><a href="acid-line.html">Acid Line</a></li><li><a href="dco-poly.html">DCO Poly</a></li><li><a href="divide-down-poly.html">Divide-Down Poly</a></li><li><a href="dual-layer-poly.html">Dual Layer Poly</a></li><li><a href="duo-mono.html">Duo Mono</a></li><li><a href="ladder-mono.html">Ladder Mono</a></li><li><a href="modular.html">Modular</a></li><li><a href="pedal-bass.html">Pedal Bass</a></li><li><a href="poly-mod.html">Poly Mod</a></li><li><a href="screaming-mono.html">Screaming Mono</a></li><li><a href="semi-modular.html">Semi-Modular</a></li><li><a href="stack-poly.html">Stack Poly</a></li><li><a href="state-variable.html">State Variable</a></li><li><a href="twin-poly-8.html">Twin Poly 8</a></li><li><a href="wave-scanner.html">Wave Scanner</a></li><li><a href="string-ensemble.html">String Ensemble</a></li><li><a href="tape-replay.html">Tape Replay</a></li><li><a href="theremin.html">Theremin</a></li><li><a href="ondes-martenot.html">Ondes Martenot</a></li></ol></li><li class="chapter"><button class="chapter-title" aria-expanded="false"><span class="num">9</span>Chip</button><ol class="pages"><li><a href="chip.html">The Chip Engine</a></li><li><a href="chip-sid-6581.html">SID 6581</a></li><li><a href="chip-sid-8580.html">SID 8580</a></li><li><a href="chip-nes-2a03.html">NES 2A03</a></li><li><a href="chip-game-boy.html">Game Boy</a></li><li><a href="chip-ay-3-8910.html">AY-3-8910</a></li><li><a href="chip-ym2149.html">YM2149</a></li><li><a href="chip-pokey.html">POKEY</a></li><li><a href="chip-paula.html">Paula (Amiga)</a></li><li><a href="chip-ym2612.html">YM2612 (FM)</a></li></ol></li><li class="chapter"><button class="chapter-title" aria-expanded="false"><span class="num">10</span>Tal</button><ol class="pages"><li><a href="tal-engine.html">Tal</a></li></ol></li><li class="chapter"><button class="chapter-title" aria-expanded="false"><span class="num">11</span>GLOBAL</button><ol class="pages"><li><a href="global.html">The GLOBAL Page</a></li><li><a href="voices.html">Voices, Trigger and Glide</a></li></ol></li><li class="chapter"><button class="chapter-title" aria-expanded="false"><span class="num">12</span>MOD</button><ol class="pages"><li><a href="modulators.html">Modulators</a></li><li><a href="matrix.html">The Matrix and Right-Click Routing</a></li><li><a href="morph-macros.html">Morph and Macros</a></li></ol></li><li class="chapter open"><button class="chapter-title" aria-expanded="true"><span class="num">13</span>MIX</button><ol class="pages"><li><a href="mix-page.html">The MIX Page</a></li><li class="active"><a href="effects.html">Inserts, Auxes and Effect Editors</a><ol class="sections"><li><a href="#racks">The Racks</a></li><li><a href="#signal-flow">How the Sound Flows</a></li><li><a href="#choosing">Choosing an Effect</a></li><li><a href="#editors">Effect Editors</a></li><li><a href="#effect-presets">Effect Presets</a></li><li><a href="#effects-on-the-matrix">Effects on the Matrix</a></li><li><a href="#resting">Effects at Rest</a></li><li><a href="#effects-undo">Undo</a></li></ol></li><li><a href="effect-list.html">The Effects</a></li></ol></li><li class="chapter"><button class="chapter-title" aria-expanded="false"><span class="num">14</span>PLAY</button><ol class="pages"><li><a href="play-page.html">The PLAY Page</a></li><li><a href="players.html">Players</a></li><li><a href="ensemble-player.html">The Ensemble Player</a></li><li><a href="mpe.html">MIDI, MPE and Keyswitches</a></li></ol></li><li class="chapter"><button class="chapter-title" aria-expanded="false"><span class="num">15</span>MULTI</button><ol class="pages"><li><a href="multi.html">Multis</a></li></ol></li><li class="chapter"><button class="chapter-title" aria-expanded="false"><span class="num">16</span>The AI</button><ol class="pages"><li><a href="ai-chat.html">Talking to the AI</a></li><li><a href="mcp.html">Your Own AI App (MCP)</a></li></ol></li><li class="chapter"><button class="chapter-title" aria-expanded="false"><span class="num">17</span>Reference</button><ol class="pages"><li><a href="cpu.html">CPU and Memory</a></li><li><a href="shortcuts.html">Keys and Mouse</a></li><li><a href="specifications.html">Specifications</a></li><li><a href="glossary.html">Glossary</a></li><li><a href="tal-reference.html">Tal Reference</a></li><li><a href="trademarks.html">Trademarks</a></li></ol></li></ol></nav>
+<main>
+<article>
+<div class="crumbs"><a href="index.html">Tesseract Manual</a><span>›</span>MIX</div>
+<h1>Inserts, Auxes and Effect Editors</h1>
+<p class="lead">Tesseract has three kinds of effect racks: three inserts on each layer, two on each aux and four on the master. This page explains how the sound flows through them, how an effect's editor works, effect presets, and how the matrix moves effect settings.</p>
+
+<h2 id="racks">The Racks</h2>
+<table>
+  <thead><tr><th>Rack</th><th>Inserts</th><th>Starts with</th></tr></thead>
+  <tbody>
+    <tr><td>Each layer (A–D)</td><td>3</td><td>Empty</td></tr>
+    <tr><td>Aux A</td><td>2</td><td>A Delay in the first insert, on</td></tr>
+    <tr><td>Aux B</td><td>2</td><td>A Reverb in the first insert, on</td></tr>
+    <tr><td>Master</td><td>4</td><td>Empty</td></tr>
+  </tbody>
+</table>
+<p>All of them are on the <a href="mix-page.html">MIX page</a>, one strip each. Any effect can go in any insert, in any order. Each insert's on/off and its Mix are host parameters, so your DAW can automate them. The effects, their settings and their state are saved with presets and with your session.</p>
+
+<h2 id="signal-flow">How the Sound Flows</h2>
+<ol class="steps">
+  <li>Each layer plays into its own strip, through its three inserts from top to bottom.</li>
+  <li>After its inserts, the layer is sent to Aux A and Aux B by its Send A and Send B, and goes on to the mix at its level and pan.</li>
+  <li>Each aux plays what is sent to it through its effects. Aux A can also feed Aux B (its <strong>B</strong> bar), or Aux B feed Aux A (its <strong>A</strong> bar), one way at a time.</li>
+  <li>Each aux's return joins the mix at its level and pan.</li>
+  <li>The mix goes through the master's four inserts and the Master fader to the output.</li>
+</ol>
+<p>See <a href="signal-flow.html">How Tesseract Makes Sound</a> for the whole path from the notes to the output.</p>
+
+<h3 id="aux-returns">What an Aux Returns</h3>
+<p>An aux is a return, not a copy of the dry sound. Its first insert that holds an effect and is on returns only what that effect makes: the echoes of a delay, the tail of a reverb. The inserts after it process that return in turn. Empty inserts before it are passed over, so a delay in the second insert with the first empty works as if it were first.</p>
+<p>An aux with no effect switched on returns nothing.</p>
+<p>Tips:</p>
+<ul>
+  <li>Put a reverb in an aux, then an EQ after it, to shape the reverb's tail without touching the dry sound.</li>
+  <li>Send Aux A's delay into Aux B's reverb with the <strong>B</strong> bar, so the echoes have the same space as the notes.</li>
+  <li>Effects shared on an aux cost less than the same effect on every layer.</li>
+</ul>
+
+<h3 id="tempo-midi">Tempo and MIDI</h3>
+<p>Effects follow the song's tempo and position while your DAW plays; while it is stopped, they keep a clock of their own at the song's tempo. Synced delays, gates, stutters and other timed effects therefore stay in time. Effects that take keys (for example the Modal Resonator's MIDI tuning or Spectral Warp's freeze from keys) receive the notes Tesseract receives.</p>
+
+<h2 id="choosing">Choosing an Effect</h2>
+<p>Click an empty insert row, or the arrow of a set one, or right-click any row. The menu lists <strong>None</strong> and then the effects in a submenu per category: Dynamics, Drive &amp; Lo-fi, Amps &amp; Cabs, EQ &amp; Filter, Modulation, Pitch &amp; Tone, Delay &amp; Reverb, Rhythm &amp; Glitch, Stereo and Other. An effect chosen is switched on at once. Each effect is described on <a href="effect-list.html">The Effects</a>.</p>
+<p>Moving, copying and dropping effects from the browser are described on <a href="mix-page.html#moving-inserts">The MIX Page</a>.</p>
+
+<h2 id="editors">Effect Editors</h2>
+<p>Click an insert's name. Its editor opens under the insert rows, covering the bar rows and faders, at the same size for every effect: each effect's view is laid out for this window, its knobs never smaller than a comfortable size (an effect with more controls than fit shows them on pages, with tabs above them). Only one editor is open at a time: opening another closes the first.</p>
+<figure><img src="images/effect.jpg" alt="The MIX page with Aux B's Reverb editor open under the insert rows: its decay curve, decay by frequency, and Space and Tone knobs"><figcaption>An effect's editor open under the insert rows: Aux B's Reverb, with its preset bar, SEND, the effect menu, the expand key and CLOSE.</figcaption></figure>
+
+
+<h3 id="editor-header">The Header</h3>
+<dl class="params">
+  <dt>Power mark and name</dt><dd>At the left: a mark lit while the insert is on, the slot's number (<strong>FX 1</strong>, <strong>FX 2</strong>…) and the effect's name in large type. Click any of them to switch the insert on or off. While it is off, the name is dimmed.</dd>
+  <dt>Preset bar</dt><dd>The effect's presets. See <a href="#effect-presets">Effect Presets</a>.</dd>
+  <dt>Mix</dt><dd>A horizontal fader: how much of the effect against the dry sound. On effects made to be sends (for example Shimmer Reverb and Convolution Reverb) it reads <strong>Send</strong>: how much of the effect is added on top of the dry sound, which always passes at full level.</dd>
+  <dt>Effect menu</dt><dd>The effect this slot plays. Choose another and it takes the editor's place.</dd>
+  <dt>Expand / Shrink</dt><dd>The icon left of <strong>CLOSE</strong> spreads the editor over the whole MIX page for a large effect, and brings it back.</dd>
+  <dt>CLOSE</dt><dd>Closes the editor and brings the strips back.</dd>
+</dl>
+
+<h3 id="editor-body">The Controls</h3>
+<p>Below the header, each effect has a designed view: knobs and switches in groups, and for most effects a display whose handles you drag (an EQ's bands, a delay's time, a compressor's threshold). The line at the bottom reminds you: drag the handles on the display, and right-click a control to modulate it.</p>
+<p>Every knob takes typed values: click it, type, and press <kbd>Return</kbd>. See <a href="controls.html">Controls, Typed Values and Tooltips</a>. The tooltip bar describes each control under the mouse.</p>
+<p>Two kinds of effect have editors of their own:</p>
+<ul>
+  <li><strong>Tal</strong> shows its code and a knob for each number it declares, its presets and a <strong>&gt;_</strong> key that docks the AI's chat beside the code. See <a href="tal-engine.html">Tal</a>.</li>
+  <li>The suite's whole plugins (Event Horizon, CyberPump, Crossfire and Scorch) show their own controls fitted to the editor, their preset menu and their own <strong>&gt;_</strong>. Event Horizon keeps its pages as tabs (Late, Early + Time, Room, Echo, Beyond, FX, Output, its LFO and Mod pages, Matrix) with its algorithm in a menu in the Space card.</li>
+  <li>Amp and Bass Amp are chains of stages (pedal, amp, cab): click a stage's key in the display to open it over the view with all its controls, <strong>BACK</strong> to return.</li>
+</ul>
+<h3 id="effects-in-effects">Effects inside Effects</h3>
+<p>CyberPump, Crossfire and Event Horizon's FX page hold effect slots of their own, listed in rows as the MIX page's inserts are: click an effect's name to open its editor, right-click the row (or click its arrow) to choose another effect. That inner editor opens full size over the whole plugin, exactly where and as large as it would be in an insert of its own, with its presets, Mix and <strong>CLOSE</strong>; CLOSE brings the plugin back. Nothing shrinks: while an inner editor is open, the editor around it gives way.</p>
+
+<h2 id="effect-presets">Effect Presets</h2>
+<p>Every effect has its own presets in the editor's header: previous and next arrows, the preset's name (click it for the menu of factory presets and your own) and <strong>SAVE</strong>. They are the effect's own presets, the same ones its menu offers in the suite's other plugins.</p>
+<p>A Tal effect's presets keep its code and every knob together.</p>
+
+<h2 id="effects-on-the-matrix">Effects on the Matrix</h2>
+<p>Every continuous setting of every effect in every rack, and each insert's Mix, is a destination of the matrix. Use them to sweep a filter's cutoff with an LFO, open a reverb's decay with the mod wheel, or move a delay's feedback with a macro.</p>
+
+<h3 id="right-click-effects">Right-Click Routing</h3>
+<p>Right-click a control in an effect's editor (or its Mix). The menu lists the matrix's sources: choose one to route it straight to that control. <strong>Edit in the Matrix…</strong> opens the MOD page with the route; <strong>Reset to Default</strong> puts the control back to its default value. A routed control shows a ring for its modulation while it plays. See <a href="matrix.html">The Matrix and Right-Click Routing</a>.</p>
+
+<h3 id="destination-names">Destination Names</h3>
+<p>In the matrix's destination menu, effect settings are under <strong>Effects</strong>, a submenu per loaded effect, named after its slot and the effect:</p>
+<table>
+  <thead><tr><th>Destination</th><th>What it is</th></tr></thead>
+  <tbody>
+    <tr><td>A Insert 2 Tape Echo: Repeat Rate</td><td>A setting of the Tape Echo in layer A's second insert</td></tr>
+    <tr><td>Aux B 1 Plate Reverb: Decay</td><td>A setting of the Plate Reverb in Aux B's first insert</td></tr>
+    <tr><td>Master 1 Opto Compressor: Peak Reduction</td><td>A setting of the Opto Compressor in the master's first insert</td></tr>
+    <tr><td>A Insert 2 Mix</td><td>The Mix of layer A's second insert, whatever plays there</td></tr>
+  </tbody>
+</table>
+<p>Only effects that are loaded are listed. Menus and switches (an effect's mode, a sync on/off) are not destinations: choose them by hand.</p>
+
+<h3 id="sleeping-routes">Routes When an Effect Changes</h3>
+<p>A route is kept by its slot, the effect's name and the setting. If you take the effect out of its slot or swap it for another, the route sleeps: it stays in the matrix, shown off, and plays again when an effect of the same name returns to that slot. A route to an insert's Mix follows whatever effect plays there.</p>
+<p>When Tesseract plays a Multi, each part's patch plays without its matrix, so routes to effects do not move them there.</p>
+
+<h2 id="resting">Effects at Rest</h2>
+<p>A rack makes only the effects its slots are set to: an empty insert costs nothing, and the effects you have not chosen take no memory. An insert that is off is not calculated.</p>
+<p>Effects give silence for silence. Once a layer stops playing and its effects' tails have died away, its rack rests; when no note sounds and every rack rests, the whole effects section costs almost nothing. A long reverb keeps running until its tail has faded. See <a href="cpu.html">CPU and Memory</a>.</p>
+
+<h2 id="effects-undo">Undo</h2>
+<p>Changing, moving, copying and setting effects are steps in Tesseract's undo history: press <kbd>Cmd</kbd>+<kbd>Z</kbd> to take one back. See <a href="undo.html">Undo</a>.</p>
+<p>The AI can also choose and set effects for you, in every rack. See <a href="ai-chat.html">Talking to the AI</a>.</p>
+
+<nav class="pager"><a class="prev" href="mix-page.html"><span>Previous</span>The MIX Page</a><a class="next" href="effect-list.html"><span>Next</span>The Effects</a></nav>
+</article>
+<footer>Tesseract 0.1.0 User Manual · Robotic Audio</footer>
+</main>
+<aside class="onpage"><div class="label">On this page</div><ol><li class="l2"><a href="#racks">The Racks</a></li><li class="l2"><a href="#signal-flow">How the Sound Flows</a></li><li class="l3"><a href="#aux-returns">What an Aux Returns</a></li><li class="l3"><a href="#tempo-midi">Tempo and MIDI</a></li><li class="l2"><a href="#choosing">Choosing an Effect</a></li><li class="l2"><a href="#editors">Effect Editors</a></li><li class="l3"><a href="#editor-header">The Header</a></li><li class="l3"><a href="#editor-body">The Controls</a></li><li class="l3"><a href="#effects-in-effects">Effects inside Effects</a></li><li class="l2"><a href="#effect-presets">Effect Presets</a></li><li class="l2"><a href="#effects-on-the-matrix">Effects on the Matrix</a></li><li class="l3"><a href="#right-click-effects">Right-Click Routing</a></li><li class="l3"><a href="#destination-names">Destination Names</a></li><li class="l3"><a href="#sleeping-routes">Routes When an Effect Changes</a></li><li class="l2"><a href="#resting">Effects at Rest</a></li><li class="l2"><a href="#effects-undo">Undo</a></li></ol></aside>
+</div>
+<script src="search-index.js"></script>
+<script src="manual.js"></script>
+</body>
+</html>

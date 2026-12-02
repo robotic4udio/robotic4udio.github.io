@@ -1,0 +1,97 @@
+<p class="lead">The Ensemble player turns the chords you hold into an arrangement. Each of its four parts takes some of the chord's notes and plays them as a drawn phrase, or holds them, on the layers it is given: an ostinato on one layer, a sustained pad on another, a bass line on a third, all from one hand of chords.</p>
+
+<h2 id="where">Where It Lives</h2>
+<p>The Ensemble player is offered only in the <strong>SHARED</strong> chain of the <a href="play-page.html">PLAY page</a>. While its slot is shown, the PLAYER card takes the whole column (the MPE and FATE cards come back with any other slot).</p>
+<p>Each part has a <strong>target</strong>: <strong>LAYER A</strong>, <strong>B</strong>, <strong>C</strong> or <strong>D</strong>, or a set: <strong>A+B</strong>, <strong>C+D</strong>, <strong>B+D</strong> or <strong>ALL LAYERS</strong>. A part's notes go into the named layers' own chains if they have players there (so a Transpose on layer C still applies), else straight to the layers. Each layer's <strong>Keys</strong> menu decides whether your keys play it too: on <strong>Auto</strong>, a layer a part names hears only the part (<a href="play-page.html#tal-players-and-layers">Tal Players and the Layers' Keys</a>).</p>
+<p>The Ensemble works the same way at the Multi's level, with whole patches as its targets (<a href="multi.html#ensemble">Multis</a>). Use the player for one patch's layers, and the Multi's Ensemble for an arrangement across several patches.</p>
+
+<h2 id="chord-steps">Chords, Notes and Chord Steps</h2>
+<p>The keys held are the chord. Each part chooses some of its notes with <strong>Notes</strong>:</p>
+<table>
+<thead><tr><th>Notes</th><th>Takes</th></tr></thead>
+<tbody>
+<tr><td>All</td><td>Every note of the chord.</td></tr>
+<tr><td>Lowest, Lowest Two</td><td>The bottom note, or the bottom two.</td></tr>
+<tr><td>Middle</td><td>All but the outer two.</td></tr>
+<tr><td>Top Two, Top</td><td>The top two, or the top note.</td></tr>
+<tr><td>Bass</td><td>The lowest note, an octave down.</td></tr>
+<tr><td>Chord Tone</td><td>One tone, counted from the lowest by <strong>Tone</strong> (1–8; past the top, an octave up).</td></tr>
+</tbody>
+</table>
+<p>A part's phrase is drawn on <strong>chord steps</strong>, not keys. Step 0 is the selection's lowest note, and its row is named after the selection (Lowest, Top, Middle, Bass...). Step +1 is the next chord tone above it, +2 the one after, on into the octaves above; Step −1 and below go down the same way. The <strong>CHORD</strong> row plays the whole selection at once. Over C–E–G with Lowest, Step +1 is E, +2 is G and +3 the C an octave up.</p>
+<p>So the same phrase fits any chord you play:</p>
+<ul>
+<li>A phrase note plays the tone its row names in the chord held at that moment. With no chord held, it doesn't play.</li>
+<li>When the chord changes under a sounding note, the note follows: if its row gives the same key it carries on, else the old key ends and the new one starts at the change. A pad drawn as one long CHORD note follows a progression.</li>
+<li>A chord played as a roll is taken as one change: sounding notes follow once its keys are in (20 ms after the last, at most 60 ms after the first).</li>
+<li>A chord arriving a little late still catches a note that started up to an eighth of a beat before it, and a long note already under way joins in.</li>
+<li>Letting go of every key ends the parts' notes.</li>
+</ul>
+
+<h2 id="editor">The Editor</h2>
+<h3 id="top-row">Variations and Patterns</h3>
+<dl class="params">
+<dt>INTRO, MAIN A, MAIN B, OUTRO</dt><dd>The four variations, each a whole set of part settings, phrases and lanes. Click one to play and edit it. The parts' targets are the same in all four.</dd>
+<dt>PATTERNS</dt><dd>Load a factory ensemble. <strong>Ensemble</strong> (layered sustains): Layered Sustain, Swell Pad, Breathing Choir, Wide Octaves, Low And High. <strong>Ostinato</strong> (rhythms by note length and meter): Sixteenths Up, Eighth Pulse, Gallop, Triplet Drive, Seven Eight, Pizzicato Walk, Broken Chords, Waltz, Tremolo. <strong>Score</strong> (cues): Heroic Rise, Tension Pulse, Action Strings, Epic Hits, Sad Arpeggio.</dd>
+<dt>COPY TO</dt><dd>Copy the variation shown over another.</dd>
+</dl>
+<h3 id="part-rows">The Part Rows</h3>
+<p>A row for each part:</p>
+<dl class="params">
+<dt>Target</dt><dd>Where the part plays (click to pick).</dd>
+<dt>ON</dt><dd>Whether the part plays in this variation.</dd>
+<dt>Notes</dt><dd>The chord notes it takes (above).</dd>
+<dt>Octave</dt><dd>Shifts its notes by octaves. <span class="range">−4–4 oct</span></dd>
+<dt>+8VA</dt><dd>Adds each note an octave above.</dd>
+<dt>Rhythm</dt><dd><strong>Free</strong>: the chosen notes sound while the chord gives them, legato where a note stays chosen. <strong>Phrase</strong>: the part plays its drawn phrases.</dd>
+<dt>M</dt><dd>Mute: silences the part in every variation.</dd>
+<dt>Grip</dt><dd>Drag the part's notes into the host as MIDI: four bars of this variation over the chord held, or a C minor chord.</dd>
+</dl>
+<h3 id="phrase-editor">The Picked Part</h3>
+<p>Click a part's row to edit it. Its knobs sit at the left:</p>
+<dl class="params">
+<dt>Tone</dt><dd>The chord tone played under Notes: Chord Tone.</dd>
+<dt>Transpose</dt><dd>Shifts the part's notes by semitones. <span class="range">−24–24 st</span></dd>
+<dt>Level</dt><dd>Scales the part's velocities. <span class="range">10–150 %</span></dd>
+<dt>Dynamics</dt><dd>How much the dynamics controller scales the part. <span class="range">0–100 %</span></dd>
+</dl>
+<p>Each part has two phrases, <strong>VOICE 1</strong> and <strong>VOICE 2</strong>, layered on its target, each up to 128 notes. The toolbar:</p>
+<dl class="params">
+<dt>VOICE 1, VOICE 2</dt><dd>Which phrase is shown and edited.</dd>
+<dt>SELECT (S)</dt><dd>Click or box notes; drag them (<kbd>Alt</kbd> copies), drag a right edge for its length; double-click an empty place for a note.</dd>
+<dt>DRAW (D)</dt><dd>Click to place a note, drag to paint them along the grid; start on a note to take notes away.</dd>
+<dt>ERASE (E)</dt><dd>Click or drag over notes to remove them.</dd>
+<dt>LINE (L)</dt><dd>Drag a straight line: a note each grid step along it. In the lane, a straight line of dynamics or velocities.</dd>
+<dt>Note Grid</dt><dd>The button showing 1/16: what notes snap to and how long a new one is, from 1/4 to 1/32T.</dd>
+<dt>VEL</dt><dd>A new note's velocity (drag, or click and type).</dd>
+<dt>LANE</dt><dd>The drawn dynamics lane on (see below).</dd>
+<dt>GENERATE</dt><dd>Fill this voice's phrase from a part rhythm or an arpeggio (<strong>Arpeggio by Order</strong>, by note value, over one or two octaves), fill the lane from a dynamics curve, or <strong>Clear This Voice</strong>. Then edit the notes.</dd>
+<dt>UNDO, REDO</dt><dd>The phrase's own edits (<kbd>Cmd</kbd>+<kbd>Z</kbd> and <kbd>Shift</kbd>+<kbd>Cmd</kbd>+<kbd>Z</kbd> in the notes).</dd>
+</dl>
+<p>The phrase grid shows the chord steps as rows, CHORD on top and Step 0 lit, with a ruler of bars. <kbd>Delete</kbd>, <kbd>Cmd</kbd>+<kbd>A</kbd>, <kbd>Cmd</kbd>+<kbd>C</kbd>, <kbd>Cmd</kbd>+<kbd>X</kbd>, <kbd>Cmd</kbd>+<kbd>V</kbd>, <kbd>Cmd</kbd>+<kbd>D</kbd> and the arrow keys work on the selection; right-click for more. Under the grid, a lane shows the notes' velocities or the dynamics: click VELOCITY or DYNAMICS to switch. A Free part's grid says so; its lane is still drawn.</p>
+
+<h3 id="dynamics">Dynamics</h3>
+<p>With <strong>LANE</strong> on, a part's dynamics follow a curve drawn every sixteenth over the phrase. The lane goes to the layers the part plays as their <strong>Dynamics</strong> matrix source, and as the Expression choice Dynamics on the PLAY page's MPE card, so a bowed string or a brass part can swell with it. A Free part's notes are struck at the lane's level. The incoming dynamics controller (the mod wheel by default) scales velocities and the lane by each part's Dynamics share.</p>
+
+<h3 id="settings">The Settings Row</h3>
+<p>Along the bottom, the ensemble's own settings:</p>
+<dl class="params">
+<dt>Beats, Unit</dt><dd>The time signature (Beats 1–15 over 2, 4, 8 or 16).</dd>
+<dt>Length</dt><dd>How long the phrases loop, in bars. <span class="range">1–16 bars, 2 by default</span></dd>
+<dt>Speed</dt><dd>Every phrase at <strong>Half</strong>, <strong>Normal</strong> or <strong>Double</strong> speed.</dd>
+<dt>Dynamics CC</dt><dd>The controller that shapes the dynamics (1: the mod wheel).</dd>
+<dt>Dynamics Out</dt><dd>The controller the parts send their lanes on. <span class="range">11 by default</span></dd>
+<dt>Humanize Time, Humanize Velocity</dt><dd>Notes up to this much late (0–40 ms) and velocities varied by up to this much (0–50 %), at random.</dd>
+<dt>Seed</dt><dd>The humanize's chances: the same seed plays the same. <span class="range">1–999</span></dd>
+<dt>Keyswitches</dt><dd>The first of four keys picking the variations; the eight keys after them mute parts.</dd>
+<dt>Switch</dt><dd>When a variation's key takes effect: <strong>At Once</strong>, <strong>Next Beat</strong> or <strong>Next Bar</strong>.</dd>
+<dt>Variation</dt><dd>The variation playing.</dd>
+<dt>Channel</dt><dd><strong>Omni</strong>, or one MIDI channel the Ensemble listens to.</dd>
+</dl>
+<p>While the host plays, the phrases are locked to the song's beats; stopped, they run on a clock of their own from the first chord.</p>
+
+<h2 id="knobs">Variation and Speed as Knobs</h2>
+<p>The slot's two knobs are the Ensemble's <strong>Variation</strong> and <strong>Speed</strong>, so a macro or any matrix source can switch variations or double the speed (<a href="play-page.html#modulation">Modulating Players</a>). A preset whose macro holds Variation up starts in that variation.</p>
+
+<h2 id="presets">Ensemble Layers Presets</h2>
+<p>The <strong>Ensemble Layers</strong> category plays the Ensemble player on a patch's four layers, part n on layer n: Strings Ostinato Layers, Brass Swell Pad Layers, Chip Arrangement Layers, Cinematic Pulse Layers, Pizzicato Waltz Layers, Timpani Ostinato Layers and Percussion Build Layers. Hold a chord and change it every bar or two to hear them. The same arrangements as Multis, each part a whole patch, are on <a href="multi.html#ensemble">Multis</a>.</p>

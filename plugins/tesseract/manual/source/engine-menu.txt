@@ -1,0 +1,668 @@
+Synthesis >
+  Additive
+  Chaos
+  Drum Machine
+  FM
+  Formant
+  Noise
+  Phase Dist
+  Spectral
+  Speech
+  Supersaw
+  Virtual Analog
+  Wavetable
+Samples >
+  Granular
+  Sampler
+Physical >
+  Brass >
+    Brass (as set)
+    [Trumpets]
+    Bright Trumpet
+    Lyrical Trumpet
+    Cornet
+    Flugelhorn
+    [Muted]
+    Harmon Jazz
+    Straight Mute
+    Cup Trombone
+    Bucket Trombone
+    [Low Brass]
+    Smooth Trombone
+    Blaring Trombone
+    Bass Trombone
+    Euphonium
+    Tuba
+    [Horns]
+    Warm Horn
+    Brassy Horn
+  Choir >
+    Choir (as set)
+    [Choirs]
+    Soft Aahs
+    Ooh Choir
+    Mm Hum
+    Boys' Choir
+    Bass Drone
+    Men Aah
+    Ooh to Aah
+    [Solo]
+    Breathy Solo
+    Tenor Solo
+    [Character]
+    Whisper Choir
+    Mm to Ah Swell
+  Drum Model
+  Electric Keys >
+    Electric Keys (as set)
+    [Reed Piano]
+    Reed Piano
+    Soft Reed Piano
+    Reed Piano Tremolo
+    Barking Reed Piano
+    Reed Piano Line Out
+    Doubled Reed Piano
+    [Clavi]
+    Clavi
+    Funky Clavi
+    Clavi Out of Phase
+    Clavi Muted
+    Soft Clavi
+    Brilliant Clavi
+  Electric Piano >
+    Electric Piano (as set)
+    [Keys]
+    Classic E-Piano
+    Warm E-Piano
+    Bright E-Piano
+    Bell E-Piano
+    [Mellow]
+    Soft Ballad E-Piano
+    [Percussive]
+    Knocking E-Piano
+  Free Reeds >
+    Free Reeds (as set)
+    [Accordion]
+    Accordion
+    Musette Accordion
+    Swing Musette
+    Cassotto Accordion
+    Master Accordion
+    Organ Register
+    Soft Bellows
+    Two Accordions
+    [Harmonium]
+    Harmonium
+    Soft Harmonium
+    Harmonium Celeste
+    Pumped Harmonium
+    [Reed Organ]
+    Reed Organ
+    Reed Organ Diapason
+    Reed Organ Celeste
+    [Melodica]
+    Melodica
+    Breathy Melodica
+    Loud Melodica
+    [Bandoneon]
+    Bandoneon
+    Bandoneon Tango
+    Bandoneon Low
+    [Concertina]
+    Concertina
+    Concertina Octaves
+    [Harmonica]
+    Harmonica
+    Soft Harmonica
+  Harp & Dulcimer >
+    Harp & Dulcimer (as set)
+    [Harp]
+    Cinematic Harp
+    Concert Harp
+    Harp Harmonics
+    Gliss Harp
+    Gliss Eb Major
+    Pres de la Table
+    Muffled Harp
+    Harps a2
+    Lever Harp
+    [Dulcimer]
+    Cimbalom
+    Soft Cimbalom
+    Cimbalom Tremolo
+    Hammered Dulcimer
+    Dulcimer Leather
+  Mallets >
+    Mallets (as set)
+    [Marimba]
+    Marimba
+    Marimba Soft Yarn
+    Marimba Hard
+    [Vibraphone]
+    Vibraphone
+    Vibraphone Soft
+    Vibraphone Hard
+    [Bright Bars]
+    Xylophone
+    Xylophone Soft
+    Glockenspiel
+    Glockenspiel Soft
+    Celesta
+    Crotales
+    Music Box
+    [World]
+    Kalimba
+    Kalimba Soft Thumb
+    Steel Pan
+    Handpan
+    Gamelan
+    [Bells]
+    Tubular Bells
+    Tubular Bells Hard
+  Objects >
+    Objects (as set)
+    [Rubbed]
+    Glass Harmonica
+    Wine Glass
+    Wine Glass Set
+    Singing Bowl
+    Bowls Round
+    [Struck]
+    Struck Bowl
+    Struck Glass
+    [Bowed]
+    Bowed Vibraphone
+    Bowed Cymbal
+    Cymbal Scream
+    Tam-tam Bloom
+    Tam-tam Whisper
+    Waterphone
+    Waterphone Storm
+    Musical Saw
+  Organ >
+    Organ (as set)
+    [Jazz & Soul]
+    Jazz Trio
+    Soul Groove
+    Smoky Ballad
+    [Gospel]
+    Gospel Shout
+    Sunday Morning
+    [Rock]
+    Rock Grind
+    Dirty Percussion
+    [Ballad]
+    Ballad Strings
+    Soft Flutes
+    [Theatre]
+    Theatre Tibias
+    Theatre Full
+    [Full]
+    Full Organ
+    Reggae Bubble
+    [Pedals]
+    Pedal Bass
+  Percussion >
+    Percussion (as set)
+    [Timpani]
+    Timpani
+    Timpani Soft Mallets
+    Timpani Hard Sticks
+    Timpani Roll
+    Timpani Damped
+    [Drums]
+    Snare Drum
+    Snare Buzz Roll
+    Snare Rimshot
+    Snare Flam
+    Snares Off
+    Bass Drum
+    Bass Drum Roll
+    Bass Drum Damped
+    Concert Toms
+    Concert Toms Mallets
+    [Cymbals]
+    Clash Cymbals
+    Clash Choke
+    Suspended Cymbal
+    Cymbal Swell
+    Suspended Stick
+    Ride Cymbal
+    China Cymbal
+    Splash Cymbal
+    [Gongs]
+    Tam-tam
+    Tam-tam Roll
+    Gong
+    Opera Gong Rise
+    Opera Gong Fall
+    [Oil Barrels]
+    Oil Barrel Head
+    Oil Barrel Side
+    Oil Barrel Pipe
+    Oil Barrel Hands
+    Oil Barrel Mallets
+    [Small]
+    Triangle
+    Triangle Roll
+    Tambourine
+    Tambourine Shake
+    Sleigh Bells
+    Anvil
+    Temple Blocks
+  Physical String >
+    Physical String (as set)
+    [Plucked]
+    Plucked String
+    Bright Pick
+    Hollow Middle
+    Soft Harp
+    Dulcimer
+    [Muted]
+    Muted Thump
+    Dark Nylon
+  Piano >
+    Piano (as set)
+    [Grand]
+    Cinematic Soft
+    Concert Grand
+    Felt Grand
+    Bright Grand
+    [Character]
+    Long Ring
+    Harmonic Strings
+    Stretched Bells
+    Honky Tonk
+    Prepared
+  Plucked >
+    Plucked (as set)
+    [Guitars]
+    Nylon Fingers
+    Nylon Sul Tasto
+    Steel Pick
+    Steel Fingers
+    Twelve String
+    Bottleneck Slide
+    [Electric & Bass]
+    Neck Pickup
+    Bridge Pickup
+    Humbucker Jazz
+    Palm Mute Chug
+    Finger Bass
+    Pick Bass
+    Muted Bass
+    [Harp & Harpsichord]
+    Harp
+    Harp Near the Board
+    Harpsichord 8'
+    Harpsichord Lute Stop
+    [Folk & World]
+    Mandolin
+    Banjo
+    Koto
+    Sitar
+    Tanpura
+    Oud
+    Lute
+    Ukulele
+    [World]
+    Sitar Taraf
+    Sitar Jhala
+    Sitar Dry
+    Oud Risha
+    Oud Fingers
+    Guzheng
+    Guzheng Soft
+  Tine Piano >
+    Tine Piano (as set)
+    [Classic]
+    Classic Tines
+    Neo Soul
+    [Mellow]
+    Mellow Ballad
+    Soft Felt
+    Ringing Pad Keys
+    [Bright]
+    Bell Tines
+    Glassy Bright
+    [Driven]
+    Barking
+    Dirty Stage
+    [Character]
+    Worn Old Piano
+  Strings >
+    Strings (as set)
+    [Violin]
+    Violin
+    Violin Legato
+    Violin Marcato
+    Violin Sul Ponticello
+    Violin Flautando
+    Violin Senza Vibrato
+    Violin Pizzicato
+    Violin Pizz Muted
+    Violin Snap Pizz
+    [Viola]
+    Viola
+    Viola Flautando
+    Viola Pizzicato
+    [Cello]
+    Cello
+    Cello Legato
+    Cello Sul Ponticello
+    Cello Pizzicato
+    Cello Snap Pizz
+    [Double Bass]
+    Double Bass
+    Double Bass Marcato
+    Double Bass Pizzicato
+    Jazz Bass Pizz
+    Double Bass Muted Pizz
+    [World]
+    Erhu
+    Erhu Slides
+    Soft Erhu
+    Sarangi
+  Woodwinds >
+    Woodwinds (as set)
+    [Clarinets]
+    Clarinet
+    Clarinet Legato
+    Clarinet Staccato
+    Breathy Clarinet
+    Bass Clarinet
+    [Double Reeds]
+    Oboe
+    Oboe Staccato
+    English Horn
+    Bassoon
+    Bassoon Staccato
+    Contrabassoon
+    [Saxophones]
+    Soprano Sax
+    Alto Sax
+    Alto Sax Legato
+    Tenor Sax
+    Breathy Tenor
+    Baritone Sax
+    [Flutes]
+    Flute
+    Breathy Flute
+    Flute Staccato
+    Piccolo
+    Alto Flute
+    Bass Flute
+    Recorder
+    [World]
+    Duduk
+    Breathy Duduk
+    Duduk Dam
+    Shakuhachi
+    Shakuhachi Meri
+    Shakuhachi Muraiki
+    Ney
+    Bansuri
+Analog >
+  Acid Line >
+    Acid Line (as set)
+    [Bass]
+    Acid Squelch
+    Square Acid
+    Rubber Line
+    Deep Line
+    [Lead]
+    Screaming Acid
+    Acid Pluck
+  DCO Poly >
+    DCO Poly (as set)
+    [Strings]
+    PWM Strings
+    [Pad]
+    Chorus Pad
+    [Bass]
+    Sub Bass
+    [Brass]
+    DCO Brass
+    [Keys]
+    Square Keys
+  Divide-Down Poly >
+    Divide-Down Poly (as set)
+    [Strings]
+    Divided Strings
+    [Pad]
+    Vox Humana
+    [Organ]
+    Divided Organ
+    [Brass]
+    Divided Brass
+    [Keys]
+    Plucked Dividers
+    Funk Dividers
+    [Bell]
+    Divided Vibes
+    [Pluck]
+    Pizzicato Dividers
+  Dual Layer Poly >
+    Dual Layer Poly (as set)
+    [Brass]
+    Dual Brass
+    [Pad]
+    Dusk Pad
+    [Lead]
+    Touch Lead
+    [Bell]
+    Ring Mod Bells
+    [Keys]
+    Felt Keys
+    [Bass]
+    Dual Bass
+    [Strings]
+    Sweep Strings
+  Duo Mono >
+    Duo Mono (as set)
+    [Lead]
+    Duo Lead
+    Sync Duo
+    PWM Duo
+    [Bell]
+    Ring Duo
+    [Effect]
+    S&H Bubbles
+    [Bass]
+    Duo Bass
+  Ladder Mono >
+    Ladder Mono (as set)
+    [Bass]
+    Ladder Bass
+    Loop Growl
+    [Lead]
+    Fat Lead
+    Wheel Vibrato Lead
+    [Brass]
+    Ladder Brass
+    [Keys]
+    Resonant Pluck
+  Modular >
+    Modular (as set)
+    [Patches]
+    Init
+    West Coast Bongo
+    Complex Drone
+    Matrix Bleeps
+    Three VCO Bass
+    Three VCO Lead
+    Generative Garden
+    Berlin Sequence
+    Folded Drone
+    Plucked Resonator
+    Sync Lead
+    DCO Strings
+    Tal Code Shaper
+  Pedal Bass >
+    Pedal Bass (as set)
+    [Bass]
+    Pedal Bass
+    Fifth Pedals
+    Deep Pedal Drone
+    Pedal Swell
+    Pedal Pluck
+  Poly Mod >
+    Poly Mod (as set)
+    [Sync]
+    Sync Lead
+    [Brass]
+    Poly Brass
+    [Pad]
+    Soft Poly Pad
+    [Keys]
+    Poly-Mod Bell
+    [Bass]
+    Poly Bass
+  Screaming Mono >
+    Screaming Mono (as set)
+    [Lead]
+    Scream Lead
+    [Bass]
+    Peak Bass
+    Wobble Mono
+    [Bell]
+    Ring Clang
+    [Effect]
+    Noise Sweep
+  Semi-Modular >
+    Semi-Modular (as set)
+    [Bass]
+    Patch Bass
+    [Keys]
+    Ring Bells
+    [FX]
+    Sample and Hold
+    Random Bleeps
+    [Lead]
+    Semi-Modular Lead
+  Stack Poly >
+    Stack Poly (as set)
+    [Brass]
+    Stack Brass
+    [Lead]
+    Jump Stack
+    Stack Sync
+    [Pad]
+    Two-Pole Pad
+    [Bass]
+    Stack Bass
+  State Variable >
+    State Variable (as set)
+    [Brass]
+    Swell Brass
+    [Pad]
+    Notch Pad
+    [Lead]
+    Band Pass Lead
+    [Bass]
+    Two-Pole Bass
+  Twin Poly 8 >
+    Twin Poly 8 (as set)
+    [Brass]
+    Twin Brass
+    [Lead]
+    Twin Sync Lead
+    [Bell]
+    Cross-Mod Bell
+    [Strings]
+    Twin PWM Strings
+    [Bass]
+    Twin Bass
+    [Pad]
+    12 dB Pad
+    [Keys]
+    Arp Pluck
+  Wave Scanner >
+    Wave Scanner (as set)
+    [Bell]
+    Scanning Bells
+    [Pad]
+    Digital Pad
+    Vox Sweep
+    [Bass]
+    Wave Bass
+    [Lead]
+    Eight-Bit Lead
+    Sync Scan
+  String Ensemble >
+    String Ensemble (as set)
+    [Strings]
+    String Ensemble
+    Violins
+    Violas
+    Cellos
+    Cello Ensemble
+    Full Strings
+    Slow Strings
+    Strings Per Note
+    [Brass]
+    Horn Section
+    Trumpets
+    Brass and Strings
+    [Character]
+    Dry Dividers
+    Swirling Ensemble
+    Mono Ensemble
+    Square Organ
+  Tape Replay >
+    Tape Replay (as set)
+    [Strings]
+    Tape Strings
+    Tape Cellos
+    String Machine Tape
+    [Woodwinds]
+    Tape Flutes
+    Tape Clarinet
+    Tape Oboe
+    [Choir]
+    Tape Choir
+    Tape Boys Choir
+    [Brass]
+    Tape Brass
+    [Mallets]
+    Tape Vibes
+    [Character]
+    Worn Tapes
+    Soft Pads
+    Sample Map Tapes
+  Theremin >
+    Theremin (as set)
+    [Theremin]
+    Theremin
+    Haunted Theremin
+    Sine Theremin
+    Bright Theremin
+    Quick Hands
+    Wide Field
+    Nervous Hands
+  Ondes Martenot >
+    Ondes Martenot (as set)
+    [Keys]
+    Ondes Keys
+    [Ring]
+    Ondes Ring
+    [Diffusers]
+    Ondes Palme
+    Ondes Metallique
+    Ondes Resonance
+    [Timbres]
+    Nasillard
+    Creux
+    Gros Octaviant
+    Onde and Souffle
+Chip >
+  SID 6581
+  SID 8580
+  NES 2A03
+  Game Boy
+  AY-3-8910
+  YM2149
+  POKEY
+  Paula (Amiga)
+  YM2612 (FM)
+Tal

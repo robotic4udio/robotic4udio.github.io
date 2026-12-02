@@ -1,0 +1,24 @@
+<p class="lead">Tesseract keeps one history of every change to the sound, on every page, so any change can be undone and redone in order.</p>
+
+<h2 id="undo-and-redo">Undo and Redo</h2>
+<dl class="params">
+<dt><kbd>Cmd</kbd>+<kbd>Z</kbd></dt><dd>Undoes the last change. <strong>Menu › Undo</strong> does the same and names the change.</dd>
+<dt><kbd>Cmd</kbd>+<kbd>Shift</kbd>+<kbd>Z</kbd>, <kbd>Cmd</kbd>+<kbd>Y</kbd></dt><dd>Redoes the change last undone. <strong>Menu › Redo</strong> does the same.</dd>
+</dl>
+<p>The keys work wherever you are in the window, inside editors that have an undo of their own too (the envelope editors, the sample map, the note grids), which hand them to this history. Making a new change after undoing clears what could be redone.</p>
+
+<h2 id="what-is-a-step">What Makes a Step</h2>
+<ul>
+<li>A gesture on a control: turning a knob from press to release, dragging an envelope point, typing a value.</li>
+<li>Changes to things that aren't knobs: a sample map edited, a PLAY chain changed, an effect chosen or moved, a model's EDIT values, a Tal layer's code, a Multi's parts.</li>
+<li>A preset loaded, from the menu, the arrows, the browser or a dropped file. Undoing it brings back the sound as it was before, unsaved changes included.</li>
+<li>A layer dropped from the browser, and a Tektonic preset opened.</li>
+<li>Each change the AI makes, named "AI: ..." in the menu.</li>
+</ul>
+<p>Changes made within a moment of each other by one action count as one step. The history holds the last 100 steps.</p>
+
+<h2 id="code-editors">Code Editors</h2>
+<p>In Tal's code editor (EDIT TAL) and other code fields, <kbd>Cmd</kbd>+<kbd>Z</kbd> first undoes your typing; once the typing has nothing left to undo, it undoes the plugin's last change. The MODULAR page's patch has <strong>UNDO</strong> and <strong>REDO</strong> keys of its own as well.</p>
+
+<h2 id="what-is-not-undone">What Is Not Undone</h2>
+<p>The look, the zoom, the browser and which page shows are not changes to the sound and are not in the history. The history is not saved: it starts afresh when the session opens.</p>

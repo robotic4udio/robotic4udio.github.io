@@ -1,0 +1,50 @@
+<p class="modelled-on">Modelled on Nintendo Game Boy</p>
+<p class="modelled">Nintendo and Game Boy are trademarks of Nintendo Co., Ltd. They are used only to identify the instrument studied; Robotic Audio is not affiliated with, sponsored or endorsed by Nintendo.</p>
+<p class="lead">The Game Boy chip type plays the sound of a late-1980s handheld games console: pulse channels with four duty cycles, a wave channel that plays a 32-step wave you draw, and noise, with the chip's volume envelope and sweep. The controls shared by every chip are on <a href="chip.html">The Chip Engine</a>.</p>
+
+<h2 id="what-it-is">What It Is</h2>
+<p>The handheld's sound had four channels: two pulses (the first with a pitch sweep), a wave channel reading 32 four-bit steps from a small memory, and a noise channel. Its pulses are close to those of the <a href="chip-nes-2a03.html">NES</a>; its wave channel gave it soft basses, flutes and leads of any shape, a little rough from the four-bit steps.</p>
+<p>Tesseract computes the pulses from their 11-bit pitch values and four duties, the wave channel from the table on the <strong>WAVE TABLE</strong> tab at full, half or quarter volume, and the noise from a 15-bit shift register or its 7-bit mode. The pulses and the noise have the chip's volume envelope: a start level stepping up or down every so many 64ths of a second.</p>
+<p>See the <a href="chip.html#what-it-is">Chip engine's picture</a> and <a href="chip.html#edit-page">its EDIT CHIP page</a>.</p>
+
+<h2 id="controls">Its Controls</h2>
+<p>On the Game Boy, the layer's Position is <strong>Duty</strong> and its Shape <strong>Decay</strong>:</p>
+<dl class="params">
+<dt>Duty (Position)</dt><dd>The pulse's duty: 12.5 % thin and nasal, 50 % hollow; 25 % and 75 % sound the same. Only the Pulse channel uses it. <span class="range">12.5, 25, 50, 75 %</span></dd>
+<dt>Decay (Shape)</dt><dd>The volume envelope falling, slower as it rises. At 0 the envelope plays as set; above 0 it falls with the period the knob sets.</dd>
+</dl>
+<p>The <strong>GAME BOY CHANNEL</strong> card:</p>
+<dl class="params">
+<dt>CHANNEL</dt><dd>Pulse, Wave (the 32 steps drawn on the WAVE TABLE tab) or Noise. <span class="range">Pulse, Wave, Noise</span></dd>
+<dt>NOISE</dt><dd>On the Noise channel: Long is hiss; Short loops a few steps, a metallic, pitched buzz. <span class="range">Long, Short</span></dd>
+<dt>VOLUME</dt><dd>On the Wave channel, its only volume control. <span class="range">100 %, 50 %, 25 %</span></dd>
+<dt>Start</dt><dd>The envelope's starting volume. Pulse and Noise only. <span class="range">0–15</span></dd>
+<dt>RISE</dt><dd>The envelope climbs instead of falling: a swell from a low start.</dd>
+<dt>Period</dt><dd>How slowly the envelope steps, in 64ths of a second; Hold keeps the start volume. <span class="range">Hold, 1–7</span></dd>
+<dt>Sweep</dt><dd>The pulse's sweep: bends the pitch by itself, up or down. Pulse only. <span class="range">Down 7 – Off – Up 7</span></dd>
+<dt>Speed</dt><dd>How many 128ths of a second between sweep steps. <span class="range">1–7</span></dd>
+</dl>
+
+<h2 id="edit-page">Its EDIT Page</h2>
+<p>With the channel set to Wave, the right-hand card has a second tab, <strong>WAVE TABLE</strong>: 32 steps of 0 to 15 that the wave channel plays over and over. Drag to draw it. The wave is kept with the preset. The MACROS tab holds VOLUME, ARP, PITCH and <strong>DUTY</strong>, the pulse's duty step by step (<a href="chip.html#macros">macros</a>).</p>
+<p>The Game Boy has no filter of its own; the layer's filters shape it as any other engine.</p>
+
+<h2 id="how-it-differs">How It Differs</h2>
+<p>Against the <a href="chip-nes-2a03.html">NES 2A03</a>: the same duties, but a wave you draw instead of the fixed triangle, and an envelope that can rise. Against <a href="chip-paula.html">Paula</a>, which plays 8-bit samples, the wave channel is a single 32-step cycle at four bits: rougher and lighter. Choose the Game Boy for wave basses and flutes, soft square leads and light drums.</p>
+
+<h2 id="starting-points">Starting Points and Presets</h2>
+<p>The Game Boy group of the starting points (15), each + AMP ENV:</p>
+<ul>
+<li>Basses: GB Saw Bass (a ramp drawn in the wave table), GB Sine Sub (a rounded wave), GB Drop Bass (a falling PITCH macro).</li>
+<li>Plucks and leads: GB Pulse Pluck, GB Square Lead, GB Saw Lead, GB Wave Flute, GB Duty Cycle Lead (a DUTY macro), GB Wave Lead.</li>
+<li>Arpeggios: GB Major Arp, GB Wave Arp.</li>
+<li>Drums: GB Kick, GB Snare, GB Hat, GB Tom.</li>
+</ul>
+<p>Factory presets: Chip Game Boy Wave Lead (GB Wave Lead two octaves up, with its macro vibrato) and Chip Chord Pad (GB Wave Lead on layer B, under the SID).</p>
+
+<h2 id="tips">Tips</h2>
+<ul>
+<li>Draw half a sine in the wave table and the other half flat for a hollow, organ-like tone; a steep ramp for a buzzing bass.</li>
+<li>Set Start low, RISE on and a Period of 3 or 4 for a pulse that swells in, in the chip's own steps.</li>
+<li>The wave channel at 50 % or 25 % volume is quieter but keeps its four-bit grain: raise the layer's level to match.</li>
+</ul>

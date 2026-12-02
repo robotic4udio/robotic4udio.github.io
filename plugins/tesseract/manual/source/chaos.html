@@ -1,0 +1,51 @@
+<p class="lead">The Chaos engine plays nonlinear systems driven at the note's pitch, so they stay in key while <strong>Chaos</strong> pushes them from a stable tone towards chaos. This page covers its three models, its knobs, its starting points and its uses.</p>
+
+
+<figure><img src="images/eng-chaos.jpg" alt="The ENGINE card with Chaos chosen"><figcaption>Chaos on the ENGINE card, playing Duffing Grinder: its display and knobs.</figcaption></figure>
+<h2 id="what-it-is">What It Is</h2>
+<p>A nonlinear system, such as two oscillators moving each other or a stiff spring shaken hard, can behave in three ways as it is pushed: it settles into a steady cycle, it splits into cycles that repeat only every second or fourth time (period doubling: the octave and fifth below appear), or it never repeats at all. The Chaos engine drives such systems at the note's pitch, so they stay in key while the <strong>Chaos</strong> knob pushes them from a stable tone towards chaos. Each unison copy runs its own system, so copies drift apart in their own ways once the system is unstable.</p>
+<p>Choose <strong>Chaos</strong> from the engine menu's <strong>Synthesis</strong> group. It shares the <a href="oscillator.html">ENGINE card</a>'s unison, tuning and drive, and feeds the layer's <a href="filters.html">filters</a> and <a href="envelopes.html">envelopes</a>.</p>
+
+<h2 id="controls">Its Controls</h2>
+<dl class="params">
+<dt>CHAOS MODEL</dt><dd>The menu in the ENGINE card's title: which system plays (below).</dd>
+<dt>CHAOS</dt><dd>The layer's Position: from a tame tone towards chaos. What it moves depends on the model. <span class="range">0–100 %</span></dd>
+<dt>MODEL</dt><dd>The layer's Shape: the model's second control. <span class="range">0–100 %</span></dd>
+</dl>
+<p>Chaos and Model are the layer's Position and Shape on <a href="matrix.html">the matrix</a>.</p>
+
+<h3 id="models">The Models</h3>
+<table>
+<thead><tr><th>Model</th><th>What it is</th><th>Chaos</th><th>Model (Shape)</th></tr></thead>
+<tbody>
+<tr><td>Cross-FM</td><td>Two sines moving each other's phase.</td><td>How strongly they are coupled: a tuned growl, then an unstable snarl.</td><td>The second sine's ratio to the note, 0.5 to 4.</td></tr>
+<tr><td>Driven</td><td>A stiff spring in a double well, driven at the note.</td><td>The drive: one clean cycle, then period doubling (the octave and fifth below appear), then chaos.</td><td>How little it is damped: cleaner to wilder.</td></tr>
+<tr><td>Benjolin</td><td>Two triangles modulating each other, and a shift register clocked by one and fed by the other, its last steps moving both pitches.</td><td>How deep the register's stepped voltage reaches: stepped and glitchy.</td><td>The second oscillator's rate, a quarter to eight times the note.</td></tr>
+</tbody>
+</table>
+<p>Cross-FM and Driven stay closest to the note; Benjolin is the least tied to it, a rhythmic, stepping texture at high Chaos.</p>
+
+<h2 id="edit-page">Its EDIT Page</h2>
+<p>Chaos has no EDIT page.</p>
+
+<h2 id="how-it-differs">How It Differs</h2>
+<p>Chaos makes sounds that are never quite the same twice, which a fixed wave cannot. For chaos inside FM, with operators feeding each other through a frequency shifter, see <a href="fm.html#chaos">FM's Chaos</a>; it keeps FM's four operators and algorithms around it. Choose the Chaos engine for growls, snarls and unstable drones in one oscillator.</p>
+
+<h2 id="starting-points">Starting Points and Presets</h2>
+<p>The bar over the display offers these starting points, by model; each sets the model, Chaos and Model. The one marked <strong>+ AMP ENV</strong> sets the layer's amp envelope too.</p>
+<table>
+<thead><tr><th>Category</th><th>Starting points</th></tr></thead>
+<tbody>
+<tr><td>Cross-FM</td><td>Tuned Growl, Octave Snarl, Metallic Cross, Chaos Lead</td></tr>
+<tr><td>Driven</td><td>Duffing Bass, Period Doubling, Wild Spring</td></tr>
+<tr><td>Benjolin</td><td>Rungler Steps, Benjolin Glitch, Benjolin Drone (+ AMP ENV)</td></tr>
+</tbody>
+</table>
+<p>No factory preset uses Chaos yet.</p>
+
+<h2 id="tips">Tips</h2>
+<ul>
+<li>Small moves of Chaos matter most near the point where a system tips over: try a slow LFO across that region.</li>
+<li>With Driven, raise Chaos slowly on a held bass note to hear the octave below appear, then the fifth, then noise.</li>
+<li>Several unison copies of an unstable system drift apart on their own: a wide, living texture without detune.</li>
+</ul>

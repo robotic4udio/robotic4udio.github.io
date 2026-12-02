@@ -1,0 +1,650 @@
+<p class="lead">The Plucked engine models plucked string instruments: guitars, basses, harp, harpsichord, lutes and zithers, each with its own strings, plucker and body or pickup. This page covers what its sixteen instruments share: the controls, the playing and the EDIT page, then each instrument in a section of its own.</p>
+
+<h2 id="what-it-is">What It Is</h2>
+<p>Each note is a string set ringing by a pluck: a finger, a pick, a nail or a quill, at a place along the string; or, chosen on the EDIT page's <a href="#edit-pluck">Exciter</a>, a thumb slapping it, a stick, a mallet or a brush striking it. The string rings in two directions at once, which gives the slow beat and the double decay of a real string; wound and steel strings stretch their upper partials as real ones do. Paired courses (mandolin, twelve-string, oud, lute) sound a second string a few cents apart, plucked a moment later. The string then sounds through the instrument's body, or through a magnetic pickup on the electric instruments, or buzzes on the curved bridge of a sitar or tanpura.</p>
+<p>A plucked string rings and dies by itself: the amp envelope is kept out of its way, and a layer whose strings have rung out costs nothing. Choose the engine from the Physical group of the engine menu; see <a href="physical-models.html#engine-menu">Physical Models and EDIT Pages</a>.</p>
+<figure><img src="images/plucked-edit.jpg" alt="The Plucked EDIT page: a nylon-string guitar with its strings, soundhole and the pluck's place; the STRING section's nine knobs"><figcaption>The PLUCKED page for Classical Guitar: THE INSTRUMENT (neck, body and where the string is plucked) and the STRING section, with PLUCK, BODY, PICKUP, TARAF and ENSEMBLE beside it.</figcaption></figure>
+
+<h2 id="controls">Its Controls</h2>
+<p>The ENGINE card's title row holds the <strong>Plucked</strong> menu (the instrument), the <strong>Expression</strong> menu and <strong>EDIT</strong>.</p>
+<dl class="params">
+  <dt>Plucked</dt><dd>The instrument; see <a href="#instruments">Its Instruments</a>.</dd>
+  <dt>Pickup Type</dt><dd>Shown for the electric guitar and bass: Single Coil (bright, glassy) or Humbucker (two coils: rounder, darker, louder).</dd>
+  <dt>Expression</dt><dd>What brings in the finger's vibrato while a note is held, or on the koto, guzheng and sitar the press bending the note up: Velocity (none), Mod Wheel, Aftertouch, CC A, Slide or Dynamics. See <a href="#expression">Expression</a>.</dd>
+  <dt>EDIT</dt><dd>Opens the Plucked EDIT page. A double-click on the display opens it too.</dd>
+  <dt>Pluck At</dt><dd>Where the string is plucked: near the bridge (thin, bright) to the middle (round, hollow). Each instrument has its own span. The layer's Position. <span class="range">0–100 %</span></dd>
+  <dt>Plucker</dt><dd>What plucks it: a finger's flesh, a nail, a pick, a quill, from soft to hard. The layer's Shape. <span class="range">0–100 %</span></dd>
+  <dt>Body</dt><dd>On the acoustic instruments: how much the body sings with the strings, from none (the bare strings) to big and boomy. Notes on the body's resonances die a little sooner, as on a real instrument. <span class="range">0–100 %</span></dd>
+  <dt>Pickup</dt><dd>On the electrics, in Body's place: where the pickup sits under the strings, from the neck (round, warm) to the bridge (thin, nasal, cutting). <span class="range">0–100 %</span></dd>
+  <dt>Jawari</dt><dd>On the sitar and tanpura, in Body's place: the curved bridge the strings buzz on, from a clean pluck to a bright buzz that sweeps down as the note dies. <span class="range">0–100 %</span></dd>
+  <dt>Oct, Semi, Fine</dt><dd>The layer's tuning. See <a href="oscillator.html">The ENGINE Card</a>.</dd>
+  <dt>Decay</dt><dd>How long the strings ring. The middle is the instrument's own; low strings always ring longer. <span class="range">0–100 %, 50 % as built</span></dd>
+  <dt>Mute</dt><dd>The palm resting on the strings by the bridge: a short, dull thud, as palm-muted guitar. <span class="range">0–100 %</span></dd>
+  <dt>Glide</dt><dd>A legato note's slide. At 0 the finger hammers on (or pulls off) instead. <span class="range">0–100 %</span></dd>
+  <dt>Players, Tuning, Seating</dt><dd>How many instruments play each note together (1–4), how far apart they are tuned, and how wide they sit. See <a href="#doublings">Doublings</a>.</dd>
+</dl>
+<p><strong>Noise</strong>, <strong>Spread</strong> and <strong>Damper</strong> are on the EDIT page.</p>
+
+<h3 id="velocity">Velocity</h3>
+<p>Velocity sets the pluck's strength, over about 18 dB, and a harder pluck is a little brighter. Each pluck lands at a slightly different place and angle, as set by Spread.</p>
+
+<h3 id="expression">Expression</h3>
+<p>With a controller chosen in the <strong>Expression</strong> menu, it brings in the finger's vibrato on a held note (about 22 cents wide at 5.3 Hz at full). On the koto and guzheng it presses the string behind the bridge and bends the note up by as much as 2 semitones; on the sitar it pulls the string sideways (meend) by as much as 3 semitones. The EDIT page's <strong>Meend</strong> scales that bend. Velocity in this menu means no expression. Dynamics takes the Ensemble player's drawn swell; see <a href="ensemble-player.html">The Ensemble Player</a>.</p>
+
+<h3 id="legato">Legato, Slides and Hammer-Ons</h3>
+<p>Set the layer to one voice to play legato; see <a href="voices.html">Voices, Trigger and Glide</a>. A note played while the last is held then slides to the new pitch at an even speed eased at both ends, from 20 ms to 0.35 s as Glide is turned up, with a squeak as loud as Noise allows. At Glide 0 the finger hammers on or pulls off: no slide, a soft re-pluck.</p>
+<p>A string still ringing is touched by the plucker for a few milliseconds before it is plucked again.</p>
+
+<h3 id="damper">Key Up and the Sustain Pedal</h3>
+<p>At key up the damper stops the string, its highs first; <strong>Damper</strong> sets how firmly, from fully down to barely touching, and 0 lets it ring on. The sustain pedal (CC 64) holds the notes as a damper pedal would.</p>
+
+<h3 id="doublings">Doublings</h3>
+<p>With <strong>Players</strong> above 1, up to four instruments play each note together, each its own string plucked at a slightly different place, with its own plucker, noise and decay. <strong>Tuning</strong> sets how far apart they are tuned (up to 10 cents); they do not drift. Their entries fall within 40 ms of each other at full Looseness.</p>
+
+<h2 id="edit-page">Its EDIT Page</h2>
+<p>The drawing shows the chosen instrument: the guitars' and ukulele's waisted body with its soundhole, the pear of the mandolin, oud and lute, the banjo's drum and head, the electrics' solid body with two pickups (a humbucker's wider), the sitar's and tanpura's gourd on a long neck (the sitar with its taraf and chikari), the koto's board, the guzheng's strings and movable bridges, the harp's column and soundbox, the harpsichord's wing. The pick sits where Pluck At plucks. While notes sound, their strings vibrate and the pick lights. Click a part to open its section. The frame, snapshots, curves and ENSEMBLE card are described on <a href="physical-models.html#edit-page">Physical Models and EDIT Pages</a>.</p>
+<p>Each value marked x scales the instrument's own: 1.00 x is the instrument as built.</p>
+
+<h3 id="edit-string">STRING</h3>
+<dl class="params">
+  <dt>Decay</dt><dd>The layer's Decay knob.</dd>
+  <dt>Spread</dt><dd>How different each string and pluck is: each string's tuning and decay, each pluck's place and angle. <span class="range">0–100 %</span></dd>
+  <dt>Ring</dt><dd>How long the fundamental rings. <span class="range">0.25–4.00 x</span></dd>
+  <dt>High Ring</dt><dd>How long a 3 kHz partial rings (nylon: short; new steel: long). <span class="range">0.25–4.00 x</span></dd>
+  <dt>Tilt</dt><dd>How much shorter the higher notes ring. <span class="range">0.00–3.00 x</span></dd>
+  <dt>Stiffness</dt><dd>The strings' inharmonicity: wound and steel strings stretch their partials. <span class="range">0.00–4.00 x</span></dd>
+  <dt>Beat</dt><dd>How far the string's two directions of motion are tuned apart: the slow beat. <span class="range">0.00–4.00 x</span></dd>
+  <dt>Double Decay</dt><dd>The second motion's ring against the first's. <span class="range">0.25–2.00 x</span></dd>
+  <dt>Course</dt><dd>How far a paired course's two strings are apart: a mandolin's or twelve-string's shimmer. <span class="range">0.00–4.00 x</span></dd>
+</dl>
+
+<h3 id="edit-pluck">PLUCK</h3>
+<dl class="params">
+  <dt>Pluck At, Plucker, Palm</dt><dd>The layer's knobs (Palm is the layer page's Mute).</dd>
+  <dt>Noise</dt><dd>The finger's or pick's noise, and a slide's squeak. <span class="range">0–100 %</span></dd>
+  <dt>Damper</dt><dd>Key up damps the string; 0 rings on. <span class="range">0–100 %</span></dd>
+  <dt>Plucker (width)</dt><dd>The second Plucker, the voicing's: the plucker's width on the string; wider is rounder, with fewer highs. <span class="range">0.25–4.00 x</span></dd>
+  <dt>Meend</dt><dd>How far a press from the Expression controller bends the note: the sitar's meend, the koto's and guzheng's press. <span class="range">0.00–2.40 x</span></dd>
+  <dt>Exciter</dt><dd>What sets the string going, on any of the instruments. <strong>Pick</strong> (as built) and <strong>Finger</strong> pluck it: Finger is the flesh of the fingertip, rounder and softer than the same Plucker setting with a pick. <strong>Thumb Slap</strong> drives the string down onto the frets with the thumb: played hard it rattles and snaps against them, as a slap bass does. <strong>Stick</strong> strikes it with a thin hard stick: short, bright, with a click. <strong>Soft Mallet</strong> and <strong>Hard Mallet</strong> strike it with a felt or a hard head: the soft one warm and round, the hard one clearer. <strong>Brush</strong> sweeps many bristles across it: a soft scrape that sets it ringing. A struck string still ringing rings on under the new blow.</dd>
+  <dt>Hardness</dt><dd>How hard the pick, thumb, stick, mallet or bristles are: harder is a shorter contact and a brighter note. A struck note also brightens as it is played harder, because the felt stiffens the more it is pressed, as a real mallet's does. <span class="range">0–100 %, 50 % as built</span></dd>
+  <dt>Bounce</dt><dd>For a stick or mallet: 0 is one clean hit; turned up, it is left to bounce on the string, each return quicker and softer, as a stick bounces on a drum. For a brush, the length of its sweep; for Thumb Slap, how low the string lies over the frets (more rattle). <span class="range">0–100 %</span></dd>
+</dl>
+<p>Every stroke but the pick and finger is played physically: the striker is a mass on a felt thrown at the string where <strong>Pluck At</strong> puts it, and the string throws it back. Struck near the bridge a note is twangy and thin; towards the middle, deep and round.</p>
+
+<h3 id="edit-body">BODY</h3>
+<dl class="params">
+  <dt>Body, Jawari</dt><dd>The layer's knobs.</dd>
+  <dt>Coupling</dt><dd>How strongly the bridge passes energy to the body: notes on its resonances die sooner. <span class="range">0.00–4.00 x</span></dd>
+</dl>
+
+<h3 id="edit-pickup">PICKUP</h3>
+<dl class="params">
+  <dt>Pickup</dt><dd>The layer's knob.</dd>
+  <dt>Pickup Tone</dt><dd>The pickup's resonance with its cable. <span class="range">0.50–2.00 x</span></dd>
+  <dt>Pickup Q</dt><dd>How peaked that resonance is. <span class="range">0.25–4.00 x</span></dd>
+  <dt>Coils</dt><dd>How far apart a humbucker's two coils are, which moves the notches they cut. <span class="range">0.25–3.00 x</span></dd>
+</dl>
+
+<h3 id="edit-taraf">TARAF &amp; CHIKARI</h3>
+<p>The sitar's sympathetic strings (taraf) and drone strings (chikari), heard only on the Sitar; its tab reads TARAF. How they play is on <a href="#plucked-sitar">Sitar</a>.</p>
+<dl class="params">
+  <dt>Taraf</dt><dd>How much the thirteen sympathetic strings ring with the notes. 0 damps them. <span class="range">0–100 %, 50 % as built</span></dd>
+  <dt>Taraf Ring</dt><dd>How long they ring (about 6 s at middle Sa as built). <span class="range">0.25–3.00 x</span></dd>
+  <dt>Tuning</dt><dd>The raga they are tuned to: Song (the song's scale from Talos; Bilawal without one), or a thaat: Bilawal, Kalyan, Khamaj, Kafi, Asavari, Bhairavi, Bhairav, Purvi, Marwa, Todi.</dd>
+  <dt>Sa</dt><dd>The tonic: Song (the song's key; C# without one), or C to B.</dd>
+  <dt>Chikari</dt><dd>How much the two drone strings ring. <span class="range">0–100 %, 40 % as built</span></dd>
+  <dt>Strike</dt><dd>How hard the plectrum catches the chikari as each note is plucked. <span class="range">0–100 %, 30 % as built</span></dd>
+</dl>
+
+<h3 id="edit-ensemble">ENSEMBLE</h3>
+<p><strong>Players</strong>, <strong>Intonation</strong> and <strong>Seating</strong>, then Looseness (15 % as built), Vibrato Sync, Variation (40 %) and the Seating layout. See <a href="physical-models.html#ensemble">Physical Models and EDIT Pages</a>.</p>
+
+<h3 id="edit-curves">Curves and Snapshots</h3>
+<p>ACROSS THE KEYS has <strong>LEVEL</strong> (each note's loudness, −12 to +12 dB), <strong>RING</strong> (how long each note rings: old strings, dead spots, −2 to +2 octaves) and <strong>TUNE</strong> (each note a little sharp or flat, the frets' and strings' own, −30 to +30 cents). See <a href="physical-models.html#across-the-keys">Across the Keys</a>.</p>
+<p><strong>SNAPSHOTS</strong>: As Built, Old Strings (dull highs, a shorter ring, a wider beat), New Strings (bright and long, a little stiffer), Soft Fingers (a wide plucker), Hot Pickups (a lower, more peaked pickup resonance), Soft Mallet (struck with a felt mallet) and Slapped (Thumb Slap, a little harder).</p>
+
+<h2 id="instruments">Its Instruments</h2>
+<p>The <strong>Plucked</strong> menu's instruments, each with a section of its own below. The third knob is Body unless stated.</p>
+<table>
+  <thead><tr><th>Instrument</th><th>Character</th></tr></thead>
+  <tbody>
+    <tr><td><a href="#plucked-nylon-guitar">Nylon Guitar</a></td><td>A classical guitar: warm, soft highs that die quickly.</td></tr>
+    <tr><td><a href="#plucked-steel-guitar">Steel Guitar</a></td><td>A steel-string acoustic: brighter, longer ringing.</td></tr>
+    <tr><td><a href="#plucked-twelve-string">Twelve String</a></td><td>The steel guitar in paired courses, octave strings on its low courses: a chorus shimmer.</td></tr>
+    <tr><td><a href="#plucked-electric-guitar">Electric Guitar</a></td><td>A solid body heard through its pickup (third knob: Pickup).</td></tr>
+    <tr><td><a href="#plucked-bass-guitar">Bass Guitar</a></td><td>A solid-body electric bass with stiff wound strings (third knob: Pickup).</td></tr>
+    <tr><td><a href="#plucked-harp">Harp</a></td><td>A concert harp in its simpler form: warm, long ringing.</td></tr>
+    <tr><td><a href="#plucked-harpsichord">Harpsichord</a></td><td>Quill-plucked, near the string's end; its jack plucks again softly at key up.</td></tr>
+    <tr><td><a href="#plucked-mandolin">Mandolin</a></td><td>Paired courses on a small, bright box.</td></tr>
+    <tr><td><a href="#plucked-banjo">Banjo</a></td><td>A drum head for a body: bright, twangy, short.</td></tr>
+    <tr><td><a href="#plucked-koto">Koto</a></td><td>A long zither; a press bends the note up.</td></tr>
+    <tr><td><a href="#plucked-sitar">Sitar</a></td><td>A buzzing bridge, sympathetic and drone strings, meend (third knob: Jawari).</td></tr>
+    <tr><td><a href="#plucked-tanpura">Tanpura</a></td><td>The drone instrument on a buzzing bridge (third knob: Jawari).</td></tr>
+    <tr><td><a href="#plucked-oud">Oud</a></td><td>A fretless lute in paired courses on a deep bowl.</td></tr>
+    <tr><td><a href="#plucked-lute">Lute</a></td><td>Paired courses on a light bowl, played with the fingers.</td></tr>
+    <tr><td><a href="#plucked-ukulele">Ukulele</a></td><td>A small box: light, short and sweet.</td></tr>
+    <tr><td><a href="#plucked-guzheng">Guzheng</a></td><td>A long zither with movable bridges, picks and presses.</td></tr>
+  </tbody>
+</table>
+
+<h2 id="plucked-nylon-guitar">Nylon Guitar</h2>
+<p>The Nylon Guitar is the Plucked engine's classical guitar: nylon strings, fingers and a warm, fan-braced body.html">Plucked</a>.</p>
+
+<h3 id="plucked-nylon-guitar-what-it-is">What It Is</h3>
+<p>The classical guitar has six strings, nylon for the top three and nylon wound in metal for the bass, over a light spruce top braced in a fan. It is played with the flesh and nails of the fingers. Its tone is warm and round; its highs die quickly while the fundamental rings on.</p>
+<p>Tesseract gives its strings a short-lived top (a 3 kHz partial rings about a third as long as on steel) and little stiffness, plucked by a wide fingertip. The body has the guitar's air resonance near 98 Hz and the top's first resonance near 200 Hz, then a modest band of higher ones: warm rather than bright. Its picture is the engine's; see <a href="#what-it-is">the Plucked EDIT page</a>.</p>
+
+<h3 id="plucked-nylon-guitar-controls">Its Controls</h3>
+<ul>
+  <li><strong>Pluck At</strong> runs from very near the bridge (a thin, nasal ponticello) to the middle of the string (a soft, flute-like tasto). Nylon Sul Tasto plucks at 75 %.</li>
+  <li><strong>Plucker</strong> goes from the flesh of the finger (soft, dark) to the nail (clear, bright). Classical players use both; 30 % is a flesh-and-nail tone.</li>
+  <li><strong>Body</strong> sets how much the box sings; at 0 the strings sound bare.</li>
+  <li>Expression at Mod Wheel brings in a left-hand vibrato on held notes, as in the Classical Guitar preset.</li>
+</ul>
+
+<h3 id="plucked-nylon-guitar-edit-page">Its EDIT Page</h3>
+<p>The values are the engine's (<a href="#edit-page">Plucked</a>). <strong>High Ring</strong> is the one that most sets nylon apart: raise it towards steel's brightness, lower it for old, dull strings. <strong>Plucker (width)</strong> on PLUCK sets how wide the finger is, and the snapshot Soft Fingers widens it for a thumb-only tone.</p>
+
+<h3 id="plucked-nylon-guitar-how-it-differs">How It Differs</h3>
+<p>The <a href="#plucked-steel-guitar">Steel Guitar</a> rings longer and brighter with stiffer strings; the <a href="#plucked-lute">Lute</a> has paired courses and a lighter bowl; the <a href="#plucked-ukulele">Ukulele</a> is smaller and shorter. Choose the nylon guitar for classical, flamenco, bossa and soft accompaniments.</p>
+
+<h3 id="plucked-nylon-guitar-starting-points">Starting Points and Presets</h3>
+<p>Starting points (Plucked › Guitars): Nylon Fingers and Nylon Sul Tasto.</p>
+<p>Presets: Classical Guitar (Plucked; Mod Wheel vibrato) and Strummed Nylon (Play), whose chords are strummed down and up in turn by the PLAY page's Strum.</p>
+
+<h3 id="plucked-nylon-guitar-tips">Tips</h3>
+<ul>
+  <li>Move Pluck At between notes of a phrase (by a macro or the mod wheel through the <a href="matrix.html">matrix</a>) as a guitarist moves the right hand for colour.</li>
+  <li>For arpeggios, let Damper stay moderate (around 55 %) so earlier notes ring under later ones only while held.</li>
+  <li>Glide at 0 with one voice gives hammer-ons and pull-offs between overlapping notes.</li>
+</ul>
+
+<h2 id="plucked-steel-guitar">Steel Guitar</h2>
+<p>The Steel Guitar is the Plucked engine's steel-string acoustic: bright, long-ringing strings on a large, deep body.html">Plucked</a>.</p>
+
+<h3 id="plucked-steel-guitar-what-it-is">What It Is</h3>
+<p>The steel-string acoustic guitar, in its large dreadnought shape, carries six steel strings at high tension over an X-braced top. Played with a pick or the fingers, it is brighter and louder than a classical guitar, with a long sustain and the shimmer of stiff steel strings.</p>
+<p>Tesseract gives its strings a long ring (about 7 s on A2 as built), highs that last nearly as long as the fundamental, and the stiffness that stretches steel's partials. The body has a deeper air resonance than the classical guitar's and a stiffer, brighter band above. Its picture is the engine's; see <a href="#what-it-is">the Plucked EDIT page</a>.</p>
+
+<h3 id="plucked-steel-guitar-controls">Its Controls</h3>
+<ul>
+  <li><strong>Plucker</strong> from about 70 % up is a pick; around 35 % a fingertip.</li>
+  <li><strong>Pluck At</strong> spans from very near the bridge to a little short of the middle.</li>
+  <li><strong>Glide</strong> with one voice gives a bottleneck slide: Bottleneck Slide sets it to 45 % with more Noise for the slide's squeak.</li>
+  <li><strong>Mute</strong> damps the strings by the bridge for a muted strum.</li>
+</ul>
+
+<h3 id="plucked-steel-guitar-edit-page">Its EDIT Page</h3>
+<p>The values are the engine's (<a href="#edit-page">Plucked</a>). <strong>Stiffness</strong> and <strong>High Ring</strong> set how new the strings sound; the snapshots Old Strings and New Strings move both at once. <strong>Beat</strong> sets the slow shimmer of each string's two motions.</p>
+
+<h3 id="plucked-steel-guitar-how-it-differs">How It Differs</h3>
+<p>The <a href="#plucked-nylon-guitar">Nylon Guitar</a> is warmer and dies sooner up high. The <a href="#plucked-twelve-string">Twelve String</a> is this guitar in paired courses. The <a href="#plucked-electric-guitar">Electric Guitar</a> is heard through a pickup, not a body. Choose the steel guitar for folk, pop and country strumming, fingerpicking and slide.</p>
+
+<h3 id="plucked-steel-guitar-starting-points">Starting Points and Presets</h3>
+<p>Starting points (Plucked › Guitars): Steel Pick, Steel Fingers and Bottleneck Slide.</p>
+<p>Presets (Plucked): Steel Strings, Fingerstyle Steel and Slide Guitar (one voice).</p>
+
+<h3 id="plucked-steel-guitar-tips">Tips</h3>
+<ul>
+  <li>Strum chords through the PLAY page's Strum; set Players to 2 with a little Tuning for a double-tracked guitar.</li>
+  <li>For slide, play overlapping notes with one voice and use the mod wheel (Expression) for vibrato on the held note.</li>
+  <li>A low Damper lets open chords ring into each other like a guitar played with open strings.</li>
+</ul>
+
+<h2 id="plucked-twelve-string">Twelve String</h2>
+<p>The Twelve String is a steel-string guitar in six paired courses: octave strings on its low courses, unison pairs on its high ones.html">Plucked</a>.</p>
+
+<h3 id="plucked-twelve-string-what-it-is">What It Is</h3>
+<p>The twelve-string guitar doubles every string. On the four lower courses the second string is tuned an octave higher; on the two upper courses it is a unison. The pick strikes both strings of a course a moment apart, and the pairs never quite agree, which gives the instrument its ringing, chorused sound.</p>
+<p>Tesseract plays it on the <a href="#plucked-steel-guitar">Steel Guitar</a>'s strings and body. Each note sounds a second string: an octave up for notes below about 200 Hz (G3), a unison 2.5 cents apart above. The second string is plucked 4–12 ms after the first. Its picture is the engine's; see <a href="#what-it-is">the Plucked EDIT page</a>.</p>
+
+<h3 id="plucked-twelve-string-controls">Its Controls</h3>
+<p>Its controls are the steel guitar's (<a href="#controls">Plucked</a>). <strong>Plucker</strong> high plays it with a pick, as the instrument usually is. Its level as built is a little lower than the steel guitar's, as each note sounds two strings.</p>
+
+<h3 id="plucked-twelve-string-edit-page">Its EDIT Page</h3>
+<p><strong>Course</strong> on STRING sets how far the pairs are tuned apart: higher for a wider shimmer, 0 for pairs in exact unison. The rest is the engine's (<a href="#edit-page">Plucked</a>).</p>
+
+<h3 id="plucked-twelve-string-how-it-differs">How It Differs</h3>
+<p>It is the <a href="#plucked-steel-guitar">Steel Guitar</a> doubled; the <a href="#plucked-mandolin">Mandolin</a> has unison pairs on a small bright box. Choose it for jangling strummed chords and arpeggios that should shimmer.</p>
+
+<h3 id="plucked-twelve-string-starting-points">Starting Points and Presets</h3>
+<p>Starting point (Plucked › Guitars): Twelve String. Preset: Twelve String (Plucked).</p>
+
+<h3 id="plucked-twelve-string-tips">Tips</h3>
+<ul>
+  <li>Arpeggiate chords on the PLAY page: the octave strings make single-note lines sound like two guitars.</li>
+  <li>For a darker sound, lower Course a little and play in the lower register, where the octave strings sound.</li>
+</ul>
+
+<h2 id="plucked-electric-guitar">Electric Guitar</h2>
+<p>The Electric Guitar is a solid-body guitar heard through its magnetic pickup.html">Plucked</a>.</p>
+
+<h3 id="plucked-electric-guitar-what-it-is">What It Is</h3>
+<p>An electric guitar's solid body barely sounds: what is heard is a magnetic pickup under the strings, which senses their motion at one place. Where the pickup sits shapes the tone, from a round neck pickup to a thin, nasal bridge one, and the pickup's coil, with the cable, adds a resonance in the upper mids. A humbucker uses two coils side by side, which is rounder and darker than a single coil.</p>
+<p>Tesseract rings steel strings for a long time (about 9 s on A2 as built) with bright, lasting highs, and hears them at the pickup's place along the string: the partials the pickup's position cuts give each setting its colour. A single coil resonates near 4.8 kHz; a humbucker averages two coils a little apart, with a lower, broader resonance. There is no body. The EDIT page draws the solid body with two pickups. Its picture is the engine's; see <a href="#what-it-is">the Plucked EDIT page</a>.</p>
+
+<h3 id="plucked-electric-guitar-controls">Its Controls</h3>
+<ul>
+  <li><strong>Pickup</strong> takes Body's place: from the neck (round, warm) to the bridge (thin, cutting).</li>
+  <li><strong>Pickup Type</strong> appears for it: Single Coil or Humbucker.</li>
+  <li><strong>Mute</strong> is the palm by the bridge: Palm Mute Chug sets it to 65 % with a hard pick and the bridge humbucker.</li>
+  <li><strong>Plucker</strong> from a soft thumb to a hard pick; <strong>Pluck At</strong> where the pick strikes, separate from where the pickup hears.</li>
+</ul>
+
+<h3 id="plucked-electric-guitar-edit-page">Its EDIT Page</h3>
+<p>The PICKUP section is its own: <strong>Pickup Tone</strong> (the resonance's pitch), <strong>Pickup Q</strong> (how peaked) and <strong>Coils</strong> (a humbucker's spacing). The snapshot Hot Pickups lowers and sharpens the resonance. The rest is the engine's (<a href="#edit-page">Plucked</a>).</p>
+
+<h3 id="plucked-electric-guitar-how-it-differs">How It Differs</h3>
+<p>The <a href="#plucked-steel-guitar">Steel Guitar</a> is acoustic, heard through its body. The <a href="#plucked-bass-guitar">Bass Guitar</a> is the same idea an octave lower with stiffer strings. Choose the electric for clean chords, jazz lines, and any guitar to be sent through drive and amp effects.</p>
+
+<h3 id="plucked-electric-guitar-starting-points">Starting Points and Presets</h3>
+<p>Starting points (Plucked › Electric &amp; Bass): Neck Pickup, Bridge Pickup, Humbucker Jazz and Palm Mute Chug.</p>
+<p>Presets (Plucked): Clean Electric, Jazz Box (neck humbucker, soft thumb) and Palm Muted.</p>
+
+<h3 id="plucked-electric-guitar-tips">Tips</h3>
+<ul>
+  <li>Put a drive and a cabinet-like filter in the layer's effects for a distorted guitar; Palm Mute Chug into drive gives a rhythm chug.</li>
+  <li>Pickup is a good modulation target: an LFO on it moves the tone like a slow wah.</li>
+</ul>
+
+<h2 id="plucked-bass-guitar">Bass Guitar</h2>
+<p>The Bass Guitar is a solid-body electric bass: stiff, heavy wound strings heard through a pickup.html">Plucked</a>.</p>
+
+<h3 id="plucked-bass-guitar-what-it-is">What It Is</h3>
+<p>The electric bass has four heavy strings tuned an octave below a guitar's lowest four, played with the fingers, a pick or, fretless, with slides. Its thick wound strings are stiff, so their upper partials run sharp, which gives a bass its growl and its bright attack.</p>
+<p>Tesseract gives its strings the engine's greatest stiffness and a long ring (about 9 s on A2 as built), heard through a pickup whose resonance sits near 3.6 kHz. A wide finger or a hard pick plucks it. There is no body. Its picture is the engine's; see <a href="#what-it-is">the Plucked EDIT page</a>.</p>
+
+<h3 id="plucked-bass-guitar-controls">Its Controls</h3>
+<ul>
+  <li><strong>Pickup</strong> takes Body's place, from the neck (round, deep) to the bridge (tight, nasal); <strong>Pickup Type</strong> chooses Single Coil or Humbucker.</li>
+  <li><strong>Plucker</strong>: low is fingers (Finger Bass at 15 %), high a pick (Pick Bass at 85 %).</li>
+  <li><strong>Mute</strong> damps by the bridge for a short, thumpy note (Muted Bass).</li>
+  <li><strong>Glide</strong> with one voice and Expression at Aftertouch makes a fretless bass: slides between notes and a vibrato by pressure.</li>
+</ul>
+
+<h3 id="plucked-bass-guitar-edit-page">Its EDIT Page</h3>
+<p><strong>Stiffness</strong> on STRING sets the growl of its partials: lower is rounder, like flatwound strings. PICKUP's Pickup Tone and Q shape the upper mids. The rest is the engine's (<a href="#edit-page">Plucked</a>).</p>
+
+<h3 id="plucked-bass-guitar-how-it-differs">How It Differs</h3>
+<p>The <a href="strings.html#strings-double-bass">Double Bass</a>'s pizzicato is acoustic and rounder, with a short bloom. The <a href="#plucked-electric-guitar">Electric Guitar</a> is an octave higher with lighter strings. Choose the bass guitar for any electric bass part, from fingered lines to picked rock and fretless.</p>
+
+<h3 id="plucked-bass-guitar-starting-points">Starting Points and Presets</h3>
+<p>Starting points (Plucked › Electric &amp; Bass): Finger Bass, Pick Bass and Muted Bass.</p>
+<p>Presets (Plucked): Fingered Bass, Picked Bass and Fretless Bass (one voice, aftertouch vibrato).</p>
+
+<h3 id="plucked-bass-guitar-tips">Tips</h3>
+<ul>
+  <li>A high Damper (about 85 %, as its starting points set) stops notes cleanly at key up for tight lines.</li>
+  <li>Add a compressor in the layer's effects for an even, studio bass.</li>
+  <li>Velocity changes both level and brightness: vary it for a played feel.</li>
+</ul>
+
+<h2 id="plucked-harp">Harp</h2>
+<p>The Plucked engine's Harp is a concert harp in a lighter form: one string a note, a fingertip and a long, warm soundbox.html">Plucked</a>.</p>
+
+<h3 id="plucked-harp-what-it-is">What It Is</h3>
+<p>The concert harp's strings are plucked by the pads of the fingers, mostly in their upper half, and ring long through a slanting soundbox with a thin soundboard. Its tone is warm and round, with little at the top.</p>
+<p>Tesseract plucks strings with little stiffness and a long ring (about 8 s on A2 as built), by a wide fingertip, through a body of broad, warm low resonances. <strong>Pluck At</strong> ranges further from the bridge than on the guitars, from a fifth of the string to its middle. The EDIT page draws the harp's column, soundbox and neck with its strings in a row. Its picture is the engine's; see <a href="#what-it-is">the Plucked EDIT page</a>.</p>
+
+<h3 id="plucked-harp-controls">Its Controls</h3>
+<ul>
+  <li><strong>Pluck At</strong>: high values pluck near the middle (round, the usual place); 0 plucks near the board for a thin, guitar-like tone (Harp Near the Board).</li>
+  <li><strong>Plucker</strong> low is the fingertip's flesh.</li>
+  <li><strong>Damper</strong> is 0 in its starting points and presets: a harpist lets the strings ring, and glissandos blur.</li>
+  <li>The sustain pedal holds notes as a damper pedal would.</li>
+</ul>
+
+<h3 id="plucked-harp-edit-page">Its EDIT Page</h3>
+<p>The values are the engine's (<a href="#edit-page">Plucked</a>). <strong>Double Decay</strong> and <strong>Beat</strong> shape the long ring's slow change; <strong>Plucker (width)</strong> the softness of the fingertip.</p>
+
+<h3 id="plucked-harp-how-it-differs">How It Differs</h3>
+<p>The <a href="harp.html#harp-concert-harp">Concert Harp</a> of the Harp &amp; Dulcimer engine models the harpist's finger pulling the string, harmonics, the seven pedals for glissandos in any scale, and all 47 strings ringing along; it is richer and costs more. Choose this one for a lighter harp among many voices, for arpeggios and doublings.</p>
+
+<h3 id="plucked-harp-starting-points">Starting Points and Presets</h3>
+<p>Starting points (Plucked › Harp &amp; Harpsichord): Harp and Harp Near the Board.</p>
+<p>Presets (Plucked): Concert Harp (no damper, for glissandi) and Doubled Harp (two harps, wide).</p>
+
+<h3 id="plucked-harp-tips">Tips</h3>
+<ul>
+  <li>For a glissando, sweep the white keys with plenty of voices: each string rings on.</li>
+  <li>Doubled Harp's two harps a little apart in time and tuning give the a2 sound of an orchestra's pair.</li>
+</ul>
+
+<h2 id="plucked-harpsichord">Harpsichord</h2>
+<p>The Harpsichord is plucked by quills near the end of its strings, through a long, bright soundboard.html">Plucked</a>.</p>
+
+<h3 id="plucked-harpsichord-what-it-is">What It Is</h3>
+<p>In a harpsichord each key lifts a jack carrying a small quill plectrum, which plucks the string as it rises; when the key is released the jack falls back past the string and a felt damper stops it. The strings are plucked close to their end, by a narrow plectrum, so the tone is bright and rich in harmonics. The key cannot change the pluck's strength much. A lute stop presses buffs against the strings for a short, muted tone.</p>
+<p>Tesseract plucks its strings near the end only (Pluck At spans from very near the bridge to about a fifth of the string) with the narrowest plucker of the engine, through a long, thin soundboard that is resonant from the bass up. At key up the falling jack plucks the string once more, softly, a few milliseconds before the damper lands. The EDIT page draws the harpsichord's wing. Its picture is the engine's; see <a href="#what-it-is">the Plucked EDIT page</a>.</p>
+
+<h3 id="plucked-harpsichord-controls">Its Controls</h3>
+<ul>
+  <li><strong>Pluck At</strong> chooses between the registers' plucking points: low values are the bright, nasal end; Harpsichord 8' plucks at 25 %.</li>
+  <li><strong>Plucker</strong> high is a hard quill (85 % in its starting points).</li>
+  <li><strong>Mute</strong> stands for the lute stop: Harpsichord Lute Stop sets it to 35 % with Pluck At at 0.</li>
+  <li><strong>Damper</strong> is full in its starting points: notes stop at key up, as on the instrument.</li>
+</ul>
+
+<h3 id="plucked-harpsichord-edit-page">Its EDIT Page</h3>
+<p>The values are the engine's (<a href="#edit-page">Plucked</a>). <strong>High Ring</strong> keeps its brightness lasting; <strong>Coupling</strong> on BODY sets how much the soundboard takes from notes on its resonances.</p>
+
+<h3 id="plucked-harpsichord-how-it-differs">How It Differs</h3>
+<p>The <a href="#plucked-harp">Harp</a> is plucked by fingers near the middle and rings on; the <a href="#plucked-lute">Lute</a> is plucked by fingers in paired courses. For hammered strings, see the <a href="piano.html">Piano</a>. Choose the harpsichord for baroque continuo, bright plucked chords and ostinatos.</p>
+
+<h3 id="plucked-harpsichord-starting-points">Starting Points and Presets</h3>
+<p>Starting points (Plucked › Harp &amp; Harpsichord): Harpsichord 8' and Harpsichord Lute Stop. Preset: Harpsichord (Plucked).</p>
+
+<h3 id="plucked-harpsichord-tips">Tips</h3>
+<ul>
+  <li>The layer's velocity sensitivity can be lowered for a keyboard whose touch changes little, as on the instrument.</li>
+  <li>Two Harpsichord layers, one with Oct up and Pluck At lower, imitate a second register (a 4' stop) played together with the 8'.</li>
+</ul>
+
+<h2 id="plucked-mandolin">Mandolin</h2>
+<p>The Mandolin plays paired steel courses on a small, arched, bright body.html">Plucked</a>.</p>
+
+<h3 id="plucked-mandolin-what-it-is">What It Is</h3>
+<p>The mandolin has four pairs of steel strings tuned in fifths, like a violin, plucked with a pick. Its small, tightly braced body speaks quickly and brightly; its notes are short, so players sustain them with fast tremolo picking.</p>
+<p>Tesseract sounds each note on a pair of strings 3 cents apart, the second plucked a moment after the first, through a small box whose air resonance lies high, near 280 Hz. Its strings ring briefly (about 3.5 s on A2 as built). The EDIT page draws its pear-shaped body. Its picture is the engine's; see <a href="#what-it-is">the Plucked EDIT page</a>.</p>
+
+<h3 id="plucked-mandolin-controls">Its Controls</h3>
+<ul>
+  <li><strong>Plucker</strong> high is a pick (80 % in its starting point).</li>
+  <li><strong>Pluck At</strong> from very near the bridge to a little short of the middle.</li>
+  <li><strong>Body</strong> sets the bright box's share.</li>
+</ul>
+
+<h3 id="plucked-mandolin-edit-page">Its EDIT Page</h3>
+<p><strong>Course</strong> on STRING sets how far the pairs are apart: more for a wider shimmer. The rest is the engine's (<a href="#edit-page">Plucked</a>).</p>
+
+<h3 id="plucked-mandolin-how-it-differs">How It Differs</h3>
+<p>The <a href="#plucked-twelve-string">Twelve String</a> has octave pairs and a guitar's body; the <a href="#plucked-banjo">Banjo</a> is brighter and shorter, on a drum head; the <a href="#plucked-oud">Oud</a> and <a href="#plucked-lute">Lute</a> have paired courses on bowls. Choose the mandolin for bright melodies, folk and bluegrass, and tremolo lines.</p>
+
+<h3 id="plucked-mandolin-starting-points">Starting Points and Presets</h3>
+<p>Starting point (Plucked › Folk &amp; World): Mandolin. Preset: Mandolin (Plucked).</p>
+
+<h3 id="plucked-mandolin-tips">Tips</h3>
+<ul>
+  <li>For tremolo, repeat a note fast with the arpeggiator on the <a href="play-page.html">PLAY page</a>; each repeat is a new pluck.</li>
+  <li>Doubling with Players at 2 gives the section sound of a mandolin orchestra.</li>
+</ul>
+
+<h2 id="plucked-banjo">Banjo</h2>
+<p>The Banjo plucks steel strings over a drum head: bright, twangy and short.html">Plucked</a>.</p>
+
+<h3 id="plucked-banjo-what-it-is">What It Is</h3>
+<p>The banjo's bridge stands on a stretched head over a round rim, a drum rather than a wooden box. The head takes the strings' energy quickly and radiates it brightly, so notes are loud, twangy and short-lived. It is played with picks on the fingers.</p>
+<p>Tesseract's banjo body is a membrane's modes, from near 300 Hz up, lively and bright. It couples to the strings more strongly than any other body in the engine, so notes on its resonances die soonest, and its strings ring the shortest of all (about 2.2 s on A2 as built). Pluck At spans from very near the bridge to under a third of the string. The EDIT page draws its drum and head. Its picture is the engine's; see <a href="#what-it-is">the Plucked EDIT page</a>.</p>
+
+<h3 id="plucked-banjo-controls">Its Controls</h3>
+<ul>
+  <li><strong>Plucker</strong> high (85 % in its starting point) is a metal finger pick.</li>
+  <li><strong>Body</strong> sets how much the head rings: lower for a drier, plunkier tone.</li>
+  <li><strong>Mute</strong> rests the palm on the strings by the bridge for a short, dead plunk.</li>
+</ul>
+
+<h3 id="plucked-banjo-edit-page">Its EDIT Page</h3>
+<p><strong>Coupling</strong> on BODY sets how strongly the head drains the strings: lower it for longer notes. The rest is the engine's (<a href="#edit-page">Plucked</a>).</p>
+
+<h3 id="plucked-banjo-how-it-differs">How It Differs</h3>
+<p>The <a href="#plucked-mandolin">Mandolin</a> is bright too but sustains longer, in pairs on a wooden box. The <a href="#plucked-steel-guitar">Steel Guitar</a> rings far longer. Choose the banjo for fast rolls, bluegrass and old-time accompaniment, and bright plucked textures.</p>
+
+<h3 id="plucked-banjo-starting-points">Starting Points and Presets</h3>
+<p>Starting point (Plucked › Folk &amp; World): Banjo. Preset: Banjo (Plucked).</p>
+
+<h3 id="plucked-banjo-tips">Tips</h3>
+<ul>
+  <li>Rolls come from the arpeggiator on the <a href="play-page.html">PLAY page</a> over a held chord, in fast even notes.</li>
+  <li>Its short notes read quieter on a meter than they sound; level it by ear against the other layers.</li>
+</ul>
+
+<h2 id="plucked-koto">Koto</h2>
+<p>The Koto is a long zither whose strings each stand on a movable bridge; a press behind the bridge bends its notes up.html">Plucked</a>.</p>
+
+<h3 id="plucked-koto-what-it-is">What It Is</h3>
+<p>The koto is a Japanese zither about two metres long, its thirteen strings each raised on its own movable bridge over a hollow paulownia body. The right hand plucks with picks on three fingers; the left hand presses the strings on the other side of the bridges to raise a note or add vibrato.</p>
+<p>Tesseract plucks its strings with a narrow pick near the bridge (Pluck At spans from very near it to about a third of the string) through a long, hollow body with low, soft resonances and a gentle band above. With an Expression controller, a press bends the note up by as much as 2 semitones. Its strings ring about 5 s on A2 as built. The EDIT page draws the koto's board. Its picture is the engine's; see <a href="#what-it-is">the Plucked EDIT page</a>.</p>
+
+<h3 id="plucked-koto-controls">Its Controls</h3>
+<ul>
+  <li><strong>Expression</strong> is the press, not a vibrato: at Aftertouch (as the Koto preset sets) pressing a held key bends it up, and moving the pressure gives the left hand's vibrato.</li>
+  <li><strong>Plucker</strong> high is the ivory pick (75 % in its starting point).</li>
+  <li><strong>Damper</strong> is light in its starting point (30 %): notes ring past key up.</li>
+</ul>
+
+<h3 id="plucked-koto-edit-page">Its EDIT Page</h3>
+<p><strong>Meend</strong> on PLUCK scales the press: 1.00 x is 2 semitones at full, up to 2.40 x. The rest is the engine's (<a href="#edit-page">Plucked</a>).</p>
+
+<h3 id="plucked-koto-how-it-differs">How It Differs</h3>
+<p>The <a href="#plucked-guzheng">Guzheng</a> is its Chinese relative: more strings, steel strings, a brighter, longer-ringing body. The <a href="#plucked-harp">Harp</a> rings warmer and has no press. Choose the koto for pentatonic melodies with bends, and a dry, woody plucked tone.</p>
+
+<h3 id="plucked-koto-starting-points">Starting Points and Presets</h3>
+<p>Starting point (Plucked › Folk &amp; World): Koto. Preset: Koto (Plucked; aftertouch presses).</p>
+
+<h3 id="plucked-koto-tips">Tips</h3>
+<ul>
+  <li>Play a note, then press into it after the pluck: the bend after the attack is the koto's typical ornament.</li>
+  <li>The koto is tuned to a pentatonic mode; melodies on the black keys, or in a pentatonic scale on the white keys, sit in its idiom.</li>
+</ul>
+
+<h2 id="plucked-sitar">Sitar</h2>
+<p>The Sitar is a long-necked lute on a buzzing curved bridge, with thirteen sympathetic strings tuned to a raga and two drone strings.html">Plucked</a>.</p>
+
+<h3 id="plucked-sitar-what-it-is">What It Is</h3>
+<p>The sitar of Hindustani music has a gourd resonator, a long hollow neck with curved frets, and a wide bone bridge whose gently curved top (the jawari) lets the strings touch it as they swing. That contact gives the sitar its buzzing, singing tone, which is brightest at the pluck and mellows as the note dies. Under the main strings run the taraf, sympathetic strings tuned to the notes of the raga, and beside them the chikari, drone strings struck for rhythm. The player plucks with a wire plectrum (mizrab) and bends notes by pulling the string across the fret (meend).</p>
+<p>Tesseract plucks a long-ringing, bright string (about 9.5 s on A2 as built) that lies on a curved bridge: while the string presses on it, it sounds shorter, so the energy climbs into the upper partials and sweeps down as the note dies. Its taraf and chikari are strings of their own on the layer, driven by the bridge. The EDIT page draws its gourd on a long neck with the taraf and chikari. Its picture is the engine's; see <a href="#what-it-is">the Plucked EDIT page</a>.</p>
+
+<h3 id="plucked-sitar-controls">Its Controls</h3>
+<ul>
+  <li><strong>Jawari</strong> takes Body's place: from a clean pluck to a bright buzz. Its starting points use 50–70 %.</li>
+  <li><strong>Expression</strong> is meend: with a controller chosen (Aftertouch in the Sitar presets), a press pulls the string sideways and bends the note up by as much as 3 semitones.</li>
+  <li><strong>Glide</strong> with one voice slides between notes along the fret: the Sitar starting point sets 35 %, Sitar Taraf 40 %.</li>
+  <li><strong>Plucker</strong> high is the wire mizrab.</li>
+</ul>
+
+<h3 id="plucked-sitar-edit-page">Its EDIT Page</h3>
+<p><strong>Meend</strong> on PLUCK scales the bend (1.00 x is 3 semitones at full). The TARAF &amp; CHIKARI section, heard only on the Sitar, sets its other strings; its values are listed under <a href="#edit-taraf">TARAF &amp; CHIKARI</a> above.</p>
+<h4 id="plucked-sitar-taraf">The Taraf and Chikari</h4>
+<p>The taraf are thirteen sympathetic strings tuned to the raga's notes from middle Sa upwards; the bridge drives them, so they ring with the notes that share their pitches. A note on Sa leaves them ringing clearly after it is damped; a note outside the raga barely moves them. <strong>Tuning</strong> chooses the raga: Song takes the song's scale from Talos (Bilawal without one), or choose a thaat. <strong>Sa</strong> is the tonic: Song takes the song's key (C# without one), or choose a key.</p>
+<p>The two chikari are drone strings tuned to Sa an octave and two octaves up, struck by the plectrum as each note is plucked, as hard as <strong>Strike</strong> sets. The taraf sit a little to the right, the chikari a little to the left. Both rest once the sitar is silent, and at 0 they cost nothing.</p>
+
+<h3 id="plucked-sitar-how-it-differs">How It Differs</h3>
+<p>The <a href="#plucked-tanpura">Tanpura</a> shares the buzzing bridge but is a drone instrument without frets, taraf or meend. The <a href="strings.html#strings-sarangi">Sarangi</a> is the bowed instrument of the same music, its sympathetic strings fixed on Sa and Pa. Choose the sitar for raga melodies with slides and bends, ringing in its own sympathetic halo.</p>
+
+<h3 id="plucked-sitar-starting-points">Starting Points and Presets</h3>
+<p>Starting points: Sitar (Plucked › Folk &amp; World), and Sitar Taraf, Sitar Jhala (the chikari struck hard) and Sitar Dry (no taraf or chikari) in Plucked › World. They set the taraf, chikari and meend on the EDIT page too.</p>
+<p>Presets: Sitar (Plucked; one voice, slides, aftertouch meend, its taraf and chikari ringing) and Sitar Raga (World; one voice, slides, aftertouch meend, the taraf on the song's raga).</p>
+
+<h3 id="plucked-sitar-tips">Tips</h3>
+<ul>
+  <li>In Talos, leave Tuning and Sa at Song: the taraf follow the song's key and scale.</li>
+  <li>Outside Talos, set Sa to your tonic and choose the thaat nearest your scale (Bilawal is the major scale, Kafi the dorian, Bhairavi the phrygian).</li>
+  <li>For jhala, the fast rhythmic passage, play repeated notes with Strike high, as Sitar Jhala sets.</li>
+  <li>Pair it with a <a href="#plucked-tanpura">Tanpura</a> on another layer holding Sa and Pa.</li>
+</ul>
+
+<h2 id="plucked-tanpura">Tanpura</h2>
+<p>The Tanpura is the drone of Indian music: four long strings on a buzzing bridge, plucked in turn and left to ring.html">Plucked</a>.</p>
+
+<h3 id="plucked-tanpura-what-it-is">What It Is</h3>
+<p>The tanpura has a gourd body, a long neck without frets and four strings, usually tuned to Pa, Sa, Sa and the low Sa. It plays no melody: the player plucks its open strings over and over with the fingertip, and its curved bridge, with a thread under each string to set the buzz, makes each note bloom into a shimmering cloud of overtones that supports the singer or soloist.</p>
+<p>Tesseract plucks it with a soft fingertip on the engine's longest-ringing strings (about 12 s on A2 as built), on a curved bridge with more buzz than the sitar's. Pluck At spans from a tenth of the string to under its middle. The EDIT page draws its gourd on a long neck. Its picture is the engine's; see <a href="#what-it-is">the Plucked EDIT page</a>.</p>
+
+<h3 id="plucked-tanpura-controls">Its Controls</h3>
+<ul>
+  <li><strong>Jawari</strong> takes Body's place: the buzz's strength. Its starting point uses 70 %.</li>
+  <li><strong>Plucker</strong> low is the fingertip (20 % in its starting point).</li>
+  <li><strong>Damper</strong> is 0 in its starting point: notes ring out after key up.</li>
+  <li><strong>Expression</strong> brings in vibrato only; the tanpura has no press.</li>
+</ul>
+
+<h3 id="plucked-tanpura-edit-page">Its EDIT Page</h3>
+<p><strong>Ring</strong> and <strong>High Ring</strong> on STRING set how long the cloud lasts; the rest is the engine's (<a href="#edit-page">Plucked</a>). The TARAF section does nothing on the tanpura.</p>
+
+<h3 id="plucked-tanpura-how-it-differs">How It Differs</h3>
+<p>The <a href="#plucked-sitar">Sitar</a> shares the buzzing bridge and adds frets, meend, sympathetic and drone strings for melody. Choose the tanpura for a drone under a melody, a sitar, a sarangi or a voice.</p>
+
+<h3 id="plucked-tanpura-starting-points">Starting Points and Presets</h3>
+<p>Starting point (Plucked › Folk &amp; World): Tanpura. Preset: Tanpura Drone (Plucked).</p>
+
+<h3 id="plucked-tanpura-tips">Tips</h3>
+<ul>
+  <li>Play the drone's cycle (Pa, Sa, Sa, low Sa) slowly and evenly, or let the PLAY page's arpeggiator do it over a held chord.</li>
+  <li>Two tanpura layers a little apart in tuning, as two players often are, widen the drone.</li>
+</ul>
+
+<h2 id="plucked-oud">Oud</h2>
+<p>The Oud is a fretless lute in paired courses on a deep bowl, plucked with a narrow plectrum.html">Plucked</a>.</p>
+
+<h3 id="plucked-oud-what-it-is">What It Is</h3>
+<p>The oud of Arabic, Turkish and Persian music has a deep, rounded back of thin staves, a thin top with sound holes and few bars, a short neck with no frets, and paired courses of strings. It is played with a long, flexible plectrum, the risha. With no frets the player slides between notes and plays the scales' microtones.</p>
+<p>Tesseract plays each note on a pair of strings 2 cents apart, the second plucked a moment after the first, through a bowl body whose air resonance is weak and whose top's resonances between 400 and 800 Hz are strong: little fundamental, a warm and woody middle. Its strings ring long (about 8 s on A2 as built) and the risha is narrow. The EDIT page draws its pear-shaped body. Its picture is the engine's; see <a href="#what-it-is">the Plucked EDIT page</a>.</p>
+
+<h3 id="plucked-oud-controls">Its Controls</h3>
+<ul>
+  <li><strong>Glide</strong> with one voice gives its slides: the starting points set 25–35 %.</li>
+  <li><strong>Plucker</strong> high is the risha (Oud Risha: 85 %, plucked near the bridge); low the fingers (Oud Fingers).</li>
+  <li><strong>Expression</strong> brings in a finger vibrato; the Oud preset sets Aftertouch.</li>
+</ul>
+
+<h3 id="plucked-oud-edit-page">Its EDIT Page</h3>
+<p><strong>Course</strong> on STRING sets how far each pair is apart; <strong>Plucker (width)</strong> on PLUCK how narrow the risha is. The rest is the engine's (<a href="#edit-page">Plucked</a>).</p>
+
+<h3 id="plucked-oud-how-it-differs">How It Differs</h3>
+<p>The <a href="#plucked-lute">Lute</a>, its European descendant, has frets, a lighter bowl and a brighter tone, played with the fingers. The <a href="#plucked-mandolin">Mandolin</a> is smaller and brighter. Choose the oud for maqam melodies with slides, taqsim and warm plucked lines.</p>
+
+<h3 id="plucked-oud-starting-points">Starting Points and Presets</h3>
+<p>Starting points: Oud (Plucked › Folk &amp; World), Oud Risha and Oud Fingers (Plucked › World).</p>
+<p>Presets: Oud (Plucked) and Oud Taqsim (World; one voice with slides).</p>
+
+<h3 id="plucked-oud-tips">Tips</h3>
+<ul>
+  <li>For a taqsim, play one voice with overlapping notes so each slides to the next.</li>
+  <li>For a microtonal inflection, bend into the note with pitch bend after the pluck.</li>
+</ul>
+
+<h2 id="plucked-lute">Lute</h2>
+<p>The Lute plays paired gut courses on a light, round-backed body, plucked by the fingers.html">Plucked</a>.</p>
+
+<h3 id="plucked-lute-what-it-is">What It Is</h3>
+<p>The Renaissance and Baroque lute has a light bowl of thin ribs, a flat top with a carved rose, frets tied round the neck and paired courses of gut strings. It is played with the fingertips, and its tone is soft, intimate and short-lived, with a gentle shimmer from its paired strings.</p>
+<p>Tesseract plays each note on a pair of strings 1.5 cents apart, the second plucked a moment after the first, by a wide fingertip (Pluck At spans from a tenth of the string to near its middle). Its strings ring briefly (about 3.5 s on A2 as built) with soft highs, through a light bowl a little brighter than the oud's. The EDIT page draws its pear-shaped body. Its picture is the engine's; see <a href="#what-it-is">the Plucked EDIT page</a>.</p>
+
+<h3 id="plucked-lute-controls">Its Controls</h3>
+<ul>
+  <li><strong>Plucker</strong> low is the fingertip (25 % in its starting point).</li>
+  <li><strong>Pluck At</strong> nearer the middle gives the round, soft tone lutenists favour.</li>
+  <li><strong>Body</strong> sets the bowl's share.</li>
+</ul>
+
+<h3 id="plucked-lute-edit-page">Its EDIT Page</h3>
+<p><strong>Course</strong> on STRING sets the pairs' shimmer; <strong>High Ring</strong> how quickly the gut's highs fade. The rest is the engine's (<a href="#edit-page">Plucked</a>).</p>
+
+<h3 id="plucked-lute-how-it-differs">How It Differs</h3>
+<p>The <a href="#plucked-oud">Oud</a> is fretless, deeper and played with a plectrum. The <a href="#plucked-nylon-guitar">Nylon Guitar</a> has single strings and a larger box. The <a href="#plucked-harpsichord">Harpsichord</a> is the keyboard of the same era. Choose the lute for early music, gentle accompaniment and quiet plucked textures.</p>
+
+<h3 id="plucked-lute-starting-points">Starting Points and Presets</h3>
+<p>Starting point (Plucked › Folk &amp; World): Lute. Preset: Lute (Plucked).</p>
+
+<h3 id="plucked-lute-tips">Tips</h3>
+<ul>
+  <li>Play its chords slightly broken, low to high, through the PLAY page's Strum with a short time.</li>
+  <li>A small room reverb suits it: its short notes need a little space to bloom.</li>
+</ul>
+
+<h2 id="plucked-ukulele">Ukulele</h2>
+<p>The Ukulele is a small four-string guitar on a little box: light, short and sweet.html">Plucked</a>.</p>
+
+<h3 id="plucked-ukulele-what-it-is">What It Is</h3>
+<p>The ukulele has four nylon strings on a small guitar-shaped body. Its small box puts its air resonance high, so it has little bass, and its strings ring briefly: a light, bright, friendly tone for strummed chords and simple melodies.</p>
+<p>Tesseract plucks soft-topped strings with a fingertip through a small box whose air resonance lies near 220 Hz and the top's near 380 Hz. Its strings ring about 2.8 s on A2 as built, their highs dying fast. Pluck At spans from near the bridge to the middle. The EDIT page draws the guitar's waisted body, smaller. Its picture is the engine's; see <a href="#what-it-is">the Plucked EDIT page</a>.</p>
+
+<h3 id="plucked-ukulele-controls">Its Controls</h3>
+<ul>
+  <li><strong>Plucker</strong> low is the fingertip or thumb (30 % in its starting point).</li>
+  <li><strong>Pluck At</strong> nearer the middle (45 % in its starting point) gives its sweet, rounded tone.</li>
+  <li><strong>Body</strong> sets the small box's share.</li>
+</ul>
+
+<h3 id="plucked-ukulele-edit-page">Its EDIT Page</h3>
+<p>The values are the engine's (<a href="#edit-page">Plucked</a>). <strong>Ring</strong> lengthens its short notes.</p>
+
+<h3 id="plucked-ukulele-how-it-differs">How It Differs</h3>
+<p>The <a href="#plucked-nylon-guitar">Nylon Guitar</a> is larger, deeper and longer-ringing. The <a href="#plucked-mandolin">Mandolin</a> is as small but brighter, with steel pairs and a pick. Choose the ukulele for light strummed chords and a playful plucked melody.</p>
+
+<h3 id="plucked-ukulele-starting-points">Starting Points and Presets</h3>
+<p>Starting point (Plucked › Folk &amp; World): Ukulele. Preset: Ukulele (Plucked).</p>
+
+<h3 id="plucked-ukulele-tips">Tips</h3>
+<ul>
+  <li>Play chords in the octave around C4 to C5, where the instrument sits; low notes have no body under them.</li>
+  <li>Strum through the PLAY page's Strum with alternating directions for a strummed accompaniment.</li>
+</ul>
+
+<h2 id="plucked-guzheng">Guzheng</h2>
+<p>The Guzheng is a long Chinese zither with movable bridges, plucked near the bridge with picks; a press bends its notes up.html">Plucked</a>.</p>
+
+<h3 id="plucked-guzheng-what-it-is">What It Is</h3>
+<p>The guzheng is about 1.6 metres long, with 21 strings, steel wound in nylon, each over its own movable bridge on an arched paulownia box with sound holes beneath. The right hand plucks near the bridge with tortoiseshell picks taped to the fingertips; the left hand presses the strings beyond the bridges for bends of up to two semitones and for vibrato. Its sweeping glissandos across the strings are its signature.</p>
+<p>Tesseract plucks it with narrow picks near the bridge (Pluck At spans from very near it to a quarter of the string), on strings that ring long and bright (about 6 s on A2 as built), through a body with the koto's low resonances and a brighter band reaching 6.5 kHz. With an Expression controller, a press bends the note up by as much as 2 semitones. The EDIT page draws its 21 strings and movable bridges. Its picture is the engine's; see <a href="#what-it-is">the Plucked EDIT page</a>.</p>
+
+<h3 id="plucked-guzheng-controls">Its Controls</h3>
+<ul>
+  <li><strong>Expression</strong> is the press: at Aftertouch (as Guzheng Rain sets) pressing a held key bends it up.</li>
+  <li><strong>Plucker</strong> high is the pick (75 % in the Guzheng starting point; Guzheng Soft uses 40 % and plucks further from the bridge).</li>
+  <li><strong>Damper</strong> is light in its starting points, so glissandos ring together.</li>
+</ul>
+
+<h3 id="plucked-guzheng-edit-page">Its EDIT Page</h3>
+<p><strong>Meend</strong> on PLUCK scales the press (1.00 x is 2 semitones at full). The rest is the engine's (<a href="#edit-page">Plucked</a>).</p>
+
+<h3 id="plucked-guzheng-how-it-differs">How It Differs</h3>
+<p>The <a href="#plucked-koto">Koto</a> is its Japanese relative: fewer strings, a drier, woodier tone and shorter ring. The <a href="harp.html#harp-concert-harp">Concert Harp</a> sweeps glissandos too, plucked by fingers in the middle of its strings. Choose the guzheng for bright pentatonic glissandos, rippling patterns and bent melodies.</p>
+
+<h3 id="plucked-guzheng-starting-points">Starting Points and Presets</h3>
+<p>Starting points (Plucked › World): Guzheng and Guzheng Soft.</p>
+<p>Preset: Guzheng Rain (World; many voices, aftertouch presses).</p>
+
+<h3 id="plucked-guzheng-tips">Tips</h3>
+<ul>
+  <li>The instrument's strings are tuned to a pentatonic scale: sweep the black keys for a glissando in that mode.</li>
+  <li>Many voices let a glissando's notes ring on together, as Guzheng Rain's 24 do.</li>
+</ul>
+
+<h2 id="how-it-differs">How It Differs</h2>
+<ul>
+  <li><a href="physical-string.html">Physical String</a> is a bare string with two knobs; Plucked adds the string's two motions, stiffness, courses, the plucker's width and a body or pickup.</li>
+  <li><a href="harp.html">Harp &amp; Dulcimer</a> models a harpist's finger in contact with the string, the harp's pedals and every other string ringing along; Plucked's Harp is lighter and plays like the other plucked instruments.</li>
+  <li>The Strings engine's <a href="strings.html#pizzicato-knobs">pizzicato</a> plucks a violin, viola, cello or double bass.</li>
+</ul>
+<h3 id="limits">Limits</h3>
+<ul>
+  <li>A strummed chord is not one gesture: each note starts as played (the PLAY page's Strum or an arpeggiator spreads them; see <a href="play-page.html">The PLAY Page</a>).</li>
+  <li>A key plucked again takes a new voice; it does not re-pluck the same string.</li>
+  <li>There are no natural harmonics, and no bends but pitch bend and the press of the koto, guzheng and sitar.</li>
+  <li>The body's resonances are fixed per instrument.</li>
+</ul>
+
+<h2 id="starting-points">Starting Points and Presets</h2>
+<h3 id="engine-menu">In the Engine Menu</h3>
+<p>The engine menu's <strong>Plucked</strong> submenu starts with <strong>Plucked (as set)</strong>, which chooses the engine and keeps its settings as they are, then lists its starting points under these headings:</p>
+<p>The Plucked submenu of the engine menu lists these. Each sets the instrument, the playing and the amp envelope out of the strings' way; the World ones set EDIT page values too (the taraf, meend).</p>
+<table>
+  <thead><tr><th>Category</th><th>Starting points</th></tr></thead>
+  <tbody>
+    <tr><td>Guitars</td><td>Nylon Fingers, Nylon Sul Tasto, Steel Pick, Steel Fingers, Twelve String, Bottleneck Slide</td></tr>
+    <tr><td>Electric &amp; Bass</td><td>Neck Pickup, Bridge Pickup, Humbucker Jazz, Palm Mute Chug, Finger Bass, Pick Bass, Muted Bass</td></tr>
+    <tr><td>Harp &amp; Harpsichord</td><td>Harp, Harp Near the Board, Harpsichord 8', Harpsichord Lute Stop</td></tr>
+    <tr><td>Folk &amp; World</td><td>Mandolin, Banjo, Koto, Sitar, Tanpura, Oud, Lute, Ukulele</td></tr>
+    <tr><td>World</td><td>Sitar Taraf, Sitar Jhala, Sitar Dry, Oud Risha, Oud Fingers, Guzheng, Guzheng Soft</td></tr>
+  </tbody>
+</table>
+<p>The Plucked category of presets holds Classical Guitar, Steel Strings, Fingerstyle Steel, Twelve String, Clean Electric, Jazz Box, Palm Muted, Slide Guitar, Fingered Bass, Picked Bass, Fretless Bass, Concert Harp, Harpsichord, Mandolin, Banjo, Koto, Sitar, Tanpura Drone, Oud, Lute, Ukulele and Doubled Harp. Strummed Nylon is in the Play category; Sitar Raga, Oud Taqsim and Guzheng Rain in World. Each instrument's section names its own.</p>
+
+<h2 id="tips">Tips</h2>
+<ul>
+  <li>For a guitar part, play chords through the PLAY page's Strum (as Strummed Nylon does) so the notes fall one after another.</li>
+  <li>Mute (the palm) with a short Decay and a hard Plucker gives the chug of a muted rhythm part on any instrument, not only the guitars.</li>
+  <li>A slide guitar is one voice, Glide around 45 % and Noise up for the squeak, as Bottleneck Slide sets.</li>
+  <li>Doubling a harp or guitar with Players at 2 and Tuning near 30 % widens it without the shimmer of a twelve-string.</li>
+</ul>

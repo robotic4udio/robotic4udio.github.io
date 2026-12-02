@@ -1,0 +1,43 @@
+<p class="modelled-on">Modelled on Atari POKEY</p>
+<p class="modelled">Atari and POKEY are trademarks of their respective owners. They are used only to identify the chip studied; Robotic Audio is not affiliated with, sponsored or endorsed by them.</p>
+<p class="lead">The POKEY chip type plays the sound chip of a line of 8-bit home computers and arcade boards from the late 1970s on: tones passed through polynomial counters, from a pure square to buzzes, engine rumbles and noise, in tune at 16 bits and rough at 8. The controls shared by every chip are on <a href="chip.html">The Chip Engine</a>.</p>
+
+<h2 id="what-it-is">What It Is</h2>
+<p>The POKEY had four channels, each a counter dividing a base clock, with a volume of 16 steps. Its character came from its "distortions": instead of toggling cleanly, a channel's output could take its next value from one of the chip's polynomial counters, shift registers of 4, 5, 9 and 17 bits. The result ranges from buzzing, pitched patterns to engine sounds and hiss. At 8-bit resolution its scale is coarse and out of tune; two channels joined to 16 bits play in tune.</p>
+<p>Tesseract computes the divider at the chosen base clock, the polynomial counters at the machine's clock, and the output flip-flop as the chip did, with its ticks band-limited.</p>
+<p>See the <a href="chip.html#what-it-is">Chip engine's picture</a> and <a href="chip.html#edit-page">its EDIT CHIP page</a>.</p>
+
+<h2 id="controls">Its Controls</h2>
+<p>On the POKEY, the layer's Position is <strong>Distortion</strong>; Shape does nothing and is greyed:</p>
+<dl class="params">
+<dt>Distortion (Position)</dt><dd>Steps through the distortions either side of the one set; at 50 % the one set plays. On the matrix, it switches distortions as a modulator moves.</dd>
+</dl>
+<p>The <strong>POKEY CHANNEL</strong> card:</p>
+<dl class="params">
+<dt>DISTORTION</dt><dd>What the polynomial counters do to the tone. Pure is a square; Buzz and the 5s chop it into rough, pitched patterns (the 8-bit basses); the Noises hiss at the note's rate. <span class="range">Pure, Buzz, Buzz 5, Square 5, Noise, Noise 5, Noise 9</span></dd>
+<dt>RESOLUTION</dt><dd>16-bit (two channels joined) plays in tune everywhere. The 8-bit ones are the chip's rough, out-of-tune scale on a 64 kHz or 15 kHz base clock, and can't reach low notes. <span class="range">16-bit, 8-bit 64k, 8-bit 15k</span></dd>
+</dl>
+<p>The macros' fourth lane is <strong>DISTORTION</strong>: the distortion step by step, for a drum's noisy attack and pitched tail.</p>
+
+<h2 id="edit-page">Its EDIT Page</h2>
+<p>The POKEY has no envelope or filter of its own: the VOLUME macro and the layer's envelopes shape it. With <strong>CHIP LIMITS</strong> on, the 16-bit resolution plays the chip's own pitches, a little out of tune; the 8-bit ones are coarser still (<a href="chip.html#machine">MACHINE</a>).</p>
+
+<h2 id="how-it-differs">How It Differs</h2>
+<p>The POKEY's Buzz distortions give pitched grit that no other chip type has: the <a href="chip-ay-3-8910.html">AY</a> ANDs noise into a square, the <a href="chip-nes-2a03.html">NES</a> has a short noise mode, but neither turns the tone itself into a rhythmic buzz. Choose the POKEY for gritty basses, engine sounds, metallic hits and out-of-tune leads.</p>
+
+<h2 id="starting-points">Starting Points and Presets</h2>
+<p>The POKEY group of the starting points (12), each + AMP ENV:</p>
+<ul>
+<li>Basses: POKEY Pure Bass, POKEY Buzz Bass (Buzz 5), POKEY Engine Bass (Buzz).</li>
+<li>Leads: POKEY Pure Lead, POKEY Buzz Lead, POKEY Square 5 Lead.</li>
+<li>Arpeggios: POKEY Major Arp, POKEY Buzz Arp.</li>
+<li>Drums and effects: POKEY Kick, POKEY Snare (Noise), POKEY Metal Hit (Noise 5), POKEY Laser.</li>
+</ul>
+<p>No factory preset of the Chip category uses the POKEY.</p>
+
+<h2 id="tips">Tips</h2>
+<ul>
+<li>Load POKEY Buzz Bass and turn Position slowly: it steps through the neighbouring distortions, a quick way to hear them all on one note.</li>
+<li>Set RESOLUTION to 8-bit 64k on a lead for the chip's out-of-tune scale; keep 16-bit for basses, which the 8-bit clocks can't reach.</li>
+<li>Route an LFO to Position for a sound that switches between distortions in time.</li>
+</ul>

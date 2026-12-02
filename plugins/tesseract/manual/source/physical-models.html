@@ -1,0 +1,143 @@
+<p class="lead">The physical models are engines that compute an instrument from its parts: a hammer and a string, a reed and a bore, a bow and a body. This page describes what they share: where to find them, how the layer page shows them, the EDIT page every model opens, its curves across the keys, its ENSEMBLE card and how its values reach the matrix.</p>
+
+<h2 id="what">What a Physical Model Is</h2>
+<p>A physical model makes no recording and reads no wavetable. It works out, sample by sample, what the instrument's parts do: a hammer's felt pressing into a string, a lip buzzing against the air in a tube, a bow sticking and slipping on a string, a reed swinging through its slot. The sound comes from those parts and how hard and where they are played.</p>
+<p>So a model answers to playing as an instrument does. Velocity sets how hard the hammer, mallet or plucker meets the instrument, and a louder note is brighter as well as louder. Wind, brass, bowed and reed models take a continuous push (breath, bow or bellows) from the <strong>Expression</strong> menu, and several models read the sustain and other pedals. Each model's page says what it reads.</p>
+<p>Every model plays on a layer like any other engine: through the layer's filters, envelopes, inserts and sends. See <a href="layers.html">The Four Layers</a> and <a href="signal-flow.html">How Tesseract Makes Sound</a>. A layer that is silent costs nothing: a model rests once its sound has died.</p>
+
+<h2 id="models">The Models</h2>
+<p>The <strong>Physical</strong> group of the engine menu holds these engines, in the menu's order. An engine with an instrument menu describes each of its instruments in a section of its own on the engine's page.</p>
+<table>
+  <thead><tr><th>Engine</th><th>Instruments</th><th>Character</th></tr></thead>
+  <tbody>
+    <tr><td><a href="brass.html">Brass</a></td><td>9</td><td>Trumpets, horns, trombones, tubas and their kin, blown by lips, with mutes.</td></tr>
+    <tr><td><a href="choir.html">Choir</a></td><td>5</td><td>Sung voices on vowels, a soloist to sixteen singers a note.</td></tr>
+    <tr><td><a href="drum-model.html">Drum Model</a></td><td>29</td><td>One drum, bar, plate, cymbal or shaker, struck and left to ring.</td></tr>
+    <tr><td><a href="electric-keys.html">Electric Keys</a></td><td>2</td><td>The Reed Piano and the Clavi, each through its own electronics.</td></tr>
+    <tr><td><a href="electric-piano.html">Electric Piano</a></td><td>1</td><td>A compact tine piano with two knobs, Tone and Knock, and no EDIT page.</td></tr>
+    <tr><td><a href="free-reeds.html">Free Reeds</a></td><td>7</td><td>Accordion, harmonium, melodica, harmonica and their kin, played by bellows or breath.</td></tr>
+    <tr><td><a href="harp.html">Harp &amp; Dulcimer</a></td><td>4</td><td>Harps plucked by fingertips and dulcimers struck by hammers.</td></tr>
+    <tr><td><a href="mallets.html">Mallets</a></td><td>12</td><td>Tuned bars, tubes, pans and tines struck by mallets: marimba to music box.</td></tr>
+    <tr><td><a href="objects.html">Objects</a></td><td>8</td><td>Bowed and rubbed things: glasses, bowls, a saw, a cymbal, a waterphone.</td></tr>
+    <tr><td><a href="organ.html">Organ</a></td><td>1</td><td>A tonewheel organ with drawbars, percussion, scanner vibrato and its preamp.</td></tr>
+    <tr><td><a href="percussion.html">Percussion</a></td><td>19</td><td>Orchestral percussion with rolls and articulations: timpani, drums, cymbals, gongs.</td></tr>
+    <tr><td><a href="physical-string.html">Physical String</a></td><td>1</td><td>A single struck or plucked string with two knobs and no EDIT page.</td></tr>
+    <tr><td><a href="piano.html">Piano</a></td><td>1</td><td>A concert grand, voiced key by key, with three pedals.</td></tr>
+    <tr><td><a href="plucked.html">Plucked</a></td><td>16</td><td>Guitars, lutes, harpsichord, sitar, koto and other plucked strings.</td></tr>
+    <tr><td><a href="tine-piano.html">Tine Piano</a></td><td>1</td><td>The tine electric piano in full: hammer, tine, tone bar, pickup, damper.</td></tr>
+    <tr><td><a href="strings.html">Strings</a></td><td>6</td><td>Bowed strings, arco and pizzicato: violin to double bass, erhu and sarangi.</td></tr>
+    <tr><td><a href="woodwinds.html">Woodwinds</a></td><td>16</td><td>Clarinets, oboe, saxophones, flutes, recorder and the world's flutes and reeds.</td></tr>
+  </tbody>
+</table>
+<p>Instruments from outside the orchestra play in the engine whose physics fits them: the duduk, shakuhachi, ney and bansuri in Woodwinds, the erhu and sarangi in Strings, the sitar, tanpura, oud, koto and guzheng in Plucked. Each has its section on its engine's page.</p>
+<p>The circuits and machines of the <strong>Analog</strong> group are models too, of electronics rather than acoustics, and open the same EDIT page. See <a href="analog-models.html">The Analog Models</a>.</p>
+
+<h2 id="engine-menu">Choosing a Model</h2>
+<p>Click the engine menu in the <strong>ENGINE</strong> card's title and open <strong>Physical</strong>. Each model with starting points is a submenu of its own (<strong>Drum Model</strong>, which has none, is chosen directly):</p>
+<ul>
+  <li>The first item, the model's name followed by <strong>(as set)</strong>, switches the layer to the model and keeps whatever the layer last had for it.</li>
+  <li>Below it come the model's <strong>starting points</strong>, under headings by category (for Woodwinds: Clarinets, Oboe, Saxophones, Flutes and World). Choosing one switches the layer to the model and loads that instrument's settings: its own menus and knobs, and its voicing.</li>
+  <li>Starting points you saved yourself are listed under <strong>Yours</strong>.</li>
+</ul>
+<p>A tick marks the model the layer plays and the starting point it was loaded from. A starting point sets the layer's oscillator part only: its filters, envelopes and effects stay as they are. See <a href="engines.html">Choosing an Engine</a> for the engine menu as a whole.</p>
+<p>The same starting points are in the browser under <strong>Sources › Physical</strong>, a folder per model and a folder per category inside it. Drop one on a layer's tab or page to load it there. The browser's presets also have a <strong>Physical</strong> view, a folder per model with the factory presets that play only that model. See <a href="browser.html">The Browser</a>.</p>
+
+<h2 id="layer-page">A Model on the Layer Page</h2>
+<p>When a layer plays a model, the <strong>ENGINE</strong> card changes with it:</p>
+<ul>
+  <li>The model's own menus follow the engine menu in the card's title: the instrument, and on some models an articulation, a mute or an <strong>Expression</strong> source.</li>
+  <li><strong>EDIT</strong>, at the right end of the title, opens the model's EDIT page. Physical String and Electric Piano have none.</li>
+  <li><strong>Position</strong> and <strong>Shape</strong> take the model's own names: where the hammer strikes and how hard its felt is, where the bow meets the string and how hard it presses. Their tooltips say what they do on the model playing.</li>
+  <li>The second row holds the model's front controls: its decay, damper, vibrato, glide and the like. Controls a model does not use (the oscillators' Unison, Drive or Wave) are hidden.</li>
+</ul>
+
+<h3 id="drawing">The Instrument Drawing</h3>
+<p>On most models the display shows a drawing of the instrument in place of a waveform: the piano's keys and strings, the organ's console, the bars of a marimba, a choir's singers. It plays along: the keys that sound light up, and a pedal or the mod wheel moves as you play it. The drawing also follows the knobs, including what the matrix does to them, so a modulated hammer or bow moves on the screen as it moves in the sound.</p>
+<p>Double-click the drawing to open the EDIT page. The layer's tab at the top of the page shows the same instrument as a small silhouette. The drawing redraws only when something it shows changes, and not at all while the layer is silent.</p>
+
+<h2 id="edit-page">The EDIT Page</h2>
+<p>Every model has two levels of control. The layer page holds what a player changes: how hard, where, how long. The EDIT page holds what a technician sets inside the instrument: the voicing. On a piano that is the hammers, strings, tuning, dampers, soundboard and lid; on a woodwind the reed, the bore and the keys; on an organ its wheels and contacts. These values are the model's <strong>voicing</strong>.</p>
+<p>Click <strong>EDIT</strong> in the <strong>ENGINE</strong> card's title, or double-click the display, to open it. The page covers the layer's page and has three cards.</p>
+
+<h3 id="edit-title">The Title Row</h3>
+<p>The page's title names the model and the layer, for example <strong>ORGAN / LAYER A</strong>. Three keys sit at its right:</p>
+<dl class="params">
+  <dt>SNAPSHOTS</dt><dd>A menu of voicings to start from, each a variant of the instrument (a brighter hammer set, an older reed, a damper adjusted for a different room). A snapshot sets the voicing alone: the knobs on the layer's page stay as they are.</dd>
+  <dt>RESET</dt><dd>The instrument as built: every value and every curve of the voicing back to its own setting.</dd>
+  <dt>DONE</dt><dd>Closes the page and returns to the layer's page.</dd>
+</dl>
+
+<h3 id="instrument-card">The Instrument Card</h3>
+<p>The large card on the left draws the instrument, titled after what it shows (for the organ, <strong>THE CONSOLE</strong>). Its parts are the voicing's sections. Move the mouse over a part to see what it holds in the tooltip strip; click it to show that section in the card on the right. The part shown is marked in the drawing.</p>
+<p>The drawing plays as the display on the layer's page does: keys light as they sound, and values change it as you set them.</p>
+
+<h3 id="section-card">The Section Card</h3>
+<p>The card on the right shows one section of the voicing at a time. Its tabs along the top choose the section, as a click on the drawing does. A section holds, from the top:</p>
+<ul>
+  <li>Menus, each with its name at the left: choices such as a temperament, a material or a seating layout.</li>
+  <li>Knobs, three to a row (four in a section with many): the section's values. Each knob shows its value in the model's units, and its tooltip says what it does.</li>
+</ul>
+<p>Some of a section's knobs are the layer's own front controls, shown here beside the values they belong with: the organ's <strong>Preamp</strong> in its preamp section, a woodwind's <strong>Breath</strong> and <strong>Tongue</strong> in its breath section. Turning them here or on the layer's page is the same thing.</p>
+<p>Every value takes a typed value, as every knob in Tesseract does: click it, type, press <kbd>Return</kbd>. See <a href="controls.html">Controls, Typed Values and Tooltips</a>.</p>
+
+<h3 id="following">The Page Follows the Layer</h3>
+<p>If the layer's engine changes while the page is open (a preset loads, you pick another engine, the AI changes it), the page follows. Another model opens its own EDIT page in this one's place; an engine with no EDIT page closes it.</p>
+
+<h2 id="across-the-keys">ACROSS THE KEYS</h2>
+<p>An instrument is not the same on every key. A piano's hammers are harder in the treble; a marimba's bars ring longer in the bass; a woodwind's reed speaks differently across its range. The <strong>ACROSS THE KEYS</strong> card at the bottom of the EDIT page sets a value key by key.</p>
+<p>The card is folded at first, showing its title bar alone, so the drawing and section cards have the room. <strong>SHOW</strong> in its title opens it; <strong>HIDE</strong> folds it again. Your choice holds for every EDIT page until the plugin is closed; it is not saved with presets.</p>
+<p>Open, the card shows:</p>
+<dl class="params">
+  <dt>Curve tabs</dt><dd>In the title row: the values this model sets across the keys, one tab each. The line under the title names the one shown and says what it does.</dd>
+  <dt>The curve</dt><dd>A line over the 88 keys, from A0 at the left to C8 at the right, in the curve's own unit (decibels, cents, octaves...). It moves the instrument's own key-by-key values up or down: flat leaves every key as built. Drag across the curve to draw it: it moves with a soft brush, so neighbouring keys follow smoothly. Double-click to flatten it.</dd>
+  <dt>The keys</dt><dd>A thin strip under the curve, read as a ruler. The key under the mouse is lit, and so are the keys sounding on the layer.</dd>
+  <dt>SHAPES</dt><dd>Sets the curve from a shape: <strong>Flat</strong>, <strong>Rising</strong> (more towards the treble), <strong>Falling</strong> (more towards the bass), <strong>Middle</strong> (more in the middle of the keyboard) or <strong>Ends</strong> (more at both ends). A shape moves the value by a quarter of its range; draw on it afterwards to refine it.</dd>
+</dl>
+<p>A model without curves has no <strong>ACROSS THE KEYS</strong> card.</p>
+
+<h2 id="ensemble">Sections, Doublings and the ENSEMBLE Card</h2>
+<p>Several models can play more than one instrument on each note: a section of violins, a horn section, a flute choir, a doubled marimba, two pianos. Each player is a model of its own, with its own pitch, its own moment to come in, its own vibrato, its own place in the stereo field and a little of its own way of playing. Renders repeat exactly: the same notes played the same way give the same section.</p>
+<p>On these models the layer's <strong>Unison</strong>, <strong>Detune</strong> and <strong>Spread</strong> knobs become the section's:</p>
+<dl class="params">
+  <dt>Players</dt><dd>How many play each note. At 1 the model is the instrument as built, a soloist. <span class="range">1 to the model's most (see below)</span></dd>
+  <dt>Tuning</dt><dd>The intonation: how far apart the players' pitches are. On the section instruments each player also drifts slowly round their own pitch; doubled instruments are tuned once and stay there.</dd>
+  <dt>Seating</dt><dd>How wide the players sit across the stereo field. The section keeps the same loudness at any width and size.</dd>
+</dl>
+<p>On the Choir these are <strong>Singers</strong>, <strong>Tuning</strong> and <strong>Seating</strong>; see <a href="choir.html">Choir</a>.</p>
+<table>
+  <thead><tr><th>Model</th><th>Most players a note</th><th>Played as</th></tr></thead>
+  <tbody>
+    <tr><td>Brass, Woodwinds, Strings</td><td>8</td><td>A section, each player drifting round their own pitch</td></tr>
+    <tr><td>Objects</td><td>6</td><td>A set of objects: glasses, bowls</td></tr>
+    <tr><td>Mallets, Plucked, Harp &amp; Dulcimer</td><td>4</td><td>Doubled instruments</td></tr>
+    <tr><td>Electric Keys, Free Reeds</td><td>3</td><td>Doubled instruments</td></tr>
+    <tr><td>Piano</td><td>2</td><td>A second piano</td></tr>
+    <tr><td>Choir</td><td>16</td><td>Singers</td></tr>
+  </tbody>
+</table>
+<p>The first player is the lead: in tune, on time and played as set. The others gather round them. Each extra player costs about as much as another voice of the model; a player rests once their sound has died.</p>
+
+<h3 id="ensemble-card">The ENSEMBLE Card</h3>
+<p>These models' EDIT pages end with an <strong>ENSEMBLE</strong> section, which holds <strong>Players</strong>, <strong>Intonation</strong> and <strong>Seating</strong> (the layer's three knobs) and four values of its own:</p>
+<dl class="params">
+  <dt>Looseness</dt><dd>How far apart the players come in. Most come in near the lead; a few come later. At 0 they all start together. <span class="range">0–100 %</span></dd>
+  <dt>Vibrato Sync</dt><dd>At 0 each player has their own vibrato rate and phase; at 100 % they all vibrate together. <span class="range">0–100 %</span></dd>
+  <dt>Variation</dt><dd>How different each player's own way of playing is: their embouchure, bow, reed or strike, as the model defines it. <span class="range">0–100 %</span></dd>
+  <dt>Seating</dt><dd>The layout across the stereo field: <strong>Even</strong>, <strong>Centre Out</strong>, <strong>Left Side</strong>, <strong>Right Side</strong> or <strong>Back Row</strong> (narrower and further away). The layer's <strong>Seating</strong> knob sets how wide the layout is.</dd>
+</dl>
+<p>The Piano has no ENSEMBLE card: its second piano comes in a little apart from the first and is struck a little differently, at fixed settings.</p>
+
+<h2 id="voicing-saved">How a Voicing Is Kept</h2>
+<p>A layer's voicing is part of its state. It is saved with the session, with every preset and with a starting point you save, and a preset or starting point brings its own voicing with it. Each layer keeps a voicing for each model, so switching a layer from Woodwinds to Brass and back finds the woodwind as you left it.</p>
+<p>The EDIT page's values are not host parameters: a host cannot automate them. Move them with the matrix instead (below). Changes on the page can be undone; see <a href="undo.html">Undo</a>.</p>
+
+<h2 id="voicing-modulation">Voicing Values on the Matrix</h2>
+<p>Every knob on an EDIT page is a modulation destination. Right-click it to route a source to it, as on any knob (see <a href="matrix.html">The Matrix and Right-Click Routing</a>); a ring round the knob shows how far the newest note's modulation reaches. In the matrix's destination menu the values are under <strong>Layer A › Piano › Lid</strong> and so on, named like <strong>A Piano Lid</strong>.</p>
+<ul>
+  <li>A route at 100 % moves the value across its whole range.</li>
+  <li>Values a model reads only as a note starts (a hammer's felt, a plucker's hardness) take each note's own modulation: velocity, key and random sources give each note its own instrument.</li>
+  <li>Values the model reads continuously follow the modulation as the note plays.</li>
+  <li>Menus, switches and the curves across the keys are not destinations.</li>
+  <li>A route names its model. While the layer plays another engine it waits, shown as off in the matrix, and it works again when the layer returns to the model.</li>
+</ul>
+<p>The models' own front controls (Decay, Damper, Vibrato, Glide, the Organ's Preamp and the like) are destinations too, under the layer's <strong>Instrument</strong> group and the model's own. Players is not: it is a count. A macro reaches a voicing value through the matrix as well; see <a href="morph-macros.html">Morph and Macros</a>.</p>

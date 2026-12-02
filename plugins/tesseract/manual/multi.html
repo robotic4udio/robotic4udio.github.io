@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Multis · Tesseract User Manual</title>
+<link rel="stylesheet" href="manual.css">
+</head>
+<body>
+<header class="topbar">
+  <button class="menu" aria-label="Contents">☰</button>
+  <a class="brand" href="index.html"><svg class="mark" viewBox="0 0 153.33 100" aria-hidden="true"><defs><linearGradient id="ra-mark" x1="0" y1="0" x2="1" y2="0.09"><stop offset="0" style="stop-color:var(--mark-from,#ff3b0a)"/><stop offset="1" style="stop-color:var(--mark-to,#ffb23e)"/></linearGradient></defs><path fill="url(#ra-mark)" fill-rule="evenodd" d="M0 50L0 0L34.55 0C71.85 0 71.3 -0.02 75.69 1.48C81.41 3.43 85.99 6.97 89.8 12.36C90.88 13.89 93.34 17.33 95.28 20C101.56 28.67 124.77 60.64 126.25 62.64C127.04 63.71 128.99 66.4 130.6 68.61C132.21 70.83 137.98 78.74 143.43 86.2C148.88 93.66 153.33 99.82 153.33 99.89C153.33 99.95 133.18 99.97 108.54 99.93L63.75 99.86L61.1 98.56C56.36 96.24 56.3 96.18 31.86 70.02C23.41 60.97 23.19 60.62 23.19 55.97C23.19 53.06 23.24 52.81 24.12 51.03C25.71 47.79 28.53 45.52 32.09 44.59C33.47 44.23 36.3 44.17 50.13 44.16C68.18 44.16 68.75 44.11 71.97 42.49C74.42 41.25 76.87 38.73 78.15 36.11C82.26 27.75 77.44 17.6 68.47 15.7C66.84 15.35 62.45 15.29 40.9 15.28L15.28 15.28L15.28 57.64L15.28 100L7.64 100L0 100L0 50ZM123.89 85.97C123.89 85.86 116.91 76.19 108.75 65C106.82 62.36 103.07 57.17 97.4 49.31C95.31 46.4 93.31 43.66 92.96 43.2L92.32 42.38L91.43 44.04C88.58 49.37 83.12 54.37 77.63 56.65C72.85 58.64 72.42 58.7 60 58.87C51.79 58.99 48.59 59.12 48.15 59.37C46.04 60.58 46.1 61.85 48.4 64.4C53.32 69.86 67.88 84.71 68.7 85.1C69.22 85.34 69.94 85.66 70.31 85.81C70.99 86.08 123.89 86.24 123.89 85.97Z"/></svg><span class="words"><span class="ra">ROBOTIC AUDIO</span><span class="product">Tesseract</span></span><span class="doc">User Manual</span></a>
+  <div class="search"><input id="search" type="search" placeholder="Search the manual" autocomplete="off" spellcheck="false" aria-label="Search the manual"><kbd>/</kbd><div class="results" hidden></div></div>
+</header>
+<div class="layout">
+<nav class="sidebar" aria-label="Contents"><ol class="chapters"><li class="chapter"><button class="chapter-title" aria-expanded="false"><span class="num">1</span>Introduction</button><ol class="pages"><li><a href="index.html">Welcome to Tesseract</a></li><li><a href="conventions.html">About This Manual</a></li></ol></li><li class="chapter"><button class="chapter-title" aria-expanded="false"><span class="num">2</span>Getting Started</button><ol class="pages"><li><a href="install.html">Installing Tesseract</a></li><li><a href="licence.html">Licence, Trial and Updates</a></li><li><a href="first-sound.html">A First Sound</a></li><li><a href="signal-flow.html">How Tesseract Makes Sound</a></li></ol></li><li class="chapter"><button class="chapter-title" aria-expanded="false"><span class="num">3</span>The Window</button><ol class="pages"><li><a href="window-overview.html">The Window and Its Pages</a></li><li><a href="header-menu.html">The Header and Its Menu</a></li><li><a href="looks.html">Looks and Zoom</a></li><li><a href="controls.html">Controls, Typed Values and Tooltips</a></li><li><a href="browser.html">The Browser</a></li><li><a href="presets.html">Presets and Searching</a></li><li><a href="undo.html">Undo</a></li></ol></li><li class="chapter"><button class="chapter-title" aria-expanded="false"><span class="num">4</span>SYNTH</button><ol class="pages"><li><a href="layers.html">The Four Layers</a></li><li><a href="engines.html">Choosing an Engine</a></li><li><a href="oscillator.html">The ENGINE Card</a></li><li><a href="sample-map.html">The Sample Map Editor</a></li><li><a href="sampler-playback.html">Slices, Loops and Scrub</a></li><li><a href="auto-sampler.html">Auto-Sampling and One-Shot Instruments</a></li><li><a href="filters.html">Filters</a></li><li><a href="envelopes.html">Envelopes and the Low-Pass Gate</a></li><li><a href="layer-mix.html">MIX, RANGE and OUTPUT</a></li><li><a href="cross-modulation.html">Cross-Modulation and Series Routing</a></li><li><a href="resample.html">Resampling</a></li></ol></li><li class="chapter"><button class="chapter-title" aria-expanded="false"><span class="num">5</span>Synthesis</button><ol class="pages"><li><a href="synthesis-engines.html">The Synthesis Engines</a></li><li><a href="additive.html">Additive</a></li><li><a href="chaos.html">Chaos</a></li><li><a href="drum-machine.html">Drum Machine</a></li><li><a href="fm.html">FM</a></li><li><a href="formant.html">Formant</a></li><li><a href="noise.html">Noise</a></li><li><a href="phase-dist.html">Phase Dist</a></li><li><a href="spectral.html">Spectral</a></li><li><a href="speech.html">Speech</a></li><li><a href="supersaw.html">Supersaw</a></li><li><a href="virtual-analog.html">Virtual Analog</a></li><li><a href="wavetable.html">Wavetable</a></li></ol></li><li class="chapter"><button class="chapter-title" aria-expanded="false"><span class="num">6</span>Samples</button><ol class="pages"><li><a href="granular.html">Granular</a></li><li><a href="sampler.html">Sampler</a></li></ol></li><li class="chapter"><button class="chapter-title" aria-expanded="false"><span class="num">7</span>Physical</button><ol class="pages"><li><a href="physical-models.html">Physical Models and EDIT Pages</a></li><li><a href="brass.html">Brass</a></li><li><a href="choir.html">Choir</a></li><li><a href="drum-model.html">Drum Model</a></li><li><a href="electric-keys.html">Electric Keys</a></li><li><a href="electric-piano.html">Electric Piano</a></li><li><a href="free-reeds.html">Free Reeds</a></li><li><a href="harp.html">Harp &amp; Dulcimer</a></li><li><a href="mallets.html">Mallets</a></li><li><a href="objects.html">Objects</a></li><li><a href="organ.html">Organ</a></li><li><a href="percussion.html">Percussion</a></li><li><a href="physical-string.html">Physical String</a></li><li><a href="piano.html">Piano</a></li><li><a href="plucked.html">Plucked</a></li><li><a href="tine-piano.html">Tine Piano</a></li><li><a href="strings.html">Strings</a></li><li><a href="woodwinds.html">Woodwinds</a></li></ol></li><li class="chapter"><button class="chapter-title" aria-expanded="false"><span class="num">8</span>Analog</button><ol class="pages"><li><a href="analog-models.html">The Analog Models</a></li><li><a href="acid-line.html">Acid Line</a></li><li><a href="dco-poly.html">DCO Poly</a></li><li><a href="divide-down-poly.html">Divide-Down Poly</a></li><li><a href="dual-layer-poly.html">Dual Layer Poly</a></li><li><a href="duo-mono.html">Duo Mono</a></li><li><a href="ladder-mono.html">Ladder Mono</a></li><li><a href="modular.html">Modular</a></li><li><a href="pedal-bass.html">Pedal Bass</a></li><li><a href="poly-mod.html">Poly Mod</a></li><li><a href="screaming-mono.html">Screaming Mono</a></li><li><a href="semi-modular.html">Semi-Modular</a></li><li><a href="stack-poly.html">Stack Poly</a></li><li><a href="state-variable.html">State Variable</a></li><li><a href="twin-poly-8.html">Twin Poly 8</a></li><li><a href="wave-scanner.html">Wave Scanner</a></li><li><a href="string-ensemble.html">String Ensemble</a></li><li><a href="tape-replay.html">Tape Replay</a></li><li><a href="theremin.html">Theremin</a></li><li><a href="ondes-martenot.html">Ondes Martenot</a></li></ol></li><li class="chapter"><button class="chapter-title" aria-expanded="false"><span class="num">9</span>Chip</button><ol class="pages"><li><a href="chip.html">The Chip Engine</a></li><li><a href="chip-sid-6581.html">SID 6581</a></li><li><a href="chip-sid-8580.html">SID 8580</a></li><li><a href="chip-nes-2a03.html">NES 2A03</a></li><li><a href="chip-game-boy.html">Game Boy</a></li><li><a href="chip-ay-3-8910.html">AY-3-8910</a></li><li><a href="chip-ym2149.html">YM2149</a></li><li><a href="chip-pokey.html">POKEY</a></li><li><a href="chip-paula.html">Paula (Amiga)</a></li><li><a href="chip-ym2612.html">YM2612 (FM)</a></li></ol></li><li class="chapter"><button class="chapter-title" aria-expanded="false"><span class="num">10</span>Tal</button><ol class="pages"><li><a href="tal-engine.html">Tal</a></li></ol></li><li class="chapter"><button class="chapter-title" aria-expanded="false"><span class="num">11</span>GLOBAL</button><ol class="pages"><li><a href="global.html">The GLOBAL Page</a></li><li><a href="voices.html">Voices, Trigger and Glide</a></li></ol></li><li class="chapter"><button class="chapter-title" aria-expanded="false"><span class="num">12</span>MOD</button><ol class="pages"><li><a href="modulators.html">Modulators</a></li><li><a href="matrix.html">The Matrix and Right-Click Routing</a></li><li><a href="morph-macros.html">Morph and Macros</a></li></ol></li><li class="chapter"><button class="chapter-title" aria-expanded="false"><span class="num">13</span>MIX</button><ol class="pages"><li><a href="mix-page.html">The MIX Page</a></li><li><a href="effects.html">Inserts, Auxes and Effect Editors</a></li><li><a href="effect-list.html">The Effects</a></li></ol></li><li class="chapter"><button class="chapter-title" aria-expanded="false"><span class="num">14</span>PLAY</button><ol class="pages"><li><a href="play-page.html">The PLAY Page</a></li><li><a href="players.html">Players</a></li><li><a href="ensemble-player.html">The Ensemble Player</a></li><li><a href="mpe.html">MIDI, MPE and Keyswitches</a></li></ol></li><li class="chapter open"><button class="chapter-title" aria-expanded="true"><span class="num">15</span>MULTI</button><ol class="pages"><li class="active"><a href="multi.html">Multis</a><ol class="sections"><li><a href="#synth-and-multi">SYNTH and MULTI</a></li><li><a href="#multi-page">The MULTI Page</a></li><li><a href="#routing">How Notes Reach the Parts</a></li><li><a href="#part-page">The PART Page</a></li><li><a href="#mix">The MIX Page</a></li><li><a href="#host-parameters">Automating the Parts</a></li><li><a href="#ensemble">The ENSEMBLE Page</a></li><li><a href="#presets">Multi Presets</a></li><li><a href="#limits">Limits</a></li></ol></li></ol></li><li class="chapter"><button class="chapter-title" aria-expanded="false"><span class="num">16</span>The AI</button><ol class="pages"><li><a href="ai-chat.html">Talking to the AI</a></li><li><a href="mcp.html">Your Own AI App (MCP)</a></li></ol></li><li class="chapter"><button class="chapter-title" aria-expanded="false"><span class="num">17</span>Reference</button><ol class="pages"><li><a href="cpu.html">CPU and Memory</a></li><li><a href="shortcuts.html">Keys and Mouse</a></li><li><a href="specifications.html">Specifications</a></li><li><a href="glossary.html">Glossary</a></li><li><a href="tal-reference.html">Tal Reference</a></li><li><a href="trademarks.html">Trademarks</a></li></ol></li></ol></nav>
+<main>
+<article>
+<div class="crumbs"><a href="index.html">Tesseract Manual</a><span>›</span>MULTI</div>
+<h1>Multis</h1>
+<p class="lead">A Multi is eight parts in one Tesseract, each a whole patch with its own MIDI channel, key range and velocity range, mixed together with sends into the plugin's two auxes. It plays splits, stacks, a band on separate channels, or an arrangement through the Multi's Ensemble.</p>
+
+<h2 id="synth-and-multi">SYNTH and MULTI</h2>
+<p>Two keys in the header choose what the plugin plays:</p>
+<dl class="params">
+<dt>SYNTH</dt><dd>One patch: four layers played together, with the SYNTH, PLAY, MIX and other pages.</dd>
+<dt>MULTI</dt><dd>Eight parts, each a whole patch. The patch you had becomes part 1. The pages become <strong>MULTI</strong>, <strong>PART</strong>, <strong>MIX</strong> and <strong>ENSEMBLE</strong>, and the window grows if it is shorter than a part's editor needs.</dd>
+</dl>
+<p>Switching back to SYNTH plays the single patch again as it was; the parts are kept for when you come back to MULTI. Loading a single patch from the header's preset bar also makes the plugin a single patch again (one undo step, as every load).</p>
+<div class="note"><p>While the plugin is a Multi, the single patch's own host parameters do nothing. A part's sound is automated through its level, pan, sends and two macros (below); a macro reaches anything in that part's matrix.</p></div>
+
+<h2 id="multi-page">The MULTI Page</h2>
+<h3 id="parts">PARTS</h3>
+<p>A row for each of the eight parts, under the column titles PART, PATCH, CHANNEL, KEYS, VELOCITY, LEVEL, PAN, SEND A, SEND B and M S:</p>
+<figure><img src="images/multi.jpg" alt="The MULTI page of a three-part Multi, with the parts' rows and the splits over the keyboard"><figcaption>The MULTI page: one row per part with its patch, channel, keys, velocities, level, pan and sends; the SPLITS below.</figcaption></figure>
+
+<dl class="params">
+<dt>PART</dt><dd>The part's number in its own colour, lit as it takes notes.</dd>
+<dt>PATCH</dt><dd>The part's own preset bar: its patch menu, previous and next, and <strong>SAVE</strong>, lit only while the part's patch is changed or under the mouse.</dd>
+<dt>CHANNEL</dt><dd>The MIDI channel it listens to: Omni or 1–16 (a menu, or typed). Parts may share a channel: they stack.</dd>
+<dt>KEYS</dt><dd>The lowest and highest key it plays, typed as a note (C3) or a number. Ranges side by side make a split.</dd>
+<dt>VELOCITY</dt><dd>The lowest and highest velocity it plays. Two parts on the same keys with velocity ranges side by side switch sounds by how hard you play.</dd>
+<dt>LEVEL</dt><dd>The part's level in the Multi. <span class="range">−60 to +12 dB</span></dd>
+<dt>PAN</dt><dd>Its place in the stereo field.</dd>
+<dt>SEND A, SEND B</dt><dd>The part into Aux A (a delay at first) and Aux B (a reverb at first), after its level.</dd>
+<dt>M, S</dt><dd>Mute (the part takes no new notes and is silent) and Solo (only the soloed parts play).</dd>
+<dt>EDIT</dt><dd>The part's whole patch, on the PART page.</dd>
+<dt>…</dt><dd><strong>Copy To</strong> another part, <strong>Edit</strong>, or <strong>Clear Part</strong>.</dd>
+</dl>
+<p>An empty part shows <strong>+ ADD PART</strong>: it makes the part, playing Default, and you pick its patch from its preset bar.</p>
+<h3 id="splits">SPLITS</h3>
+<p>Under the parts, each part's key range is drawn as a bar in its colour, with its channel, patch and velocities on it, over a keyboard of all 128 keys. The keys sounding light in their part's colour.</p>
+
+<h2 id="routing">How Notes Reach the Parts</h2>
+<ul>
+<li>A note-on goes to every part whose channel, keys and velocities take it, unless the part is muted or left out by a solo.</li>
+<li>A note-off goes to every part that took that note, so notes held while you change a part's channel or range, or mute it, still end.</li>
+<li>Controllers, pitch bend and pressure go to every part listening on their channel.</li>
+<li>Loading a patch into a part first ends its notes and lifts its sustain pedal.</li>
+</ul>
+<p>Within each part, its patch's own PLAY chains, layers and effects play as they would in a single patch.</p>
+
+<h2 id="part-page">The PART Page</h2>
+<p>The parts are keys <strong>1</strong> to <strong>8</strong> along the top, lit as they play; click one to show it. Below are the part's preset bar and its whole editor, with every page a single patch has. An empty part says so, with <strong>+ ADD PART</strong>.</p>
+<p>The <strong>&gt;_</strong> in the header opens the chat of the part shown on the PART page. That chat can set up the Multi's parts too (their patches, channels, ranges, levels and sends), as well as change the part's own sound. See <a href="ai-chat.html">Talking to the AI</a>.</p>
+
+<h2 id="mix">The MIX Page</h2>
+<p>As a Multi, the MIX page has a strip for each part (no inserts: a part's effects are in its own patch), then Aux A, Aux B and Master. The auxes' and master's effects are the Multi's. See <a href="mix-page.html">The MIX Page</a>.</p>
+
+<h2 id="host-parameters">Automating the Parts</h2>
+<p>Each part has eight host parameters, sixty-four in all: Level, Pan, Send A, Send B, Mute, Solo, and <strong>Macro 1</strong> and <strong>Macro 2</strong>. The two macros are the part's own first two macros, kept in step both ways (<a href="morph-macros.html">Morph and Macros</a>).</p>
+
+<h2 id="ensemble">The ENSEMBLE Page</h2>
+<p>The Multi has an Ensemble of its own: eight parts whose targets are the Multi's parts. Switch it on with the power key on the <strong>ENSEMBLE</strong> card. While it is on, the chords you play become its parts' phrases, and its note-ons are no longer routed by channel. The editor is the same as the Ensemble player's: variations, parts, phrases on chord steps, dynamics lanes and settings (<a href="ensemble-player.html">The Ensemble Player</a>). Two Ensemble parts may play into the same Multi part.</p>
+<ul>
+<li>A part's <strong>Target</strong> is a Multi part by number, shown with its patch's name.</li>
+<li>Set the Ensemble's <strong>Channel</strong> to one channel (for example 16) to keep the others free: notes on the other channels reach the parts by channel as without the Ensemble, so you can play parts directly beside it.</li>
+<li>Switching the Ensemble off ends its notes.</li>
+</ul>
+<h3 id="articulations">Articulations</h3>
+<p>Each Ensemble part can ask its Multi part for an articulation before its notes: a keyswitch, a controller, or both. The menu offers <strong>(As It Is)</strong>, <strong>Arco (C0)</strong>, <strong>Pizzicato (C#0)</strong>, <strong>Hit (D0)</strong>, <strong>Roll (D#0)</strong>, <strong>Damped (E0)</strong>, <strong>Rimshot (F0)</strong>, <strong>Flam (F#0)</strong>, <strong>Snares Off (G0)</strong> and <strong>Custom…</strong>, where you type a key (<code>C#0</code>) and/or a controller (<code>CC32=56</code>). Tesseract's Strings and Percussion engines take these keys (<a href="mpe.html">MIDI, MPE and Keyswitches</a>).</p>
+<p>An articulation is sent only when that Multi part was last given another one, and again after the transport stops, an all-notes-off, a patch loaded into the part, or a keyswitch you play into the part yourself.</p>
+<h3 id="ensemble-dynamics">Dynamics</h3>
+<p>Each Ensemble part's dynamics go out on Dynamics Out (CC 11, or the mod wheel where a preset says so) into its Multi part, and as that part's <strong>Dynamics</strong> matrix source. A part's own Expression is not switched to Dynamics for you; the factory Multis use the mod wheel, which their bowed, blown and rolled patches follow.</p>
+<p>Drag a part's grip to export its notes as MIDI, as with the player.</p>
+
+<h2 id="presets">Multi Presets</h2>
+<p>A Multi is saved as a preset like any patch. A part playing a factory patch as it shipped is stored by name; a changed patch is stored with only the settings that differ from the defaults. Factory Multis, in the <strong>Multis</strong> category:</p>
+<table>
+<thead><tr><th>Multi</th><th>Parts (channel)</th></tr></thead>
+<tbody>
+<tr><td>Modelled Orchestra</td><td>String Section 1, Pizzicato Section 2, Concert Flute 3, Brass Section 4, Orchestral Percussion 5, Concert Marimba 6</td></tr>
+<tr><td>Band</td><td>Fingered Bass 1, Neo Soul Keys 2, Full Organ 3, FM Drum Kit 10</td></tr>
+<tr><td>Synth Stack</td><td>Evolving FM Pad, Glassy Bell, Vowel Choir, all on 1</td></tr>
+<tr><td>Split Bass and Lead</td><td>Fingered Bass (up to B2) and Tal Sync Lead (C3 up), both on 1</td></tr>
+<tr><td>Chamber Strings</td><td>Solo Violin 1, Solo Cello 2, Double Bass Arco 3, Concert Harp 4</td></tr>
+<tr><td>Velocity Keys</td><td>Mellow Ballad (velocity 1–89) and Barking Stage (90–127), both on 1</td></tr>
+</tbody>
+</table>
+<p>The <strong>Ensemble</strong> category holds Multis played by the Multi's Ensemble: Strings Ostinato, Brass Swell Pad, Chip Arrangement, Cinematic Pulse, Pizzicato Waltz, Timpani Ostinato and Percussion Build. Hold chords on any channel to hear them.</p>
+
+<h2 id="limits">Limits</h2>
+<ul>
+<li>Eight parts, one stereo output.</li>
+<li>A part can't itself be a Multi: a Multi chosen from a part's own preset menu loads into the plugin instead.</li>
+</ul>
+
+<nav class="pager"><a class="prev" href="mpe.html"><span>Previous</span>MIDI, MPE and Keyswitches</a><a class="next" href="ai-chat.html"><span>Next</span>Talking to the AI</a></nav>
+</article>
+<footer>Tesseract 0.1.0 User Manual · Robotic Audio</footer>
+</main>
+<aside class="onpage"><div class="label">On this page</div><ol><li class="l2"><a href="#synth-and-multi">SYNTH and MULTI</a></li><li class="l2"><a href="#multi-page">The MULTI Page</a></li><li class="l3"><a href="#parts">PARTS</a></li><li class="l3"><a href="#splits">SPLITS</a></li><li class="l2"><a href="#routing">How Notes Reach the Parts</a></li><li class="l2"><a href="#part-page">The PART Page</a></li><li class="l2"><a href="#mix">The MIX Page</a></li><li class="l2"><a href="#host-parameters">Automating the Parts</a></li><li class="l2"><a href="#ensemble">The ENSEMBLE Page</a></li><li class="l3"><a href="#articulations">Articulations</a></li><li class="l3"><a href="#ensemble-dynamics">Dynamics</a></li><li class="l2"><a href="#presets">Multi Presets</a></li><li class="l2"><a href="#limits">Limits</a></li></ol></aside>
+</div>
+<script src="search-index.js"></script>
+<script src="manual.js"></script>
+</body>
+</html>

@@ -1,0 +1,32 @@
+<p class="modelled-on">Modelled on MOS Technology SID 8580</p>
+<p class="modelled">MOS Technology and SID are trademarks of their respective owners. They are used only to identify the chip studied; Robotic Audio is not affiliated with, sponsored or endorsed by them.</p>
+<p class="lead">The SID 8580 chip type plays the later version of the three-voice synthesizer chip: the same waves, pulse width and ADSR as the <a href="chip-sid-6581.html">SID 6581</a>, with a clean, even filter. The controls shared by every chip are on <a href="chip.html">The Chip Engine</a>.</p>
+
+<h2 id="what-it-is">What It Is</h2>
+<p>The 8580 was the revised chip fitted to the later models of the same home computer. Its oscillators and envelope are those of the 6581; its filter was redesigned. The 8580's filter has a near-linear cutoff from 30 Hz to 12 kHz, gentler resonance and none of the 6581's soft clipping, so it sounds clean where the 6581 growls.</p>
+<p>In Tesseract the two chip types share the voice exactly. The difference is Filter 1's SID type: on a layer playing the 8580, a SID filter takes the 8580's model.</p>
+<p>See the <a href="chip.html#what-it-is">Chip engine's picture</a> for a SID layer and <a href="chip.html#edit-page">its EDIT CHIP page</a>.</p>
+
+<h2 id="controls">Its Controls</h2>
+<p>The same as the 6581's: Position is <strong>Width</strong> (the pulse's width, 50 % a square), Shape is <strong>Sweep</strong> (added to the channel's PWM), and the <strong>SID CHANNEL</strong> card has WAVE, PWM, Rate and the ADSR's A, D, S and R in their 16 steps. Each is described on the <a href="chip-sid-6581.html#controls">SID 6581 page</a>. The macros' fourth lane is <strong>WAVE</strong>.</p>
+
+<h2 id="edit-page">Its EDIT Page</h2>
+<p><strong>SID FILTER</strong> in the CHIP TYPE card switches Filter 1 to the SID 8580 filter (or back to a usual low-pass). Its Morph steps through LP, LP+BP, BP, BP+HP and HP; its cutoff follows the knob evenly from 30 Hz to 12 kHz, where the 6581's follows an S-shaped curve from about 220 Hz to 15 kHz (<a href="filters.html#types">Filters</a>).</p>
+
+<h2 id="how-it-differs">How It Differs</h2>
+<p>Choose the 8580 for pads, chords and plucks whose filter should stay smooth at high resonance, and the <a href="chip-sid-6581.html">6581</a> for dirty, growling basses and leads. Switching a layer between the two keeps every setting; only the filter's character changes. Against the other chips, see the <a href="chip.html#instruments">table on the engine page</a>.</p>
+
+<h2 id="starting-points">Starting Points and Presets</h2>
+<p>The SID 8580 group of the starting points (6): sounds of the 6581 group set on the cleaner chip, their resonance lowered to suit it.</p>
+<ul>
+<li>SID 8580 Acid Bass, SID 8580 Sweep Bass, SID 8580 Filter Lead, SID 8580 Saw Pluck (each + AMP ENV + SID FILTER).</li>
+<li>SID 8580 PWM Lead, SID 8580 PWM Chord (+ AMP ENV).</li>
+</ul>
+<p>No factory preset uses the 8580; the Chip presets' SID layers play the 6581. Switch a SID preset's Chip Type to SID 8580 to hear the difference.</p>
+
+<h2 id="tips">Tips</h2>
+<ul>
+<li>Load the same starting point on the 6581 and the 8580 in two layers, SID FILTER on in both, and compare them by muting one layer, then the other: the filter is the whole difference.</li>
+<li>At the same setting the 8580's resonance is gentler than the 6581's: try SID 8580 Acid Bass with Filter 1's resonance higher than the 6581's bass uses.</li>
+<li>SID 8580 PWM Chord draws its chord in the ARP macro; play single notes for the chord.</li>
+</ul>

@@ -1,0 +1,52 @@
+<p class="modelled-on">Modelled on MOS Technology SID 6581</p>
+<p class="modelled">MOS Technology and SID are trademarks of their respective owners. They are used only to identify the chip studied; Robotic Audio is not affiliated with, sponsored or endorsed by them.</p>
+<p class="lead">The SID 6581 chip type plays the first version of a three-voice synthesizer chip: four waveforms and their combinations, pulse-width modulation, its own ADSR and a dirty analogue filter. The controls shared by every chip are on <a href="chip.html">The Chip Engine</a>.</p>
+
+<h2 id="what-it-is">What It Is</h2>
+<p>The 6581 was the sound chip of an 8-bit home computer of the early 1980s, and closer to a small analogue synthesizer than the other chips of its time: three oscillators with triangle, saw, pulse and noise waves, a hardware envelope on each, and a resonant filter. Its filter was analogue; its resonance growls and its cutoff follows an S-shaped curve. That dirt is much of the sound of its music.</p>
+<p>Tesseract computes the oscillator as the chip's 24-bit accumulator: the saw, the triangle folded from it, the pulse against its 12-bit width, the noise from its 23-bit shift register, and the combined waves, whose bits are ANDed as the chip's shared output transistors did, thin and metallic. The envelope is the chip's own, with 16 attack rates from 2 ms to 8 s and decay and release falling in its curved steps. The filter is Filter 1's <strong>SID 6581</strong> type (see below).</p>
+<p>See the <a href="chip.html#what-it-is">Chip engine's picture</a> for a SID layer and <a href="chip.html#edit-page">its EDIT CHIP page</a>.</p>
+
+<h2 id="controls">Its Controls</h2>
+<p>On a SID, the layer's Position is <strong>Width</strong> and its Shape <strong>Sweep</strong>:</p>
+<dl class="params">
+<dt>Width (Position)</dt><dd>The pulse's width: 50 % a square, thinner towards either end. Only the waves with Pulse in them use it.</dd>
+<dt>Sweep (Shape)</dt><dd>How far the pulse width swings, added to the channel's PWM.</dd>
+</dl>
+<p>The <strong>SID CHANNEL</strong> card:</p>
+<dl class="params">
+<dt>WAVE</dt><dd>The SID's waveform: Triangle (soft, flute-like), Saw (bright), Pulse (hollow to nasal with its width), Noise (drums, wind), or the combined waves, thin and metallic. <span class="range">Triangle, Saw, Pulse, Noise, Saw+Tri, Pulse+Tri, Pulse+Saw, Pulse+Saw+Tri</span></dd>
+<dt>PWM</dt><dd>How far the pulse width sweeps up and down round Width: the moving pulse of the classic leads. <span class="range">0–100 %</span></dd>
+<dt>Rate</dt><dd>How fast the pulse width sweeps. <span class="range">0.05–20 Hz</span></dd>
+<dt>A</dt><dd>The SID's attack rate in its 16 steps. <span class="range">0 (2 ms) – 15 (8 s)</span></dd>
+<dt>D</dt><dd>The decay rate to the sustain level, falling in the chip's steps. With S at 0, a pluck's or drum's length. <span class="range">0 (6 ms) – 15 (24 s)</span></dd>
+<dt>S</dt><dd>The level held while the key is down. <span class="range">0–15</span></dd>
+<dt>R</dt><dd>The release rate after the key is let go, as D. <span class="range">0–15</span></dd>
+</dl>
+<p>PWM and Rate do nothing on waves without Pulse. The macros' fourth lane is <strong>WAVE</strong>: the waveform step by step, as the old players switched to noise for a drum's first frame and back to pulse for its tone.</p>
+
+<h2 id="edit-page">Its EDIT Page</h2>
+<p><strong>SID FILTER</strong> in the CHIP TYPE card switches the layer's Filter 1 to the SID 6581 filter: the 6581's cutoff curve, its stronger resonance and the soft clipping of its input. Its Morph then steps through LP, LP+BP, BP, BP+HP and HP. Press it again to return Filter 1 to a usual low-pass. The filter sits in the layer's filter card like any other type, so the filter envelope, key tracking and the matrix work on it (<a href="filters.html#types">Filters</a>).</p>
+<p>The SID's own ADSR shapes the note before the layer's amp envelope; keep the amp envelope's release at least as long as R.</p>
+
+<h2 id="how-it-differs">How It Differs</h2>
+<p>The <a href="chip-sid-8580.html">SID 8580</a> has the same voice; only its filter differs, clean and even where the 6581's growls. Choose the 6581 for acid and filter-sweep basses and resonant leads, the 8580 where the filter should stay polite. Against the <a href="chip-nes-2a03.html">NES 2A03</a> and <a href="chip-game-boy.html">Game Boy</a>, whose pulses have four fixed duties, the SID's pulse width moves freely, and it alone has a saw, combined waves and a filter.</p>
+
+<h2 id="starting-points">Starting Points and Presets</h2>
+<p>The SID 6581 group of the starting points (24). Those marked + SID FILTER also set Filter 1 as the 6581's filter.</p>
+<ul>
+<li>Basses: SID Acid Bass, SID Filter Sweep Bass, SID Slap Bass, SID Pulse Bass (all + SID FILTER), SID Hollow Bass (Pulse+Tri), SID Drum Bass (a pitch drop and a noise frame at the start).</li>
+<li>Plucks and leads: SID Saw Pluck (+ SID FILTER), SID PWM Lead, SID Square Lead, SID Overdriven Lead, SID Thin Pulse Lead, SID Pulse+Saw Lead, SID Echo Lead, SID Filter Lead (+ SID FILTER).</li>
+<li>Arpeggios and chords: SID Major Arp, SID Minor Arp, SID PWM Chord.</li>
+<li>Drums: SID Kick, SID Boom Kick, SID Snare, SID Closed Hat, SID Open Hat, SID Tom.</li>
+<li>Effects: SID Laser Zap.</li>
+</ul>
+<p>Every starting point also sets the amp envelope (+ AMP ENV). Factory presets: Chip SID PWM Lead, Chip SID Acid Bass, Chip SID Filter Sweep and Chip Chord Pad (its layer A), and through them Chip Arrangement and Chip Arrangement Layers.</p>
+
+<h2 id="tips">Tips</h2>
+<ul>
+<li>For the acid bass, start from SID Acid Bass, raise Filter 1's resonance and play with the filter envelope's amount: the 6581's resonance rises and growls as it opens.</li>
+<li>Route an LFO to Width for a second, independent pulse-width sweep on top of PWM.</li>
+<li>Draw Noise in the first step of the WAVE macro and Pulse after it, with a falling ARP or PITCH macro: a drum and its tone from one channel.</li>
+<li>The combined waves are thin on their own; they sit well layered under a Saw or Pulse layer.</li>
+</ul>

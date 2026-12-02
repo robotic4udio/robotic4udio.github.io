@@ -1,0 +1,927 @@
+<p class="lead">Percussion models the orchestra's drums, cymbals, gongs and small instruments, struck, rolled, choked or flammed: nineteen instruments in all. This page covers what the engine does, its controls, articulations, keyswitches, rolls and EDIT page once for all of them, then each instrument in a section of its own.</p>
+
+<h2 id="what-it-is">What It Is</h2>
+<p>Each note strikes a modelled instrument: a membrane, a plate or a block, rung by a beater whose contact time and hardness shape the blow. Drums ring in their head's modes over a noise body (the head's hundreds of dense upper modes, heard as struck noise); cymbals and gongs bloom after a loud stroke as their energy climbs into the highs; a snare's wires buzz against the bottom head while it swings; tambourine jingles and sleigh bells collide by chance. The sound is in stereo, each mode and band in its own place: a cymbal's wide, a drum's narrow.</p>
+<p>The instrument rings and dies by itself: every starting point and factory preset switches the layer's amp envelope off (see <a href="envelopes.html#amp-envelope">Envelopes</a>). A layer that has rung out costs nothing. Choose Percussion from the <strong>Physical</strong> group of the engine menu (see <a href="engines.html#the-engine-menu">Choosing an Engine</a>), then the instrument from the menu beside it.</p>
+<p>Pitched instruments (timpani, concert toms, gong, the opera gongs, temple blocks) play the key as their note. Unpitched ones play their own pitch on every key, and each key is a slightly different stroke (a hair's breadth in pitch and spot), so moving between keys works as a round robin. Oct, Semi, Fine and pitch bend move both kinds.</p>
+
+<h2 id="controls">Its Controls</h2>
+<p>The ENGINE card's title (see <a href="oscillator.html">The ENGINE Card</a>) holds the instrument and <strong>ARTICULATION</strong> menus; <strong>EXPRESSION</strong> sits beside the starting points and <strong>BEATER</strong> under them. The display shows the instrument's drawing.</p>
+<dl class="params">
+  <dt>Position (Strike, Zone, Angle, Shake)</dt><dd>Where it is struck. On drums (Strike): the edge (thin, ringing overtones) through the usual spot (half way) to the centre (dull, the fundamental). On cymbals (Zone): the edge (a wash of low partials) to the bell (a bright ping). On the oil barrel (Zone): the head from its centre to its rim, then the side. On the clash cymbals (Angle): how the plates meet, edge first (a quick flam of the two) to flat (one crash). On the sleigh bells (Shake): how sharply they are shaken. The layer's Position. <span class="range">0–100 %</span></dd>
+  <dt>Hardness (Mallet, Stick, Beater, Force, Hand, Hammer, Shake)</dt><dd>The beater, soft to hard. A soft beater reaches only the low partials; striking harder brightens it too. The layer's Shape. <span class="range">0–100 %</span></dd>
+  <dt>Character</dt><dd>The instrument's own trait, named per instrument (below). <span class="range">0–100 %, default 50 %</span></dd>
+  <dt>Decay</dt><dd>How long it rings; the middle is the instrument's own. <span class="range">0–100 %, default 50 %</span></dd>
+  <dt>Roll</dt><dd>The roll's speed; the middle is the instrument's own. Expression moves it a little as the roll grows. <span class="range">0–100 %, default 50 %</span></dd>
+  <dt>Glide</dt><dd>On a pitched instrument, the pedal: with Voices at 1 on the GLOBAL page (see <a href="voices.html">Voices, Trigger and Glide</a>), a note slurred onto a ringing drum glides it to the new pitch instead of striking again. At 0 it is struck again. It does nothing on the unpitched instruments.</dd>
+  <dt>BEATER</dt><dd>What strikes it: <strong>Own</strong> (the instrument's usual beater), <strong>Soft Mallet</strong>, <strong>Hard Mallet</strong>, <strong>Stick</strong>, <strong>Hand</strong> or <strong>Metal</strong>. Each has its own contact and knock; on the oil barrel, Metal strikes a metal pipe's ring.</dd>
+  <dt>EXPRESSION</dt><dd>What sets a roll's loudness and a little of its speed: <strong>Velocity</strong> (the note's), <strong>Mod Wheel</strong>, <strong>Aftertouch</strong>, <strong>CC A</strong>, <strong>Slide</strong> or <strong>Dynamics</strong> (the Ensemble's drawn swell). See <a href="mpe.html#expression">MIDI, MPE and Keyswitches</a>.</dd>
+</dl>
+<p>Noise, Spread and Damper are on the EDIT page.</p>
+
+<h3 id="character">Character by Instrument</h3>
+<dl class="params">
+  <dt>Kettle</dt><dd>The timpani's kettle pulling the head's partials toward a harmonic series: none (a bare membrane), the middle as a real timpani, up: purer still.</dd>
+  <dt>Snares</dt><dd>The wires' tension: loose (a long, sizzling buzz, easily set off) to tight (short and crisp).</dd>
+  <dt>Heads</dt><dd>How much the bass drum's second, resonant head sings: dead to a long boom.</dd>
+  <dt>Shell</dt><dd>How much the toms' shell rings with the head.</dd>
+  <dt>Shimmer</dt><dd>How much energy blooms into the high partials after a loud stroke (none: the strike alone).</dd>
+  <dt>Swell</dt><dd>How strongly the tam-tam's energy climbs into its highs after a loud stroke: its roar.</dd>
+  <dt>Bend</dt><dd>How far an opera gong's note glides as it dies: up for the small one (Rise), down for the big one (Fall).</dd>
+  <dt>Clang</dt><dd>How much the oil barrel's steel shell clangs with the head's boom.</dd>
+  <dt>Jingles, Bells</dt><dd>How many jingles or bells there are, and how loose.</dd>
+  <dt>Ring</dt><dd>How freely the anvil rings on its stand: damped to free.</dd>
+  <dt>Hollow</dt><dd>The temple block's slot: woody (a click) to hollow (a round tok).</dd>
+</dl>
+
+<h3 id="articulations">Articulations</h3>
+<p>The <strong>ARTICULATION</strong> menu sets how each note is played:</p>
+<dl class="params">
+  <dt>Hit</dt><dd>One stroke.</dd>
+  <dt>Roll</dt><dd>Strokes repeated while the key is held, the hands alternating (each a little elsewhere and a little weaker), humanised by Spread. The snare plays a buzz roll, each stroke bouncing three times.</dd>
+  <dt>Damped</dt><dd>A stroke choked by the hand shortly after the hit (each instrument at its own moment, from 50 ms on the temple blocks to 300 ms on the tam-tam).</dd>
+  <dt>Rimshot</dt><dd>The stick catching the rim as well as the head, louder; the snare and the toms have a rim's own ring. On a cymbal it strikes the bell. On the other instruments it is a harder, brighter stroke with more knock.</dd>
+  <dt>Flam</dt><dd>A grace stroke, weaker, 25 ms before the main one.</dd>
+  <dt>Snares Off</dt><dd>The snare drum with its wires off: a tom-like ring. On the other instruments it plays as Hit.</dd>
+</dl>
+
+<h3 id="keyswitches">Keyswitches</h3>
+<p>Switch articulations while playing with keyswitches. They work on any MIDI channel and set the articulation on every layer playing Percussion; a roll under way changes with them. The keyswitch keys play no note.</p>
+<table>
+  <thead><tr><th>Key (MIDI note)</th><th>CC 32 value</th><th>Articulation</th></tr></thead>
+  <tbody>
+    <tr><td>D0 (14)</td><td>100</td><td>Hit</td></tr>
+    <tr><td>D#0 (15)</td><td>101</td><td>Roll</td></tr>
+    <tr><td>E0 (16)</td><td>102</td><td>Damped</td></tr>
+    <tr><td>F0 (17)</td><td>103</td><td>Rimshot</td></tr>
+    <tr><td>F#0 (18)</td><td>104</td><td>Flam</td></tr>
+    <tr><td>G0 (19)</td><td>105</td><td>Snares Off</td></tr>
+  </tbody>
+</table>
+<p>A choice in a layer's Articulation menu clears what a keyswitch set. The strings' keyswitches (C0 and C#0) are separate and unaffected. See <a href="mpe.html#keyswitches">MIDI, MPE and Keyswitches</a>.</p>
+
+<h3 id="rolls">Playing Rolls</h3>
+<p>A roll is one voice per drum: hold the key and the strokes continue inside that voice, so a roll never stacks copies of the drum. Playing the same key again while it rings takes over the ringing voice.</p>
+<ul>
+  <li>With Expression at <strong>Velocity</strong>, the roll plays at the note's velocity.</li>
+  <li>With Expression at <strong>Mod Wheel</strong> (the roll starting points' choice) or another controller, that controller sets the roll's loudness and nudges its speed as it grows: ride the wheel up for a crescendo. At the bottom the roll never goes quite silent.</li>
+  <li><strong>Roll</strong> sets the base speed; each instrument has its own (from 6 strokes a second on the tam-tam to 14 on the triangle, at Roll and Expression half way). <strong>Spread</strong> on the EDIT page sets how uneven the strokes are in time and force.</li>
+</ul>
+
+<h3 id="playing">Playing It</h3>
+<ul>
+  <li><strong>Velocity</strong> is the blow. A loud stroke presses the beater's felt harder and is brighter as well as louder; on cymbals and gongs it also makes the shimmer bloom, while a medium stroke hardly blooms.</li>
+  <li><strong>Key up</strong> chokes the instrument if Damper is up on the EDIT page; at 0 it rings on.</li>
+  <li>A loud stroke bends a drum's pitch a little as it settles (Pitch Bend on the EDIT page).</li>
+</ul>
+
+<h2 id="edit-page">Its EDIT Page</h2>
+<p><strong>EDIT</strong> opens the PERCUSSION page (the frame: <a href="physical-models.html#edit-page">Physical Models and EDIT Pages</a>). THE INSTRUMENT shows the chosen instrument: the timpani's copper kettle, the snare's and toms' shells (the snare's wires under the bottom head), the bass drum on its side, a cymbal on its stand, a gong or tam-tam in its frame, the oil barrel, the triangle, the tambourine, sleigh bells, the anvil, the temple blocks; the beater comes down where Position strikes, its head showing Hardness, and a hand waits at the edge for the choke. While it sounds, rings spread across the head. Values marked × multiply the instrument's own.</p>
+<figure><img src="images/percussion-edit.jpg" alt="The Percussion EDIT page: a timpani's copper kettle and head with the beater's place; the SHELL &amp; HEAD section's knobs"><figcaption>The PERCUSSION page for Timpani: THE INSTRUMENT (kettle, head, beater and where it strikes) and SHELL &amp; HEAD, with BEATER, WIRES, SHIMMER and DAMPING beside it.</figcaption></figure>
+
+<h3 id="shell">SHELL &amp; HEAD</h3>
+<dl class="params">
+  <dt>Character, Decay, Position</dt><dd>The layer page's.</dd>
+  <dt>Ring</dt><dd>How long its modes ring (the head's or plate's own losses). <span class="range">0.25–4.00 ×</span></dd>
+  <dt>Body Ring</dt><dd>How long the dense upper modes (its noise body) ring. <span class="range">0.25–4.00 ×</span></dd>
+</dl>
+
+<h3 id="beater">BEATER</h3>
+<dl class="params">
+  <dt>Hardness, Roll</dt><dd>The layer page's.</dd>
+  <dt>Noise</dt><dd>The beater's knock. <span class="range">0–100 %</span></dd>
+  <dt>Spread</dt><dd>The player's variation, stroke to stroke. <span class="range">0–100 %</span></dd>
+  <dt>Contact</dt><dd>How long the beater stays on the head (longer: rounder, fewer highs). <span class="range">0.25–4.00 ×</span></dd>
+  <dt>Knock</dt><dd>The beater's own knock at full Noise. <span class="range">0–4.00 ×</span></dd>
+  <dt>Knock Tone</dt><dd>Where that knock sits (higher: a sharper tick). <span class="range">0.25–4.00 ×</span></dd>
+</dl>
+
+<h3 id="wires">WIRES &amp; JINGLES</h3>
+<dl class="params">
+  <dt>Wires</dt><dd>How loudly a snare's wires rattle against the bottom head. <span class="range">0–3.00 ×</span></dd>
+</dl>
+
+<h3 id="shimmer">SHIMMER</h3>
+<dl class="params">
+  <dt>Shimmer</dt><dd>A cymbal's or gong's energy climbing into its highs after the strike: the bloom. <span class="range">0–4.00 ×</span></dd>
+  <dt>Pitch Bend</dt><dd>How far a loud stroke bends its pitch: a timpani's few cents, an opera gong's glide. <span class="range">0–4.00 ×</span></dd>
+</dl>
+
+<h3 id="damping">DAMPING</h3>
+<dl class="params">
+  <dt>Damper</dt><dd>Key up chokes it (0: it rings on). <span class="range">0–100 %</span></dd>
+  <dt>Choke</dt><dd>How long a hand or the damper takes to stop it (longer: a softer choke). Also sets the Damped articulation's choke. <span class="range">0.25–4.00 ×</span></dd>
+</dl>
+
+<h3 id="curves">ACROSS THE KEYS and SNAPSHOTS</h3>
+<p>Curves (see <a href="physical-models.html#across-the-keys">ACROSS THE KEYS</a>): <strong>LEVEL</strong>, each key's loudness (−12 to +12 dB); <strong>RING</strong>, how long each key rings (−2 to +2 oct); <strong>TUNE</strong>, each key a little sharp or flat, for pitched drums (−50 to +50 ct).</p>
+<dl class="params">
+  <dt>As Built</dt><dd>The instrument as built.</dd>
+  <dt>Dead Heads</dt><dd>Half the ring, body ring and shimmer.</dd>
+  <dt>Live Room Shells</dt><dd>Longer ring and body ring.</dd>
+  <dt>Soft Beaters</dt><dd>A long contact, a light, low knock.</dd>
+  <dt>Crashing Metal</dt><dd>More shimmer, more bend, a longer body ring.</dd>
+</dl>
+<p>Percussion has no ENSEMBLE card: one player strikes each drum.</p>
+
+<h2 id="instruments">Its Instruments</h2>
+<p>The instrument menu's nineteen instruments, each with a section of its own below. Position, Hardness and Character take each instrument's own names:</p>
+<table>
+  <thead><tr><th>Instrument</th><th>Pitched</th><th>Position</th><th>Hardness</th><th>Character</th><th>What it is</th></tr></thead>
+  <tbody>
+    <tr><td><a href="#percussion-timpani">Timpani</a></td><td>Yes</td><td>Strike</td><td>Mallet</td><td>Kettle</td><td>Kettle drums, the head's partials pulled near harmonic.</td></tr>
+    <tr><td><a href="#percussion-snare-drum">Snare Drum</a></td><td>No</td><td>Strike</td><td>Stick</td><td>Snares</td><td>A concert snare, its wires buzzing; buzz rolls, rimshots.</td></tr>
+    <tr><td><a href="#percussion-bass-drum">Bass Drum</a></td><td>No</td><td>Strike</td><td>Beater</td><td>Heads</td><td>The orchestra's big two-headed drum: a deep boom.</td></tr>
+    <tr><td><a href="#percussion-concert-toms">Concert Toms</a></td><td>Yes</td><td>Strike</td><td>Stick</td><td>Shell</td><td>Single-headed toms tuned to the key.</td></tr>
+    <tr><td><a href="#percussion-clash-cymbals">Clash Cymbals</a></td><td>No</td><td>Angle</td><td>Force</td><td>Shimmer</td><td>A pair of plates crashed together.</td></tr>
+    <tr><td><a href="#percussion-suspended-cymbal">Suspended Cymbal</a></td><td>No</td><td>Zone</td><td>Mallet</td><td>Shimmer</td><td>A cymbal on a stand, for mallet rolls and swells.</td></tr>
+    <tr><td><a href="#percussion-ride-cymbal">Ride Cymbal</a></td><td>No</td><td>Zone</td><td>Stick</td><td>Shimmer</td><td>A heavy cymbal with a clear, long ping.</td></tr>
+    <tr><td><a href="#percussion-china-cymbal">China Cymbal</a></td><td>No</td><td>Zone</td><td>Stick</td><td>Shimmer</td><td>A trashy, noisy cymbal.</td></tr>
+    <tr><td><a href="#percussion-splash-cymbal">Splash Cymbal</a></td><td>No</td><td>Zone</td><td>Stick</td><td>Shimmer</td><td>A small, bright, short cymbal.</td></tr>
+    <tr><td><a href="#percussion-tam-tam">Tam-tam</a></td><td>No</td><td>Strike</td><td>Beater</td><td>Swell</td><td>A big flat gong whose roar swells after the stroke.</td></tr>
+    <tr><td><a href="#percussion-gong">Gong</a></td><td>Yes</td><td>Strike</td><td>Mallet</td><td>Shimmer</td><td>A bossed gong with a clear note.</td></tr>
+    <tr><td><a href="#percussion-opera-gong-rise">Opera Gong Rise</a></td><td>Yes (where it settles)</td><td>Strike</td><td>Beater</td><td>Bend</td><td>A small opera gong, its note gliding up.</td></tr>
+    <tr><td><a href="#percussion-opera-gong-fall">Opera Gong Fall</a></td><td>Yes (where it settles)</td><td>Strike</td><td>Beater</td><td>Bend</td><td>A big opera gong, its note gliding down.</td></tr>
+    <tr><td><a href="#percussion-oil-barrel">Oil Barrel</a></td><td>No</td><td>Zone</td><td>Beater</td><td>Clang</td><td>A steel drum's head, side or a pipe: boom and clang.</td></tr>
+    <tr><td><a href="#percussion-triangle">Triangle</a></td><td>No</td><td>Strike</td><td>Beater</td><td>Shimmer</td><td>A bright, clean ring of a few partials.</td></tr>
+    <tr><td><a href="#percussion-tambourine">Tambourine</a></td><td>No</td><td>Strike</td><td>Hand</td><td>Jingles</td><td>A head in a frame of jingles.</td></tr>
+    <tr><td><a href="#percussion-sleigh-bells">Sleigh Bells</a></td><td>No</td><td>Shake</td><td>Shake</td><td>Bells</td><td>Bells with pellets, shaken.</td></tr>
+    <tr><td><a href="#percussion-anvil">Anvil</a></td><td>No</td><td>Strike</td><td>Hammer</td><td>Ring</td><td>A steel block: a hard, high clank.</td></tr>
+    <tr><td><a href="#percussion-temple-blocks">Temple Blocks</a></td><td>Yes</td><td>Strike</td><td>Mallet</td><td>Hollow</td><td>Hollow wooden blocks tuned to the key.</td></tr>
+  </tbody>
+</table>
+
+<h2 id="percussion-timpani">Timpani</h2>
+<p>The Timpani in the Percussion engine: kettle drums tuned to the key, their partials pulled near a harmonic series by the kettle, with rolls, damped strokes and the pedal's glide.</p>
+
+<h3 id="percussion-timpani-what-it-is">What It Is</h3>
+<p>Timpani are large copper kettles with a calfskin or plastic head stretched over the top, tuned by a pedal that changes the head's tension. A plain membrane's overtones are far from harmonic, but the air in the kettle pulls the head's main modes toward a series near 1 : 1.5 : 2 : 2.5 : 3, which gives the timpani a definite pitch. The player strikes about a quarter of the way in from the rim, with felt mallets of varying hardness, and damps the head by hand.</p>
+<p>Tesseract models the head's modes from a membrane's shapes, loaded by the kettle: the note you hear (the head's first circular mode with one nodal line) is the key, and the next modes fall at about 1.5, 2, 2.44 and 2.9 times it. The modes that move the air in the kettle are heavily damped, a short thud under the note. Pairs of modes a hair apart make the slow beat of a real head. Above them, the head's dense upper modes are a noise body, its highs gone within a few tenths of a second. Lower (bigger) drums ring longer. A loud stroke stretches the head, so the pitch starts a few cents sharp and settles.</p>
+<p>The engine's page pictures the EDIT page with the Timpani preset loaded: the copper kettle, its head and the beater's place. See <a href="#edit-page">Its EDIT Page</a>.</p>
+
+<h3 id="percussion-timpani-controls">Its Controls</h3>
+<dl class="params">
+  <dt>Strike (Position)</dt><dd>From the edge (thin, ringing overtones) through the usual playing spot at 50 % to the centre (dull, all fundamental and thud). The starting points use 45–50 %.</dd>
+  <dt>Mallet (Hardness)</dt><dd>Soft felt to hard sticks: Timpani Soft Mallets uses 10 %, Timpani Hard Sticks 90 %. A loud stroke presses the felt harder, so it is brighter as well as louder.</dd>
+  <dt>Kettle (Character)</dt><dd>0 is a bare membrane, out of tune with itself; the middle is the kettle's measured pull; above it the partials move all the way to a harmonic series.</dd>
+  <dt>Glide</dt><dd>The pedal: with Voices at 1, a note slurred onto a ringing drum glides it to the new pitch instead of striking again.</dd>
+  <dt>Roll</dt><dd>About 9 strokes a second at the middle, the two mallets alternating.</dd>
+</dl>
+<p>Articulations: <strong>Hit</strong>, <strong>Roll</strong>, <strong>Damped</strong> (choked about 140 ms after the stroke), <strong>Flam</strong>; <strong>Rimshot</strong> is a harder, brighter stroke (a timpani has no rim's ring); <strong>Snares Off</strong> plays as Hit. Keyswitches D0–G0 switch them (see <a href="#keyswitches">Keyswitches</a>).</p>
+
+<h3 id="percussion-timpani-edit-page">Its EDIT Page</h3>
+<ul>
+  <li><strong>Ring</strong> and <strong>Body Ring</strong> (SHELL &amp; HEAD): the note's sustain and how long the head's noisy highs last.</li>
+  <li><strong>Pitch Bend</strong> (SHIMMER): how far a loud stroke pushes the pitch up before it settles.</li>
+  <li><strong>Choke</strong> (DAMPING): how fast the hand stops the head on a Damped stroke or key up.</li>
+  <li>The <strong>TUNE</strong> curve tunes each key a little, as a timpanist fine-tunes each drum.</li>
+</ul>
+
+<h3 id="percussion-timpani-how-it-differs">How It Differs</h3>
+<p>The <a href="#percussion-concert-toms">Concert Toms</a> are pitched too, higher and drier, with a shell instead of a kettle. The <a href="#percussion-bass-drum">Bass Drum</a> is deeper, unpitched and booming. The <a href="drum-model.html#drum-model-timpani">Drum Model's Timpani</a> is a drum synth's timpani, without rolls or articulations. Choose this one for orchestral timpani parts.</p>
+
+<h3 id="percussion-timpani-starting-points">Starting Points and Presets</h3>
+<p>Starting points (Percussion › Timpani): <strong>Timpani</strong>, <strong>Timpani Soft Mallets</strong>, <strong>Timpani Hard Sticks</strong>, <strong>Timpani Roll</strong> (Expression on the Mod Wheel), <strong>Timpani Damped</strong>.</p>
+<p>Factory presets: <strong>Timpani</strong>, <strong>Timpani Roll</strong>, <strong>Timpani Hard Sticks</strong>; the timpani play from C2 to A3 in <strong>Orchestral Percussion</strong>, and lead the Ensemble presets <strong>Timpani Ostinato</strong> and <strong>Percussion Build</strong> (and their Layers versions).</p>
+
+<h3 id="percussion-timpani-tips">Tips</h3>
+<ul>
+  <li>For a crescendo roll, use Timpani Roll and ride the mod wheel from the bottom; the roll quickens a little as it grows.</li>
+  <li>Glide with Voices at 1 gives the pedal glissando of modern timpani writing: hold a note and play the next one legato.</li>
+  <li>Timpani Hard Sticks gives clear, articulate strokes for fast figures; soft mallets suit sustained rolls and soft entries.</li>
+</ul>
+
+<h2 id="percussion-snare-drum">Snare Drum</h2>
+<p>The Snare Drum in the Percussion engine: a concert snare whose wires rattle against the bottom head, with buzz rolls, rimshots, flams and the wires switched off.</p>
+
+<h3 id="percussion-snare-drum-what-it-is">What It Is</h3>
+<p>The snare drum has two heads; across the bottom one runs a set of wires (the snares). When the top head is struck, the air between the heads moves the bottom one, which throws the wires against it: the bright, crisp buzz that defines the drum. Orchestral players play buzz (closed) rolls, each stroke bouncing several times, and can throw a lever that takes the wires off.</p>
+<p>Tesseract models the batter head, the snare head under it (coupled through the air, carrying the wires), the shell and the rim. The heads' dense upper modes form a noise body that dies fast. The wires rattle whenever the bottom head swings past their threshold: the buzz follows the head and stops as it settles. The drum is unpitched, at its own pitch of about 215 Hz, and each key is a slightly different stroke.</p>
+<p>It has no picture of its own: the EDIT page is pictured on the engine's page (see <a href="#edit-page">Its EDIT Page</a>). The drawing shows the shell with the wires under the bottom head.</p>
+
+<h3 id="percussion-snare-drum-controls">Its Controls</h3>
+<dl class="params">
+  <dt>Strike (Position)</dt><dd>From the edge to the centre; the starting points play at 75–80 %, near the centre, where a concert snare is played.</dd>
+  <dt>Stick (Hardness)</dt><dd>The stick's hardness and so the attack's brightness. The starting points use 45–60 %.</dd>
+  <dt>Snares (Character)</dt><dd>The wires' tension: loose (a long, sizzling buzz, easily set off by soft strokes) to tight (short and crisp, only loud strokes set them going).</dd>
+  <dt>Roll</dt><dd>About 8.5 strokes a second at the middle, each a buzz stroke bouncing three times, 16–22 ms apart.</dd>
+  <dt>Glide</dt><dd>Does nothing: the snare is unpitched.</dd>
+</dl>
+<p>Every articulation applies: <strong>Hit</strong>; <strong>Roll</strong> (a buzz roll); <strong>Damped</strong> (choked about 60 ms after the stroke); <strong>Rimshot</strong> (the stick catching the rim too, its crack and 1.35 times the blow); <strong>Flam</strong>; <strong>Snares Off</strong> (the wires off: a tom-like ring of the heads). Keyswitches D0–G0 switch them (see <a href="#keyswitches">Keyswitches</a>).</p>
+
+<h3 id="percussion-snare-drum-edit-page">Its EDIT Page</h3>
+<ul>
+  <li><strong>Wires</strong> (WIRES &amp; JINGLES): how loudly the wires rattle against the bottom head, from none to three times as built.</li>
+  <li><strong>Body Ring</strong> (SHELL &amp; HEAD): the length of the heads' noisy ring.</li>
+  <li><strong>Knock</strong> and <strong>Knock Tone</strong> (BEATER): the stick's tick.</li>
+  <li><strong>Spread</strong> (BEATER): how uneven a roll's strokes are in time and force.</li>
+</ul>
+
+<h3 id="percussion-snare-drum-how-it-differs">How It Differs</h3>
+<p>With Snares Off it comes close to the <a href="#percussion-concert-toms">Concert Toms</a>, but stays unpitched. The <a href="drum-model.html#drum-model-snare">Drum Model's Snare</a> is a kit snare from a drum synth, without buzz rolls or keyswitched articulations. Choose this one for orchestral and marching snare parts.</p>
+
+<h3 id="percussion-snare-drum-starting-points">Starting Points and Presets</h3>
+<p>Starting points (Percussion › Drums): <strong>Snare Drum</strong>, <strong>Snare Buzz Roll</strong> (Expression on the Mod Wheel), <strong>Snare Rimshot</strong>, <strong>Snare Flam</strong>, <strong>Snares Off</strong>.</p>
+<p>Factory presets: <strong>Concert Snare</strong>, <strong>Snare Buzz Roll</strong>, <strong>Field Snare Rimshot</strong>; the snare plays from B3 to B4 in <strong>Orchestral Percussion</strong>, the ghosted sixteenths in <strong>Timpani Ostinato</strong> and a swelling roll in <strong>Percussion Build</strong>.</p>
+
+<h3 id="percussion-snare-drum-tips">Tips</h3>
+<ul>
+  <li>Alternate between neighbouring keys for repeated strokes; each key is a slightly different stroke.</li>
+  <li>Loosen Snares for a soft, sizzling roll; tighten it for crisp accents that leave the wires quiet on ghost notes.</li>
+  <li>Switch to Snares Off (G0) and back mid-phrase for the orchestral effect of the wires being thrown off.</li>
+</ul>
+
+<h2 id="percussion-bass-drum">Bass Drum</h2>
+<p>The Bass Drum in the Percussion engine: the orchestra's big two-headed drum (the gran cassa), a deep boom with rolls and damped strokes.</p>
+
+<h3 id="percussion-bass-drum-what-it-is">What It Is</h3>
+<p>The orchestral bass drum is a large, deep drum with two heads, usually stood on its side and struck with a big soft beater. It gives a low, unpitched boom that can be a distant thud or a floor-shaking blow; players roll on it with two beaters and damp it with a hand or knee.</p>
+<p>Tesseract models two big heads, the batter and the resonant one, their modes a membrane's squeezed a little by the air between them, over a noise body whose highs are gone in about a tenth of a second, and a soft felt click. It is unpitched, at about 60 Hz, each key a slightly different stroke. A loud stroke bends the pitch a little before it settles.</p>
+<p>It has no picture of its own: the EDIT page is pictured on the engine's page (see <a href="#edit-page">Its EDIT Page</a>). The drawing shows the drum on its side.</p>
+
+<h3 id="percussion-bass-drum-controls">Its Controls</h3>
+<dl class="params">
+  <dt>Strike (Position)</dt><dd>From the edge (more overtones) to the centre (the deepest boom); the starting points play at 50–55 %.</dd>
+  <dt>Beater (Hardness)</dt><dd>The beater's felt: soft (20–35 % in the starting points) for a round boom, harder for more attack.</dd>
+  <dt>Heads (Character)</dt><dd>How much the second, resonant head sings: dead (a short thump) to a long boom.</dd>
+  <dt>Roll</dt><dd>About 7.5 strokes a second at the middle.</dd>
+  <dt>Glide</dt><dd>Does nothing: the bass drum is unpitched.</dd>
+</dl>
+<p>Articulations: <strong>Hit</strong>, <strong>Roll</strong>, <strong>Damped</strong> (choked about 150 ms after the stroke), <strong>Flam</strong>; <strong>Rimshot</strong> is a harder, brighter stroke; <strong>Snares Off</strong> plays as Hit. See <a href="#articulations">Articulations</a>.</p>
+
+<h3 id="percussion-bass-drum-edit-page">Its EDIT Page</h3>
+<ul>
+  <li><strong>Ring</strong> (SHELL &amp; HEAD): how long the boom lasts.</li>
+  <li><strong>Contact</strong> (BEATER): a longer contact keeps the low end and loses only highs.</li>
+  <li><strong>Pitch Bend</strong> (SHIMMER): how far a loud blow bends the pitch.</li>
+  <li><strong>Choke</strong> and <strong>Damper</strong> (DAMPING): the hand on the head.</li>
+</ul>
+
+<h3 id="percussion-bass-drum-how-it-differs">How It Differs</h3>
+<p>The <a href="#percussion-timpani">Timpani</a> are pitched and ring with a note; the bass drum is a pitchless boom. Against a kit's kick (the <a href="drum-model.html#drum-model-kick">Drum Model's Kick</a>), it is larger, slower and longer, struck with a soft beater and meant for orchestral weight. For a cinematic impact, layer it under the <a href="#percussion-oil-barrel">Oil Barrel</a> and <a href="#percussion-tam-tam">Tam-tam</a>, as Cinematic Impact does.</p>
+
+<h3 id="percussion-bass-drum-starting-points">Starting Points and Presets</h3>
+<p>Starting points (Percussion › Drums): <strong>Bass Drum</strong>, <strong>Bass Drum Roll</strong> (Expression on the Mod Wheel), <strong>Bass Drum Damped</strong>.</p>
+<p>Factory presets: <strong>Gran Cassa</strong>, <strong>Gran Cassa Roll</strong>; the bass drum plays under C2 in <strong>Orchestral Percussion</strong>, under the barrel in <strong>Cinematic Impact</strong>, and marks the bars in <strong>Timpani Ostinato</strong> and <strong>Percussion Build</strong>.</p>
+
+<h3 id="percussion-bass-drum-tips">Tips</h3>
+<ul>
+  <li>A soft roll ridden up on the mod wheel gives the thunder-like swell under a climax.</li>
+  <li>Damped strokes give a short, dry thump for marches.</li>
+  <li>Raise Heads and Decay for a distant, cavernous boom; lower them for a tight one.</li>
+</ul>
+
+<h2 id="percussion-concert-toms">Concert Toms</h2>
+<p>The Concert Toms in the Percussion engine: single-headed toms tuned to the key, their shell ringing with the head, with rimshots and rolls.</p>
+
+<h3 id="percussion-concert-toms-what-it-is">What It Is</h3>
+<p>Concert toms are a set of single-headed drums, open at the bottom, tuned to a range of pitches and played with sticks or mallets. Without a second head they have a clear note that decays fast, and a set of them can play melodic figures.</p>
+<p>Tesseract models one head over an open shell (a little air loading), the shell's own ring and the rim for rimshots, with the head's dense upper modes as a noise body. The toms are pitched: the key sets the head's lowest mode. A loud stroke bends the pitch a little before it settles.</p>
+<p>It has no picture of its own: the EDIT page is pictured on the engine's page (see <a href="#edit-page">Its EDIT Page</a>).</p>
+
+<h3 id="percussion-concert-toms-controls">Its Controls</h3>
+<dl class="params">
+  <dt>Strike (Position)</dt><dd>From the edge to the centre; the starting points play at 60–70 %.</dd>
+  <dt>Stick (Hardness)</dt><dd>The stick's hardness. Concert Toms Mallets uses the Soft Mallet beater instead of the stick for a rounder tone.</dd>
+  <dt>Shell (Character)</dt><dd>How much the shell rings with the head.</dd>
+  <dt>Glide</dt><dd>The tom is pitched: with Voices at 1, a note slurred onto a ringing tom glides to the new pitch.</dd>
+  <dt>Roll</dt><dd>About 10 strokes a second at the middle.</dd>
+</dl>
+<p>Articulations: <strong>Hit</strong>, <strong>Roll</strong>, <strong>Damped</strong> (choked about 80 ms after the stroke), <strong>Rimshot</strong> (the rim's own crack with the head), <strong>Flam</strong>; <strong>Snares Off</strong> plays as Hit. See <a href="#articulations">Articulations</a>.</p>
+
+<h3 id="percussion-concert-toms-edit-page">Its EDIT Page</h3>
+<ul>
+  <li><strong>Ring</strong> and <strong>Body Ring</strong> (SHELL &amp; HEAD): the note's length and the noisy attack's.</li>
+  <li><strong>Pitch Bend</strong> (SHIMMER): the pitch drop after a hard stroke.</li>
+  <li>The <strong>TUNE</strong> curve fine-tunes each key.</li>
+</ul>
+
+<h3 id="percussion-concert-toms-how-it-differs">How It Differs</h3>
+<p>The <a href="#percussion-timpani">Timpani</a> are lower, longer and nearer harmonic, with a kettle. The <a href="#percussion-snare-drum">Snare Drum</a> with Snares Off sounds similar but is unpitched. The <a href="drum-model.html#drum-model-tom">Drum Model's Tom</a> is a kit tom from a drum synth. Choose the concert toms for tuned, melodic drum figures.</p>
+
+<h3 id="percussion-concert-toms-starting-points">Starting Points and Presets</h3>
+<p>Starting points (Percussion › Drums): <strong>Concert Toms</strong>, <strong>Concert Toms Mallets</strong>.</p>
+<p>Factory preset: <strong>Concert Toms</strong>.</p>
+
+<h3 id="percussion-concert-toms-tips">Tips</h3>
+<ul>
+  <li>Play a descending run across a few keys for a tom fill; each key is its own drum.</li>
+  <li>Use the Soft Mallet beater and strike nearer the centre (a higher Strike) for a dark, round sound.</li>
+  <li>Rimshots on accents give the crack of a marching tom.</li>
+</ul>
+
+<h2 id="percussion-clash-cymbals">Clash Cymbals</h2>
+<p>The Clash Cymbals in the Percussion engine: a pair of orchestral cymbals crashed together, their plates meeting a moment apart, with the choke.</p>
+
+<h3 id="percussion-clash-cymbals-what-it-is">What It Is</h3>
+<p>Clash (crash) cymbals are a pair of large cymbals held by straps and struck against each other. The way the plates meet decides the sound: edge first gives a quick double attack, flat on gives one big crash. After a loud clash the sound blooms as energy moves up into the high partials; the player stops it by pulling the plates against the chest (the choke).</p>
+<p>Tesseract models each plate as a curved bronze plate's dense modes in three bands. The lowest band is struck; the others are reached by the cascade, the energy climbing into the highs after a loud stroke (the shimmer). The second plate meets the first 3 ms later. The clash's low modes drain fast, as a real pair's do, while its highs ring on. It is unpitched, each key a slightly different clash.</p>
+<p>It has no picture of its own: the EDIT page is pictured on the engine's page (see <a href="#edit-page">Its EDIT Page</a>).</p>
+
+<h3 id="percussion-clash-cymbals-controls">Its Controls</h3>
+<dl class="params">
+  <dt>Angle (Position)</dt><dd>How the plates meet: edge first (a quick flam of the two) to flat (one crash). The starting points use 30 %.</dd>
+  <dt>Force (Hardness)</dt><dd>The plates' hardness against each other: soft to hard, a harder meeting reaching higher partials at once.</dd>
+  <dt>Shimmer (Character)</dt><dd>How much energy blooms into the high partials after a loud clash (none: the strike alone).</dd>
+  <dt>Roll</dt><dd>About 10 strokes a second at the middle; a roll strikes one plate without the second plate's clash.</dd>
+  <dt>Glide</dt><dd>Does nothing: the cymbals are unpitched.</dd>
+</dl>
+<p>Articulations: <strong>Hit</strong>; <strong>Damped</strong> is the choke, about 200 ms after the clash (Clash Choke); <strong>Roll</strong>; <strong>Rimshot</strong> strikes the bell; <strong>Flam</strong>; <strong>Snares Off</strong> plays as Hit. See <a href="#articulations">Articulations</a>.</p>
+
+<h3 id="percussion-clash-cymbals-edit-page">Its EDIT Page</h3>
+<ul>
+  <li><strong>Shimmer</strong> (SHIMMER): the bloom's strength, up to four times as built.</li>
+  <li><strong>Body Ring</strong> (SHELL &amp; HEAD): how long the dense, noisy wash rings.</li>
+  <li><strong>Choke</strong> (DAMPING): how fast the choke stops the plates.</li>
+  <li>The <strong>Crashing Metal</strong> snapshot gives more shimmer and a longer wash.</li>
+</ul>
+
+<h3 id="percussion-clash-cymbals-how-it-differs">How It Differs</h3>
+<p>The <a href="#percussion-suspended-cymbal">Suspended Cymbal</a> is one plate on a stand, for rolls and swells with soft mallets. The <a href="#percussion-ride-cymbal">Ride</a>, <a href="#percussion-china-cymbal">China</a> and <a href="#percussion-splash-cymbal">Splash</a> are kit cymbals struck with a stick. Choose the clash cymbals for the orchestra's crash on a climax. The <a href="drum-model.html#drum-model-crash">Drum Model's Crash</a> is a kit crash from a drum synth.</p>
+
+<h3 id="percussion-clash-cymbals-starting-points">Starting Points and Presets</h3>
+<p>Starting points (Percussion › Cymbals): <strong>Clash Cymbals</strong>, <strong>Clash Choke</strong>.</p>
+<p>Factory presets: <strong>Clash Cymbals</strong>, <strong>Clash Choke</strong>; the clash cymbals play from C5 up in <strong>Orchestral Percussion</strong> and on each bar's last sixteenth in <strong>Timpani Ostinato</strong>.</p>
+
+<h3 id="percussion-clash-cymbals-tips">Tips</h3>
+<ul>
+  <li>Play the climax at full velocity: only a loud clash blooms; a medium one hardly does.</li>
+  <li>Use Clash Choke, or Damper on the EDIT page with a short note, for a crash stopped dead.</li>
+  <li>Alternate between two or three neighbouring keys for repeated clashes that differ.</li>
+</ul>
+
+<h2 id="percussion-suspended-cymbal">Suspended Cymbal</h2>
+<p>The Suspended Cymbal in the Percussion engine: one cymbal on a stand, struck or rolled with soft mallets, blooming into a long shimmering swell.</p>
+
+<h3 id="percussion-suspended-cymbal-what-it-is">What It Is</h3>
+<p>The suspended cymbal hangs free on a stand and is played with yarn mallets or sticks. Its signature is the mallet roll: a soft, fast roll that grows from nothing into a roaring wash, the orchestra's classic swell into a climax. A single loud stroke with a soft mallet also blooms, its high partials rising for a moment after the hit.</p>
+<p>Tesseract models a curved bronze plate's dense modes in three bands with the cascade carrying energy into the highs after a loud stroke. The suspended cymbal rings long (its low modes for about twelve seconds) and has the strongest bloom of the cymbals; its own beater is a soft mallet with a gentle knock. It is unpitched, each key a slightly different stroke.</p>
+<p>It has no picture of its own: the EDIT page is pictured on the engine's page (see <a href="#edit-page">Its EDIT Page</a>).</p>
+
+<h3 id="percussion-suspended-cymbal-controls">Its Controls</h3>
+<dl class="params">
+  <dt>Zone (Position)</dt><dd>The edge (a wash of low partials) to the bell (a bright ping). The starting points use 20–25 % for mallets, 40 % for the stick.</dd>
+  <dt>Mallet (Hardness)</dt><dd>The mallet: the starting points use 15–20 % for yarn; Suspended Stick uses the Stick beater at 60 %.</dd>
+  <dt>Shimmer (Character)</dt><dd>How much energy blooms into the high partials after a loud stroke.</dd>
+  <dt>Roll</dt><dd>About 10 strokes a second at the middle. With Expression on the Mod Wheel (Cymbal Swell), the wheel sets the roll's loudness, and the bloom follows.</dd>
+  <dt>Glide</dt><dd>Does nothing: the cymbal is unpitched.</dd>
+</dl>
+<p>Articulations: <strong>Hit</strong>, <strong>Roll</strong>, <strong>Damped</strong> (choked about 200 ms after the stroke), <strong>Rimshot</strong> (the bell), <strong>Flam</strong>; <strong>Snares Off</strong> plays as Hit. See <a href="#articulations">Articulations</a>.</p>
+
+<h3 id="percussion-suspended-cymbal-edit-page">Its EDIT Page</h3>
+<ul>
+  <li><strong>Shimmer</strong> (SHIMMER): the bloom's strength.</li>
+  <li><strong>Ring</strong> and <strong>Body Ring</strong> (SHELL &amp; HEAD): how long the tone and the wash last.</li>
+  <li><strong>Spread</strong> (BEATER): how even the roll's strokes are.</li>
+</ul>
+
+<h3 id="percussion-suspended-cymbal-how-it-differs">How It Differs</h3>
+<p>The <a href="#percussion-clash-cymbals">Clash Cymbals</a> are a pair crashed together for a single big stroke. The <a href="#percussion-ride-cymbal">Ride Cymbal</a> is played with a stick for a clear ping and blooms little. The <a href="#percussion-tam-tam">Tam-tam</a> swells too, lower and darker. For a cymbal bowed instead of struck, see the Objects engine's <a href="objects.html#objects-bowed-cymbal">Bowed Cymbal</a>.</p>
+
+<h3 id="percussion-suspended-cymbal-starting-points">Starting Points and Presets</h3>
+<p>Starting points (Percussion › Cymbals): <strong>Suspended Cymbal</strong>, <strong>Cymbal Swell</strong> (a roll on the Mod Wheel), <strong>Suspended Stick</strong>.</p>
+<p>Factory presets: <strong>Suspended Cymbal</strong>, <strong>Cymbal Swell</strong>; the swell rises in the Ensemble preset <strong>Percussion Build</strong>.</p>
+
+<h3 id="percussion-suspended-cymbal-tips">Tips</h3>
+<ul>
+  <li>For the classic swell, hold one key on Cymbal Swell and bring the mod wheel up from the bottom over a bar or two.</li>
+  <li>Hold several keys of Cymbal Swell at once for a thicker wash; each key is a slightly different stroke.</li>
+  <li>End a swell with Damper on the EDIT page and let go of the key for a sudden cut.</li>
+</ul>
+
+<h2 id="percussion-ride-cymbal">Ride Cymbal</h2>
+<p>The Ride Cymbal in the Percussion engine: a heavy cymbal struck with a stick, a clear ping over a long, low ring, with little bloom.</p>
+
+<h3 id="percussion-ride-cymbal-what-it-is">What It Is</h3>
+<p>The ride is a large, heavy cymbal played with the tip of a stick for steady patterns. Its tone is defined: a clear ping on each stroke over a sustained, lower ring, rather than a crash's wash. Struck on the bell it gives a bright, bell-like tone.</p>
+<p>Tesseract models a curved bronze plate's dense modes in three bands. On the ride the low and middle modes ring long while the highs fall away within about two seconds, the plate's modes are a little more regular than the other cymbals', and the cascade is weak, so a loud stroke hardly blooms. Its lowest band starts higher than the clash and suspended cymbals'. It is unpitched, each key a slightly different stroke.</p>
+<p>It has no picture of its own: the EDIT page is pictured on the engine's page (see <a href="#edit-page">Its EDIT Page</a>).</p>
+
+<h3 id="percussion-ride-cymbal-controls">Its Controls</h3>
+<dl class="params">
+  <dt>Zone (Position)</dt><dd>The edge (a wash of low partials) to the bell (a bright ping). The starting point plays at 50 %, the bow of the cymbal.</dd>
+  <dt>Stick (Hardness)</dt><dd>The stick's hardness; the starting point uses 60 %.</dd>
+  <dt>Shimmer (Character)</dt><dd>The bloom after a loud stroke; on the ride it stays small.</dd>
+  <dt>Roll</dt><dd>About 12 strokes a second at the middle.</dd>
+  <dt>Glide</dt><dd>Does nothing: the cymbal is unpitched.</dd>
+</dl>
+<p>Articulations: <strong>Hit</strong>, <strong>Roll</strong>, <strong>Damped</strong> (choked about 200 ms after the stroke), <strong>Rimshot</strong> (the bell), <strong>Flam</strong>; <strong>Snares Off</strong> plays as Hit. See <a href="#articulations">Articulations</a>.</p>
+
+<h3 id="percussion-ride-cymbal-edit-page">Its EDIT Page</h3>
+<ul>
+  <li><strong>Ring</strong> (SHELL &amp; HEAD): the sustained ring under the ping.</li>
+  <li><strong>Knock</strong> and <strong>Knock Tone</strong> (BEATER): the stick's tick, the definition of each stroke.</li>
+  <li><strong>Body Ring</strong>: how long the noisy wash lasts.</li>
+</ul>
+
+<h3 id="percussion-ride-cymbal-how-it-differs">How It Differs</h3>
+<p>The <a href="#percussion-china-cymbal">China</a> is trashy and noisy, the <a href="#percussion-splash-cymbal">Splash</a> small and short, the <a href="#percussion-suspended-cymbal">Suspended Cymbal</a> a mallet cymbal that blooms. Choose the ride for steady patterns and bell accents. The <a href="drum-model.html#drum-model-ride">Drum Model's Ride</a> is a kit ride from a drum synth.</p>
+
+<h3 id="percussion-ride-cymbal-starting-points">Starting Points and Presets</h3>
+<p>Starting point (Percussion › Cymbals): <strong>Ride Cymbal</strong>.</p>
+<p>Factory preset: <strong>Ride Cymbal</strong>.</p>
+
+<h3 id="percussion-ride-cymbal-tips">Tips</h3>
+<ul>
+  <li>Switch to Rimshot (F0) for bell accents within a pattern, and back to Hit (D0).</li>
+  <li>Alternate between neighbouring keys in a steady pattern so repeated strokes differ.</li>
+  <li>Velocity changes the ping's brightness: vary it for a played feel.</li>
+</ul>
+
+<h2 id="percussion-china-cymbal">China Cymbal</h2>
+<p>The China Cymbal in the Percussion engine: a cymbal with an upturned edge, struck with a stick, trashy, noisy and bright.</p>
+
+<h3 id="percussion-china-cymbal-what-it-is">What It Is</h3>
+<p>The China-type cymbal has a turned-up outer edge and a cylindrical bell, a shape that comes from Chinese cymbals. It sounds rough and explosive rather than smooth: a noisy, pitchless crash with little low end, used for accents.</p>
+<p>Tesseract models a curved plate's dense modes in three bands, set higher than the larger cymbals' (its lowest band starts around 500 Hz). Its modes are the most irregular of the cymbals, and its noise body is the loudest, which gives the trashy wash. The cascade carries a moderate bloom. It is unpitched, each key a slightly different stroke.</p>
+<p>It has no picture of its own: the EDIT page is pictured on the engine's page (see <a href="#edit-page">Its EDIT Page</a>).</p>
+
+<h3 id="percussion-china-cymbal-controls">Its Controls</h3>
+<dl class="params">
+  <dt>Zone (Position)</dt><dd>The edge to the bell; the starting point plays at 40 %.</dd>
+  <dt>Stick (Hardness)</dt><dd>The stick's hardness; the starting point uses 60 %.</dd>
+  <dt>Shimmer (Character)</dt><dd>The bloom after a loud stroke.</dd>
+  <dt>Roll</dt><dd>About 12 strokes a second at the middle.</dd>
+  <dt>Glide</dt><dd>Does nothing: the cymbal is unpitched.</dd>
+</dl>
+<p>Articulations: <strong>Hit</strong>, <strong>Roll</strong>, <strong>Damped</strong> (choked about 200 ms after the stroke), <strong>Rimshot</strong> (the bell), <strong>Flam</strong>; <strong>Snares Off</strong> plays as Hit. See <a href="#articulations">Articulations</a>.</p>
+
+<h3 id="percussion-china-cymbal-edit-page">Its EDIT Page</h3>
+<ul>
+  <li><strong>Body Ring</strong> (SHELL &amp; HEAD): how long the trashy wash lasts.</li>
+  <li><strong>Shimmer</strong> (SHIMMER): how much it blooms.</li>
+  <li><strong>Choke</strong> (DAMPING): for short, choked accents.</li>
+</ul>
+
+<h3 id="percussion-china-cymbal-how-it-differs">How It Differs</h3>
+<p>The <a href="#percussion-ride-cymbal">Ride Cymbal</a> is clear and defined, the <a href="#percussion-splash-cymbal">Splash</a> smaller, higher and shorter, the <a href="#percussion-clash-cymbals">Clash Cymbals</a> a pair. Choose the china for harsh, cutting accents.</p>
+
+<h3 id="percussion-china-cymbal-starting-points">Starting Points and Presets</h3>
+<p>Starting point (Percussion › Cymbals): <strong>China Cymbal</strong>.</p>
+<p>Factory preset: <strong>China Cymbal</strong>.</p>
+
+<h3 id="percussion-china-cymbal-tips">Tips</h3>
+<ul>
+  <li>Damped strokes (E0) give the short, stabbed china accent of heavy music.</li>
+  <li>Layer it lightly over the clash cymbals for a rougher crash.</li>
+</ul>
+
+<h2 id="percussion-splash-cymbal">Splash Cymbal</h2>
+<p>The Splash Cymbal in the Percussion engine: a small, thin cymbal struck with a stick, bright and soon gone.</p>
+
+<h3 id="percussion-splash-cymbal-what-it-is">What It Is</h3>
+<p>The splash is a small, thin cymbal, a fraction of a crash's size. Struck, it gives a quick, bright splash of sound that dies within a few seconds: an accent rather than a wash.</p>
+<p>Tesseract models a curved plate's dense modes in three bands, set the highest of the cymbals (its lowest band starts around 900 Hz) and ringing the shortest. A moderate bloom follows a loud stroke. It is unpitched, each key a slightly different stroke.</p>
+<p>It has no picture of its own: the EDIT page is pictured on the engine's page (see <a href="#edit-page">Its EDIT Page</a>).</p>
+
+<h3 id="percussion-splash-cymbal-controls">Its Controls</h3>
+<dl class="params">
+  <dt>Zone (Position)</dt><dd>The edge to the bell; the starting point plays at 40 %.</dd>
+  <dt>Stick (Hardness)</dt><dd>The stick's hardness; the starting point uses 60 %.</dd>
+  <dt>Shimmer (Character)</dt><dd>The bloom after a loud stroke.</dd>
+  <dt>Roll</dt><dd>About 12 strokes a second at the middle.</dd>
+  <dt>Glide</dt><dd>Does nothing: the cymbal is unpitched.</dd>
+</dl>
+<p>Articulations: <strong>Hit</strong>, <strong>Roll</strong>, <strong>Damped</strong> (choked about 200 ms after the stroke), <strong>Rimshot</strong> (the bell), <strong>Flam</strong>; <strong>Snares Off</strong> plays as Hit. See <a href="#articulations">Articulations</a>.</p>
+
+<h3 id="percussion-splash-cymbal-edit-page">Its EDIT Page</h3>
+<ul>
+  <li><strong>Ring</strong> and <strong>Body Ring</strong> (SHELL &amp; HEAD): lengthen them for a bigger splash, shorten them for a tick.</li>
+  <li><strong>Shimmer</strong> (SHIMMER): the bloom.</li>
+</ul>
+
+<h3 id="percussion-splash-cymbal-how-it-differs">How It Differs</h3>
+<p>The <a href="#percussion-china-cymbal">China</a> is rougher and lower, the <a href="#percussion-ride-cymbal">Ride</a> longer and clearer, the <a href="#percussion-clash-cymbals">Clash Cymbals</a> far bigger. Choose the splash for quick, light accents that do not linger.</p>
+
+<h3 id="percussion-splash-cymbal-starting-points">Starting Points and Presets</h3>
+<p>Starting point (Percussion › Cymbals): <strong>Splash Cymbal</strong>.</p>
+<p>Factory preset: <strong>Splash Cymbal</strong>.</p>
+
+<h3 id="percussion-splash-cymbal-tips">Tips</h3>
+<ul>
+  <li>Use it on off-beats and pickups, where a crash would be too much.</li>
+  <li>A Flam (F#0) gives a quick double splash.</li>
+</ul>
+
+<h2 id="percussion-tam-tam">Tam-tam</h2>
+<p>The Tam-tam in the Percussion engine: a large, flat bronze gong whose roar swells after the stroke and rings for a long time.</p>
+
+<h3 id="percussion-tam-tam-what-it-is">What It Is</h3>
+<p>The tam-tam is a big, flat, unpitched gong, hung in a frame and struck with a large soft beater. Struck hard, it does something no other instrument does: its sound grows after the stroke, as the vibration spreads from the low modes into ever higher ones, building to a shattering roar before it slowly dies. Struck softly, it gives a dark, distant hum. Players warm it up with light strokes before a loud one.</p>
+<p>Tesseract models a big bronze disc's dense modes in three bands, from about 45 Hz up to 11 kHz, the lowest ringing for tens of seconds. A soft beater strikes the low modes; after a loud stroke, a reservoir fills and carries the energy up into the highs over the next fraction of a second (the swell), while the low modes drain a little as the highs grow. A medium stroke hardly swells. It is unpitched, each key a slightly different stroke.</p>
+<p>It has no picture of its own: the EDIT page is pictured on the engine's page (see <a href="#edit-page">Its EDIT Page</a>). The drawing shows the tam-tam in its frame.</p>
+
+<h3 id="percussion-tam-tam-controls">Its Controls</h3>
+<dl class="params">
+  <dt>Strike (Position)</dt><dd>Where the beater lands; the starting points use 50 %.</dd>
+  <dt>Beater (Hardness)</dt><dd>The big soft beater: 20–30 % in the starting points. A harder beater gives more attack before the swell.</dd>
+  <dt>Swell (Character)</dt><dd>How strongly the energy climbs into the highs after a loud stroke: its roar. At 0 the stroke does not swell.</dd>
+  <dt>Roll</dt><dd>About 6 strokes a second at the middle, the slowest of the engine.</dd>
+  <dt>Glide</dt><dd>Does nothing: the tam-tam is unpitched.</dd>
+</dl>
+<p>Articulations: <strong>Hit</strong>, <strong>Roll</strong>, <strong>Damped</strong> (choked about 300 ms after the stroke), <strong>Flam</strong>; <strong>Rimshot</strong> is a harder, brighter stroke; <strong>Snares Off</strong> plays as Hit. See <a href="#articulations">Articulations</a>.</p>
+
+<h3 id="percussion-tam-tam-edit-page">Its EDIT Page</h3>
+<ul>
+  <li><strong>Shimmer</strong> (SHIMMER): the swell's strength, on top of Swell.</li>
+  <li><strong>Ring</strong> and <strong>Body Ring</strong> (SHELL &amp; HEAD): how long the hum and the roar last.</li>
+  <li><strong>Choke</strong> (DAMPING): how fast a hand stops it.</li>
+  <li>The <strong>Crashing Metal</strong> snapshot gives a bigger, longer roar.</li>
+</ul>
+
+<h3 id="percussion-tam-tam-how-it-differs">How It Differs</h3>
+<p>The <a href="#percussion-gong">Gong</a> is bossed and pitched, with a clear note. The <a href="#percussion-suspended-cymbal">Suspended Cymbal</a> swells too, higher and brighter. The <a href="objects.html#objects-bowed-tam-tam">Bowed Tam-tam</a> in the Objects engine bows the same kind of plate for an endless, eerie sustain. Choose the tam-tam for the dark roar at the end of a climax.</p>
+
+<h3 id="percussion-tam-tam-starting-points">Starting Points and Presets</h3>
+<p>Starting points (Percussion › Gongs): <strong>Tam-tam</strong>, <strong>Tam-tam Roll</strong> (Expression on the Mod Wheel).</p>
+<p>Factory presets: <strong>Tam-tam</strong>, <strong>Tam-tam Roll</strong>; the tam-tam's roar follows the barrel in <strong>Cinematic Impact</strong>.</p>
+
+<h3 id="percussion-tam-tam-tips">Tips</h3>
+<ul>
+  <li>Strike it at full velocity for the swell; at medium velocity it stays a hum.</li>
+  <li>A soft roll on the mod wheel builds a rumbling bed under a long crescendo.</li>
+  <li>Leave it room: its ring lasts long after the note, so give it a layer or key range of its own.</li>
+</ul>
+
+<h2 id="percussion-gong">Gong</h2>
+<p>The Gong in the Percussion engine: a bossed gong with a clear note tuned to the key and a long ring.</p>
+
+<h3 id="percussion-gong-what-it-is">What It Is</h3>
+<p>A bossed gong has a raised dome (the boss) at its centre and a turned-down rim, as the gongs of Southeast Asia's gong-chime traditions have. Unlike the tam-tam it has a definite pitch: struck on the boss with a padded mallet, it gives a round, humming note that rings for many seconds, with a little shimmer above.</p>
+<p>Tesseract plays the gong's note at the key, with its own partials above it (about 1.6, 2.05, 2.6, 3 and 6 times the note) and two banks of higher modes reached by a light cascade. The note at middle C rings over ten seconds; lower gongs ring longer. A loud stroke bends the pitch a little before it settles.</p>
+<p>It has no picture of its own: the EDIT page is pictured on the engine's page (see <a href="#edit-page">Its EDIT Page</a>).</p>
+
+<h3 id="percussion-gong-controls">Its Controls</h3>
+<dl class="params">
+  <dt>Strike (Position)</dt><dd>From the edge to the centre, the boss; the starting point plays at 85 %, on the boss.</dd>
+  <dt>Mallet (Hardness)</dt><dd>The padded mallet; the starting point uses 30 %.</dd>
+  <dt>Shimmer (Character)</dt><dd>How much energy blooms into the higher modes after a loud stroke.</dd>
+  <dt>Glide</dt><dd>The gong is pitched: with Voices at 1, a note slurred onto a ringing gong glides it to the new pitch.</dd>
+  <dt>Roll</dt><dd>About 7 strokes a second at the middle.</dd>
+</dl>
+<p>Articulations: <strong>Hit</strong>, <strong>Roll</strong>, <strong>Damped</strong> (choked about 250 ms after the stroke), <strong>Flam</strong>; <strong>Rimshot</strong> is a harder, brighter stroke; <strong>Snares Off</strong> plays as Hit. See <a href="#articulations">Articulations</a>.</p>
+
+<h3 id="percussion-gong-edit-page">Its EDIT Page</h3>
+<ul>
+  <li><strong>Ring</strong> (SHELL &amp; HEAD): the note's long sustain.</li>
+  <li><strong>Pitch Bend</strong> (SHIMMER): the small pitch drop after a hard stroke.</li>
+  <li>The <strong>TUNE</strong> curve fine-tunes each key.</li>
+</ul>
+
+<h3 id="percussion-gong-how-it-differs">How It Differs</h3>
+<p>The <a href="#percussion-tam-tam">Tam-tam</a> is flat and unpitched, with a roaring swell. The <a href="#percussion-opera-gong-rise">Opera Gong Rise</a> and <a href="#percussion-opera-gong-fall">Opera Gong Fall</a> are smaller, shorter and bend their note. The <a href="drum-model.html#drum-model-gong">Drum Model's Gong</a> is a drum synth's version. Choose this gong for a tuned, humming note; it pairs with the Mallets engine's <a href="mallets.html#mallets-gamelan">Gamelan</a>.</p>
+
+<h3 id="percussion-gong-starting-points">Starting Points and Presets</h3>
+<p>Starting point (Percussion › Gongs): <strong>Gong</strong>.</p>
+<p>Factory preset: <strong>Gong</strong>.</p>
+
+<h3 id="percussion-gong-tips">Tips</h3>
+<ul>
+  <li>Play low notes for the big gongs that mark the ends of phrases; their ring lasts a long time.</li>
+  <li>Several gongs a few notes apart, struck in turn, make a gong-chime figure.</li>
+</ul>
+
+<h2 id="percussion-opera-gong-rise">Opera Gong Rise</h2>
+<p>The Opera Gong Rise in the Percussion engine: the small gong of Chinese opera, whose note glides upward as it dies.</p>
+
+<h3 id="percussion-opera-gong-rise-what-it-is">What It Is</h3>
+<p>Chinese opera uses two hand-held gongs with flat centres. On the small one (xiaoluo) the pitch rises after the stroke, a quick upward swoop that punctuates the action on stage. The effect comes from the flat centre's stiffness changing with how far it swings: a hard stroke starts low and the note climbs as the vibration dies away.</p>
+<p>Tesseract plays its partials (about 1, 1.47, 2.03 and 2.58 times the note, and higher) with a short ring of a few seconds, and bends the whole sound by its energy: a loud stroke starts below the key and rises to it as it dies. The key is the note where it settles. With Bend at the middle a full stroke starts about 3.5 semitones low; Bend sets the range, from 1 to 6 semitones.</p>
+<p>It has no picture of its own: the EDIT page is pictured on the engine's page (see <a href="#edit-page">Its EDIT Page</a>).</p>
+
+<h3 id="percussion-opera-gong-rise-controls">Its Controls</h3>
+<dl class="params">
+  <dt>Strike (Position)</dt><dd>Where the beater lands; the starting point uses 60 %.</dd>
+  <dt>Beater (Hardness)</dt><dd>The beater's hardness; the starting point uses 50 %.</dd>
+  <dt>Bend (Character)</dt><dd>How far the note glides up as it dies, at a full stroke: 1 semitone at 0 to 6 semitones at the top. Softer strokes bend less.</dd>
+  <dt>Glide</dt><dd>The gong is pitched: with Voices at 1, a slurred note glides a ringing gong to the new pitch.</dd>
+  <dt>Roll</dt><dd>About 8 strokes a second at the middle.</dd>
+</dl>
+<p>Articulations: <strong>Hit</strong>, <strong>Roll</strong>, <strong>Damped</strong> (choked about 150 ms after the stroke), <strong>Flam</strong>; <strong>Rimshot</strong> is a harder, brighter stroke; <strong>Snares Off</strong> plays as Hit. See <a href="#articulations">Articulations</a>.</p>
+
+<h3 id="percussion-opera-gong-rise-edit-page">Its EDIT Page</h3>
+<ul>
+  <li><strong>Pitch Bend</strong> (SHIMMER) scales the glide on top of Bend, up to four times.</li>
+  <li><strong>Ring</strong> (SHELL &amp; HEAD): longer rings let the glide be heard for longer.</li>
+  <li><strong>Choke</strong> (DAMPING): stops the gong mid-glide on a Damped stroke.</li>
+</ul>
+
+<h3 id="percussion-opera-gong-rise-how-it-differs">How It Differs</h3>
+<p>The <a href="#percussion-opera-gong-fall">Opera Gong Fall</a> is the big one, its note falling instead. The <a href="#percussion-gong">Gong</a> keeps its pitch and rings far longer. Choose the rising gong for bright, comic or questioning accents.</p>
+
+<h3 id="percussion-opera-gong-rise-starting-points">Starting Points and Presets</h3>
+<p>Starting point (Percussion › Gongs): <strong>Opera Gong Rise</strong>.</p>
+<p>Factory preset: <strong>Opera Gong Rise</strong>.</p>
+
+<h3 id="percussion-opera-gong-rise-tips">Tips</h3>
+<ul>
+  <li>Velocity sets how far it bends as well as how loud it is: vary it for different swoops.</li>
+  <li>Alternate it with the falling gong on another layer, as the two are played together in opera.</li>
+</ul>
+
+<h2 id="percussion-opera-gong-fall">Opera Gong Fall</h2>
+<p>The Opera Gong Fall in the Percussion engine: the big gong of Chinese opera, whose note glides downward as it dies.</p>
+
+<h3 id="percussion-opera-gong-fall-what-it-is">What It Is</h3>
+<p>Of Chinese opera's two flat-centred gongs, the big one (daluo) falls in pitch after the stroke: a weighty, descending wah that marks entrances and dramatic moments. As on the small gong, the flat centre's stiffness changes with its swing, but here the note starts high and sinks as it dies.</p>
+<p>Tesseract plays the same partials as the rising gong (about 1, 1.47, 2.03 and 2.58 times the note, and higher), with a short ring of a few seconds, and bends the whole sound by its energy: a loud stroke starts above the key and falls to it. The key is the note where it settles. With Bend at the middle a full stroke starts about 2.5 semitones high; Bend sets the range, from 1 to 4 semitones.</p>
+<p>It has no picture of its own: the EDIT page is pictured on the engine's page (see <a href="#edit-page">Its EDIT Page</a>).</p>
+
+<h3 id="percussion-opera-gong-fall-controls">Its Controls</h3>
+<dl class="params">
+  <dt>Strike (Position)</dt><dd>Where the beater lands; the starting point uses 60 %.</dd>
+  <dt>Beater (Hardness)</dt><dd>The beater's hardness; the starting point uses 50 %.</dd>
+  <dt>Bend (Character)</dt><dd>How far the note glides down as it dies, at a full stroke: 1 semitone at 0 to 4 semitones at the top. Softer strokes bend less.</dd>
+  <dt>Glide</dt><dd>The gong is pitched: with Voices at 1, a slurred note glides a ringing gong to the new pitch.</dd>
+  <dt>Roll</dt><dd>About 8 strokes a second at the middle.</dd>
+</dl>
+<p>Articulations: <strong>Hit</strong>, <strong>Roll</strong>, <strong>Damped</strong> (choked about 150 ms after the stroke), <strong>Flam</strong>; <strong>Rimshot</strong> is a harder, brighter stroke; <strong>Snares Off</strong> plays as Hit. See <a href="#articulations">Articulations</a>.</p>
+
+<h3 id="percussion-opera-gong-fall-edit-page">Its EDIT Page</h3>
+<ul>
+  <li><strong>Pitch Bend</strong> (SHIMMER) scales the fall on top of Bend, up to four times.</li>
+  <li><strong>Ring</strong> (SHELL &amp; HEAD): how long the falling tail lasts.</li>
+</ul>
+
+<h3 id="percussion-opera-gong-fall-how-it-differs">How It Differs</h3>
+<p>The <a href="#percussion-opera-gong-rise">Opera Gong Rise</a> is the small one, rising instead. The <a href="#percussion-gong">Gong</a> holds its pitch and rings much longer. Choose the falling gong for heavy, dramatic accents.</p>
+
+<h3 id="percussion-opera-gong-fall-starting-points">Starting Points and Presets</h3>
+<p>Starting point (Percussion › Gongs): <strong>Opera Gong Fall</strong>.</p>
+<p>Factory preset: <strong>Opera Gong Fall</strong>.</p>
+
+<h3 id="percussion-opera-gong-fall-tips">Tips</h3>
+<ul>
+  <li>Play it low: the big gong's fall is most telling in the lower register.</li>
+  <li>Velocity sets how far it falls as well as how loud it is.</li>
+</ul>
+
+<h2 id="percussion-oil-barrel">Oil Barrel</h2>
+<p>The Oil Barrel in the Percussion engine: a 55-gallon steel drum struck on its head, its side or with a metal pipe, a boom and a clang for industrial and cinematic hits.</p>
+
+<h3 id="percussion-oil-barrel-what-it-is">What It Is</h3>
+<p>An empty steel oil drum is a found instrument used in industrial music, street percussion and film scores. Its thin steel head, clamped at the rim, booms like a big drum with the closed air inside; its sides clang like a bell; struck with a metal pipe, the pipe's own ring joins in.</p>
+<p>Tesseract models the head as a clamped thin steel plate whose modes are raised by the closed air inside (the boom), the air's own modes, the shell's dense ring (the clang, struck on the side or reached by the cascade after a loud stroke) and a metal pipe's ring, heard only with the Metal beater. A big, short burst of noise is the impact. It is unpitched, at its own pitch of about 92 Hz, each key a slightly different stroke. A loud stroke bends the pitch a little as it settles.</p>
+<p>It has no picture of its own: the EDIT page is pictured on the engine's page (see <a href="#edit-page">Its EDIT Page</a>). The drawing shows the barrel.</p>
+
+<h3 id="percussion-oil-barrel-controls">Its Controls</h3>
+<dl class="params">
+  <dt>Zone (Position)</dt><dd>Where it is struck: the head from its centre (0) to its rim (50 %), then the side (above 60 %), where the clang takes over from the boom. Oil Barrel Hands plays at 20 %, Oil Barrel Head at 25 %, Oil Barrel Side at 85 %.</dd>
+  <dt>Beater (Hardness)</dt><dd>The beater's hardness. The BEATER menu changes what strikes it: <strong>Hand</strong> and <strong>Soft Mallet</strong> for a rounder boom, <strong>Metal</strong> for a pipe, which adds the pipe's own ring.</dd>
+  <dt>Clang (Character)</dt><dd>How much the steel shell's clang joins the head's boom.</dd>
+  <dt>Roll</dt><dd>About 9 strokes a second at the middle.</dd>
+  <dt>Glide</dt><dd>Does nothing: the barrel is unpitched.</dd>
+</dl>
+<p>Articulations: <strong>Hit</strong>, <strong>Roll</strong>, <strong>Damped</strong> (choked about 140 ms after the stroke), <strong>Flam</strong>; <strong>Rimshot</strong> is a harder, brighter stroke; <strong>Snares Off</strong> plays as Hit. See <a href="#articulations">Articulations</a>.</p>
+
+<h3 id="percussion-oil-barrel-edit-page">Its EDIT Page</h3>
+<ul>
+  <li><strong>Shimmer</strong> (SHIMMER): how much the clang blooms after a loud stroke.</li>
+  <li><strong>Body Ring</strong> (SHELL &amp; HEAD): the impact's length.</li>
+  <li><strong>Pitch Bend</strong> (SHIMMER): the pitch drop after a hard blow.</li>
+  <li>The <strong>Crashing Metal</strong> snapshot gives more clang and bend.</li>
+</ul>
+
+<h3 id="percussion-oil-barrel-how-it-differs">How It Differs</h3>
+<p>The <a href="#percussion-bass-drum">Bass Drum</a> booms without the metal; the <a href="#percussion-anvil">Anvil</a> is all metal, high and hard. The barrel is both at once. Its tuned descendant is the Mallets engine's <a href="mallets.html#mallets-steel-pan">Steel Pan</a>. Choose the barrel for industrial grooves and hits.</p>
+
+<h3 id="percussion-oil-barrel-starting-points">Starting Points and Presets</h3>
+<p>Starting points (Percussion › Oil Barrels): <strong>Oil Barrel Head</strong>, <strong>Oil Barrel Side</strong>, <strong>Oil Barrel Pipe</strong> (the Metal beater), <strong>Oil Barrel Hands</strong> (the Hand beater), <strong>Oil Barrel Mallets</strong> (the Soft Mallet beater).</p>
+<p>Factory presets: <strong>Oil Barrel</strong>, <strong>Oil Barrel Side</strong>, <strong>Oil Barrel Pipe</strong>; <strong>Oil Barrel Ensemble</strong> (heads low, sides in the middle, a pipe on top); <strong>Cinematic Impact</strong> (the barrel's boom and clang over the gran cassa, a tam-tam after).</p>
+
+<h3 id="percussion-oil-barrel-tips">Tips</h3>
+<ul>
+  <li>Put a macro on Position to move a part from the head to the side, boom to clang.</li>
+  <li>Put Oil Barrel Head and Oil Barrel Side on two layers with their own key ranges, as Oil Barrel Ensemble does, for one barrel played all over.</li>
+  <li>For a single trailer hit, use Cinematic Impact and play one low key at full velocity.</li>
+</ul>
+
+<h2 id="percussion-triangle">Triangle</h2>
+<p>The Triangle in the Percussion engine: a steel rod bent in three, struck with a metal beater, a bright, clean ring of a few partials.</p>
+
+<h3 id="percussion-triangle-what-it-is">What It Is</h3>
+<p>The triangle is a steel rod bent into a triangle with one corner open, hung from a loop and struck with a metal beater. Its overtones are inharmonic and spread high, so it has no clear pitch but cuts through any texture. Players roll by beating rapidly between two sides inside a corner, and choke it with the hand that holds it.</p>
+<p>Tesseract plays thirteen partials of a small triangle, between about 0.7 and 5.7 kHz, some in pairs a few percent apart (the rod vibrating in and out of its plane), over a short metallic tick reaching far higher. They ring for several seconds. It is unpitched, each key a slightly different stroke.</p>
+<p>It has no picture of its own: the EDIT page is pictured on the engine's page (see <a href="#edit-page">Its EDIT Page</a>).</p>
+
+<h3 id="percussion-triangle-controls">Its Controls</h3>
+<dl class="params">
+  <dt>Strike (Position)</dt><dd>Where the beater meets the rod; the starting points use 50 %.</dd>
+  <dt>Beater (Hardness)</dt><dd>The beater, soft to hard: lower is a darker strike, higher a sharper one.</dd>
+  <dt>Shimmer (Character)</dt><dd>Named as on the cymbals; the triangle's few clean partials do not bloom, so it changes little.</dd>
+  <dt>Roll</dt><dd>About 14 strokes a second at the middle, the fastest of the engine, as a triangle roll in a corner is.</dd>
+  <dt>Glide</dt><dd>Does nothing: the triangle is unpitched.</dd>
+</dl>
+<p>Articulations: <strong>Hit</strong>, <strong>Roll</strong>, <strong>Damped</strong> (choked about 100 ms after the stroke), <strong>Flam</strong>; <strong>Rimshot</strong> is a harder, brighter stroke; <strong>Snares Off</strong> plays as Hit. See <a href="#articulations">Articulations</a>.</p>
+
+<h3 id="percussion-triangle-edit-page">Its EDIT Page</h3>
+<ul>
+  <li><strong>Ring</strong> (SHELL &amp; HEAD): how long it rings.</li>
+  <li><strong>Knock</strong> and <strong>Knock Tone</strong> (BEATER): the metal beater's tick.</li>
+  <li><strong>Choke</strong> (DAMPING): how fast the hand stops it.</li>
+</ul>
+
+<h3 id="percussion-triangle-how-it-differs">How It Differs</h3>
+<p>The Mallets engine's <a href="mallets.html#mallets-crotales">Crotales</a> are pitched bells; the triangle is unpitched and brighter. The <a href="#percussion-anvil">Anvil</a> is heavier and shorter. The <a href="drum-model.html#drum-model-triangle">Drum Model's Triangle</a> is a drum synth's version. Choose this one for orchestral triangle parts with rolls and chokes.</p>
+
+<h3 id="percussion-triangle-starting-points">Starting Points and Presets</h3>
+<p>Starting points (Percussion › Small): <strong>Triangle</strong>, <strong>Triangle Roll</strong> (Expression on the Mod Wheel).</p>
+<p>Factory presets: <strong>Triangle</strong>, <strong>Triangle Roll</strong>.</p>
+
+<h3 id="percussion-triangle-tips">Tips</h3>
+<ul>
+  <li>Alternate open strokes (Hit) and choked ones (Damped, E0) for a rhythmic triangle pattern.</li>
+  <li>A quiet roll on the mod wheel adds sparkle to a crescendo without thickening it.</li>
+</ul>
+
+<h2 id="percussion-tambourine">Tambourine</h2>
+<p>The Tambourine in the Percussion engine: a small head in a frame of jingles, struck by the hand or shaken, the jingles colliding by chance.</p>
+
+<h3 id="percussion-tambourine-what-it-is">What It Is</h3>
+<p>The tambourine is a shallow frame with a head stretched over one side and pairs of small metal discs (jingles) set into slots around it. Struck with the hand or knuckles, the head gives a short thud and the jingles crash; shaken, the jingles alone rattle. Orchestral players play rolls by shaking it or running a thumb around the head.</p>
+<p>Tesseract models a small head under eight groups of jingles. The jingles collide with each other by chance while the frame moves (they are struck by each other, not by the hand), each collision ringing one jingle's group of three high modes, spread wide in the stereo. The head is quiet under them. It is unpitched, its head at about 280 Hz, each key a slightly different stroke.</p>
+<p>It has no picture of its own: the EDIT page is pictured on the engine's page (see <a href="#edit-page">Its EDIT Page</a>).</p>
+
+<h3 id="percussion-tambourine-controls">Its Controls</h3>
+<dl class="params">
+  <dt>Strike (Position)</dt><dd>Where the hand strikes: lower values sound more of the head, higher values less of it and more jingles. The starting points use 50 % for a hit, 80 % for the shake.</dd>
+  <dt>Hand (Hardness)</dt><dd>How hard the hand strikes, which also shakes the jingles harder.</dd>
+  <dt>Jingles (Character)</dt><dd>How many jingles there are and how loose.</dd>
+  <dt>Roll</dt><dd>About 10 strokes a second at the middle: the shake.</dd>
+  <dt>Glide</dt><dd>Does nothing: the tambourine is unpitched.</dd>
+</dl>
+<p>Articulations: <strong>Hit</strong>, <strong>Roll</strong> (the shake: Tambourine Shake), <strong>Damped</strong> (choked about 120 ms after the stroke), <strong>Flam</strong>; <strong>Rimshot</strong> is a harder, brighter stroke; <strong>Snares Off</strong> plays as Hit. See <a href="#articulations">Articulations</a>.</p>
+
+<h3 id="percussion-tambourine-edit-page">Its EDIT Page</h3>
+<ul>
+  <li><strong>Ring</strong> (SHELL &amp; HEAD): how long the jingles ring after each collision.</li>
+  <li><strong>Knock</strong> (BEATER): the hand's slap on the head.</li>
+  <li><strong>Spread</strong> (BEATER): how uneven a shake's strokes are.</li>
+</ul>
+
+<h3 id="percussion-tambourine-how-it-differs">How It Differs</h3>
+<p>The <a href="#percussion-sleigh-bells">Sleigh Bells</a> are bells with no head, shaken. The <a href="drum-model.html#drum-model-tambourine">Drum Model's Tambourine</a> is a drum synth's version. Choose this one for orchestral and pop tambourine with hits, shakes and chokes.</p>
+
+<h3 id="percussion-tambourine-starting-points">Starting Points and Presets</h3>
+<p>Starting points (Percussion › Small): <strong>Tambourine</strong>, <strong>Tambourine Shake</strong> (a roll on the Mod Wheel).</p>
+<p>Factory preset: <strong>Tambourine</strong>.</p>
+
+<h3 id="percussion-tambourine-tips">Tips</h3>
+<ul>
+  <li>Alternate neighbouring keys for steady eighths or sixteenths: each key is a slightly different stroke, and the jingles never collide the same way twice.</li>
+  <li>Ride the mod wheel on Tambourine Shake for a shake that swells and fades.</li>
+</ul>
+
+<h2 id="percussion-sleigh-bells">Sleigh Bells</h2>
+<p>The Sleigh Bells in the Percussion engine: small bells with pellets inside, shaken, colliding by chance into a bright jingle.</p>
+
+<h3 id="percussion-sleigh-bells-what-it-is">What It Is</h3>
+<p>Sleigh bells are small closed metal bells, each with a loose pellet inside, fixed to a strap or handle. Shaken, the pellets and bells collide constantly, a bright, glittering jingle; a sharp shake or a tap on the handle gives an accent.</p>
+<p>Tesseract models ten bells, each with three high modes, colliding by chance while they are shaken, each bell in its own place in the stereo. There is no head: the sound is the bells alone, ringing a little over a second after each collision. It is unpitched, each key a slightly different shake.</p>
+<p>It has no picture of its own: the EDIT page is pictured on the engine's page (see <a href="#edit-page">Its EDIT Page</a>).</p>
+
+<h3 id="percussion-sleigh-bells-controls">Its Controls</h3>
+<dl class="params">
+  <dt>Shake (Position)</dt><dd>How sharply they are shaken; the starting point uses 50 %.</dd>
+  <dt>Shake (Hardness)</dt><dd>How hard each shake is, which also sets how many collisions it sets off.</dd>
+  <dt>Bells (Character)</dt><dd>How many bells there are and how loose.</dd>
+  <dt>Roll</dt><dd>About 8 shakes a second at the middle. The Sleigh Bells starting point and preset play a Roll with Expression on the Mod Wheel, so holding a key keeps them shaking.</dd>
+  <dt>Glide</dt><dd>Does nothing: the bells are unpitched.</dd>
+</dl>
+<p>Articulations: <strong>Roll</strong> (continuous shaking), <strong>Hit</strong> (one shake), <strong>Damped</strong> (choked about 120 ms after it), <strong>Flam</strong>; <strong>Rimshot</strong> is a harder shake; <strong>Snares Off</strong> plays as Hit. See <a href="#articulations">Articulations</a>.</p>
+
+<h3 id="percussion-sleigh-bells-edit-page">Its EDIT Page</h3>
+<ul>
+  <li><strong>Ring</strong> (SHELL &amp; HEAD): how long each bell rings after a collision.</li>
+  <li><strong>Spread</strong> (BEATER): how uneven the shaking is.</li>
+</ul>
+
+<h3 id="percussion-sleigh-bells-how-it-differs">How It Differs</h3>
+<p>The <a href="#percussion-tambourine">Tambourine</a> has jingles over a head and is struck as well as shaken. The <a href="drum-model.html#drum-model-sleigh-bells">Drum Model's Sleigh Bells</a> are a drum synth's version. Choose these for continuous jingling, held under a passage.</p>
+
+<h3 id="percussion-sleigh-bells-starting-points">Starting Points and Presets</h3>
+<p>Starting point (Percussion › Small): <strong>Sleigh Bells</strong>.</p>
+<p>Factory preset: <strong>Sleigh Bells</strong>.</p>
+
+<h3 id="percussion-sleigh-bells-tips">Tips</h3>
+<ul>
+  <li>Hold the key and move the mod wheel to bring the jingle up and down with the music.</li>
+  <li>For accents within a rhythm, switch to Hit (D0) and play the beats as notes.</li>
+</ul>
+
+<h2 id="percussion-anvil">Anvil</h2>
+<p>The Anvil in the Percussion engine: a block of steel struck with a hammer, a hard, high clank that rings for about a second.</p>
+
+<h3 id="percussion-anvil-what-it-is">What It Is</h3>
+<p>The orchestral anvil is rarely a blacksmith's anvil: it is usually a steel bar or a length of rail, struck with a hammer. It gives a hard, metallic clang with a few strong, high partials, used for rhythmic effects in opera and film.</p>
+<p>Tesseract plays a few strong partials of a steel block, the strongest near 4 kHz, with an attack clank of noise above them and a hammer's tick. They ring about a second. It is unpitched, each key a slightly different stroke.</p>
+<p>It has no picture of its own: the EDIT page is pictured on the engine's page (see <a href="#edit-page">Its EDIT Page</a>).</p>
+
+<h3 id="percussion-anvil-controls">Its Controls</h3>
+<dl class="params">
+  <dt>Strike (Position)</dt><dd>Where the hammer lands; the starting point uses 50 %.</dd>
+  <dt>Hammer (Hardness)</dt><dd>The hammer's hardness; the starting point uses 60 %.</dd>
+  <dt>Ring (Character)</dt><dd>How freely it rings on its stand: damped (a dead clank) to free (a longer ring).</dd>
+  <dt>Roll</dt><dd>About 10 strokes a second at the middle.</dd>
+  <dt>Glide</dt><dd>Does nothing: the anvil is unpitched.</dd>
+</dl>
+<p>Articulations: <strong>Hit</strong>, <strong>Roll</strong>, <strong>Damped</strong> (choked about 80 ms after the stroke), <strong>Flam</strong>; <strong>Rimshot</strong> is a harder, brighter stroke; <strong>Snares Off</strong> plays as Hit. See <a href="#articulations">Articulations</a>.</p>
+
+<h3 id="percussion-anvil-edit-page">Its EDIT Page</h3>
+<ul>
+  <li><strong>Ring</strong> (SHELL &amp; HEAD): how long the partials ring.</li>
+  <li><strong>Body Ring</strong>: the clank's length.</li>
+  <li><strong>Knock Tone</strong> (BEATER): the hammer's tick, higher or lower.</li>
+</ul>
+
+<h3 id="percussion-anvil-how-it-differs">How It Differs</h3>
+<p>The <a href="#percussion-triangle">Triangle</a> is a thinner, longer ring; the <a href="#percussion-oil-barrel">Oil Barrel</a> adds a boom to its clang. Choose the anvil for hard, short metallic hits in a rhythm.</p>
+
+<h3 id="percussion-anvil-starting-points">Starting Points and Presets</h3>
+<p>Starting point (Percussion › Small): <strong>Anvil</strong>.</p>
+<p>Factory preset: <strong>Anvil</strong>.</p>
+
+<h3 id="percussion-anvil-tips">Tips</h3>
+<ul>
+  <li>Play it in strict rhythm on the beat, as an anvil part is written.</li>
+  <li>Lower Ring for a dead, industrial clank; layer it with the Oil Barrel for weight.</li>
+</ul>
+
+<h2 id="percussion-temple-blocks">Temple Blocks</h2>
+<p>The Temple Blocks in the Percussion engine: hollow wooden blocks tuned to the key, a round tok or a dry click.</p>
+
+<h3 id="percussion-temple-blocks-what-it-is">What It Is</h3>
+<p>Temple blocks are carved hollow wooden blocks with a slot, descended from the wooden fish of Buddhist temples, played in sets of graded sizes with hard mallets. Each gives a short, hollow, pitched tok; a set can play simple melodies and patterns.</p>
+<p>Tesseract models the air in the block's slot, a resonance at the note, and the wood's own modes above it (about 2.4, 3.9, 5.7 and 7.6 times the note), all short, with the mallet's click. The blocks are pitched: the key is the note, and lower blocks ring a little longer.</p>
+<p>It has no picture of its own: the EDIT page is pictured on the engine's page (see <a href="#edit-page">Its EDIT Page</a>).</p>
+
+<h3 id="percussion-temple-blocks-controls">Its Controls</h3>
+<dl class="params">
+  <dt>Strike (Position)</dt><dd>Where the mallet lands; the starting point uses 50 %.</dd>
+  <dt>Mallet (Hardness)</dt><dd>The mallet's hardness; the starting point uses 50 %.</dd>
+  <dt>Hollow (Character)</dt><dd>The block's slot: woody (a click, the wood's modes forward) to hollow (a round tok, the slot's resonance forward).</dd>
+  <dt>Glide</dt><dd>The blocks are pitched: with Voices at 1, a slurred note glides a ringing block to the new pitch, though their ring is short.</dd>
+  <dt>Roll</dt><dd>About 12 strokes a second at the middle.</dd>
+</dl>
+<p>Articulations: <strong>Hit</strong>, <strong>Roll</strong>, <strong>Damped</strong> (choked about 50 ms after the stroke), <strong>Flam</strong>; <strong>Rimshot</strong> is a harder, brighter stroke; <strong>Snares Off</strong> plays as Hit. See <a href="#articulations">Articulations</a>.</p>
+
+<h3 id="percussion-temple-blocks-edit-page">Its EDIT Page</h3>
+<ul>
+  <li><strong>Ring</strong> (SHELL &amp; HEAD): how long each tok lasts.</li>
+  <li><strong>Knock</strong> and <strong>Knock Tone</strong> (BEATER): the mallet's click.</li>
+  <li>The <strong>TUNE</strong> curve fine-tunes each block.</li>
+</ul>
+
+<h3 id="percussion-temple-blocks-how-it-differs">How It Differs</h3>
+<p>The Drum Model's <a href="drum-model.html#drum-model-wood-block">Wood Block</a> and <a href="drum-model.html#drum-model-log-drum">Log Drum</a> are a drum synth's wooden sounds. The Mallets engine's <a href="mallets.html#mallets-xylophone">Xylophone</a> is wood too, but bars with a longer, brighter ring. Choose the temple blocks for pitched, hollow clicks and clip-clop patterns.</p>
+
+<h3 id="percussion-temple-blocks-starting-points">Starting Points and Presets</h3>
+<p>Starting point (Percussion › Small): <strong>Temple Blocks</strong>.</p>
+<p>Factory preset: <strong>Temple Blocks</strong>.</p>
+
+<h3 id="percussion-temple-blocks-tips">Tips</h3>
+<ul>
+  <li>Choose five keys a few notes apart as a set of blocks, as a percussionist's set is graded.</li>
+  <li>Raise Hollow for a rounder, more vocal tok; lower it for a dry clock-like tick.</li>
+</ul>
+
+<h2 id="how-it-differs">How It Differs</h2>
+<p>Percussion is the orchestra's section, played as an orchestral percussionist plays it: rolls, chokes, flams and rimshots, keyswitched articulations, beaters to choose. Other engines cover other drums:</p>
+<ul>
+  <li><a href="drum-model.html">Drum Model</a> is a drum synth's physical models: a kit's kick, snare, toms, hi-hats and cymbals, hand drums and shakers, with an exciter and Color, Accent and Body, and no rolls.</li>
+  <li><a href="drum-machine.html">Drum Machine</a> plays the classic machines' circuits.</li>
+  <li><a href="mallets.html">Mallets</a> plays the tuned bars, tubes and pans.</li>
+  <li><a href="objects.html">Objects</a> bows a cymbal and a tam-tam (<a href="objects.html#objects-bowed-cymbal">Bowed Cymbal</a>, <a href="objects.html#objects-bowed-tam-tam">Bowed Tam-tam</a>).</li>
+</ul>
+
+<h2 id="starting-points">Starting Points and Presets</h2>
+<h3 id="engine-menu">In the Engine Menu</h3>
+<p>The engine menu's <strong>Percussion</strong> submenu starts with <strong>Percussion (as set)</strong>, which chooses the engine and keeps its settings as they are, then lists its starting points under these headings:</p>
+<p>The Percussion submenu of the engine menu lists these. Each sets the instrument, articulation, beater, Position, Hardness, Character, Decay, Roll, Noise, Spread, Damper and Expression (Mod Wheel for the rolls), and switches the amp envelope off.</p>
+<table>
+  <thead><tr><th>Category</th><th>Starting points</th></tr></thead>
+  <tbody>
+    <tr><td>Timpani</td><td>Timpani, Timpani Soft Mallets, Timpani Hard Sticks, Timpani Roll, Timpani Damped</td></tr>
+    <tr><td>Drums</td><td>Snare Drum, Snare Buzz Roll, Snare Rimshot, Snare Flam, Snares Off, Bass Drum, Bass Drum Roll, Bass Drum Damped, Concert Toms, Concert Toms Mallets</td></tr>
+    <tr><td>Cymbals</td><td>Clash Cymbals, Clash Choke, Suspended Cymbal, Cymbal Swell, Suspended Stick, Ride Cymbal, China Cymbal, Splash Cymbal</td></tr>
+    <tr><td>Gongs</td><td>Tam-tam, Tam-tam Roll, Gong, Opera Gong Rise, Opera Gong Fall</td></tr>
+    <tr><td>Oil Barrels</td><td>Oil Barrel Head, Oil Barrel Side, Oil Barrel Pipe, Oil Barrel Hands, Oil Barrel Mallets</td></tr>
+    <tr><td>Small</td><td>Triangle, Triangle Roll, Tambourine, Tambourine Shake, Sleigh Bells, Anvil, Temple Blocks</td></tr>
+  </tbody>
+</table>
+<p>The factory presets of the Percussion category, each with a hall on the layer's inserts: Timpani, Timpani Roll, Timpani Hard Sticks, Concert Snare, Snare Buzz Roll, Field Snare Rimshot, Gran Cassa, Gran Cassa Roll, Concert Toms, Clash Cymbals, Clash Choke, Suspended Cymbal, Cymbal Swell, Ride Cymbal, China Cymbal, Splash Cymbal, Tam-tam, Tam-tam Roll, Gong, Opera Gong Rise, Opera Gong Fall, Oil Barrel, Oil Barrel Side, Oil Barrel Pipe, Triangle, Triangle Roll, Tambourine, Sleigh Bells, Anvil, Temple Blocks.</p>
+<p>Layered presets put several instruments across the keys:</p>
+<ul>
+  <li><strong>Orchestral Percussion</strong>: the gran cassa under C2, timpani from C2 to A3, the snare from B3 to B4, clash cymbals from C5. It is also a part of the Multi Modelled Orchestra.</li>
+  <li><strong>Cinematic Impact</strong>: an oil barrel's boom and clang, the gran cassa under it, a tam-tam's roar after.</li>
+  <li><strong>Oil Barrel Ensemble</strong>: heads low, sides in the middle, a pipe on top.</li>
+</ul>
+<p>Timpani Ostinato and Percussion Build (with their Layers versions) play these instruments from the Ensemble, the rolls swelling on Dynamics; see <a href="multi.html">Multis</a> and <a href="ensemble-player.html">The Ensemble Player</a>.</p>
+
+<h2 id="tips">Tips</h2>
+<ul>
+  <li>For a whole percussion part on one track, put different instruments on the four layers with key ranges, as Orchestral Percussion does, and switch articulations with the keyswitches.</li>
+  <li>For crescendo rolls, choose a roll starting point (Expression at Mod Wheel) and ride the wheel; at Velocity the roll stays at the note's loudness.</li>
+  <li>On the unpitched instruments, alternate between two or three neighbouring keys for repeated strokes that differ, as a round robin.</li>
+  <li>Damper on the EDIT page lets key up choke any instrument: hold for a ringing stroke, let go to stop it.</li>
+</ul>

@@ -1,0 +1,115 @@
+<p class="modelled-on">Modelled on Hammond B-3</p>
+<p class="modelled">Hammond and B-3 are trademarks of their respective owners. They are used only to identify the instrument studied; Robotic Audio is not affiliated with, sponsored or endorsed by them.</p>
+<p class="lead">The Organ engine is a modelled tonewheel organ: nine drawbars over a generator of 91 spinning wheels, single-triggered percussion, key click, leakage between the wheels, the scanner vibrato and chorus, and the organ's own tube preamp. This page covers its console, its EDIT page, how to play it, and its starting points and presets.</p>
+
+<h2 id="what-it-is">What It Is</h2>
+<p>Each wheel turns at its own frequency, set by the gears as on the real generator: A is 440 Hz and the rest sit a hair off equal temperament. A key closes nine contacts, one for each drawbar, and each drawbar adds its wheel at its footage. The contacts close a little apart and click as they do. Wheels sharing a compartment leak into each other, and the whole generator hums faintly while keys are down.</p>
+<p>The scanner vibrato and chorus, the hum and the tube preamp run on the layer's whole sound, so notes drive the preamp together, as on the organ. The rotary speaker is not part of the engine: the presets put the rack's <strong>Rotary</strong> effect in the layer's first insert (see <a href="effect-list.html">The Effects</a>).</p>
+
+<p>Choose <strong>Organ</strong> in the <strong>Physical</strong> group of a layer's engine menu. Its submenu starts with <strong>Organ (as set)</strong>, then its starting points by category (see <a href="physical-models.html#engine-menu">Choosing a Model</a>). The ENGINE card shows the drawbars in place of the display; the layer's tab shows them as pulled.</p>
+
+<h2 id="controls">Its Controls</h2>
+<h3 id="drawbars">The Drawbars</h3>
+<p>The nine drawbars fill the display: <strong>16'</strong>, <strong>5 1/3'</strong>, <strong>8'</strong>, <strong>4'</strong>, <strong>2 2/3'</strong>, <strong>2'</strong>, <strong>1 3/5'</strong>, <strong>1 1/3'</strong> and <strong>1'</strong>, from an octave under the note to three octaves over. Drag one down for more of it, 0 to 8 (each step about 3 dB); double-click one to push it in. Their caps are coloured as on the organ: brown for the sub-octaves, white for the octaves, black for the fifths and the third. A new layer starts at 888000000. Each drawbar is a host parameter, <strong>Drawbar 16'</strong> and so on.</p>
+<figure><img src="images/organ.jpg" alt="An Organ layer: nine drawbars, percussion and vibrato menus, Click, Leak and Preamp"><figcaption>Jazz Trio on the SYNTH page: the drawbars in the display, the percussion and vibrato menus and the Preamp beside them.</figcaption></figure>
+
+<h3 id="knobs-menus">Knobs and Menus</h3>
+<dl class="params">
+  <dt>Click</dt><dd>The key contacts' click as each key goes down. This is the layer's Position. <span class="range">0–100 %</span></dd>
+  <dt>Leak</dt><dd>The wheels leaking into each other and the generator's hum, all together. This is the layer's Shape. <span class="range">0–100 %</span></dd>
+  <dt>Oct, Semi, Fine</dt><dd>The layer's tuning.</dd>
+  <dt>Percussion</dt><dd><strong>Off</strong>, <strong>2nd</strong> or <strong>3rd</strong>: a struck second harmonic (the 4' wheel) or third (the 2 2/3' wheel) on each key. It takes the 1' drawbar's place.</dd>
+  <dt>Percussion Decay</dt><dd><strong>Fast</strong> (about 1 s to silence) or <strong>Slow</strong> (about 4 s).</dd>
+  <dt>Percussion Level</dt><dd><strong>Normal</strong>, with the drawbars dropping 3 dB, as on the organ, or <strong>Soft</strong>.</dd>
+  <dt>Vibrato</dt><dd>The scanner on the layer's whole sound: <strong>Off</strong>, <strong>V1</strong>, <strong>V2</strong>, <strong>V3</strong> (vibrato), <strong>C1</strong>, <strong>C2</strong>, <strong>C3</strong> (chorus: the vibrato mixed with the dry sound). Deeper with the number.</dd>
+  <dt>Preamp</dt><dd>The organ's own tube preamp on the layer's whole sound, so notes drive each other: from clean to growling. It sits in the Drive knob's place; the per-note drive is not used on the organ. <span class="range">0–100 %</span></dd>
+</dl>
+<p>Unison, Detune and Spread are not used: one generator plays the layer.</p>
+
+<h3 id="single-trigger">Percussion Is Single-Triggered</h3>
+<p>Percussion strikes only on a key played after all keys were up. Notes played legato into a held chord get no percussion, as on the organ: lift every key to strike it again. Glide and Trigger follow this too: the Organ plays legato by default (see <a href="voices.html">Voices, Trigger and Glide</a>).</p>
+<h3 id="keys">Keys and the Amp Envelope</h3>
+<p>The organ's keys sound at once and stop at once. Unlike the other models, the Organ keeps the layer's AMP ENVELOPE: a slow attack or release on it shapes the organ as on any oscillator (see <a href="envelopes.html">Envelopes and the Low-Pass Gate</a>).</p>
+<h3 id="manuals">Manuals and Splits</h3>
+<p>A layer is one keyboard of the organ: the upper manual (with percussion), the lower (none) or the pedals (16' and 8' only). Choose it with <strong>Manual</strong> on the EDIT page's TONE GENERATOR card. For an upper manual over pedals, play two layers with key ranges split, as the Trio Split Pedals preset does (see <a href="layer-mix.html">MIX, RANGE and OUTPUT</a>).</p>
+
+<h2 id="edit-page">Its EDIT Page</h2>
+<p><strong>EDIT</strong> in the ENGINE card's title opens the <strong>ORGAN</strong> page; its frame is described in <a href="physical-models.html#edit-page">Physical Models and EDIT Pages</a>. The drawing, <strong>THE CONSOLE</strong>, shows the drawbars as set with the percussion tabs, the two manuals and the pedals (the layer's manual marked, its keys lit as they play), the generator's 91 wheels in two rows (those the sounding keys turn lit by their drawbars), the scanner's rotor over its 16 plates, and the preamp's tube. Click a part to open its section.</p>
+<figure><img src="images/organ-edit.jpg" alt="The Organ's EDIT page: the console drawn with drawbars, percussion tabs, three manuals, the tone wheels, the scanner and the preamp; the TONE GENERATOR section's knobs at the right"><figcaption>The ORGAN page for Jazz Trio: THE CONSOLE at the left (drawbars, percussion, upper, lower and pedal manuals, the 91 wheels, scanner and preamp), TONE GENERATOR on its WHEELS tab at the right, ACROSS THE KEYS folded below.</figcaption></figure>
+
+<h3 id="tone-generator">TONE GENERATOR</h3>
+<dl class="params">
+  <dt>Leak</dt><dd>The layer's knob, as above.</dd>
+  <dt>Manual</dt><dd><strong>Upper</strong> (percussion), <strong>Lower</strong> (none) or <strong>Pedal</strong> (16' and 8' only).</dd>
+  <dt>A4</dt><dd>The generator's motor speed: where its A wheel turns. The gears keep the rest a hair off equal temperament. <span class="range">430–450 Hz, 440 Hz as built</span></dd>
+  <dt>Low Edge</dt><dd>The lowest octave's wheels are not quite sines: their third harmonic. <span class="range">0–30 %, 8 % as built</span></dd>
+  <dt>Crosstalk 2</dt><dd>The wheel two octaves up in the same compartment leaking into each one. <span class="range">−24 to +12 dB</span></dd>
+  <dt>Crosstalk 4</dt><dd>The wheel four octaves up leaking in. <span class="range">−24 to +12 dB</span></dd>
+  <dt>Hum</dt><dd>All 91 wheels leaking a little while keys are down: the generator's background. <span class="range">−24 to +12 dB</span></dd>
+</dl>
+<h3 id="key-contacts">KEY CONTACTS</h3>
+<dl class="params">
+  <dt>Click</dt><dd>The layer's knob, as above.</dd>
+  <dt>Bounce</dt><dd>How far apart the nine key contacts close: their bounce. <span class="range">0.5–10 ms, 3 ms as built</span></dd>
+  <dt>Soft Touch</dt><dd>How gently a contact closes at no click: each wheel's fade in. <span class="range">0.5–20 ms, 5 ms as built</span></dd>
+  <dt>Click</dt><dd>The contacts' own burst as a key goes down, on top of the layer's Click. <span class="range">−24 to +12 dB</span></dd>
+  <dt>Click Length</dt><dd>How long that burst lasts. <span class="range">0.5–10 ms, 2.5 ms as built</span></dd>
+  <dt>Release Click</dt><dd>The click as the key comes up, against the one going down. <span class="range">0–100 %, 25 % as built</span></dd>
+</dl>
+<h3 id="percussion">PERCUSSION</h3>
+<dl class="params">
+  <dt>Fast Decay</dt><dd>The percussion's fast decay, to silence. <span class="range">0.3–3 s, 1 s as built</span></dd>
+  <dt>Slow Decay</dt><dd>Its slow decay, to silence. <span class="range">1–10 s, 4 s as built</span></dd>
+  <dt>Strike</dt><dd>The percussion's strike at Normal. <span class="range">−24 to +12 dB</span></dd>
+  <dt>Soft</dt><dd>Soft percussion against Normal. <span class="range">10–100 %, 50 % as built</span></dd>
+  <dt>Drawbars</dt><dd>What is left of the drawbars with Normal percussion on; the organ drops them 3 dB. <span class="range">30–100 %, 71 % as built</span></dd>
+</dl>
+<h3 id="scanner">SCANNER VIBRATO</h3>
+<dl class="params">
+  <dt>Rate</dt><dd>How fast the scanner's rotor turns. <span class="range">4–10 Hz, 6.9 Hz as built</span></dd>
+  <dt>Line</dt><dd>Each of the line box's 18 sections' delay: deeper vibrato and chorus. <span class="range">15–60 µs, 33 µs as built</span></dd>
+  <dt>Line Tone</dt><dd>How dull the far end of the line is. <span class="range">2000–16000 Hz, 8000 Hz as built</span></dd>
+  <dt>Chorus</dt><dd>C1 to C3: the dry sound and the vibrato together, each at this level. <span class="range">30–100 %, 62 % as built</span></dd>
+</dl>
+<h3 id="preamp">PREAMP</h3>
+<dl class="params">
+  <dt>Preamp</dt><dd>The layer's knob, as above.</dd>
+  <dt>Gain</dt><dd>The tube stage's gain at full Preamp: more is grittier sooner. <span class="range">4–60 times, 24 as built</span></dd>
+  <dt>Bias</dt><dd>How unevenly the tube clips: even harmonics, warmth. <span class="range">0–50 %, 18 % as built</span></dd>
+  <dt>Tone</dt><dd>Where its highs are eased before and after it: the fizz. <span class="range">2000–16000 Hz, 7000 Hz as built</span></dd>
+</dl>
+<h3 id="curves-snapshots">Across the Keys and Snapshots</h3>
+<p>Two curves (see <a href="physical-models.html#across-the-keys">ACROSS THE KEYS</a>): <strong>LEVEL</strong> (each key's loudness, a console's taper, ±12 dB) and <strong>CLICK</strong> (each key's contact click, ±12 dB).</p>
+<p>Snapshots: <strong>As Built</strong>, <strong>Clean Console</strong> (less crosstalk, hum and click, a tighter bounce), <strong>Old Dirty Tonewheel</strong> (more leakage, hum and click, a hotter preamp), <strong>Worn Scanner</strong> (a longer, duller line, a slower rotor) and <strong>Snappy Percussion</strong> (a faster, louder percussion).</p>
+
+<h2 id="how-it-differs">How It Differs</h2>
+<p>The Organ is the only model whose sound is made by a generator shared by all its keys: the wheels turn whether or not a key is down, and the drawbars mix them. It keeps the layer's amp envelope, plays legato by default and puts its scanner and preamp on the layer's whole sound, so notes drive the preamp together. For reed organs, harmoniums and accordions, see <a href="free-reeds.html">Free Reeds</a>; for drawbar-like additive sounds of your own, <a href="additive.html">Additive</a>.</p>
+
+<h2 id="starting-points">Starting Points and Presets</h2>
+<h3 id="engine-menu">In the Engine Menu</h3>
+<p>The engine menu's <strong>Organ</strong> submenu starts with <strong>Organ (as set)</strong>, which chooses the engine and keeps its settings as they are, then lists its starting points under these headings:</p>
+<p>Each sets the drawbars as a registration (written here 16' first), the percussion, the scanner, Click, Leak and Preamp.</p>
+<table>
+  <thead><tr><th>Category</th><th>Starting points</th></tr></thead>
+  <tbody>
+    <tr><td>Jazz &amp; Soul</td><td>Jazz Trio (888000000, 3rd percussion), Soul Groove (886000000, C3), Smoky Ballad (838000000, soft 2nd percussion, slow)</td></tr>
+    <tr><td>Gospel</td><td>Gospel Shout (888000008, C3), Sunday Morning (006876540, C2)</td></tr>
+    <tr><td>Rock</td><td>Rock Grind (888800000, a driven preamp), Dirty Percussion (888000000, 3rd percussion, more click and leak)</td></tr>
+    <tr><td>Ballad</td><td>Ballad Strings (688600000, C1), Soft Flutes (608800000, V2)</td></tr>
+    <tr><td>Theatre</td><td>Theatre Tibias (808808008, V3), Theatre Full (868868868, V3)</td></tr>
+    <tr><td>Full</td><td>Full Organ (888888888, C3), Reggae Bubble (008800000, 2nd percussion, a short amp envelope)</td></tr>
+    <tr><td>Pedals</td><td>Pedal Bass (808000000, the Pedal manual)</td></tr>
+  </tbody>
+</table>
+
+<h3 id="presets">Presets</h3>
+<p>The <strong>Organ</strong> category: Jazz Trio, Gospel Shout, Full Organ, Soul Groove, Rock Grind, Chapel Ballad, Ballad Percussion, Reggae Bubble, Sunday Morning, Rotor Brake, Worm Crawl, Grease Funk, Barrelhouse Growl, Back Room Blues, Shout Chorus Dirt and Trio Split Pedals. Each plays on layer A with the Rotary effect in its first insert at its own speed and drive. The dirty ones (Worm Crawl to Shout Chorus Dirt) take their grit from the organ's Preamp. Trio Split Pedals plays the upper manual on layer A from C3 and the pedals on layer B below it. The presets come with four macros, <strong>Drive</strong>, <strong>Click</strong>, <strong>Leakage</strong> and <strong>Chorus</strong>, each starting at 0 (see <a href="morph-macros.html#factory-macros">Macros in the Factory Presets</a>).</p>
+<div class="note"><p>Every effect parameter is a matrix destination, the Rotary's speed included: route the mod wheel or a macro to it for a player's slow and fast switch. See <a href="matrix.html">The Matrix and Right-Click Routing</a>.</p></div>
+
+<h2 id="tips">Tips</h2>
+<ul>
+  <li>Pull the drawbars live: each is a host parameter, so a controller's faders mapped to Drawbar 16' to Drawbar 1' play them as on the console.</li>
+  <li>Lift every key between chords to strike the percussion again; play legato to keep it quiet.</li>
+  <li>For grit, raise Preamp and play full chords: the notes drive the preamp together, as on the organ.</li>
+  <li>For upper manual and pedals, split two layers by key range, as Trio Split Pedals does.</li>
+</ul>

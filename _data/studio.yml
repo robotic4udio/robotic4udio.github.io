@@ -33,10 +33,10 @@
       text: A Bela-based, self-contained polyphonic sampler
       url: /studio/giraf/
       image: /assets/images/studio/giraf/Giraf.jpg
-    - title: Tektonic
-      text: A wobble-bass synth where you draw the movement
-      url: /plugins/tektonic/
-      image: /assets/images/tektonic/tektonic.jpg
+    - title: Tesseract
+      text: A synthesizer of four layers, each playing an engine of its own
+      url: /plugins/tesseract/
+      image: /assets/images/tesseract/tesseract.jpg
 
 - id: sound
   title: Sound design & music

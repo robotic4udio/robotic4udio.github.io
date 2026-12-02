@@ -1,0 +1,120 @@
+<p class="modelled-on">Modelled on Yamaha CS-80</p>
+<p class="modelled">Yamaha and CS-80 are trademarks of Yamaha Corporation. They are used only to identify the instrument studied; Robotic Audio is not affiliated with, sponsored or endorsed by Yamaha Corporation.</p>
+<p class="lead">Dual Layer Poly plays every note on two complete channels, each with its own oscillator, filters and envelopes, shaped by touch, pressure and a ribbon. This page lists its front panel, how it is played and its EDIT page value by value.</p>
+
+<h2 id="what-it-is">What It Is</h2>
+<p>The original is a large late-1970s polysynth with two complete synthesizer channels for every voice, a keyboard that responds to how hard a key is struck and how hard it is pressed afterwards, and a ribbon for bending pitch. Its brass, swelling pads and expressive leads are heard in much film music.</p>
+<p>In Tesseract each note is two channels, I and II. Each has its own VCO (sawtooth, pulse with its own pulse-width modulation, and a sine), a 12 dB high-pass then a 12 dB low-pass, its own filter envelope and its own VCA envelope. A sub oscillator (the original's name for its LFO) modulates every note together, and a ring modulator with its own swept sine follows the two channels.</p>
+<p>The channels' envelopes are the model's own: the layer's amp envelope is switched off in its starting points and presets, and its filter envelope is not used. What the classic synths share is on <a href="analog-models.html">The Analog Models</a>.</p>
+<figure><img src="images/dual-edit.jpg" alt="Dual Layer Poly's EDIT page: the slider panel and keyboard, the path of two channels, their envelopes, touch, sub oscillator and ring; channel I's menus and knobs"><figcaption>Dual Layer Poly's page for Layered Brass: THE PANEL and its path (CHANNEL I and II, ENV I and II, TOUCH, SUB OSC, RING), the CHANNEL I section.</figcaption></figure>
+
+<h2 id="controls">Its Controls</h2>
+<dl class="params">
+<dt>FREQ</dt><dd>Both low-passes' brilliance, 20 Hz to 20 kHz (the layer's Position); each channel offsets it with its Low-Pass value.</dd>
+<dt>RES</dt><dd>The low-passes' resonance (the layer's Shape); each channel takes its share (LP Resonance).</dd>
+<dt>ENV</dt><dd>The channels' filter envelopes' depth.</dd>
+<dt>KEY</dt><dd>The filters following the keys. <span class="range">0–100 %, 67 % by default</span></dd>
+<dt>DRIVE</dt><dd>The channels' level into their filters, a quarter to four times.</dd>
+<dt>GLIDE</dt><dd>The portamento, about 2 ms to 2 s.</dd>
+<dt>OCT, SEMI, FINE</dt><dd>The layer's tuning.</dd>
+<dt>Level I, Level II</dt><dd>The two channels' levels.</dd>
+<dt>Ring</dt><dd>The ring modulator's depth.</dd>
+<dt>Noise</dt><dd>The noise.</dd>
+<dt>Detune</dt><dd>Channel II against channel I, up to 50 ct.</dd>
+<dt>Sub Osc</dt><dd>The sub oscillator's master depth (its depths into the VCOs, filters and VCAs are on the EDIT page).</dd>
+<dt>UNISON, DETUNE, SPREAD</dt><dd>Whole voices stacked on a key, spread and panned.</dd>
+</dl>
+<h3 id="playing">Touch, Pressure and the Ribbon</h3>
+<ul>
+<li><strong>Touch</strong>: a harder strike opens a channel's filters (up to 3 octaves) and makes it louder.</li>
+<li><strong>Pressure</strong>: pressing on a held key opens the filters, swells the channel (up to +6 dB) and can bend the pitch. Each note's own pressure is used where it has one (MPE or polyphonic aftertouch), else the channel's. See <a href="mpe.html">MIDI, MPE and Keyswitches</a>.</li>
+<li><strong>Ribbon</strong>: the note's slide (CC 74, or MPE's slide) bends the pitch from where it was first touched, up to the Ribbon's range over half its travel.</li>
+<li><strong>Sub oscillator</strong>: a low-frequency oscillator for every note together, faded in after each new key by Function Delay, into the VCOs' pitch, the filters and the VCAs.</li>
+<li><strong>Ring modulator</strong>: its own sine, swept with its own attack and decay, after the two channels.</li>
+</ul>
+
+<h2 id="edit-page">Its EDIT Page</h2>
+<p>The frame is described on <a href="analog-models.html#edit-page">The Analog Models</a>. Dual Layer Poly has seven sections. In the first five, every name ends in I or II for its channel.</p>
+<h3 id="edit-channels">CHANNEL I, CHANNEL II</h3>
+<dl class="params">
+<dt>Feet</dt><dd>The channel's VCO footage: 16', 8', 4'. <span class="range">8' by default</span></dd>
+<dt>Saw</dt><dd>The VCO's sawtooth. <span class="range">Off, On; On by default</span></dd>
+<dt>Square</dt><dd>The VCO's pulse, its width below. <span class="range">Off, On; on for channel II by default</span></dd>
+<dt>Pulse Width</dt><dd>The pulse's width; 50 % is a square. <span class="range">5–50 %</span></dd>
+<dt>PWM</dt><dd>How far the channel's own triangle moves the width. <span class="range">0–100 %</span></dd>
+<dt>PWM Speed</dt><dd>The pulse-width modulation's rate. <span class="range">0.1–20 Hz, 5 Hz by default</span></dd>
+<dt>Sine</dt><dd>The VCO's sine, under the other waves. <span class="range">0–100 %</span></dd>
+<dt>High-Pass</dt><dd>The channel's 12 dB high-pass, before the low-pass. <span class="range">20 Hz–4 kHz, 30 Hz by default</span></dd>
+<dt>HP Resonance</dt><dd>The high-pass's resonance. <span class="range">0–100 %</span></dd>
+<dt>Low-Pass</dt><dd>The channel's 12 dB low-pass, in octaves from the front's FREQ. <span class="range">−4 to +4 oct</span></dd>
+<dt>LP Resonance</dt><dd>The low-pass's resonance, as a share of the front's RES. <span class="range">0–1.5 x</span></dd>
+</dl>
+<p>CHANNEL I also holds Cutoff, Resonance and Level I; CHANNEL II holds Level II and Detune.</p>
+<h3 id="edit-envelopes">ENVELOPES I, ENVELOPES II</h3>
+<dl class="params">
+<dt>Filter Initial</dt><dd>The filter envelope's starting level, which it returns to on release. <span class="range">−1 to +1</span></dd>
+<dt>Filter Attack Lvl</dt><dd>The level its attack rises to, before decaying to the front's cutoff. <span class="range">−1 to +1</span></dd>
+<dt>Filter Attack</dt><dd>Its attack. <span class="range">1 ms–10 s</span></dd>
+<dt>Filter Decay</dt><dd>Its decay to the front's cutoff. <span class="range">5 ms–15 s</span></dd>
+<dt>Filter Release</dt><dd>Its release, back to its initial level. <span class="range">5 ms–15 s</span></dd>
+<dt>Attack, Decay, Sustain, Release</dt><dd>The channel's VCA envelope. <span class="range">attack 1 ms–10 s; decay and release 5 ms–15 s; sustain 0–100 %</span></dd>
+</dl>
+<p>ENVELOPES I also holds Env.</p>
+<h3 id="edit-touch">TOUCH</h3>
+<dl class="params">
+<dt>Touch Brilliance I, II</dt><dd>How far a harder strike opens the channel's filters, up to 3 octaves. <span class="range">0–100 %</span></dd>
+<dt>Touch Level I, II</dt><dd>How much louder a harder strike makes the channel. <span class="range">0–100 %</span></dd>
+<dt>Press Brilliance I, II</dt><dd>How far pressing on the held key opens the filters, up to 3 octaves. <span class="range">0–100 %</span></dd>
+<dt>Press Level I, II</dt><dd>How far pressing swells the channel, up to +6 dB. <span class="range">0–100 %</span></dd>
+<dt>Press Pitch</dt><dd>How far full pressure bends the note up. <span class="range">0–2 st</span></dd>
+</dl>
+<p>The section also holds Glide.</p>
+<h3 id="edit-sub-osc">SUB OSC</h3>
+<dl class="params">
+<dt>Sub Osc Wave</dt><dd>Sine, Square, Saw Up, Saw Down, Random.</dd>
+<dt>Sub Osc Speed</dt><dd>Its rate, free-running for every note together. <span class="range">0.1–40 Hz, 5.5 Hz by default</span></dd>
+<dt>Function Delay</dt><dd>How long after each new key it fades in. <span class="range">0–3 s</span></dd>
+<dt>Sub VCO</dt><dd>Its depth into the VCOs (vibrato) at full Sub Osc. <span class="range">0–100 ct</span></dd>
+<dt>Sub VCF</dt><dd>Its depth into the filters. <span class="range">0–3 oct</span></dd>
+<dt>Sub VCA</dt><dd>Its depth into the VCAs (tremolo). <span class="range">0–100 %</span></dd>
+</dl>
+<p>The section also holds Sub Osc.</p>
+<h3 id="edit-ring-ribbon">RING &amp; RIBBON</h3>
+<dl class="params">
+<dt>Ring Speed</dt><dd>The ring modulator's own oscillator. <span class="range">1 Hz–2 kHz</span></dd>
+<dt>Ring Attack</dt><dd>How the ring's depth comes in after each note. <span class="range">0–5 s</span></dd>
+<dt>Ring Decay</dt><dd>How it falls away after its attack; 0 holds it. <span class="range">0–10 s</span></dd>
+<dt>Ring Sweep</dt><dd>How far its speed moves with its envelope. <span class="range">−3 to +3 oct</span></dd>
+<dt>Ribbon</dt><dd>The ribbon's range. <span class="range">0–24 st, 12 st by default</span></dd>
+<dt>Drift</dt><dd>Each VCO's slow wander. <span class="range">0–20 ct</span></dd>
+</dl>
+<p>The section also holds Ring.</p>
+<h3 id="edit-snapshots">Snapshots</h3>
+<p><strong>SNAPSHOTS</strong>: As Built, Brass Layers, Slow Strings, Bell Ring, No Touch (touch and pressure off).</p>
+
+<h2 id="how-it-differs">How It Differs</h2>
+<p>Dual Layer Poly is the classic synth that responds most to playing: velocity and pressure shape each channel's filter and level, and the ribbon bends each note. Two full channels per note make it thicker than <a href="twin-poly-8.html">Twin Poly 8</a> or <a href="poly-mod.html">Poly Mod</a>, at more cost per note. It is also the only one with its own envelopes in place of the layer's. Choose it for brass, swelling pads and expressive leads played on a pressure-sensitive keyboard.</p>
+
+<h2 id="starting-points">Starting Points and Presets</h2>
+<h3 id="engine-menu">In the Engine Menu</h3>
+<p>The engine menu's <strong>Dual Layer Poly</strong> submenu starts with <strong>Dual Layer Poly (as set)</strong>, which chooses the engine and keeps its settings as they are, then lists its starting points under these headings:</p>
+<table>
+  <thead><tr><th>Category</th><th>Starting points</th></tr></thead>
+  <tbody>
+    <tr><td>Brass</td><td>Dual Brass</td></tr>
+    <tr><td>Pad</td><td>Dusk Pad</td></tr>
+    <tr><td>Lead</td><td>Touch Lead</td></tr>
+    <tr><td>Bell</td><td>Ring Mod Bells</td></tr>
+    <tr><td>Keys</td><td>Felt Keys</td></tr>
+    <tr><td>Bass</td><td>Dual Bass</td></tr>
+    <tr><td>Strings</td><td>Sweep Strings</td></tr>
+  </tbody>
+</table>
+<p>Factory presets (category Analog): Layered Brass, Dusk Layers, Pressure Lead (mono), Clang Bells, Wide Layer Strings, Felt Layer Keys. Their macros are Cutoff, Resonance, Vibrato and Ring.</p>
+
+<h2 id="tips">Tips</h2>
+<ul>
+<li>Without a pressure-sensitive keyboard, route the mod wheel or a macro to the channels' Press values through the <a href="matrix.html">matrix</a>, or use the No Touch snapshot for an even response.</li>
+<li>Give channel II a slower filter attack than channel I for brass that blooms after its bite.</li>
+<li>Function Delay with Sub VCO gives the delayed vibrato of a held string or brass note.</li>
+</ul>

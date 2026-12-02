@@ -1,0 +1,75 @@
+<p class="lead">Beyond playing takes as samples, the Sampler can play a take's slices from the keys, loop it in time with the song, or scrub through it with a stretcher that keeps speed and pitch apart. This page describes the four PLAY modes in depth, the stretcher and tape, and the loops a take can have.</p>
+
+<h2 id="modes">The Four Modes</h2>
+<p>The PLAY keys on the layer page (<a href="sampler.html#play-keys">The PLAY Keys</a>), and the SLICES menu in the map editor's title, choose one of four modes. They are one host parameter per layer, Slice Mode, with the choices Off, Keys, Loop and Scrub, shown on the keys as NORMAL, SLICES, LOOP and SCRUB.</p>
+<table>
+  <thead><tr><th>Key</th><th>What a note plays</th><th>Pitch</th><th>How it ends</th></tr></thead>
+  <tbody>
+    <tr><td>NORMAL</td><td>The zone's take from Start, as a sample</td><td>The key against the zone's root</td><td>As ENDS sets it</td></tr>
+    <tr><td>SLICES</td><td>One slice of a take, a slice a key from C1</td><td>The slice's own; Pitch moves it</td><td>With the layer's amp envelope</td></tr>
+    <tr><td>LOOP</td><td>The take round and round from the slice Slice sets</td><td>The key against the zone's root, plus Pitch</td><td>With the layer's amp envelope</td></tr>
+    <tr><td>SCRUB</td><td>The whole take, its head at Position</td><td>The key against the zone's root, plus Pitch</td><td>With the layer's amp envelope</td></tr>
+  </tbody>
+</table>
+<p>SLICES, LOOP and SCRUB read the take through the stretcher (or as tape, below), so their speed is free of their pitch. ENDS and Release are NORMAL's; the other modes end as the layer's amp envelope does (<a href="envelopes.html">Envelopes and the Low-Pass Gate</a>).</p>
+
+<h2 id="normal">NORMAL</h2>
+<p>Each note picks its zone by key and velocity (round robins in turn) and plays the take from Start to End, transposed by how far the key is from the zone's root. Speed, Pitch and Slice are not used and are dimmed. How the note ends is the zone's own (One Shot or Gate, its loop) unless the ENDS keys override it.</p>
+
+<h2 id="slices">SLICES</h2>
+<p>SLICES turns a take into a set of short sounds, one a key, for chopping drum loops and phrases. The take on the zone at C1 (MIDI note 36) is used: C1 plays its first slice, C#1 its second, and so on. A key past the last slice plays nothing. Each slice plays at its own pitch, whatever its key; Pitch transposes them all.</p>
+<p>Slices are marks on a take, made in the map editor:</p>
+<ul>
+  <li>TOOLS › Find Slices cuts the selected take at its hits.</li>
+  <li>TOOLS › Slice into 2, 4, 8, 16, 32 or 64 cuts it into even slices.</li>
+  <li><kbd>Alt</kbd>-click on the waveform adds a slice; drag a slice's line to move it; right-click it to take it off. TOOLS › Clear Slices removes them all.</li>
+</ul>
+<p>A take without slices is cut at its hits by Tesseract itself the first time it plays in a slice mode. A take has at most 64 slices.</p>
+<p>Speed sets how fast each slice plays: 0.5 plays it at half speed at the same pitch, −1 backwards. A slice plays to its end, then stops.</p>
+<p>To spread a loop's slices over separate zones instead, so each can be tuned, filtered by velocity or given its own choke group, use TOOLS › Slice to Keys. TOOLS › Save Slices as MIDI... writes a MIDI file that plays the slices in their original order and timing; play it into the layer and the loop comes back, ready to rearrange.</p>
+
+<h2 id="loop">LOOP</h2>
+<p>LOOP plays the zone the key picks round and round, starting from the slice <strong>Slice</strong> sets. Move Slice while it plays and the loop jumps there in time, so a step sequencer or a random source on Slice remixes a loop as it runs.</p>
+<p>With <strong>SYNC</strong> on (the default), Speed 1 plays the take at the song's tempo: the take's length over its <strong>Beats</strong> (the map's SOUND tab) gives its own tempo, and the stretcher brings it to the host's. Without Beats, or with SYNC off, Speed 1 is the take's own speed. Notes above or below the zone's root transpose it without changing its speed.</p>
+
+<h2 id="scrub">SCRUB</h2>
+<p>SCRUB plays the whole take with its head where <strong>Position</strong> puts it, 0 at the take's start to 100 % at its end. The head glides to a new Position over <strong>Smooth</strong> (1 ms to 2 s), so a jump never clicks; set it long for slow, drifting moves.</p>
+<p><strong>Speed</strong> still moves the head on from where Position put it: at 1 the take plays on from there, at 0 the head stays put and the note sustains the sound at that point for as long as it is held. At Speed 0 the stretcher holds the sound from a moment (about 50 ms) ahead of where the head last was.</p>
+<p><strong>HQ</strong> (Stretch Quality High) gives smoother scrubbing and cleaner far stretches, for about half as much CPU again; off, the stretcher is Fast. Each quality is made the first time a layer needs it.</p>
+<p>Ways to move Position:</p>
+<ul>
+  <li>By hand or by automation in the host.</li>
+  <li>From the matrix: an LFO, a drawn envelope or Random on the layer's Position (<a href="matrix.html">The Matrix</a>). The display's dashed line shows where the newest note's head is.</li>
+  <li>From a macro, to sweep a sound with one knob (<a href="morph-macros.html">Morph and Macros</a>).</li>
+</ul>
+
+<h2 id="stretch-tape">Stretch, Tape and Formants</h2>
+<dl class="params">
+  <dt>STRETCH</dt><dd>The default in the slice modes: speed and pitch apart. The key at the right of the PLAY row is lit while the stretcher plays.</dd>
+  <dt>TAPE</dt><dd>Click STRETCH and it reads TAPE: the pitch follows the speed, as tape does. Speed 0.5 plays an octave down; a speed falling to 0 is a tape stop. In the map's title, the TAPE switch is the same setting.</dd>
+  <dt>FORMANTS</dt><dd>In the map's title: formants are kept as the pitch moves, so a voice stays a voice rather than turning small or large. Off by default.</dd>
+</dl>
+
+<h2 id="map-title-row">The Map Editor's Title Row</h2>
+<p>The map editor's title row repeats these settings, so they can be set while the slices are edited:</p>
+<dl class="params">
+  <dt>Quality menu</dt><dd>Fast or High: the stretcher's quality (the layer page's HQ).</dd>
+  <dt>SLICES menu</dt><dd>Off, Keys, Loop or Scrub: the PLAY mode.</dd>
+  <dt>SYNC</dt><dd>Speed 1 is the take's Beats at the song's tempo; off, its own speed. On by default.</dd>
+  <dt>FORMANTS</dt><dd>Formants kept as the pitch moves.</dd>
+  <dt>TAPE</dt><dd>The pitch follows the speed.</dd>
+  <dt>SPEED, PITCH, SLICE, SMOOTH</dt><dd>The layer page's Speed, Pitch, Slice and Smooth, as small knobs.</dd>
+</dl>
+
+<h2 id="take-loops">A Take's Own Loops</h2>
+<p>Separate from LOOP mode, each take can have a sustain loop, set in the map editor's LOOP tab (<a href="sample-map.html#tab-loop">LOOP</a>) and played in NORMAL. A looped take holds while its key is down, for sustained instruments from short recordings.</p>
+<ul>
+  <li><strong>Loop</strong>: Off, Forward or Ping-Pong, between the loop markers on the waveform.</li>
+  <li><strong>Loop Fade</strong> blends the loop's end into the sound before its start so the join doesn't click; drag the diamond at the loop's start for the same.</li>
+  <li><strong>Release</strong> sets what happens at key up: keep looping while the sound fades, play to the end, or loop a separate release region (the REL markers).</li>
+  <li>TOOLS › Loop the Selected Take finds a forward loop in the take's sustain and sets it to Gate; TOOLS › Find the Loop moves an existing loop to where it joins most smoothly.</li>
+</ul>
+<p>The layer's ENDS keys can loop every take at once: LOOP holds each take while its key is, with its own loop or, where it has none, its whole part looped with a short crossfade (marked <em>LOOP (WHOLE)</em> on the display). ONE-SHOT and GATE switch the loops off.</p>
+
+<h2 id="cpu">CPU</h2>
+<p>Each note through the stretcher costs more than a plain take, and HQ costs more again. A layer that never leaves NORMAL makes no stretchers at all; the first time a layer plays a slice mode, Tesseract prepares a stretcher for each of its voices, which takes a moment.</p>

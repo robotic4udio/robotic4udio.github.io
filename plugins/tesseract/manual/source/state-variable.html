@@ -1,0 +1,74 @@
+<p class="modelled-on">Modelled on Oberheim SEM</p>
+<p class="modelled">Oberheim and SEM are trademarks of their respective owners. They are used only to identify the instrument studied; Robotic Audio is not affiliated with, sponsored or endorsed by them.</p>
+<p class="lead">State Variable is two VCOs into a two-pole state-variable filter whose mode sweeps from low-pass through notch to high-pass, or switches to band-pass. This page lists its front panel and its EDIT page value by value.</p>
+
+<h2 id="what-it-is">What It Is</h2>
+<p>The original is a 1970s synth module: two oscillators and a two-pole state-variable filter in a small box, first sold as an expander and later stacked into early polysynths. Its filter's gentle slope and its sweep from low-pass to high-pass give a round, open tone, used for brass, pads and basses.</p>
+<p>Tesseract computes the two VCOs as sawtooth cores (saw or pulse) into a two-pole filter whose band integrator saturates softly. The filter stops short of oscillating, by design. <strong>Mode</strong> crossfades its low-pass and high-pass outputs, passing through a notch in the middle; <strong>Band Pass</strong> takes its band-pass output instead.</p>
+<p>The layer's filter envelope is the filter contour and the amp envelope the VCA. What every classic synth shares is on <a href="analog-models.html">The Analog Models</a>.</p>
+<figure><img src="images/svf-edit.jpg" alt="State Variable's EDIT page: the knob panel and keyboard, the signal path of two VCOs, the state-variable filter and drift; the VCOS section"><figcaption>State Variable's page for Notch Pad: THE PANEL and its path (VCO x2, SVF, DRIFT), the VCOS section.</figcaption></figure>
+
+<h2 id="controls">Its Controls</h2>
+<dl class="params">
+<dt>FREQ</dt><dd>The two-pole's cutoff, 20 Hz to 20 kHz (the layer's Position).</dd>
+<dt>RES</dt><dd>Its resonance (the layer's Shape). It sharpens the peak but never self-oscillates.</dd>
+<dt>ENV</dt><dd>Contour: the filter envelope into the cutoff, up to six octaves either way. <span class="range">−100–100 %</span></dd>
+<dt>KEY</dt><dd>The filter following the keys. <span class="range">0–100 %, 67 % by default</span></dd>
+<dt>DRIVE</dt><dd>The mixer's level into the filter, a quarter to four times.</dd>
+<dt>GLIDE</dt><dd>The portamento, about 2 ms to 2 s.</dd>
+<dt>OCT, SEMI, FINE</dt><dd>The layer's tuning.</dd>
+<dt>VCO 1, VCO 2</dt><dd>The two VCOs' levels.</dd>
+<dt>Mode</dt><dd>The filter's mode: low-pass at the left, notch in the middle, high-pass at the right. Ignored while Band Pass is on.</dd>
+<dt>Noise</dt><dd>The noise.</dd>
+<dt>Beat</dt><dd>VCO 2 against VCO 1.</dd>
+<dt>UNISON, DETUNE, SPREAD</dt><dd>Whole voices stacked on a key, spread and panned.</dd>
+</dl>
+<p>There is no Mod knob.</p>
+
+<h2 id="edit-page">Its EDIT Page</h2>
+<p>The frame is described on <a href="analog-models.html#edit-page">The Analog Models</a>. State Variable has three sections.</p>
+<h3 id="edit-vcos">VCOS</h3>
+<dl class="params">
+<dt>VCO 1 Wave, VCO 2 Wave</dt><dd>Each VCO's output: Saw or Pulse.</dd>
+<dt>Pulse Width</dt><dd>Both pulses' width. <span class="range">5–95 %</span></dd>
+<dt>VCO 2 Tune</dt><dd>VCO 2 against VCO 1. <span class="range">−12 to +12 st</span></dd>
+<dt>Reset</dt><dd>The VCOs' reset time. <span class="range">0–10 µs, 3 µs by default</span></dd>
+<dt>HF Trim</dt><dd>Their high-frequency trim. <span class="range">0–100 %, 80 % by default</span></dd>
+</dl>
+<p>The section also holds Detune (Beat).</p>
+<h3 id="edit-filter">FILTER</h3>
+<dl class="params">
+<dt>Band Pass</dt><dd>On: the filter's band-pass output in place of the mode's crossfade. <span class="range">Off, On</span></dd>
+</dl>
+<p>The section also holds Cutoff, Resonance, Contour and Mode.</p>
+<h3 id="edit-drift">DRIFT</h3>
+<dl class="params">
+<dt>Drift</dt><dd>Each VCO's slow wander. <span class="range">0–20 ct, 3 ct by default</span></dd>
+<dt>Temperature</dt><dd>The case's temperature off its tuning (<a href="analog-models.html#drift-and-slop">Drift, Temperature and Trims</a>). <span class="range">−10–30 C</span></dd>
+</dl>
+<h3 id="edit-snapshots">Snapshots</h3>
+<p><strong>SNAPSHOTS</strong>: As Built, Band Pass, Pulses, Fifth.</p>
+
+<h2 id="how-it-differs">How It Differs</h2>
+<p>State Variable is the only classic synth with a two-pole filter whose mode moves, and the only one whose filter will not oscillate. It is softer and more open than the four-poles of <a href="ladder-mono.html">Ladder Mono</a> or <a href="poly-mod.html">Poly Mod</a>. <a href="stack-poly.html">Stack Poly</a> offers a related two-pole as one of its filter choices, with sync and per-voice slop. Choose State Variable for swelling brass, notched pads and thin, vocal leads.</p>
+
+<h2 id="starting-points">Starting Points and Presets</h2>
+<h3 id="engine-menu">In the Engine Menu</h3>
+<p>The engine menu's <strong>State Variable</strong> submenu starts with <strong>State Variable (as set)</strong>, which chooses the engine and keeps its settings as they are, then lists its starting points under these headings:</p>
+<table>
+  <thead><tr><th>Category</th><th>Starting points</th></tr></thead>
+  <tbody>
+    <tr><td>Brass</td><td>Swell Brass</td></tr>
+    <tr><td>Pad</td><td>Notch Pad</td></tr>
+    <tr><td>Lead</td><td>Band Pass Lead</td></tr>
+    <tr><td>Bass</td><td>Two-Pole Bass</td></tr>
+  </tbody>
+</table>
+<p>Factory presets (category Analog): Swell Brass, Notch Pad, Band Pass Lead.</p>
+
+<h2 id="tips">Tips</h2>
+<ul>
+<li>Route an LFO or a macro to Mode in the <a href="matrix.html">matrix</a> to sweep between low-pass, notch and high-pass.</li>
+<li>With Band Pass on, raise RES for a narrow, vocal lead.</li>
+<li>The Fifth snapshot tunes VCO 2 a fifth up for brass.</li>
+</ul>

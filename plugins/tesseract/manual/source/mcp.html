@@ -1,0 +1,32 @@
+<p class="lead">MCP lets an AI app you already use design Tesseract's sound on your own subscription with that app, without an API key in Tesseract. This page explains how to connect it, what it can do and how to work with several copies of Tesseract.</p>
+
+<h2 id="what-it-is">What MCP Is</h2>
+<p>MCP is a standard way for AI apps to use other programs' tools. Your own AI app (for example a desktop chat app or a command-line coding assistant that supports MCP servers) starts a small bridge program, <code>robotic-mcp</code>, which Tesseract's installer puts in place. Through the bridge, the app finds every Robotic Audio plugin open on this computer, in your DAW or as a standalone app, and works with the one you choose.</p>
+<p>Nothing is billed through Tesseract: the app uses its own subscription. It sees and turns the same controls as the <strong>&gt;_</strong> chat (see <a href="ai-chat.html#reach">What the AI Can Change</a>), listens to the result, and you hear every change at once.</p>
+
+<h2 id="connecting">Connecting an App</h2>
+<p>Open <strong>Menu › AI › MCP Connection...</strong>. The panel, <strong>CONNECT YOUR AI (MCP)</strong>, has three keys:</p>
+<dl class="params">
+  <dt>ADD TO CLAUDE DESKTOP</dt><dd>Writes the bridge into that desktop app's settings, keeping the old settings file as a backup. Quit and reopen the app afterwards. If its settings cannot be read, they are left alone and the panel says to use <strong>COPY JSON</strong>.</dd>
+  <dt>COPY FOR CLAUDE CODE</dt><dd>Copies the command that adds the bridge to that command-line app. Paste it into a terminal, then start the app.</dd>
+  <dt>COPY JSON</dt><dd>Copies the entry other AI apps take in their MCP settings. Paste it there.</dd>
+</dl>
+<p><strong>CLOSE</strong> closes the panel. You connect once: the app then reaches every Robotic Audio plugin you open.</p>
+<p>The line at the bottom of the panel says how things stand: whether an AI app has this copy of Tesseract selected now and what it did last, or that the bridge is missing (then install Tesseract again with its installer, and the keys are greyed until it is there).</p>
+
+<h2 id="working">Working with the App</h2>
+<ol class="steps">
+  <li>Open Tesseract in your DAW or as the standalone app.</li>
+  <li>In the AI app, ask it to list the Robotic Audio plugins and choose Tesseract.</li>
+  <li>Describe the sound you want, as you would in the <strong>&gt;_</strong> chat. The app reads Tesseract's guide, looks at how the patch is set, changes it part by part and listens to the result.</li>
+</ol>
+<p>While an app has Tesseract selected, an <strong>MCP</strong> chip shows in the header. Its tooltip says what the app did last.</p>
+<p>The app can do what the whole-patch chat does: set layers and engines, starting points, filters and envelopes, the modulator slots and the matrix, the PLAY chains, the effects, resampling, and, with the keys set in <strong>Menu › AI › API Connection...</strong>, make or find samples. See <a href="ai-chat.html">Talking to the AI</a>.</p>
+<p>While Tesseract's own <strong>&gt;_</strong> chat is working, the app's changes are refused until it has finished, so the two never change the sound at once.</p>
+
+<h2 id="undo-mcp">Undoing the App's Changes</h2>
+<p>Each change the app makes is a step in Tesseract's undo history, named <strong>AI: ...</strong> after what it changed. Press <kbd>Cmd</kbd>+<kbd>Z</kbd> in Tesseract to take them back. See <a href="undo.html">Undo</a>.</p>
+
+<h2 id="several-copies">Several Copies of Tesseract</h2>
+<p>Every copy of Tesseract open on the computer is listed separately, as is every other Robotic Audio plugin. A copy on a DAW track is listed with the track's name where the DAW passes it on, so name your tracks ("Pad", "Lead") to tell copies apart. The app works with one copy at a time; ask it to choose another to move on.</p>
+<p>Copies that Tesseract makes for itself (the ears the AI listens with, auditions in the browser) are never listed.</p>

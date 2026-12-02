@@ -1,0 +1,200 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Piano · Tesseract User Manual</title>
+<link rel="stylesheet" href="manual.css">
+</head>
+<body>
+<header class="topbar">
+  <button class="menu" aria-label="Contents">☰</button>
+  <a class="brand" href="index.html"><svg class="mark" viewBox="0 0 153.33 100" aria-hidden="true"><defs><linearGradient id="ra-mark" x1="0" y1="0" x2="1" y2="0.09"><stop offset="0" style="stop-color:var(--mark-from,#ff3b0a)"/><stop offset="1" style="stop-color:var(--mark-to,#ffb23e)"/></linearGradient></defs><path fill="url(#ra-mark)" fill-rule="evenodd" d="M0 50L0 0L34.55 0C71.85 0 71.3 -0.02 75.69 1.48C81.41 3.43 85.99 6.97 89.8 12.36C90.88 13.89 93.34 17.33 95.28 20C101.56 28.67 124.77 60.64 126.25 62.64C127.04 63.71 128.99 66.4 130.6 68.61C132.21 70.83 137.98 78.74 143.43 86.2C148.88 93.66 153.33 99.82 153.33 99.89C153.33 99.95 133.18 99.97 108.54 99.93L63.75 99.86L61.1 98.56C56.36 96.24 56.3 96.18 31.86 70.02C23.41 60.97 23.19 60.62 23.19 55.97C23.19 53.06 23.24 52.81 24.12 51.03C25.71 47.79 28.53 45.52 32.09 44.59C33.47 44.23 36.3 44.17 50.13 44.16C68.18 44.16 68.75 44.11 71.97 42.49C74.42 41.25 76.87 38.73 78.15 36.11C82.26 27.75 77.44 17.6 68.47 15.7C66.84 15.35 62.45 15.29 40.9 15.28L15.28 15.28L15.28 57.64L15.28 100L7.64 100L0 100L0 50ZM123.89 85.97C123.89 85.86 116.91 76.19 108.75 65C106.82 62.36 103.07 57.17 97.4 49.31C95.31 46.4 93.31 43.66 92.96 43.2L92.32 42.38L91.43 44.04C88.58 49.37 83.12 54.37 77.63 56.65C72.85 58.64 72.42 58.7 60 58.87C51.79 58.99 48.59 59.12 48.15 59.37C46.04 60.58 46.1 61.85 48.4 64.4C53.32 69.86 67.88 84.71 68.7 85.1C69.22 85.34 69.94 85.66 70.31 85.81C70.99 86.08 123.89 86.24 123.89 85.97Z"/></svg><span class="words"><span class="ra">ROBOTIC AUDIO</span><span class="product">Tesseract</span></span><span class="doc">User Manual</span></a>
+  <div class="search"><input id="search" type="search" placeholder="Search the manual" autocomplete="off" spellcheck="false" aria-label="Search the manual"><kbd>/</kbd><div class="results" hidden></div></div>
+</header>
+<div class="layout">
+<nav class="sidebar" aria-label="Contents"><ol class="chapters"><li class="chapter"><button class="chapter-title" aria-expanded="false"><span class="num">1</span>Introduction</button><ol class="pages"><li><a href="index.html">Welcome to Tesseract</a></li><li><a href="conventions.html">About This Manual</a></li></ol></li><li class="chapter"><button class="chapter-title" aria-expanded="false"><span class="num">2</span>Getting Started</button><ol class="pages"><li><a href="install.html">Installing Tesseract</a></li><li><a href="licence.html">Licence, Trial and Updates</a></li><li><a href="first-sound.html">A First Sound</a></li><li><a href="signal-flow.html">How Tesseract Makes Sound</a></li></ol></li><li class="chapter"><button class="chapter-title" aria-expanded="false"><span class="num">3</span>The Window</button><ol class="pages"><li><a href="window-overview.html">The Window and Its Pages</a></li><li><a href="header-menu.html">The Header and Its Menu</a></li><li><a href="looks.html">Looks and Zoom</a></li><li><a href="controls.html">Controls, Typed Values and Tooltips</a></li><li><a href="browser.html">The Browser</a></li><li><a href="presets.html">Presets and Searching</a></li><li><a href="undo.html">Undo</a></li></ol></li><li class="chapter"><button class="chapter-title" aria-expanded="false"><span class="num">4</span>SYNTH</button><ol class="pages"><li><a href="layers.html">The Four Layers</a></li><li><a href="engines.html">Choosing an Engine</a></li><li><a href="oscillator.html">The ENGINE Card</a></li><li><a href="sample-map.html">The Sample Map Editor</a></li><li><a href="sampler-playback.html">Slices, Loops and Scrub</a></li><li><a href="auto-sampler.html">Auto-Sampling and One-Shot Instruments</a></li><li><a href="filters.html">Filters</a></li><li><a href="envelopes.html">Envelopes and the Low-Pass Gate</a></li><li><a href="layer-mix.html">MIX, RANGE and OUTPUT</a></li><li><a href="cross-modulation.html">Cross-Modulation and Series Routing</a></li><li><a href="resample.html">Resampling</a></li></ol></li><li class="chapter"><button class="chapter-title" aria-expanded="false"><span class="num">5</span>Synthesis</button><ol class="pages"><li><a href="synthesis-engines.html">The Synthesis Engines</a></li><li><a href="additive.html">Additive</a></li><li><a href="chaos.html">Chaos</a></li><li><a href="drum-machine.html">Drum Machine</a></li><li><a href="fm.html">FM</a></li><li><a href="formant.html">Formant</a></li><li><a href="noise.html">Noise</a></li><li><a href="phase-dist.html">Phase Dist</a></li><li><a href="spectral.html">Spectral</a></li><li><a href="speech.html">Speech</a></li><li><a href="supersaw.html">Supersaw</a></li><li><a href="virtual-analog.html">Virtual Analog</a></li><li><a href="wavetable.html">Wavetable</a></li></ol></li><li class="chapter"><button class="chapter-title" aria-expanded="false"><span class="num">6</span>Samples</button><ol class="pages"><li><a href="granular.html">Granular</a></li><li><a href="sampler.html">Sampler</a></li></ol></li><li class="chapter open"><button class="chapter-title" aria-expanded="true"><span class="num">7</span>Physical</button><ol class="pages"><li><a href="physical-models.html">Physical Models and EDIT Pages</a></li><li><a href="brass.html">Brass</a></li><li><a href="choir.html">Choir</a></li><li><a href="drum-model.html">Drum Model</a></li><li><a href="electric-keys.html">Electric Keys</a></li><li><a href="electric-piano.html">Electric Piano</a></li><li><a href="free-reeds.html">Free Reeds</a></li><li><a href="harp.html">Harp &amp; Dulcimer</a></li><li><a href="mallets.html">Mallets</a></li><li><a href="objects.html">Objects</a></li><li><a href="organ.html">Organ</a></li><li><a href="percussion.html">Percussion</a></li><li><a href="physical-string.html">Physical String</a></li><li class="active"><a href="piano.html">Piano</a><ol class="sections"><li><a href="#what-it-is">What It Is</a></li><li><a href="#controls">Its Controls</a></li><li><a href="#edit-page">Its EDIT Page</a></li><li><a href="#how-it-differs">How It Differs</a></li><li><a href="#starting-points">Starting Points and Presets</a></li><li><a href="#tips">Tips</a></li></ol></li><li><a href="plucked.html">Plucked</a></li><li><a href="tine-piano.html">Tine Piano</a></li><li><a href="strings.html">Strings</a></li><li><a href="woodwinds.html">Woodwinds</a></li></ol></li><li class="chapter"><button class="chapter-title" aria-expanded="false"><span class="num">8</span>Analog</button><ol class="pages"><li><a href="analog-models.html">The Analog Models</a></li><li><a href="acid-line.html">Acid Line</a></li><li><a href="dco-poly.html">DCO Poly</a></li><li><a href="divide-down-poly.html">Divide-Down Poly</a></li><li><a href="dual-layer-poly.html">Dual Layer Poly</a></li><li><a href="duo-mono.html">Duo Mono</a></li><li><a href="ladder-mono.html">Ladder Mono</a></li><li><a href="modular.html">Modular</a></li><li><a href="pedal-bass.html">Pedal Bass</a></li><li><a href="poly-mod.html">Poly Mod</a></li><li><a href="screaming-mono.html">Screaming Mono</a></li><li><a href="semi-modular.html">Semi-Modular</a></li><li><a href="stack-poly.html">Stack Poly</a></li><li><a href="state-variable.html">State Variable</a></li><li><a href="twin-poly-8.html">Twin Poly 8</a></li><li><a href="wave-scanner.html">Wave Scanner</a></li><li><a href="string-ensemble.html">String Ensemble</a></li><li><a href="tape-replay.html">Tape Replay</a></li><li><a href="theremin.html">Theremin</a></li><li><a href="ondes-martenot.html">Ondes Martenot</a></li></ol></li><li class="chapter"><button class="chapter-title" aria-expanded="false"><span class="num">9</span>Chip</button><ol class="pages"><li><a href="chip.html">The Chip Engine</a></li><li><a href="chip-sid-6581.html">SID 6581</a></li><li><a href="chip-sid-8580.html">SID 8580</a></li><li><a href="chip-nes-2a03.html">NES 2A03</a></li><li><a href="chip-game-boy.html">Game Boy</a></li><li><a href="chip-ay-3-8910.html">AY-3-8910</a></li><li><a href="chip-ym2149.html">YM2149</a></li><li><a href="chip-pokey.html">POKEY</a></li><li><a href="chip-paula.html">Paula (Amiga)</a></li><li><a href="chip-ym2612.html">YM2612 (FM)</a></li></ol></li><li class="chapter"><button class="chapter-title" aria-expanded="false"><span class="num">10</span>Tal</button><ol class="pages"><li><a href="tal-engine.html">Tal</a></li></ol></li><li class="chapter"><button class="chapter-title" aria-expanded="false"><span class="num">11</span>GLOBAL</button><ol class="pages"><li><a href="global.html">The GLOBAL Page</a></li><li><a href="voices.html">Voices, Trigger and Glide</a></li></ol></li><li class="chapter"><button class="chapter-title" aria-expanded="false"><span class="num">12</span>MOD</button><ol class="pages"><li><a href="modulators.html">Modulators</a></li><li><a href="matrix.html">The Matrix and Right-Click Routing</a></li><li><a href="morph-macros.html">Morph and Macros</a></li></ol></li><li class="chapter"><button class="chapter-title" aria-expanded="false"><span class="num">13</span>MIX</button><ol class="pages"><li><a href="mix-page.html">The MIX Page</a></li><li><a href="effects.html">Inserts, Auxes and Effect Editors</a></li><li><a href="effect-list.html">The Effects</a></li></ol></li><li class="chapter"><button class="chapter-title" aria-expanded="false"><span class="num">14</span>PLAY</button><ol class="pages"><li><a href="play-page.html">The PLAY Page</a></li><li><a href="players.html">Players</a></li><li><a href="ensemble-player.html">The Ensemble Player</a></li><li><a href="mpe.html">MIDI, MPE and Keyswitches</a></li></ol></li><li class="chapter"><button class="chapter-title" aria-expanded="false"><span class="num">15</span>MULTI</button><ol class="pages"><li><a href="multi.html">Multis</a></li></ol></li><li class="chapter"><button class="chapter-title" aria-expanded="false"><span class="num">16</span>The AI</button><ol class="pages"><li><a href="ai-chat.html">Talking to the AI</a></li><li><a href="mcp.html">Your Own AI App (MCP)</a></li></ol></li><li class="chapter"><button class="chapter-title" aria-expanded="false"><span class="num">17</span>Reference</button><ol class="pages"><li><a href="cpu.html">CPU and Memory</a></li><li><a href="shortcuts.html">Keys and Mouse</a></li><li><a href="specifications.html">Specifications</a></li><li><a href="glossary.html">Glossary</a></li><li><a href="tal-reference.html">Tal Reference</a></li><li><a href="trademarks.html">Trademarks</a></li></ol></li></ol></nav>
+<main>
+<article>
+<div class="crumbs"><a href="index.html">Tesseract Manual</a><span>›</span>Physical</div>
+<h1>Piano</h1>
+<p class="lead">The Piano engine is a modelled concert grand: felt hammers strike stiff steel strings, dampers fall on them at key up, a soundboard radiates them and the undamped strings ring in sympathy. No samples are played. This page covers its knobs, the pedals, its EDIT page in full, a second piano, and its starting points and presets.</p>
+
+<h2 id="what-it-is">What It Is</h2>
+<p>Every key has the strings a grand has: one in the low bass, two through the upper bass, three from there up. A felt hammer is thrown at them at a speed set by the velocity, and the felt's hardness, mass and contact decide how bright the note is. Loud notes are brighter than soft ones, as on a real piano, because the felt is pressed harder.</p>
+<p>The strings of one key are tuned a little apart and meet at the bridge. Their sound falls fast at first and then sings on far longer (the prompt sound and the aftersound), and the treble is stretched sharp as a tuner would stretch it. The soundboard, the lid and a pair of microphones shape what you hear, and the strings of keys you are not playing pick up the sound and ring with it.</p>
+<p>The engine is tuned first for a soft, warm piano with a long, even decay: played softly it stays round and quiet in its attack. Harder hammers and the open lid give the brighter concert sound.</p>
+<p>Choose <strong>Piano</strong> in the <strong>Physical</strong> group of a layer's engine menu. Its submenu starts with <strong>Piano (as set)</strong>, then the starting points listed under <a href="#starting-points">Starting Points</a>. See <a href="physical-models.html#engine-menu">Choosing a Model</a>.</p>
+<p>The layer's display shows the grand from above: its strings, the keys sounding lit. A double-click on it opens the EDIT page.</p>
+
+<h2 id="controls">Its Controls</h2>
+<p>The ENGINE card shows two rows of knobs and <strong>EDIT</strong> at the right of its title.</p>
+<dl class="params">
+  <dt>Strike</dt><dd>Where the hammers strike the strings: further from their end (round, warm) to nearer (bright, clear). The middle is the piano's own, an eighth of the string at middle C. This is the layer's Position. <span class="range">0–100 %</span></dd>
+  <dt>Hardness</dt><dd>The hammers' felt, soft (warm, a gentle attack) to hard (bright, clear). Loud notes are always brighter than soft ones. This is the layer's Shape. <span class="range">0–100 %</span></dd>
+  <dt>Decay</dt><dd>How long the strings ring, shown as middle C's prompt sound: 6 s at the middle. The aftersound sings on several times longer. <span class="range">1.5–24 s at C4</span></dd>
+  <dt>Oct, Semi, Fine</dt><dd>The layer's tuning. The piano plays the strings of the pitch you hear: a layer an octave up plays the strings an octave up, with their own stiffness and decay.</dd>
+  <dt>Damper</dt><dd>The dampers' grip on key up. At 0 the strings ring on as if the sustain pedal were held. <span class="range">0–100 %</span></dd>
+  <dt>Ring</dt><dd>The undamped strings ringing in sympathy: the top strings, which have no dampers, and all of them while the sustain pedal is down. <span class="range">0–100 %</span></dd>
+  <dt>Noise</dt><dd>The mechanics, all together: the key's thump on the keybed, the hammer's knock, the damper felt landing on a ringing string, and the pedal. Each has its own level on the EDIT page's NOISES card. <span class="range">0–100 %</span></dd>
+  <dt>Players, Tuning, Seating</dt><dd>A second piano. See <a href="#second-piano">A Second Piano</a>.</dd>
+</dl>
+<p>These knobs are host parameters and matrix destinations. Everything else the piano has is its voicing, set on the EDIT page and saved with the preset.</p>
+
+<h3 id="playing">Playing It</h3>
+<p>The piano answers to velocity and to three pedals as a grand does.</p>
+<h3 id="velocity">Velocity</h3>
+<p>Velocity sets the hammer's speed, from a slow, soft blow to a fast one about eleven times quicker. A faster blow is louder and brighter, and its contact with the strings is shorter. The EDIT page's curves (HARD, MASS, BRIGHT) shape how each key answers.</p>
+<h3 id="pedals">The Pedals</h3>
+<p>The three pedals come from MIDI on every layer playing the Piano. All three are continuous: a pedal halfway down does what a real one halfway down does.</p>
+<table>
+  <thead><tr><th>Controller</th><th>Pedal</th><th>What it does</th></tr></thead>
+  <tbody>
+    <tr><td>CC 64</td><td>Sustain</td><td>Lifts every damper, so notes ring on after their keys come up and every string rings in sympathy. The dampers leave the strings between about 20 % and 67 % of its travel (the half pedal: a note barely touched by its damper rasps and fades slowly). The range is set by <strong>Half Low</strong> and <strong>Half High</strong> on the DAMPERS card.</td></tr>
+    <tr><td>CC 66</td><td>Sostenuto</td><td>Catches, as it goes down, the dampers lifted at that moment (the keys held, or those the sustain pedal is holding). Those notes ring on; notes played after it are damped as usual.</td></tr>
+    <tr><td>CC 67</td><td>Una corda</td><td>Shifts the hammers so they miss one string of each key and meet the others with a softer part of their felt: quieter and darker. The string the hammer misses still rings through the bridge.</td></tr>
+  </tbody>
+</table>
+<p>The pedals are the player's: they are not parameters and are not saved in a preset. Their sounds (the dampers leaving the strings, a felt thud as they land) follow the pedal's speed.</p>
+<h3 id="releases">Key Up</h3>
+<p>When a key comes up, its dampers land on the strings over a few milliseconds. Partials with a node near the damper ring on for a moment, and low notes murmur a little longer. <strong>Release</strong> on the DAMPERS card sets how fast a key comes up.</p>
+
+<h3 id="second-piano">A Second Piano</h3>
+<p>The layer's Unison, Detune and Spread are named <strong>Players</strong>, <strong>Tuning</strong> and <strong>Seating</strong> on the Piano. At 1 player the piano is as built. At 2 a second grand plays each note with it: tuned apart by Tuning (up to 8 cents), seated by Seating, struck up to 30 ms later, at a slightly different place and with slightly different felt. Both share the layer's soundboard.</p>
+<p>The Piano's EDIT page has no ENSEMBLE card: the second piano's looseness and variation are fixed. See <a href="physical-models.html#ensemble">Ensembles of Players</a> for how sections work on other models.</p>
+
+<h3 id="amp">The Amp Envelope</h3>
+<p>The strings ring and die by themselves, and the dampers end a note. The starting points and presets switch the layer's AMP ENVELOPE off (or set it out of the way with a long release), so the piano's own decay and dampers are what you hear. See <a href="envelopes.html">Envelopes and the Low-Pass Gate</a>.</p>
+
+<h2 id="edit-page">Its EDIT Page</h2>
+<p><strong>EDIT</strong> in the ENGINE card's title, or a double-click on the display, opens the piano's EDIT page over the layer page. Its frame (SNAPSHOTS, RESET, DONE, the section tabs, ACROSS THE KEYS) is shared with every model's and described in <a href="physical-models.html#edit-page">Physical Models and EDIT Pages</a>.</p>
+<figure><img src="images/piano.jpg" alt="The Piano's EDIT page: the grand drawn at the left, the STRINGS section at the right with temperament, key and size"><figcaption>The Piano's EDIT page for Cinematic Grand: THE GRAND drawn at the left (lid, microphones, the hall), the section card on STRINGS at the right, ACROSS THE KEYS folded below.</figcaption></figure>
+
+<p>The page's title reads <strong>PIANO / LAYER A</strong> (or B, C, D). On the left, <strong>THE GRAND</strong> draws the open grand from above: its case, the lid at its opening, the strings fanned out, the bridge, the dampers, the keys, the microphone pair and the hall's seats. The keys sounding, the strings ringing in sympathy and the pedal's lift are drawn live. Click a part to open its section; drag the microphones to move them nearer or further.</p>
+<p>The section card on the right has seven tabs. The layer's own knobs sit first in their sections.</p>
+
+<h3 id="hammers">HAMMERS</h3>
+<dl class="params">
+  <dt>Strike, Hardness</dt><dd>The layer's knobs, as above.</dd>
+  <dt>Felt Strip</dt><dd>A strip of felt between hammers and strings, as on an upright's practice pedal: softer, darker and quieter, with a quieter knock. <span class="range">0–100 %</span></dd>
+  <dt>Mute</dt><dd>Things resting on the strings, as on a prepared piano: notes are muted and rasp where the strings barely touch. <span class="range">0–100 %</span></dd>
+  <dt>Shift</dt><dd>How far the una corda pedal shifts the hammers off a string. <span class="range">0–100 %, 100 % as built</span></dd>
+  <dt>Softness</dt><dd>How much softer the felt the hammers then meet is. <span class="range">0–100 %, 45 % as built</span></dd>
+</dl>
+
+<h3 id="strings-tuning">STRINGS (STRINGS &amp; TUNING)</h3>
+<dl class="params">
+  <dt>Decay</dt><dd>The layer's knob, as above.</dd>
+  <dt>Size</dt><dd>The piano's size: <strong>Concert Grand</strong>, <strong>Grand</strong>, <strong>Baby Grand</strong> or <strong>Upright</strong>. Shorter strings are stiffer and ring shorter, on a smaller board.</dd>
+  <dt>Stretch</dt><dd>How far the octaves are stretched: 1 is a concert grand's, 0 none. <span class="range">0–2</span></dd>
+  <dt>Temperament</dt><dd><strong>Equal</strong>, or a historical tuning that gives each key its own colour: <strong>Werckmeister III</strong>, <strong>Kirnberger III</strong>, <strong>Vallotti</strong>, <strong>Meantone 1/4</strong>, <strong>Just</strong>.</dd>
+  <dt>Key</dt><dd>The temperament's tonic, C to B.</dd>
+  <dt>A4</dt><dd>The A above middle C. <span class="range">415–466 Hz, 440 Hz as built</span></dd>
+</dl>
+
+<h3 id="dampers">DAMPERS (DAMPERS &amp; PEDALS)</h3>
+<dl class="params">
+  <dt>Damper</dt><dd>The layer's knob, as above.</dd>
+  <dt>Undamped From</dt><dd>The lowest key with no damper: from there up the strings always ring. <span class="range">keys 60–109, F#6 as built</span></dd>
+  <dt>Half Low</dt><dd>Where in the sustain pedal's travel the dampers start leaving the strings. <span class="range">0–60 %, 20 % as built</span></dd>
+  <dt>Half High</dt><dd>Where they are clear of them. <span class="range">30–100 %, 67 % as built</span></dd>
+  <dt>Release</dt><dd>How fast a key comes up: slow gives a soft, sliding end to each note. <span class="range">0–100 %, 50 % as built</span></dd>
+</dl>
+
+<h3 id="board">BOARD (SOUNDBOARD)</h3>
+<dl class="params">
+  <dt>Tone</dt><dd>The board's colour, darker to brighter. <span class="range">−1 to +1</span></dd>
+  <dt>Low</dt><dd>How much of the bass the board gives: its lowest notes' fundamentals. <span class="range">−1 to +1</span></dd>
+  <dt>Board</dt><dd>The board's size, an upright's to a concert grand's: its lowest modes and how long it rings. <span class="range">0–100 %</span></dd>
+  <dt>Body</dt><dd>How much the board rings with the strings. <span class="range">0–2, 1 as built</span></dd>
+  <dt>Direct</dt><dd>The bridge's motion heard at once, beside the board's ring. <span class="range">0–100 %, 35 % as built</span></dd>
+</dl>
+
+<h3 id="halo">HALO (SYMPATHETIC STRINGS)</h3>
+<dl class="params">
+  <dt>Ring</dt><dd>The layer's knob, as above.</dd>
+  <dt>Halo</dt><dd>How loudly the undamped strings ring in sympathy. <span class="range">0–2, 1 as built</span></dd>
+  <dt>Length</dt><dd>How long they ring. <span class="range">0.25–4 times</span></dd>
+  <dt>Shine</dt><dd>How bright their ring is. <span class="range">0–100 %</span></dd>
+  <dt>Duplex</dt><dd>The string lengths past the bridge ringing at their own partials: the treble's shimmer, from E3 up. <span class="range">0–2</span></dd>
+  <dt>Duplex Tune</dt><dd>Their tuning against the note's partials. <span class="range">−50 to +50 cents</span></dd>
+  <dt>Wash</dt><dd>The other strings ring free without the pedal, as a piano recorded with the sustain pedal held down. The pedal's own sounds still follow the pedal. <span class="range">0–100 %</span></dd>
+</dl>
+
+<h3 id="lid-mic">LID + MIC (LID &amp; MIC)</h3>
+<dl class="params">
+  <dt>Lid</dt><dd>Closed (dark, intimate) to open (bright, with its reflection). <span class="range">0–100 %</span></dd>
+  <dt>Distance</dt><dd>Where the piano is heard from: at the keys to far into the hall, with softer highs further out. Dragging the microphones on the drawing sets it. <span class="range">0–100 %</span></dd>
+  <dt>Width</dt><dd>How wide the keys spread across the stereo field. <span class="range">0–100 %</span></dd>
+  <dt>Room</dt><dd>The room's first reflections. <span class="range">0–60 %</span></dd>
+</dl>
+<p>Two rows of keys at the bottom set these at once. <strong>CLOSED</strong>, <strong>HALF</strong> and <strong>OPEN</strong> set the lid. <strong>PLAYER</strong> (at the player's seat: wide, intimate), <strong>CLOSE</strong> (close over the strings), <strong>CONCERT</strong> (a concert hall's stalls) and <strong>FAR</strong> (far into the hall) set Distance, Width and Room together.</p>
+
+<h3 id="noises">NOISES</h3>
+<dl class="params">
+  <dt>Noise</dt><dd>The layer's knob: all of these together.</dd>
+  <dt>Thump</dt><dd>The key hitting the keybed. <span class="range">0–2</span></dd>
+  <dt>Knock</dt><dd>The hammer's knock on the strings. <span class="range">0–2</span></dd>
+  <dt>Felt</dt><dd>The damper's felt landing on a ringing string. <span class="range">0–2</span></dd>
+  <dt>Pedal</dt><dd>The pedal: the dampers leaving the strings (a swish) and landing (a thud). <span class="range">0–2</span></dd>
+</dl>
+
+<h3 id="piano-curves">Across the Keys</h3>
+<p>The ACROSS THE KEYS card (see <a href="physical-models.html#across-the-keys">the curves</a>) has nine curves, each drawn over the 88 keys:</p>
+<table>
+  <thead><tr><th>Tab</th><th>Curve</th><th>What it sets, key by key</th></tr></thead>
+  <tbody>
+    <tr><td>HARD</td><td>Hardness</td><td>The felt's stiffness: up, harder and brighter loud notes. ±2 octaves.</td></tr>
+    <tr><td>MASS</td><td>Mass</td><td>The hammers' weight: heavier is fuller and darker, with a longer contact. ±1 octave.</td></tr>
+    <tr><td>BRIGHT</td><td>Brightness</td><td>Each note's highs: down rolls them off for a softer treble, up gives a harder felt. −1 to +1.</td></tr>
+    <tr><td>LEVEL</td><td>Level</td><td>Each note's loudness. ±12 dB.</td></tr>
+    <tr><td>STIFF</td><td>Stiffness</td><td>The strings' inharmonicity: up is bell-like, as a small piano's; the bottom of the range is none at all.</td></tr>
+    <tr><td>UNISON</td><td>Unison</td><td>How far each note's strings are tuned apart: the bottom is pure, the top a honky-tonk spread.</td></tr>
+    <tr><td>GRIP</td><td>Damper Grip</td><td>How firmly the dampers stop the strings.</td></tr>
+    <tr><td>LAND</td><td>Damper Time</td><td>How long the dampers take to land.</td></tr>
+    <tr><td>STRETCH</td><td>Stretch</td><td>Cents added to the stretch tuning. ±20 cents.</td></tr>
+  </tbody>
+</table>
+<p>The page opens on BRIGHT. The piano's <strong>SHAPES</strong> menu holds its own shapes: <strong>Flat</strong>, <strong>Classic Grand</strong>, <strong>Warm</strong> and <strong>Bright</strong>.</p>
+
+<h3 id="piano-snapshots">Snapshots</h3>
+<p><strong>SNAPSHOTS</strong> offers four voicings to start from: <strong>Cinematic</strong>, <strong>Concert</strong>, <strong>Intimate</strong> and <strong>Vintage Upright</strong>. A snapshot sets the voicing alone; the layer page's knobs stay. <strong>RESET</strong> returns every value and curve to the piano as built.</p>
+<p>Every knob on the EDIT page is a matrix destination: right-click it to route a source. The menus and curves are not. See <a href="matrix.html">The Matrix and Right-Click Routing</a>.</p>
+
+<h2 id="how-it-differs">How It Differs</h2>
+<p>The Piano is the only acoustic keyboard among the models, and the most detailed: strings, hammers, dampers, soundboard, lid and microphones are each a section of its own, and three pedals act as on a grand. Its second piano is fixed rather than an ensemble. For struck tuned bars and tines, see <a href="mallets.html">Mallets</a>; for electric pianos, <a href="tine-piano.html">Tine Piano</a> and <a href="electric-keys.html">Electric Keys</a>; for a plucked keyboard, <a href="plucked.html#plucked-harpsichord">Harpsichord</a> in Plucked.</p>
+
+<h2 id="starting-points">Starting Points and Presets</h2>
+<h3 id="engine-menu">In the Engine Menu</h3>
+<p>The engine menu's <strong>Piano</strong> submenu starts with <strong>Piano (as set)</strong>, which chooses the engine and keeps its settings as they are, then lists its starting points under these headings:</p>
+<p>Each starting point sets Strike, Hardness, Decay, Damper, Ring and Noise and the voicing, and switches the amp envelope off.</p>
+<table>
+  <thead><tr><th>Category</th><th>Starting points</th></tr></thead>
+  <tbody>
+    <tr><td>Grand</td><td>Cinematic Soft (soft hammers, half lid, a concert seat, a darkened treble), Concert Grand (the piano as built, lid open), Felt Grand (the felt strip, lid closed), Bright Grand (hard hammers, at the player's seat)</td></tr>
+    <tr><td>Character</td><td>Long Ring (a long decay, little damping), Harmonic Strings (no inharmonicity), Stretched Bells (very stiff strings), Honky Tonk (the unison spread wide), Prepared (things resting on the strings)</td></tr>
+  </tbody>
+</table>
+
+<h3 id="presets">Presets</h3>
+<p>The <strong>Piano</strong> category: Cinematic Grand, Cinematic Felt, Intimate Felt, Concert Grand, Jazz Grand, Upright, Honky Tonk, Prepared Piano, Concert Wash, Custom Grand and Concert Model. Each plays on layer A with its filter off, the amp out of the way and a reverb in the layer's rack. Concert Wash and Concert Model voice the strings to ring as if the sustain pedal were held (<strong>Wash</strong>); Custom Grand is a drier version of Concert Wash. Concert Model uses physical settings only, with no level or tone curves. The presets come with four macros, <strong>Hardness</strong>, <strong>Lid</strong> (closing it), <strong>Halo</strong> and <strong>Distance</strong>, each starting at 0 (see <a href="morph-macros.html#factory-macros">Macros in the Factory Presets</a>).</p>
+<div class="note"><p>A piano note costs more than most voices, and the sympathetic strings run while the pedal is down. A silent piano costs nothing. See <a href="cpu.html">CPU and Memory</a>.</p></div>
+
+<h2 id="tips">Tips</h2>
+<ul>
+  <li>For a soft, cinematic piano, start from Cinematic Soft: soft hammers, a half lid, a concert seat and a darkened treble.</li>
+  <li>Half-pedalling works: a sustain pedal partly down lets the dampers barely touch the strings, for a rasping, slowly fading note.</li>
+  <li>Wash on the HALO section gives the ringing of a piano recorded with the pedal held, without holding it.</li>
+  <li>Draw the BRIGHT curve down in the treble for a gentler top octave without changing the bass.</li>
+</ul>
+
+<nav class="pager"><a class="prev" href="physical-string.html"><span>Previous</span>Physical String</a><a class="next" href="plucked.html"><span>Next</span>Plucked</a></nav>
+</article>
+<footer>Tesseract 0.1.0 User Manual · Robotic Audio</footer>
+</main>
+<aside class="onpage"><div class="label">On this page</div><ol><li class="l2"><a href="#what-it-is">What It Is</a></li><li class="l2"><a href="#controls">Its Controls</a></li><li class="l3"><a href="#playing">Playing It</a></li><li class="l3"><a href="#velocity">Velocity</a></li><li class="l3"><a href="#pedals">The Pedals</a></li><li class="l3"><a href="#releases">Key Up</a></li><li class="l3"><a href="#second-piano">A Second Piano</a></li><li class="l3"><a href="#amp">The Amp Envelope</a></li><li class="l2"><a href="#edit-page">Its EDIT Page</a></li><li class="l3"><a href="#hammers">HAMMERS</a></li><li class="l3"><a href="#strings-tuning">STRINGS (STRINGS &amp; TUNING)</a></li><li class="l3"><a href="#dampers">DAMPERS (DAMPERS &amp; PEDALS)</a></li><li class="l3"><a href="#board">BOARD (SOUNDBOARD)</a></li><li class="l3"><a href="#halo">HALO (SYMPATHETIC STRINGS)</a></li><li class="l3"><a href="#lid-mic">LID + MIC (LID &amp; MIC)</a></li><li class="l3"><a href="#noises">NOISES</a></li><li class="l3"><a href="#piano-curves">Across the Keys</a></li><li class="l3"><a href="#piano-snapshots">Snapshots</a></li><li class="l2"><a href="#how-it-differs">How It Differs</a></li><li class="l2"><a href="#starting-points">Starting Points and Presets</a></li><li class="l3"><a href="#engine-menu">In the Engine Menu</a></li><li class="l3"><a href="#presets">Presets</a></li><li class="l2"><a href="#tips">Tips</a></li></ol></aside>
+</div>
+<script src="search-index.js"></script>
+<script src="manual.js"></script>
+</body>
+</html>

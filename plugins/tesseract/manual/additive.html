@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Additive · Tesseract User Manual</title>
+<link rel="stylesheet" href="manual.css">
+</head>
+<body>
+<header class="topbar">
+  <button class="menu" aria-label="Contents">☰</button>
+  <a class="brand" href="index.html"><svg class="mark" viewBox="0 0 153.33 100" aria-hidden="true"><defs><linearGradient id="ra-mark" x1="0" y1="0" x2="1" y2="0.09"><stop offset="0" style="stop-color:var(--mark-from,#ff3b0a)"/><stop offset="1" style="stop-color:var(--mark-to,#ffb23e)"/></linearGradient></defs><path fill="url(#ra-mark)" fill-rule="evenodd" d="M0 50L0 0L34.55 0C71.85 0 71.3 -0.02 75.69 1.48C81.41 3.43 85.99 6.97 89.8 12.36C90.88 13.89 93.34 17.33 95.28 20C101.56 28.67 124.77 60.64 126.25 62.64C127.04 63.71 128.99 66.4 130.6 68.61C132.21 70.83 137.98 78.74 143.43 86.2C148.88 93.66 153.33 99.82 153.33 99.89C153.33 99.95 133.18 99.97 108.54 99.93L63.75 99.86L61.1 98.56C56.36 96.24 56.3 96.18 31.86 70.02C23.41 60.97 23.19 60.62 23.19 55.97C23.19 53.06 23.24 52.81 24.12 51.03C25.71 47.79 28.53 45.52 32.09 44.59C33.47 44.23 36.3 44.17 50.13 44.16C68.18 44.16 68.75 44.11 71.97 42.49C74.42 41.25 76.87 38.73 78.15 36.11C82.26 27.75 77.44 17.6 68.47 15.7C66.84 15.35 62.45 15.29 40.9 15.28L15.28 15.28L15.28 57.64L15.28 100L7.64 100L0 100L0 50ZM123.89 85.97C123.89 85.86 116.91 76.19 108.75 65C106.82 62.36 103.07 57.17 97.4 49.31C95.31 46.4 93.31 43.66 92.96 43.2L92.32 42.38L91.43 44.04C88.58 49.37 83.12 54.37 77.63 56.65C72.85 58.64 72.42 58.7 60 58.87C51.79 58.99 48.59 59.12 48.15 59.37C46.04 60.58 46.1 61.85 48.4 64.4C53.32 69.86 67.88 84.71 68.7 85.1C69.22 85.34 69.94 85.66 70.31 85.81C70.99 86.08 123.89 86.24 123.89 85.97Z"/></svg><span class="words"><span class="ra">ROBOTIC AUDIO</span><span class="product">Tesseract</span></span><span class="doc">User Manual</span></a>
+  <div class="search"><input id="search" type="search" placeholder="Search the manual" autocomplete="off" spellcheck="false" aria-label="Search the manual"><kbd>/</kbd><div class="results" hidden></div></div>
+</header>
+<div class="layout">
+<nav class="sidebar" aria-label="Contents"><ol class="chapters"><li class="chapter"><button class="chapter-title" aria-expanded="false"><span class="num">1</span>Introduction</button><ol class="pages"><li><a href="index.html">Welcome to Tesseract</a></li><li><a href="conventions.html">About This Manual</a></li></ol></li><li class="chapter"><button class="chapter-title" aria-expanded="false"><span class="num">2</span>Getting Started</button><ol class="pages"><li><a href="install.html">Installing Tesseract</a></li><li><a href="licence.html">Licence, Trial and Updates</a></li><li><a href="first-sound.html">A First Sound</a></li><li><a href="signal-flow.html">How Tesseract Makes Sound</a></li></ol></li><li class="chapter"><button class="chapter-title" aria-expanded="false"><span class="num">3</span>The Window</button><ol class="pages"><li><a href="window-overview.html">The Window and Its Pages</a></li><li><a href="header-menu.html">The Header and Its Menu</a></li><li><a href="looks.html">Looks and Zoom</a></li><li><a href="controls.html">Controls, Typed Values and Tooltips</a></li><li><a href="browser.html">The Browser</a></li><li><a href="presets.html">Presets and Searching</a></li><li><a href="undo.html">Undo</a></li></ol></li><li class="chapter"><button class="chapter-title" aria-expanded="false"><span class="num">4</span>SYNTH</button><ol class="pages"><li><a href="layers.html">The Four Layers</a></li><li><a href="engines.html">Choosing an Engine</a></li><li><a href="oscillator.html">The ENGINE Card</a></li><li><a href="sample-map.html">The Sample Map Editor</a></li><li><a href="sampler-playback.html">Slices, Loops and Scrub</a></li><li><a href="auto-sampler.html">Auto-Sampling and One-Shot Instruments</a></li><li><a href="filters.html">Filters</a></li><li><a href="envelopes.html">Envelopes and the Low-Pass Gate</a></li><li><a href="layer-mix.html">MIX, RANGE and OUTPUT</a></li><li><a href="cross-modulation.html">Cross-Modulation and Series Routing</a></li><li><a href="resample.html">Resampling</a></li></ol></li><li class="chapter open"><button class="chapter-title" aria-expanded="true"><span class="num">5</span>Synthesis</button><ol class="pages"><li><a href="synthesis-engines.html">The Synthesis Engines</a></li><li class="active"><a href="additive.html">Additive</a><ol class="sections"><li><a href="#what-it-is">What It Is</a></li><li><a href="#controls">Its Controls</a></li><li><a href="#edit-page">Its EDIT Page</a></li><li><a href="#how-it-differs">How It Differs</a></li><li><a href="#starting-points">Starting Points and Presets</a></li><li><a href="#tips">Tips</a></li></ol></li><li><a href="chaos.html">Chaos</a></li><li><a href="drum-machine.html">Drum Machine</a></li><li><a href="fm.html">FM</a></li><li><a href="formant.html">Formant</a></li><li><a href="noise.html">Noise</a></li><li><a href="phase-dist.html">Phase Dist</a></li><li><a href="spectral.html">Spectral</a></li><li><a href="speech.html">Speech</a></li><li><a href="supersaw.html">Supersaw</a></li><li><a href="virtual-analog.html">Virtual Analog</a></li><li><a href="wavetable.html">Wavetable</a></li></ol></li><li class="chapter"><button class="chapter-title" aria-expanded="false"><span class="num">6</span>Samples</button><ol class="pages"><li><a href="granular.html">Granular</a></li><li><a href="sampler.html">Sampler</a></li></ol></li><li class="chapter"><button class="chapter-title" aria-expanded="false"><span class="num">7</span>Physical</button><ol class="pages"><li><a href="physical-models.html">Physical Models and EDIT Pages</a></li><li><a href="brass.html">Brass</a></li><li><a href="choir.html">Choir</a></li><li><a href="drum-model.html">Drum Model</a></li><li><a href="electric-keys.html">Electric Keys</a></li><li><a href="electric-piano.html">Electric Piano</a></li><li><a href="free-reeds.html">Free Reeds</a></li><li><a href="harp.html">Harp &amp; Dulcimer</a></li><li><a href="mallets.html">Mallets</a></li><li><a href="objects.html">Objects</a></li><li><a href="organ.html">Organ</a></li><li><a href="percussion.html">Percussion</a></li><li><a href="physical-string.html">Physical String</a></li><li><a href="piano.html">Piano</a></li><li><a href="plucked.html">Plucked</a></li><li><a href="tine-piano.html">Tine Piano</a></li><li><a href="strings.html">Strings</a></li><li><a href="woodwinds.html">Woodwinds</a></li></ol></li><li class="chapter"><button class="chapter-title" aria-expanded="false"><span class="num">8</span>Analog</button><ol class="pages"><li><a href="analog-models.html">The Analog Models</a></li><li><a href="acid-line.html">Acid Line</a></li><li><a href="dco-poly.html">DCO Poly</a></li><li><a href="divide-down-poly.html">Divide-Down Poly</a></li><li><a href="dual-layer-poly.html">Dual Layer Poly</a></li><li><a href="duo-mono.html">Duo Mono</a></li><li><a href="ladder-mono.html">Ladder Mono</a></li><li><a href="modular.html">Modular</a></li><li><a href="pedal-bass.html">Pedal Bass</a></li><li><a href="poly-mod.html">Poly Mod</a></li><li><a href="screaming-mono.html">Screaming Mono</a></li><li><a href="semi-modular.html">Semi-Modular</a></li><li><a href="stack-poly.html">Stack Poly</a></li><li><a href="state-variable.html">State Variable</a></li><li><a href="twin-poly-8.html">Twin Poly 8</a></li><li><a href="wave-scanner.html">Wave Scanner</a></li><li><a href="string-ensemble.html">String Ensemble</a></li><li><a href="tape-replay.html">Tape Replay</a></li><li><a href="theremin.html">Theremin</a></li><li><a href="ondes-martenot.html">Ondes Martenot</a></li></ol></li><li class="chapter"><button class="chapter-title" aria-expanded="false"><span class="num">9</span>Chip</button><ol class="pages"><li><a href="chip.html">The Chip Engine</a></li><li><a href="chip-sid-6581.html">SID 6581</a></li><li><a href="chip-sid-8580.html">SID 8580</a></li><li><a href="chip-nes-2a03.html">NES 2A03</a></li><li><a href="chip-game-boy.html">Game Boy</a></li><li><a href="chip-ay-3-8910.html">AY-3-8910</a></li><li><a href="chip-ym2149.html">YM2149</a></li><li><a href="chip-pokey.html">POKEY</a></li><li><a href="chip-paula.html">Paula (Amiga)</a></li><li><a href="chip-ym2612.html">YM2612 (FM)</a></li></ol></li><li class="chapter"><button class="chapter-title" aria-expanded="false"><span class="num">10</span>Tal</button><ol class="pages"><li><a href="tal-engine.html">Tal</a></li></ol></li><li class="chapter"><button class="chapter-title" aria-expanded="false"><span class="num">11</span>GLOBAL</button><ol class="pages"><li><a href="global.html">The GLOBAL Page</a></li><li><a href="voices.html">Voices, Trigger and Glide</a></li></ol></li><li class="chapter"><button class="chapter-title" aria-expanded="false"><span class="num">12</span>MOD</button><ol class="pages"><li><a href="modulators.html">Modulators</a></li><li><a href="matrix.html">The Matrix and Right-Click Routing</a></li><li><a href="morph-macros.html">Morph and Macros</a></li></ol></li><li class="chapter"><button class="chapter-title" aria-expanded="false"><span class="num">13</span>MIX</button><ol class="pages"><li><a href="mix-page.html">The MIX Page</a></li><li><a href="effects.html">Inserts, Auxes and Effect Editors</a></li><li><a href="effect-list.html">The Effects</a></li></ol></li><li class="chapter"><button class="chapter-title" aria-expanded="false"><span class="num">14</span>PLAY</button><ol class="pages"><li><a href="play-page.html">The PLAY Page</a></li><li><a href="players.html">Players</a></li><li><a href="ensemble-player.html">The Ensemble Player</a></li><li><a href="mpe.html">MIDI, MPE and Keyswitches</a></li></ol></li><li class="chapter"><button class="chapter-title" aria-expanded="false"><span class="num">15</span>MULTI</button><ol class="pages"><li><a href="multi.html">Multis</a></li></ol></li><li class="chapter"><button class="chapter-title" aria-expanded="false"><span class="num">16</span>The AI</button><ol class="pages"><li><a href="ai-chat.html">Talking to the AI</a></li><li><a href="mcp.html">Your Own AI App (MCP)</a></li></ol></li><li class="chapter"><button class="chapter-title" aria-expanded="false"><span class="num">17</span>Reference</button><ol class="pages"><li><a href="cpu.html">CPU and Memory</a></li><li><a href="shortcuts.html">Keys and Mouse</a></li><li><a href="specifications.html">Specifications</a></li><li><a href="glossary.html">Glossary</a></li><li><a href="tal-reference.html">Tal Reference</a></li><li><a href="trademarks.html">Trademarks</a></li></ol></li></ol></nav>
+<main>
+<article>
+<div class="crumbs"><a href="index.html">Tesseract Manual</a><span>›</span>Synthesis</div>
+<h1>Additive</h1>
+<p class="lead">The Additive engine builds each note from up to 256 sine partials. You draw two spectra, A and B, and morph between them, or load a sound and play it back resynthesised from its partials. This page covers the engine on the layer page, its EDIT page, resynthesis, and the starting points and presets.</p>
+
+<h2 id="what-it-is">What It Is</h2>
+<p>Every pitched sound is a sum of sine waves, its partials. In a harmonic sound they sit at whole multiples of the note: the fundamental, then twice, three times its frequency and so on. The Additive engine makes those sines directly. A spectrum is a list of partials, each with a level, a pitch (how far it sits from its harmonic) and a decay.</p>
+<p>The engine holds two drawn spectra, <strong>A</strong> and <strong>B</strong>. <strong>Morph</strong> crossfades every partial's level and pitch between them. On top of that, the shaping controls (Tilt, Odd/Even, Stretch, Formant, Decay, Spread) reshape the result as it plays, and every one of them can be modulated.</p>
+<p>A new Additive layer starts with a saw in A and a square in B. Choose <strong>Additive</strong> from the engine menu's <strong>Synthesis</strong> group. The ENGINE card then shows the spectrum as it plays, <strong>Resynth</strong> and <strong>EDIT</strong> in its title, and the engine's knobs.</p>
+<figure><img src="images/additive.jpg" alt="An Additive layer: its spectrum drawn in the ENGINE display with Morph, Scan, Tilt, Odd/Even, Stretch, Formant, Depth, Decay and Spread"><figcaption>An Additive layer on the SYNTH page: the partials in the display, the engine's knobs beside it, EDIT in the card's title.</figcaption></figure>
+
+<h2 id="controls">Its Controls</h2>
+<p>The display draws the partials as bars on a logarithmic axis of ratios, with the drawn A as violet dots and B as cyan dots behind them, following Morph and the scan live. Double-click it to open the EDIT page.</p>
+<dl class="params">
+<dt>Resynth</dt><dd>Where a sound analysed into partials plays: <strong>Off</strong>, <strong>In A</strong> or <strong>In B</strong>, in place of that drawn spectrum. Load a sound with EDIT.</dd>
+<dt>MORPH</dt><dd>The layer's Position: from spectrum A to B, each partial's level and pitch crossfaded. Route an envelope or LFO to it for a sound that evolves. <span class="range">0–100 %</span></dd>
+<dt>SCAN</dt><dd>The layer's Shape: where in a resynthesised sound each note starts reading (with Speed at 0, where it stays). It does nothing while Resynth is Off. <span class="range">0–100 %</span></dd>
+<dt>TILT</dt><dd>Brightness, in dB per octave: down for darker, the upper partials falling away; up for brighter. <span class="range">−12 to +12 dB/oct</span></dd>
+<dt>ODD/EVEN</dt><dd>Down, the even partials fade (hollow, square-like); up, the odd ones fade (an octave-like, organ sheen). The middle reads <strong>Both</strong>. <span class="range">Odd 100 % to Even 100 %</span></dd>
+<dt>STRETCH</dt><dd>The partials pushed apart or squeezed together. A little above the middle gives a piano's stretched tuning; further, bells and metal; below the middle, the partials squeeze. <span class="range">−100 to +100 %</span></dd>
+<dt>FORMANT</dt><dd>Where the peaks of a spectral comb sit along the spectrum. Sweep it, with Depth up, for a vowel-like or phaser-like movement. <span class="range">0–100 %</span></dd>
+<dt>DEPTH</dt><dd>How deep the formant comb cuts between its peaks. At 0 the comb is off. <span class="range">0–100 %</span></dd>
+<dt>DECAY</dt><dd>The partials die by their frequency, the high ones first, as in a plucked or struck sound. Its value reads as how long a partial at 1 kHz lasts, from 20 s down to 50 ms; <strong>Off</strong> at 0, where the partials last. With Decay on, a note ends by itself once every partial has died.</dd>
+<dt>SPREAD</dt><dd>Each partial detuned and panned its own way, by a new random amount at each note: a chorus and a wide stereo image without unison. The fundamental stays near the middle. <span class="range">0–100 %</span></dd>
+</dl>
+<p>Additive layers take no <a href="cross-modulation.html">cross-modulation</a> themselves; as a source they give their whole output.</p>
+<h3 id="modulation">On the Matrix</h3>
+<p>Morph and Scan are the layer's Position and Shape. Tilt, Odd/Even, Stretch, Formant, Formant Depth and Spread are destinations of their own in the layer's Additive group of <a href="matrix.html">the matrix</a>, and take right-click routes from their knobs.</p>
+
+<h2 id="edit-page">Its EDIT Page</h2>
+<p><strong>EDIT</strong> opens the Additive page over the layer page; <strong>DONE</strong> returns. Its title carries the starting points' bar. It has three cards: SPECTRUM, RESYNTHESIS and SHAPE.</p>
+<figure><img src="images/additive-page.jpg" alt="The Additive EDIT page: spectrum A drawn as 64 bars, the RESYNTHESIS card with a choir's sonogram, and the SHAPE knobs"><figcaption>The Additive EDIT page for Resynth Choir: SPECTRUM A by LEVEL, the RESYNTHESIS card with the analysed sound, and SHAPE below.</figcaption></figure>
+
+<h3 id="spectrum">SPECTRUM</h3>
+<p>The drawing area edits one spectrum at a time. Tabs above it choose:</p>
+<ul>
+<li><strong>A</strong> or <strong>B</strong>: which spectrum is drawn.</li>
+<li><strong>LEVEL</strong>, <strong>PITCH</strong> or <strong>DECAY</strong>: what is drawn. LEVEL is each partial's level in dB. PITCH is how far each partial sits from its harmonic, for bells and metal. DECAY is how long each partial lasts relative to the others when Decay lets them die.</li>
+<li><strong>32</strong>, <strong>64</strong>, <strong>128</strong> or <strong>256</strong>: how many partials are shown.</li>
+</ul>
+<p>Drag across the bars to draw, the fundamental at the left. The line follows the mouse between drag points. Hold <kbd>Alt</kbd>, or drag with the right button, to silence partials.</p>
+<dl class="params">
+<dt>SHAPES</dt><dd>Start the spectrum from a shape: Saw, Square, Triangle, Sine, Pulse, Organ, Bell, Glass, Hollow, Vowel Ah, Vowel Oo, Bright, Reed or Bowl.</dd>
+<dt>SMOOTH</dt><dd>Each partial's level drawn nearer its neighbours': a rounder outline.</dd>
+<dt>RANDOM</dt><dd>A new random spectrum, falling with the partial number, some partials left out.</dd>
+<dt>CLEAR</dt><dd>The fundamental alone (a sine), every pitch and decay as they were made.</dd>
+<dt>COPY TO B</dt><dd>This spectrum onto the other (it reads <strong>COPY TO A</strong> while B is shown). Copy, then draw the difference, and Morph between them.</dd>
+</dl>
+
+<h3 id="resynthesis">RESYNTHESIS</h3>
+<p>Resynthesis analyses a recorded sound into partials over time, then plays those partials back at any note. The analysed sound plays in place of spectrum A or B.</p>
+<dl class="params">
+<dt>Resynth</dt><dd>The same menu as on the layer page: Off, In A or In B. Morph then crossfades the resynthesis with the other, drawn spectrum.</dd>
+<dt>LOAD</dt><dd>Choose a sound to analyse. It is copied into your Samples folder. You can also drop a sound anywhere on the page.</dd>
+<dt>SAMPLES</dt><dd>Analyse one of the sounds already in your Samples folder (those the Sampler plays too).</dd>
+<dt>ROOT</dt><dd>The pitch the sound is heard at. <strong>Find Its Pitch</strong> lets the analysis find it; choosing a note sets it, and the sound is analysed again.</dd>
+<dt>REMOVE</dt><dd>Takes the resynthesis out of the layer and sets Resynth to Off.</dd>
+<dt>Scan Mode</dt><dd>From Scan on, the sound plays through to its end and holds there (<strong>Hold</strong>), loops back to Scan (<strong>Loop</strong>), or goes back and forth (<strong>Bounce</strong>).</dd>
+<dt>FREEZE</dt><dd>The scan stops where it is: every note holds that moment of the sound.</dd>
+<dt>KEEP FORMANTS</dt><dd>The sound's spectral outline stays in place whatever note you play, so a voice stays a voice. Off, the outline moves with the note and higher notes sound smaller. On by default.</dd>
+<dt>SCAN</dt><dd>Where notes start reading the sound (the layer's Shape).</dd>
+<dt>SPEED</dt><dd>How fast notes read through the sound from Scan: 1 as recorded, 0 (<strong>Held</strong>) held at Scan. <span class="range">0–4</span></dd>
+</dl>
+<p>The card shows the sound's name, root and length, and a sonogram of the analysis (time across, partials up, light where loud) with a line where the newest note is reading. Up to 30 s of a sound is analysed. When a sound is loaded with Resynth off, Resynth is set to In A and Morph to 0, so you hear it at once.</p>
+<div class="note"><p>Resynthesis follows the partials of one pitch. Single notes resynthesise well; chords and dense ensembles do not, because every partial is taken as a harmonic of the root. There is no noise part and attacks are softened, so breath and transients are lost. ROOT can analyse again only a sound that has its file; the factory presets' resynthesised sounds cannot be re-analysed.</p></div>
+
+<h3 id="shape">SHAPE</h3>
+<p>The shaping knobs: <strong>Morph</strong>, <strong>Tilt</strong>, <strong>Odd/Even</strong>, <strong>Stretch</strong>, <strong>Formant</strong>, <strong>Depth</strong>, <strong>Decay</strong> and <strong>Spread</strong>, as on the layer page, and one more:</p>
+<dl class="params">
+<dt>PARTIALS</dt><dd>How many partials play at most. Fewer is duller and costs less. Partials above the top of hearing are left out anyway, so high notes cost less than low ones. <span class="range">1–256</span></dd>
+</dl>
+
+<h2 id="how-it-differs">How It Differs</h2>
+<p>Additive works on partials one by one, so it reaches what other engines cannot: a spectrum drawn by hand, partials stretched into a bell, a formant comb moved through the spectrum, partials that die by their frequency. A <a href="wavetable.html">Wavetable</a> plays ready-made waves and moves through them; <a href="spectral.html">Spectral</a> plays a recorded sound's own spectrum frame by frame, noise and all, where Additive's resynthesis keeps only the harmonics of one pitch. Choose Additive for organs, bells, glassy keys and slowly morphing pads; it costs more than the other oscillators with many notes held.</p>
+
+<h2 id="starting-points">Starting Points and Presets</h2>
+<p>Each starting point sets both spectra and the shaping on this layer, with resynthesis off; the filters, effects and other layers stay. Those marked <strong>+ AMP ENV</strong> also set the amp envelope.</p>
+<table>
+<thead><tr><th>Category</th><th>Starting points</th></tr></thead>
+<tbody>
+<tr><td>Basic</td><td>Saw to Square, Triangle to Sine, Pulse to Saw, Bright Stack</td></tr>
+<tr><td>Organ &amp; Keys</td><td>Drawbar Organ, Glass Keys, Stretched Piano (all + AMP ENV)</td></tr>
+<tr><td>Bells &amp; Metal</td><td>Church Bell, Glass Bell, Singing Bowl, Stretched Metal (all + AMP ENV)</td></tr>
+<tr><td>Voices</td><td>Vowel Ah to Oo, Formant Comb, Hollow Reed</td></tr>
+<tr><td>Plucks</td><td>Additive Pluck, Harp Partials (both + AMP ENV)</td></tr>
+<tr><td>Pads</td><td>Odd Hollow Pad, Chorus Partials</td></tr>
+</tbody>
+</table>
+<h3 id="presets">Presets</h3>
+<p>The <strong>Additive</strong> category of the factory presets:</p>
+<ul>
+<li><strong>Drawn Organ</strong>: a drawn organ spectrum.</li>
+<li><strong>Glassy Bell</strong>: the Glass shape stretched, with Decay.</li>
+<li><strong>Evolving Morph Pad</strong>: Hollow morphing to Vowel Ah over four seconds, the layer's filter envelope on Morph.</li>
+<li><strong>Formant Voices</strong>: Ah and Oo, an LFO on the formant comb and another on Morph.</li>
+<li><strong>Partial Pluck</strong>: decay by frequency.</li>
+<li><strong>Resynth Horn Swell</strong>, <strong>Resynth Cello Morph</strong> and <strong>Resynth Choir</strong>: resynthesised sounds, the cello morphing with a drawn Hollow spectrum, the choir with Keep Formants.</li>
+</ul>
+<p>In the <strong>Resampled</strong> category, <strong>Resampled Bowed Glass</strong> and <strong>Resampled Brass Choir</strong> play an Additive layer too (see <a href="resample.html">Resampling</a>).</p>
+
+<h2 id="tips">Tips</h2>
+<ul>
+<li>Draw a bright spectrum in A and a dark one in B, then put the layer's filter envelope on Morph: a filter sweep made of partials, with no filter resonance.</li>
+<li>Stretch with Decay turns any drawn spectrum into a bell or a struck bar.</li>
+<li>Formant with Depth halfway and an LFO on Formant gives a talking, phasing movement.</li>
+<li>Additive costs more than other oscillators with many notes held. If a patch is heavy, lower Partials until you hear a change, then raise it a step.</li>
+</ul>
+
+<nav class="pager"><a class="prev" href="synthesis-engines.html"><span>Previous</span>The Synthesis Engines</a><a class="next" href="chaos.html"><span>Next</span>Chaos</a></nav>
+</article>
+<footer>Tesseract 0.1.0 User Manual · Robotic Audio</footer>
+</main>
+<aside class="onpage"><div class="label">On this page</div><ol><li class="l2"><a href="#what-it-is">What It Is</a></li><li class="l2"><a href="#controls">Its Controls</a></li><li class="l3"><a href="#modulation">On the Matrix</a></li><li class="l2"><a href="#edit-page">Its EDIT Page</a></li><li class="l3"><a href="#spectrum">SPECTRUM</a></li><li class="l3"><a href="#resynthesis">RESYNTHESIS</a></li><li class="l3"><a href="#shape">SHAPE</a></li><li class="l2"><a href="#how-it-differs">How It Differs</a></li><li class="l2"><a href="#starting-points">Starting Points and Presets</a></li><li class="l3"><a href="#presets">Presets</a></li><li class="l2"><a href="#tips">Tips</a></li></ol></aside>
+</div>
+<script src="search-index.js"></script>
+<script src="manual.js"></script>
+</body>
+</html>

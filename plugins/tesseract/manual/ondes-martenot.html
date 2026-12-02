@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ondes Martenot · Tesseract User Manual</title>
+<link rel="stylesheet" href="manual.css">
+</head>
+<body>
+<header class="topbar">
+  <button class="menu" aria-label="Contents">☰</button>
+  <a class="brand" href="index.html"><svg class="mark" viewBox="0 0 153.33 100" aria-hidden="true"><defs><linearGradient id="ra-mark" x1="0" y1="0" x2="1" y2="0.09"><stop offset="0" style="stop-color:var(--mark-from,#ff3b0a)"/><stop offset="1" style="stop-color:var(--mark-to,#ffb23e)"/></linearGradient></defs><path fill="url(#ra-mark)" fill-rule="evenodd" d="M0 50L0 0L34.55 0C71.85 0 71.3 -0.02 75.69 1.48C81.41 3.43 85.99 6.97 89.8 12.36C90.88 13.89 93.34 17.33 95.28 20C101.56 28.67 124.77 60.64 126.25 62.64C127.04 63.71 128.99 66.4 130.6 68.61C132.21 70.83 137.98 78.74 143.43 86.2C148.88 93.66 153.33 99.82 153.33 99.89C153.33 99.95 133.18 99.97 108.54 99.93L63.75 99.86L61.1 98.56C56.36 96.24 56.3 96.18 31.86 70.02C23.41 60.97 23.19 60.62 23.19 55.97C23.19 53.06 23.24 52.81 24.12 51.03C25.71 47.79 28.53 45.52 32.09 44.59C33.47 44.23 36.3 44.17 50.13 44.16C68.18 44.16 68.75 44.11 71.97 42.49C74.42 41.25 76.87 38.73 78.15 36.11C82.26 27.75 77.44 17.6 68.47 15.7C66.84 15.35 62.45 15.29 40.9 15.28L15.28 15.28L15.28 57.64L15.28 100L7.64 100L0 100L0 50ZM123.89 85.97C123.89 85.86 116.91 76.19 108.75 65C106.82 62.36 103.07 57.17 97.4 49.31C95.31 46.4 93.31 43.66 92.96 43.2L92.32 42.38L91.43 44.04C88.58 49.37 83.12 54.37 77.63 56.65C72.85 58.64 72.42 58.7 60 58.87C51.79 58.99 48.59 59.12 48.15 59.37C46.04 60.58 46.1 61.85 48.4 64.4C53.32 69.86 67.88 84.71 68.7 85.1C69.22 85.34 69.94 85.66 70.31 85.81C70.99 86.08 123.89 86.24 123.89 85.97Z"/></svg><span class="words"><span class="ra">ROBOTIC AUDIO</span><span class="product">Tesseract</span></span><span class="doc">User Manual</span></a>
+  <div class="search"><input id="search" type="search" placeholder="Search the manual" autocomplete="off" spellcheck="false" aria-label="Search the manual"><kbd>/</kbd><div class="results" hidden></div></div>
+</header>
+<div class="layout">
+<nav class="sidebar" aria-label="Contents"><ol class="chapters"><li class="chapter"><button class="chapter-title" aria-expanded="false"><span class="num">1</span>Introduction</button><ol class="pages"><li><a href="index.html">Welcome to Tesseract</a></li><li><a href="conventions.html">About This Manual</a></li></ol></li><li class="chapter"><button class="chapter-title" aria-expanded="false"><span class="num">2</span>Getting Started</button><ol class="pages"><li><a href="install.html">Installing Tesseract</a></li><li><a href="licence.html">Licence, Trial and Updates</a></li><li><a href="first-sound.html">A First Sound</a></li><li><a href="signal-flow.html">How Tesseract Makes Sound</a></li></ol></li><li class="chapter"><button class="chapter-title" aria-expanded="false"><span class="num">3</span>The Window</button><ol class="pages"><li><a href="window-overview.html">The Window and Its Pages</a></li><li><a href="header-menu.html">The Header and Its Menu</a></li><li><a href="looks.html">Looks and Zoom</a></li><li><a href="controls.html">Controls, Typed Values and Tooltips</a></li><li><a href="browser.html">The Browser</a></li><li><a href="presets.html">Presets and Searching</a></li><li><a href="undo.html">Undo</a></li></ol></li><li class="chapter"><button class="chapter-title" aria-expanded="false"><span class="num">4</span>SYNTH</button><ol class="pages"><li><a href="layers.html">The Four Layers</a></li><li><a href="engines.html">Choosing an Engine</a></li><li><a href="oscillator.html">The ENGINE Card</a></li><li><a href="sample-map.html">The Sample Map Editor</a></li><li><a href="sampler-playback.html">Slices, Loops and Scrub</a></li><li><a href="auto-sampler.html">Auto-Sampling and One-Shot Instruments</a></li><li><a href="filters.html">Filters</a></li><li><a href="envelopes.html">Envelopes and the Low-Pass Gate</a></li><li><a href="layer-mix.html">MIX, RANGE and OUTPUT</a></li><li><a href="cross-modulation.html">Cross-Modulation and Series Routing</a></li><li><a href="resample.html">Resampling</a></li></ol></li><li class="chapter"><button class="chapter-title" aria-expanded="false"><span class="num">5</span>Synthesis</button><ol class="pages"><li><a href="synthesis-engines.html">The Synthesis Engines</a></li><li><a href="additive.html">Additive</a></li><li><a href="chaos.html">Chaos</a></li><li><a href="drum-machine.html">Drum Machine</a></li><li><a href="fm.html">FM</a></li><li><a href="formant.html">Formant</a></li><li><a href="noise.html">Noise</a></li><li><a href="phase-dist.html">Phase Dist</a></li><li><a href="spectral.html">Spectral</a></li><li><a href="speech.html">Speech</a></li><li><a href="supersaw.html">Supersaw</a></li><li><a href="virtual-analog.html">Virtual Analog</a></li><li><a href="wavetable.html">Wavetable</a></li></ol></li><li class="chapter"><button class="chapter-title" aria-expanded="false"><span class="num">6</span>Samples</button><ol class="pages"><li><a href="granular.html">Granular</a></li><li><a href="sampler.html">Sampler</a></li></ol></li><li class="chapter"><button class="chapter-title" aria-expanded="false"><span class="num">7</span>Physical</button><ol class="pages"><li><a href="physical-models.html">Physical Models and EDIT Pages</a></li><li><a href="brass.html">Brass</a></li><li><a href="choir.html">Choir</a></li><li><a href="drum-model.html">Drum Model</a></li><li><a href="electric-keys.html">Electric Keys</a></li><li><a href="electric-piano.html">Electric Piano</a></li><li><a href="free-reeds.html">Free Reeds</a></li><li><a href="harp.html">Harp &amp; Dulcimer</a></li><li><a href="mallets.html">Mallets</a></li><li><a href="objects.html">Objects</a></li><li><a href="organ.html">Organ</a></li><li><a href="percussion.html">Percussion</a></li><li><a href="physical-string.html">Physical String</a></li><li><a href="piano.html">Piano</a></li><li><a href="plucked.html">Plucked</a></li><li><a href="tine-piano.html">Tine Piano</a></li><li><a href="strings.html">Strings</a></li><li><a href="woodwinds.html">Woodwinds</a></li></ol></li><li class="chapter open"><button class="chapter-title" aria-expanded="true"><span class="num">8</span>Analog</button><ol class="pages"><li><a href="analog-models.html">The Analog Models</a></li><li><a href="acid-line.html">Acid Line</a></li><li><a href="dco-poly.html">DCO Poly</a></li><li><a href="divide-down-poly.html">Divide-Down Poly</a></li><li><a href="dual-layer-poly.html">Dual Layer Poly</a></li><li><a href="duo-mono.html">Duo Mono</a></li><li><a href="ladder-mono.html">Ladder Mono</a></li><li><a href="modular.html">Modular</a></li><li><a href="pedal-bass.html">Pedal Bass</a></li><li><a href="poly-mod.html">Poly Mod</a></li><li><a href="screaming-mono.html">Screaming Mono</a></li><li><a href="semi-modular.html">Semi-Modular</a></li><li><a href="stack-poly.html">Stack Poly</a></li><li><a href="state-variable.html">State Variable</a></li><li><a href="twin-poly-8.html">Twin Poly 8</a></li><li><a href="wave-scanner.html">Wave Scanner</a></li><li><a href="string-ensemble.html">String Ensemble</a></li><li><a href="tape-replay.html">Tape Replay</a></li><li><a href="theremin.html">Theremin</a></li><li class="active"><a href="ondes-martenot.html">Ondes Martenot</a><ol class="sections"><li><a href="#what-it-is">What It Is</a></li><li><a href="#controls">Its Controls</a></li><li><a href="#edit-page">Its EDIT Page</a></li><li><a href="#how-it-differs">How It Differs</a></li><li><a href="#starting-points">Starting Points and Presets</a></li><li><a href="#tips">Tips</a></li></ol></li></ol></li><li class="chapter"><button class="chapter-title" aria-expanded="false"><span class="num">9</span>Chip</button><ol class="pages"><li><a href="chip.html">The Chip Engine</a></li><li><a href="chip-sid-6581.html">SID 6581</a></li><li><a href="chip-sid-8580.html">SID 8580</a></li><li><a href="chip-nes-2a03.html">NES 2A03</a></li><li><a href="chip-game-boy.html">Game Boy</a></li><li><a href="chip-ay-3-8910.html">AY-3-8910</a></li><li><a href="chip-ym2149.html">YM2149</a></li><li><a href="chip-pokey.html">POKEY</a></li><li><a href="chip-paula.html">Paula (Amiga)</a></li><li><a href="chip-ym2612.html">YM2612 (FM)</a></li></ol></li><li class="chapter"><button class="chapter-title" aria-expanded="false"><span class="num">10</span>Tal</button><ol class="pages"><li><a href="tal-engine.html">Tal</a></li></ol></li><li class="chapter"><button class="chapter-title" aria-expanded="false"><span class="num">11</span>GLOBAL</button><ol class="pages"><li><a href="global.html">The GLOBAL Page</a></li><li><a href="voices.html">Voices, Trigger and Glide</a></li></ol></li><li class="chapter"><button class="chapter-title" aria-expanded="false"><span class="num">12</span>MOD</button><ol class="pages"><li><a href="modulators.html">Modulators</a></li><li><a href="matrix.html">The Matrix and Right-Click Routing</a></li><li><a href="morph-macros.html">Morph and Macros</a></li></ol></li><li class="chapter"><button class="chapter-title" aria-expanded="false"><span class="num">13</span>MIX</button><ol class="pages"><li><a href="mix-page.html">The MIX Page</a></li><li><a href="effects.html">Inserts, Auxes and Effect Editors</a></li><li><a href="effect-list.html">The Effects</a></li></ol></li><li class="chapter"><button class="chapter-title" aria-expanded="false"><span class="num">14</span>PLAY</button><ol class="pages"><li><a href="play-page.html">The PLAY Page</a></li><li><a href="players.html">Players</a></li><li><a href="ensemble-player.html">The Ensemble Player</a></li><li><a href="mpe.html">MIDI, MPE and Keyswitches</a></li></ol></li><li class="chapter"><button class="chapter-title" aria-expanded="false"><span class="num">15</span>MULTI</button><ol class="pages"><li><a href="multi.html">Multis</a></li></ol></li><li class="chapter"><button class="chapter-title" aria-expanded="false"><span class="num">16</span>The AI</button><ol class="pages"><li><a href="ai-chat.html">Talking to the AI</a></li><li><a href="mcp.html">Your Own AI App (MCP)</a></li></ol></li><li class="chapter"><button class="chapter-title" aria-expanded="false"><span class="num">17</span>Reference</button><ol class="pages"><li><a href="cpu.html">CPU and Memory</a></li><li><a href="shortcuts.html">Keys and Mouse</a></li><li><a href="specifications.html">Specifications</a></li><li><a href="glossary.html">Glossary</a></li><li><a href="tal-reference.html">Tal Reference</a></li><li><a href="trademarks.html">Trademarks</a></li></ol></li></ol></nav>
+<main>
+<article>
+<div class="crumbs"><a href="index.html">Tesseract Manual</a><span>›</span>Analog</div>
+<h1>Ondes Martenot</h1>
+<p class="lead">The Ondes Martenot is a heterodyne instrument played from a keyboard or a ring on a wire, its volume from a pressure key, its tone from six timbre switches and four loudspeakers. Tesseract models its circuits, its diffusers and the player's hands.</p>
+
+<h2 id="what-it-is">What It Is</h2>
+<p>The ondes Martenot, from the late 1920s, makes its tone from two radio-frequency oscillators like the theremin, but is played from a keyboard or by sliding a ring along a wire in front of it. The left hand presses a key in a drawer to set the volume and chooses timbres with switches. It is heard in orchestral works and film scores.</p>
+<p>In Tesseract the two-oscillator beat is set close to a pure sine. The pitch comes from the keys (each note at once) or from the ring on its wire (one note slides to the next). A pressure key in the drawer, its graphite pressed under the finger, sets the volume. Six timbre switches shape the wave, and the sound plays through one of four loudspeakers, the diffusers.</p>
+<ul>
+<li>It is a monophonic instrument. Its presets play Voices 1: a note played while one still sounds glides there (with the ring); from silence the note starts at once. Played polyphonically, each voice is an instrument of its own.</li>
+<li>The pressure key is the layer's <strong>Expression</strong>, chosen per layer on the PLAY page's MPE card (<a href="play-page.html#mpe">The PLAY Page</a>). With Velocity, the note's velocity sets it; Aftertouch, Slide, CC A and Dynamics move it while the note is held, per note with MPE. The mod wheel adds vibrato, unless it is the Expression.</li>
+<li>Pitch bend, MPE per-note pitch and the matrix's Pitch all reach the keys and the ring.</li>
+<li><strong>UNISON</strong> is hidden. The amp envelope is off in every starting point and preset: the pressure key let go ends a note.</li>
+</ul>
+<p>Choose <strong>Analog › Ondes Martenot</strong> from the layer's engine menu. Its sibling is the <a href="theremin.html">Theremin</a>; the other analog engines are on <a href="analog-models.html">The Analog Models</a>.</p>
+<figure><img src="images/ondes-edit.jpg" alt="The Ondes Martenot's EDIT page: its keyboard and ring, the timbre switches and touche, the oscillators and four diffusers; the TIMBRES section"><figcaption>The ONDES MARTENOT page for Ondes Palme: THE INSTRUMENT (timbre switches, touche, keyboard and ring, the oscillators, the PRINCIPAL, RESONANCE, METALLIQUE and PALME diffusers) and the TIMBRES section.</figcaption></figure>
+
+<h2 id="controls">Its Controls</h2>
+<dl class="params">
+<dt>Play</dt><dd>In the ENGINE card's title. <strong>Keys</strong>: each note at once, with the hand's lateral vibrato. <strong>Ring</strong>: the ribbon, one note sliding to the next.</dd>
+<dt>Diffuser</dt><dd>In the title too: the loudspeaker. <strong>Principal</strong>: a cone. <strong>Resonance</strong>: springs driven by the coil. <strong>Metallique</strong>: a gong in place of the cone. <strong>Palme</strong>: strings tuned to the scale, ringing in sympathy.</dd>
+<dt>RESONANCE</dt><dd>How much the diffuser's springs, gong or strings sound against its cone. (The layer's Position.)</dd>
+<dt>TONE</dt><dd>The amplifier's tone control, dark to open: 600 Hz to 16 kHz. (The layer's Shape.)</dd>
+<dt>GLIDE</dt><dd>How long the ring takes to slide between notes (the ring only).</dd>
+<dt>VIBRATO</dt><dd>The hand's lateral vibrato on a key or the ring, up to 60 cents. The mod wheel adds to it.</dd>
+<dt>OCT, SEMI, FINE</dt><dd>The layer's tuning.</dd>
+</dl>
+<h3 id="timbres">The Timbre Switches</h3>
+<p>Six switches, three by two. Any number can be on; they are summed.</p>
+<table>
+<thead><tr><th>Switch</th><th>Timbre</th></tr></thead>
+<tbody>
+<tr><td><strong>O</strong></td><td>Onde: the oscillator's own wave, near a sine.</td></tr>
+<tr><td><strong>C</strong></td><td>Creux: hollow, the wave clipped by two diodes (odd harmonics).</td></tr>
+<tr><td><strong>G</strong></td><td>Gros: big, a transistor driven lopsided (every harmonic).</td></tr>
+<tr><td><strong>N</strong></td><td>Nasillard: nasal, the Gros through a tuned circuit.</td></tr>
+<tr><td><strong>8</strong></td><td>Octaviant: a full-wave rectifier, the octave above.</td></tr>
+<tr><td><strong>S</strong></td><td>Souffle: breath, noise rung at the note.</td></tr>
+</tbody>
+</table>
+
+<h2 id="edit-page">Its EDIT Page</h2>
+<p>Press <strong>EDIT</strong> on the layer, in the frame shared with the other modelled engines (<a href="physical-models.html#edit-page">the EDIT page</a>). The drawing shows the console: the keyboard, the ring's wire with the ring where it is, the drawer with the pressure key pressed as deep as it is and the six switches, and the four diffusers with the one playing lit.</p>
+<h3 id="edit-oscillator">OSCILLATOR</h3>
+<dl class="params">
+<dt>Oscillator Mix</dt><dd>The fixed oscillator's share at the detector: low, the pure sine; up, a cusped, brighter wave.</dd>
+<dt>Lock</dt><dd>How strongly the oscillators pull each other: the lowest notes' skew. <span class="range">0–10 Hz</span></dd>
+</dl>
+<h3 id="edit-timbres">TIMBRES</h3>
+<dl class="params">
+<dt>Nasal</dt><dd>The Nasillard's tuned circuit. <span class="range">600–3000 Hz</span></dd>
+<dt>Nasal Q</dt><dd>Its resonance.</dd>
+<dt>Breath Q</dt><dd>How closely the Souffle's noise rings at the note.</dd>
+</dl>
+<p>The section also holds Tone.</p>
+<h3 id="edit-touche">TOUCHE</h3>
+<dl class="params">
+<dt>Touche Time</dt><dd>How fast the pressure key goes down under a quick finger; slower fingers are slower.</dd>
+<dt>Graphite</dt><dd>The graphite's resistance against the load; up, a softer start to the press.</dd>
+</dl>
+<h3 id="edit-hands">HANDS</h3>
+<dl class="params">
+<dt>Vibrato Rate</dt><dd>The hand's vibrato rate. <span class="range">3–8 Hz</span></dd>
+</dl>
+<p>The section also holds Glide and Vibrato.</p>
+<h3 id="edit-diffusers">DIFFUSERS</h3>
+<dl class="params">
+<dt>Spring Tank</dt><dd>The Resonance diffuser's springs.</dd>
+<dt>Spring Decay</dt><dd>How long they ring. <span class="range">1–8 s</span></dd>
+<dt>Gong Size, Gong Decay</dt><dd>The Metallique's gong; size 1 is about 30 cm across.</dd>
+<dt>Palme Ring</dt><dd>How long the Palme's strings ring.</dd>
+<dt>Palme Root</dt><dd>The Palme's lowest string; the others run a chromatic octave up from it.</dd>
+<dt>Cone</dt><dd>The Principal's cone resonance in its box. <span class="range">40–200 Hz</span></dd>
+</dl>
+<p>The section also holds Resonance.</p>
+<h3 id="edit-curves">Curves and Snapshots</h3>
+<p><strong>ACROSS THE KEYS</strong> has the Level curve. <strong>SNAPSHOTS</strong>: As Built, Pure Onde, Bright Oscillator, Soft Touche, Long Palme, Big Gong, Short Springs.</p>
+
+<h2 id="how-it-differs">How It Differs</h2>
+<p>The Ondes Martenot can play from the keys, each note at once, where the <a href="theremin.html">Theremin</a> always glides; with Play on Ring it slides between notes as the theremin does. Its timbre switches and diffusers give it a range of tones the theremin lacks. Only one diffuser plays a layer at a time; for two, use two layers. Choose it for singing melodies, metallic and ringing tones, and breathy lines.</p>
+
+<h2 id="starting-points">Starting Points and Presets</h2>
+<h3 id="engine-menu">In the Engine Menu</h3>
+<p>The engine menu's <strong>Ondes Martenot</strong> submenu starts with <strong>Ondes Martenot (as set)</strong>, which chooses the engine and keeps its settings as they are, then lists its starting points under these headings:</p>
+<table>
+  <thead><tr><th>Category</th><th>Starting points</th></tr></thead>
+  <tbody>
+    <tr><td>Keys</td><td>Ondes Keys</td></tr>
+    <tr><td>Ring</td><td>Ondes Ring</td></tr>
+    <tr><td>Diffusers</td><td>Ondes Palme, Ondes Metallique, Ondes Resonance</td></tr>
+    <tr><td>Timbres</td><td>Nasillard, Creux, Gros Octaviant, Onde and Souffle</td></tr>
+  </tbody>
+</table>
+<p>Factory presets (category Analog, a reverb in layer A's rack): Ondes Palme, Ondes Metallique, Ondes Ring Springs, Ondes Nasillard.</p>
+
+<h2 id="tips">Tips</h2>
+<ul>
+<li>Combine O with a little S for a pure tone with breath; add 8 for an octave above.</li>
+<li>The Palme diffuser rings in sympathy with the scale: set Palme Root to the key of the piece.</li>
+<li>Set Expression to Aftertouch to shape each note with the pressure key while it is held.</li>
+</ul>
+
+<nav class="pager"><a class="prev" href="theremin.html"><span>Previous</span>Theremin</a><a class="next" href="chip.html"><span>Next</span>The Chip Engine</a></nav>
+</article>
+<footer>Tesseract 0.1.0 User Manual · Robotic Audio</footer>
+</main>
+<aside class="onpage"><div class="label">On this page</div><ol><li class="l2"><a href="#what-it-is">What It Is</a></li><li class="l2"><a href="#controls">Its Controls</a></li><li class="l3"><a href="#timbres">The Timbre Switches</a></li><li class="l2"><a href="#edit-page">Its EDIT Page</a></li><li class="l3"><a href="#edit-oscillator">OSCILLATOR</a></li><li class="l3"><a href="#edit-timbres">TIMBRES</a></li><li class="l3"><a href="#edit-touche">TOUCHE</a></li><li class="l3"><a href="#edit-hands">HANDS</a></li><li class="l3"><a href="#edit-diffusers">DIFFUSERS</a></li><li class="l3"><a href="#edit-curves">Curves and Snapshots</a></li><li class="l2"><a href="#how-it-differs">How It Differs</a></li><li class="l2"><a href="#starting-points">Starting Points and Presets</a></li><li class="l3"><a href="#engine-menu">In the Engine Menu</a></li><li class="l2"><a href="#tips">Tips</a></li></ol></aside>
+</div>
+<script src="search-index.js"></script>
+<script src="manual.js"></script>
+</body>
+</html>

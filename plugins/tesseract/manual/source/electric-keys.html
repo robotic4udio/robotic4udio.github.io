@@ -1,0 +1,231 @@
+<p class="lead">The Electric Keys engine plays two keyboards whose sound is their own electronics': the <strong>Reed Piano</strong> and the <strong>Clavi</strong>. This page covers what they share: the engine, its common controls, the parts of its EDIT page both use and their doubling. Then each instrument has a section of its own with its own controls, EDIT values, starting points and presets.</p>
+
+<h2 id="what-it-is">What It Is</h2>
+<p>Both instruments are keyboards whose keys set a piece of steel ringing and whose pickups turn it into voltage: a reed read by an electrostatic pickup on the Reed Piano, a string read by two magnetic pickups on the Clavi. In both, the electronics run once on the sum of all notes, as on the instruments: the Reed Piano's preamp, tremolo, power amp and speakers, the Clavi's filter switches. Each note is struck and held by its key and stopped by a damper or yarn when the key comes up.</p>
+<p>Tesseract computes each part: the reed's or string's vibration, the hammer or tangent striking it, the pickups' response, the dampers and the electronics. No recording is played.</p>
+<p>Choose <strong>Electric Keys</strong> in the <strong>Physical</strong> group of a layer's engine menu. Its submenu starts with <strong>Electric Keys (as set)</strong>, then the starting points under <strong>Reed Piano</strong> and <strong>Clavi</strong> (see <a href="physical-models.html#engine-menu">Choosing a Model</a>). The layer's display draws the instrument from above, the reeds or strings sounding lit; a double-click opens the EDIT page.</p>
+
+<h2 id="controls">Its Controls</h2>
+<p>The instrument menu in the ENGINE card's title switches between <strong>Reed Piano</strong> and <strong>Clavi</strong>; the controls below it change with it. These are common to both:</p>
+<dl class="params">
+  <dt>Instrument</dt><dd><strong>Reed Piano</strong> or <strong>Clavi</strong>. See <a href="#instruments">Its Instruments</a>.</dd>
+  <dt>Pickup / Pickups</dt><dd>The layer's Position: on the Reed Piano where each reed rests against its pickup, on the Clavi where the two pickups lie along the strings. The middle is each instrument's own. <span class="range">0–100 %</span></dd>
+  <dt>Hardness</dt><dd>The layer's Shape: the Reed Piano's hammer felt or the Clavi's rubber tangent tips, soft (round) to hard (bright, a sharper strike). <span class="range">0–100 %</span></dd>
+  <dt>Decay</dt><dd>How long the reeds or strings ring while the key is held: a quarter to four times the instrument's own, which is 50 %. <span class="range">0–100 %</span></dd>
+  <dt>Oct, Semi, Fine</dt><dd>The layer's tuning. See <a href="oscillator.html">The ENGINE Card</a>.</dd>
+  <dt>Damping</dt><dd>How firmly a note stops when its key comes up. 50 % is as built; 0 rings on. On the Reed Piano these are its felts, on the Clavi the yarn. <span class="range">0–100 %</span></dd>
+  <dt>Players, Tuning, Seating</dt><dd>A doubling: up to three instruments on each note. See <a href="#doubling">Doubling</a>.</dd>
+</dl>
+<p>The Reed Piano adds <strong>Drive</strong>, <strong>Tremolo</strong> and <strong>Rate</strong> (see <a href="#reed-piano-controls">Reed Piano</a>); the Clavi adds its <strong>Pickups</strong> menu, <strong>Mute</strong> and the four filter switches (see <a href="#clavi-controls">Clavi</a>).</p>
+
+<h3 id="playing">Playing It</h3>
+<p>Velocity throws the hammer or tangent: harder is louder and brighter, and on the Reed Piano it is also its tone control. <strong>Touch</strong> on the EDIT page's STRIKE section sets how soft the soft notes are.</p>
+<p>The starting points and presets switch the layer's amp envelope off, so the instrument's own decay and dampers end each note (see <a href="envelopes.html">Envelopes and the Low-Pass Gate</a>).</p>
+
+<h3 id="doubling">Doubling</h3>
+<p>The layer's Unison, Detune and Spread are named <strong>Players</strong>, <strong>Tuning</strong> and <strong>Seating</strong> on this engine. Players sets how many instruments play each note, 1 to 3; at 1 the instrument is as built. Tuning sets how far apart they are tuned, up to 8 cents at full; they stay where they are tuned, with no drift. Seating sets how wide they sit. The ENSEMBLE section's Looseness spreads their entries, up to 20 ms at full. The instruments' electronics stay apart, so each has its own amp. See <a href="physical-models.html#ensemble">Sections, Doublings and the ENSEMBLE Card</a>.</p>
+
+<h2 id="edit-page">Its EDIT Page</h2>
+<p><strong>EDIT</strong> in the ENGINE card's title opens the <strong>ELECTRIC KEYS</strong> page; its frame is described in <a href="physical-models.html#edit-page">Physical Models and EDIT Pages</a>. One voicing serves both instruments: each value's tooltip says which it belongs to, and a value of the other instrument does nothing while it is not played. The drawing, <strong>THE INSTRUMENT</strong>, shows the instrument being played; each instrument's section pictures it and describes its own values.</p>
+<p>The sections are <strong>REEDS &amp; STRINGS</strong>, <strong>STRIKE</strong>, <strong>PICKUPS</strong>, <strong>DAMPERS</strong>, <strong>AMP</strong> (Reed Piano), <strong>FILTERS</strong> (Clavi) and <strong>ENSEMBLE</strong>. The layer's knobs sit in them beside the values they belong with. These values serve both instruments:</p>
+<dl class="params">
+  <dt>Ring</dt><dd>REEDS &amp; STRINGS: how long the reeds or strings ring, their own losses. <span class="range">0.25–4 ×</span></dd>
+  <dt>High Ring</dt><dd>REEDS &amp; STRINGS: how long their upper modes or partials ring against the fundamental. <span class="range">0.25–4 ×</span></dd>
+  <dt>Touch</dt><dd>STRIKE: how velocity throws the hammer or tangent: up, soft notes are softer. <span class="range">0.4–3</span></dd>
+</dl>
+<h3 id="ensemble-card">ENSEMBLE</h3>
+<p>The shared ENSEMBLE section (see <a href="physical-models.html#ensemble-card">The ENSEMBLE Card</a>) with Players, Intonation and Seating. Looseness starts at 10 % and Variation at 30 %.</p>
+<h3 id="curves-snapshots">Across the Keys and Snapshots</h3>
+<p>Four curves (see <a href="physical-models.html#across-the-keys">ACROSS THE KEYS</a>): <strong>LEVEL</strong> (each key's loudness, ±12 dB), <strong>RING</strong> (how long each key rings, ±2 octaves), <strong>REED</strong> (Reed Piano only: each reed's rest against its pickup) and <strong>TUNE</strong> (each key a little sharp or flat, ±30 cents).</p>
+<p>Snapshots: <strong>As Built</strong>, <strong>Barking Reeds</strong>, <strong>Sweet Reeds</strong>, <strong>Hot Amp</strong> and <strong>Line Out</strong> for the Reed Piano; <strong>Worn Tangents</strong>, <strong>Fresh Strings</strong> (which lengthens Ring and High Ring for both) and <strong>Tight Yarn</strong> for the Clavi. Each instrument's section says what they do.</p>
+
+<h2 id="how-it-differs">How It Differs</h2>
+<p>Electric Keys holds the keyboards whose sound is their electronics' but which are not tine pianos. For the tine electric piano with its own EDIT page, see <a href="tine-piano.html">Tine Piano</a>; for a lighter tine piano with two knobs, <a href="electric-piano.html">Electric Piano</a>; for an FM electric piano, <a href="fm.html">FM</a>.</p>
+
+<h2 id="instruments">Its Instruments</h2>
+<table>
+  <thead><tr><th>Instrument</th><th>Range</th><th>Character</th></tr></thead>
+  <tbody>
+    <tr><td><a href="#reed-piano">Reed Piano</a></td><td>A1–C7</td><td>A felt hammer on a steel reed, an electrostatic pickup, its own amp, tremolo and speakers: sweet when soft, barking when hard.</td></tr>
+    <tr><td><a href="#clavi">Clavi</a></td><td>F1–E6</td><td>A rubber tangent on a steel string, two magnetic pickups and filter switches: bright, percussive, funky.</td></tr>
+  </tbody>
+</table>
+
+<h2 id="reed-piano">Reed Piano</h2>
+<p class="modelled-on">Modelled on Wurlitzer 200A</p>
+<p class="modelled">Wurlitzer is a trademark of its owner. It is used only to identify the instrument studied; Robotic Audio is not affiliated with, sponsored or endorsed by it.</p>
+<p>The Reed Piano is the first instrument of the Electric Keys engine: a felt hammer on a steel reed, an electrostatic pickup, and the instrument's own amp, tremolo and speakers.</p>
+
+<h3 id="reed-piano-what-it-is">What It Is</h3>
+<p>The reed piano is a portable electric piano with its amplifier and speakers built into its case. Its sound is warm and round when played softly and barks, a rising edge of harmonics, when played hard: a sound of soul, pop and jazz keyboards.</p>
+<p>Each key has a steel reed clamped at one end with a drop of tuning solder on its tip. A felt hammer strikes it. The reed's tip swings in a slot of a charged pickup comb, and the pickup reads how close the tip is to its plate. Soft notes swing well inside the plate and stay near a sine; loud ones swing out past its edges and the pickup bends them into the bark, which grows with velocity. The sum of all reeds goes through the instrument's own preamp, power amp and two small speakers in their case, with its tremolo before them.</p>
+<p>The dampers are felts that settle on the reed at key up; the sustain pedal (CC 64) lifts them. The top reeds, from F#6 up as built, have no dampers. The Reed Piano plays from A1 to C7.</p>
+<figure><img src="images/ekeys-reed-edit.jpg" alt="The Electric Keys EDIT page playing the Reed Piano: the reed bar from above, one key's hammer, reed and pickup from the side, the amp's two speakers; the REEDS section's knobs"><figcaption>The ELECTRIC KEYS page for Soft Reed Piano: THE INSTRUMENT (the reed bar, one key's action, the amp) and REEDS &amp; STRINGS on its REEDS tab.</figcaption></figure>
+
+<h3 id="reed-piano-controls">Its Controls</h3>
+<p>With <strong>Reed Piano</strong> chosen in the instrument menu, the layer page shows the engine's common controls (see <a href="#controls">Electric Keys</a>) with these meanings, and three of its own:</p>
+<dl class="params">
+  <dt>Pickup</dt><dd>Where each reed rests against its pickup's plate: further out (sweet, round) or deeper in (it barks: the even harmonics). The middle is the reed piano's own, where loud notes bark and soft ones stay clean. This is the layer's Position. <span class="range">0–100 %</span></dd>
+  <dt>Hardness</dt><dd>The hammer felt, soft (round, mellow) to hard (bright, a quicker blow). This is the layer's Shape. <span class="range">0–100 %</span></dd>
+  <dt>Damping</dt><dd>How firmly the felts stop a reed at key up; the sustain pedal lifts them. <span class="range">0–100 %</span></dd>
+  <dt>Drive</dt><dd>The volume into the power amp: up, it breaks up on loud notes and chords. The level rises only a little. <span class="range">0–100 %, 30 % to start</span></dd>
+  <dt>Tremolo</dt><dd>The instrument's vibrato circuit, which pulses the amplitude; 0 is off. <span class="range">0–100 %</span></dd>
+  <dt>Rate</dt><dd>The tremolo's speed. <span class="range">1–12 Hz, 5.6 Hz as built</span></dd>
+</dl>
+<p>The Clavi's Pickups menu, Mute and switches are hidden while the Reed Piano plays.</p>
+<h4 id="reed-piano-playing">Playing It</h4>
+<p>Velocity is the Reed Piano's tone control: a harder blow swings the reed further across its pickup, so loud notes bark and soft ones stay clean. <strong>Touch</strong> on the EDIT page sets how soft the soft notes are. The sustain pedal (CC 64) lifts the felts.</p>
+
+<h3 id="reed-piano-edit-page">Its EDIT Page</h3>
+<p>The <strong>ELECTRIC KEYS</strong> page (its shared values under <a href="#edit-page">Its EDIT Page</a> above) draws, for the Reed Piano, its reed bar from above (longer reeds in the bass, solder on each tip, the pickup comb along the tips), one key's action from the side (the felt hammer under the reed, the pickup's plate, the damper's felt) and its two oval speakers. Click a part to open its section. These values are the Reed Piano's:</p>
+<h4 id="reed-piano-edit-reeds">REEDS &amp; STRINGS</h4>
+<dl class="params">
+  <dt>Decay</dt><dd>The layer's knob, as above.</dd>
+  <dt>Ring, High Ring</dt><dd>Shared with the Clavi: see <a href="#edit-page">Electric Keys</a>.</dd>
+  <dt>Solder</dt><dd>The tuning solder on each reed's tip; heavier spreads its upper modes further. <span class="range">0.25–4 ×</span></dd>
+</dl>
+<h4 id="reed-piano-edit-strike">STRIKE</h4>
+<dl class="params">
+  <dt>Hardness</dt><dd>The layer's knob, as above.</dd>
+  <dt>Strike At</dt><dd>Where the hammer meets the reed, from its clamp to its tip. <span class="range">20–80 %, 50 % as built</span></dd>
+  <dt>Felt</dt><dd>The hammers' felt stiffness; stiffer is a shorter blow, brighter. <span class="range">0.25–4 ×</span></dd>
+  <dt>Hammer Mass</dt><dd>The hammers' mass; heavier is a longer blow, louder. <span class="range">0.25–4 ×</span></dd>
+  <dt>Touch</dt><dd>How velocity throws the hammer: up, soft notes are softer. <span class="range">0.4–3</span></dd>
+</dl>
+<h4 id="reed-piano-edit-pickups">PICKUPS</h4>
+<dl class="params">
+  <dt>Pickup</dt><dd>The layer's knob, as above.</dd>
+  <dt>Gap</dt><dd>The pickup's gap. Narrower, the reed's swing reaches the plate's edge sooner: more bark. <span class="range">0.25–4 ×</span></dd>
+</dl>
+<h4 id="reed-piano-edit-dampers">DAMPERS</h4>
+<dl class="params">
+  <dt>Damping</dt><dd>The layer's knob, as above.</dd>
+  <dt>Felt Stop</dt><dd>How quickly a damper's felt stops the reed. <span class="range">10–1000 ms, 80 ms as built</span></dd>
+  <dt>Felt Land</dt><dd>How long the felt takes to settle on the reed at key up. <span class="range">2–100 ms, 20 ms as built</span></dd>
+  <dt>Undamped From</dt><dd>The lowest key with no damper; the reeds above always ring. <span class="range">keys 60–109, F#6 as built</span></dd>
+</dl>
+<h4 id="reed-piano-edit-amp">AMP</h4>
+<dl class="params">
+  <dt>Drive, Tremolo, Rate</dt><dd>The layer's knobs, as above.</dd>
+  <dt>Preamp Headroom</dt><dd>How much the preamp takes before it bends. <span class="range">0.25–4 ×</span></dd>
+  <dt>Preamp Bias</dt><dd>How lopsided the preamp's curve is: its even harmonics when pushed. <span class="range">0–100 %, 25 % as built</span></dd>
+  <dt>Power Headroom</dt><dd>How much the power amp takes before it breaks up. <span class="range">0.25–4 ×</span></dd>
+  <dt>Speaker</dt><dd>Its own speakers (100 %) or its line out (0 %). <span class="range">0–100 %</span></dd>
+</dl>
+<p>The <strong>REED</strong> curve across the keys is the Reed Piano's own: each reed's rest against its pickup, up for deeper in and more bark. Its snapshots: <strong>Barking Reeds</strong> (a narrower gap, a stiffer felt), <strong>Sweet Reeds</strong> (a wider gap, a softer felt), <strong>Hot Amp</strong> (less headroom in both amps) and <strong>Line Out</strong> (no speakers). The FILTERS section and the Clavi's values do nothing here.</p>
+
+<h3 id="reed-piano-how-it-differs">How It Differs</h3>
+<p>The Reed Piano's bark comes from its electrostatic pickup and its amp, its tremolo from its own circuit: softer and reedier than a tine piano's bell. Choose it for soul, pop and gospel keys. The <a href="#clavi">Clavi</a>, its sibling, is a struck string, brighter and more percussive. For the bell-like tine piano, see <a href="tine-piano.html">Tine Piano</a>.</p>
+
+<h3 id="reed-piano-starting-points">Starting Points and Presets</h3>
+<p>The <strong>Reed Piano</strong> starting points of the Electric Keys submenu, each switching the amp envelope off: <strong>Reed Piano</strong> (as built), <strong>Soft Reed Piano</strong>, <strong>Reed Piano Tremolo</strong>, <strong>Barking Reed Piano</strong> (deeper reeds, a narrower gap, more drive), <strong>Reed Piano Line Out</strong> (no speakers) and <strong>Doubled Reed Piano</strong> (two players).</p>
+<p>The factory presets in the <strong>Electric Keys</strong> category that play it: <strong>Soft Reed Piano</strong>, <strong>Reed Piano Tremolo</strong> and <strong>Barking Reed Piano</strong>, each with a room in the layer's rack.</p>
+
+<h3 id="reed-piano-tips">Tips</h3>
+<ul>
+  <li>For more bark without more volume, raise Pickup or narrow the Gap rather than playing harder.</li>
+  <li>Drive at about two thirds with a few notes of a chord played hard gives the amp's breakup.</li>
+  <li>Line Out with a stereo chorus or phaser from the rack gives a cleaner, wider reed piano than its own speakers.</li>
+</ul>
+
+<h2 id="clavi">Clavi</h2>
+<p class="modelled-on">Modelled on Hohner Clavinet D6</p>
+<p class="modelled">Hohner and Clavinet are trademarks of their respective owners. They are used only to identify the instrument studied; Robotic Audio is not affiliated with, sponsored or endorsed by them.</p>
+<p>The Clavi is the second instrument of the Electric Keys engine: a rubber tangent on a steel string, two magnetic pickups and a set of filter switches.</p>
+
+<h3 id="clavi-what-it-is">What It Is</h3>
+<p>The clavi is an electric keyboard descended from the clavichord: each key presses a tangent onto a string, and pickups under the strings feed a network of tone switches. Its sound is bright, percussive and nasal, short when muted: a sound of funk and soul rhythm parts.</p>
+<p>Each key presses a rubber tangent onto a steel string and holds it against an anvil. The string rings between tangent and bridge; two magnetic pickups near the bridge read it, each at its own distance, which gives each its own comb of strong and missing harmonics. When the key comes up, the tangent lets go and the string's yarn-wrapped end joins it: the pitch drops a little and the yarn soaks the note up. The pickups feed the filter switches. The Clavi plays from F1 to E6.</p>
+<figure><img src="images/ekeys-clavi-edit.jpg" alt="The Electric Keys EDIT page playing the Clavi: its strings from above with the two pickups, the tangent, yarn and anvil from the side, the six rocker switches; the PICKUPS section's knobs"><figcaption>The ELECTRIC KEYS page for Funky Clavi: the Clavi's strings and pickups, one key's tangent against the string, its switches (A/B and TREB down), and the PICKUPS tab.</figcaption></figure>
+
+<h3 id="clavi-controls">Its Controls</h3>
+<p>With <strong>Clavi</strong> chosen in the instrument menu, the layer page shows the engine's common controls (see <a href="#controls">Electric Keys</a>) with these meanings, and its own menu, mute and switches:</p>
+<dl class="params">
+  <dt>Pickups</dt><dd>Where the two pickups lie along the strings: towards the bridge (thin, nasal) or further in (round, full). The middle is the clavi's own. Its full name is Pickups At; it is the layer's Position. <span class="range">0–100 %</span></dd>
+  <dt>Hardness</dt><dd>The rubber tangent tips, soft and worn (round) to hard (bright, a sharper strike). This is the layer's Shape. <span class="range">0–100 %</span></dd>
+  <dt>Damping</dt><dd>How firmly the yarn soaks up a string the tangent lets go. <span class="range">0–100 %</span></dd>
+  <dt>Pickups menu</dt><dd>The clavi's rockers: <strong>CA (Lower)</strong> the lower pickup alone (warm), <strong>CB (Upper)</strong> the upper (thin, by the bridge), <strong>DA (Both)</strong>, <strong>DB (Both, Out of Phase)</strong>: the two subtracted, so the fundamental falls away (hollow, nasal).</dd>
+  <dt>Mute</dt><dd>The mute slider: foam pressed on the strings, short and dull, a thud at full. <span class="range">0–100 %</span></dd>
+  <dt>BRIL</dt><dd>Brilliant: the brightest switch, a high-pass (thin and cutting).</dd>
+  <dt>TREB</dt><dd>Treble: a gentler high-pass. With BRIL, steeper still.</dd>
+  <dt>MED</dt><dd>Medium: a band in the middle (nasal).</dd>
+  <dt>SOFT</dt><dd>Soft: a low-pass (round, dark).</dd>
+</dl>
+<p>The four switches combine as on the instrument. Soft and the out-of-phase pickups are quieter, as the real passive switches and cancelling coils are. The Reed Piano's Drive, Tremolo and Rate are hidden while the Clavi plays.</p>
+<h4 id="clavi-playing">Playing It</h4>
+<p>A harder key presses the tangent further and strikes sharper. The key's release is part of the sound: the pitch drops a little as the yarn joins the string, so short, detached notes give the clavi's clipped rhythm.</p>
+
+<h3 id="clavi-edit-page">Its EDIT Page</h3>
+<p>The <strong>ELECTRIC KEYS</strong> page (its shared values under <a href="#edit-page">Its EDIT Page</a> above) draws, for the Clavi, its strings from above, one key's action (the tangent pressing the string onto the anvil, the yarn, the pickups) and its panel with the rockers, the four switches lit as set and the mute. Click a part to open its section. These values are the Clavi's:</p>
+<h4 id="clavi-edit-strings">REEDS &amp; STRINGS</h4>
+<dl class="params">
+  <dt>Decay, Mute</dt><dd>The layer's knobs, as above.</dd>
+  <dt>Ring, High Ring</dt><dd>Shared with the Reed Piano: see <a href="#edit-page">Electric Keys</a>.</dd>
+  <dt>Stiffness</dt><dd>The strings' bending stiffness, their partials stretched sharp. <span class="range">0–4 ×</span></dd>
+</dl>
+<h4 id="clavi-edit-strike">STRIKE</h4>
+<dl class="params">
+  <dt>Hardness</dt><dd>The layer's knob, as above.</dd>
+  <dt>Touch</dt><dd>How velocity throws the tangent: up, soft notes are softer. <span class="range">0.4–3</span></dd>
+  <dt>Rubber</dt><dd>The tangents' rubber tips; harder is a sharper strike. <span class="range">0.25–4 ×</span></dd>
+  <dt>Push</dt><dd>How far the tangent presses the string onto the anvil; more is louder. <span class="range">0.25–4 ×</span></dd>
+  <dt>Tangent Time</dt><dd>How long the tangent's strike takes; longer is rounder. <span class="range">0.1–3 ms, 0.8 ms as built</span></dd>
+</dl>
+<h4 id="clavi-edit-pickups">PICKUPS</h4>
+<dl class="params">
+  <dt>Pickups</dt><dd>The layer's knob, as above.</dd>
+  <dt>Lower Pickup At</dt><dd>The lower pickup's distance from the bridge; further is warmer. <span class="range">20–300 mm, 111 mm as built</span></dd>
+  <dt>Upper Pickup At</dt><dd>The upper pickup's distance from the bridge; nearer is thinner. <span class="range">10–300 mm, 60 mm as built</span></dd>
+  <dt>Pole Gap</dt><dd>How close the strings lie to the pickups' poles; closer is louder and harder. <span class="range">0.5–5 mm, 1.6 mm as built</span></dd>
+  <dt>Coil Peak</dt><dd>The coils' resonance with the cable. <span class="range">1000–12000 Hz, 4200 Hz as built</span></dd>
+  <dt>Coil Q</dt><dd>How sharp that resonance is. <span class="range">0.5–4, 1.4 as built</span></dd>
+</dl>
+<h4 id="clavi-edit-dampers">DAMPERS</h4>
+<dl class="params">
+  <dt>Damping</dt><dd>The layer's knob, as above.</dd>
+  <dt>Yarn</dt><dd>How firmly the yarn soaks up a string let go. <span class="range">0.25–4 ×</span></dd>
+  <dt>Yarn Length</dt><dd>The string's yarn-wrapped end, which joins it at key up: the release's drop in pitch. <span class="range">20–200 mm, 70 mm as built</span></dd>
+  <dt>Release</dt><dd>How quickly the tangent leaves the string as the key returns. <span class="range">0.2–20 ms, 4 ms as built</span></dd>
+</dl>
+<h4 id="clavi-edit-filters">FILTERS</h4>
+<dl class="params">
+  <dt>Soft</dt><dd>The Soft switch's low-pass corner. <span class="range">200–3000 Hz, 700 Hz as built</span></dd>
+  <dt>Medium</dt><dd>The Medium switch's band. <span class="range">300–3000 Hz, 1000 Hz as built</span></dd>
+  <dt>Treble</dt><dd>The Treble switch's high-pass corner. <span class="range">200–3000 Hz, 600 Hz as built</span></dd>
+  <dt>Brilliant</dt><dd>The Brilliant switch's high-pass corner. <span class="range">500–5000 Hz, 1600 Hz as built</span></dd>
+</dl>
+<p>Its snapshots: <strong>Worn Tangents</strong> (softer rubber, a slower strike), <strong>Fresh Strings</strong> (a longer ring, brighter partials) and <strong>Tight Yarn</strong> (the yarn gripping harder). The AMP section and the REED curve are the Reed Piano's and do nothing here.</p>
+
+<h3 id="clavi-how-it-differs">How It Differs</h3>
+<p>The Clavi is a struck string, not a reed or tine: brighter, more percussive and shorter than the <a href="#reed-piano">Reed Piano</a>, its tone set by switches rather than an amp. Choose it for rhythm parts, comped chords and single-note riffs. For a plucked keyboard string without pickups, see <a href="plucked.html#plucked-harpsichord">Harpsichord</a> in Plucked.</p>
+
+<h3 id="clavi-starting-points">Starting Points and Presets</h3>
+<p>The <strong>Clavi</strong> starting points of the Electric Keys submenu, each switching the amp envelope off: <strong>Clavi</strong> (as built), <strong>Funky Clavi</strong> (the upper pickup, Treble), <strong>Clavi Out of Phase</strong> (DB), <strong>Clavi Muted</strong> (both pickups, the mute at 70 %), <strong>Soft Clavi</strong> (Soft) and <strong>Brilliant Clavi</strong> (both pickups, Brilliant).</p>
+<p>The factory presets in the <strong>Electric Keys</strong> category that play it: <strong>Funky Clavi</strong>, <strong>Clavi Muted</strong> and <strong>Clavi Wah</strong>, each with a room in the layer's rack. Clavi Wah puts the rack's Inductor Wah first, following each note's envelope so it opens on every note. See <a href="effect-list.html">The Effects</a>.</p>
+
+<h3 id="clavi-tips">Tips</h3>
+<ul>
+  <li>CB with TREB, played short and staccato, gives the funk clavi; DB makes it hollower still.</li>
+  <li>Mute at about two thirds gives the muted, thudding rhythm part; Mute is a matrix destination, so a macro or the mod wheel can open it.</li>
+  <li>An envelope-following wah from the rack, as in Clavi Wah, suits it: each note opens the filter.</li>
+</ul>
+
+<h2 id="starting-points">Starting Points and Presets</h2>
+<p>The engine menu's Electric Keys submenu has six starting points under <strong>Reed Piano</strong> and six under <strong>Clavi</strong>, each switching the amp envelope off; each instrument's section lists them too. The <strong>Electric Keys</strong> preset category holds Soft Reed Piano, Reed Piano Tremolo, Barking Reed Piano, Funky Clavi, Clavi Muted and Clavi Wah. Each plays on layer A with its filter off, the amp envelope off and a room in the layer's rack.</p>
+<h3 id="engine-menu">In the Engine Menu</h3>
+<p>The engine menu's <strong>Electric Keys</strong> submenu starts with <strong>Electric Keys (as set)</strong>, which chooses the engine and keeps its settings as they are, then lists its starting points under these headings:</p>
+<table>
+  <thead><tr><th>Category</th><th>Starting points</th></tr></thead>
+  <tbody>
+    <tr><td>Reed Piano</td><td>Reed Piano, Soft Reed Piano, Reed Piano Tremolo, Barking Reed Piano, Reed Piano Line Out, Doubled Reed Piano</td></tr>
+    <tr><td>Clavi</td><td>Clavi, Funky Clavi, Clavi Out of Phase, Clavi Muted, Soft Clavi, Brilliant Clavi</td></tr>
+  </tbody>
+</table>
+<p>The factory presets come with four macros for the engine: <strong>Pickup</strong>, <strong>Felt</strong>, <strong>Push</strong> and <strong>Speaker</strong>, each starting at 0 (see <a href="morph-macros.html#factory-macros">Macros in the Factory Presets</a>).</p>
+
+<h2 id="tips">Tips</h2>
+<ul>
+  <li>Two players with a little Tuning thicken either instrument as a chorus would, but with each instrument's own electronics.</li>
+  <li>Every EDIT value is a matrix destination: route velocity to the Reed Piano's Gap or the Clavi's Push for a touch of your own (see <a href="physical-models.html#voicing-modulation">Voicing Values on the Matrix</a>).</li>
+  <li>The layer's filters and effects work after the instrument's electronics: a wah, a phaser or an amp from the rack suits both.</li>
+</ul>

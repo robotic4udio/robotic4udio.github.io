@@ -1,0 +1,148 @@
+{
+  "title": "Tesseract User Manual",
+  "chapters": [
+    { "id": "intro", "title": "Introduction", "pages": [
+      { "id": "index", "title": "Welcome to Tesseract" },
+      { "id": "conventions", "title": "About This Manual" }
+    ] },
+    { "id": "start", "title": "Getting Started", "pages": [
+      { "id": "install", "title": "Installing Tesseract" },
+      { "id": "licence", "title": "Licence, Trial and Updates" },
+      { "id": "first-sound", "title": "A First Sound" },
+      { "id": "signal-flow", "title": "How Tesseract Makes Sound" }
+    ] },
+    { "id": "window", "title": "The Window", "pages": [
+      { "id": "window-overview", "title": "The Window and Its Pages" },
+      { "id": "header-menu", "title": "The Header and Its Menu" },
+      { "id": "looks", "title": "Looks and Zoom" },
+      { "id": "controls", "title": "Controls, Typed Values and Tooltips" },
+      { "id": "browser", "title": "The Browser" },
+      { "id": "presets", "title": "Presets and Searching" },
+      { "id": "undo", "title": "Undo" }
+    ] },
+    { "id": "layers", "title": "SYNTH", "pages": [
+      { "id": "layers", "title": "The Four Layers" },
+      { "id": "engines", "title": "Choosing an Engine" },
+      { "id": "oscillator", "title": "The ENGINE Card" },
+      { "id": "sample-map", "title": "The Sample Map Editor" },
+      { "id": "sampler-playback", "title": "Slices, Loops and Scrub" },
+      { "id": "auto-sampler", "title": "Auto-Sampling and One-Shot Instruments" },
+      { "id": "filters", "title": "Filters" },
+      { "id": "envelopes", "title": "Envelopes and the Low-Pass Gate" },
+      { "id": "layer-mix", "title": "MIX, RANGE and OUTPUT" },
+      { "id": "cross-modulation", "title": "Cross-Modulation and Series Routing" },
+      { "id": "resample", "title": "Resampling" }
+    ] },
+    { "id": "synthesis", "title": "Synthesis", "menu": true, "pages": [
+      { "id": "synthesis-engines", "title": "The Synthesis Engines", "intro": true },
+      { "id": "additive", "title": "Additive" },
+      { "id": "chaos", "title": "Chaos" },
+      { "id": "drum-machine", "title": "Drum Machine" },
+      { "id": "fm", "title": "FM" },
+      { "id": "formant", "title": "Formant" },
+      { "id": "noise", "title": "Noise" },
+      { "id": "phase-dist", "title": "Phase Dist" },
+      { "id": "spectral", "title": "Spectral" },
+      { "id": "speech", "title": "Speech" },
+      { "id": "supersaw", "title": "Supersaw" },
+      { "id": "virtual-analog", "title": "Virtual Analog" },
+      { "id": "wavetable", "title": "Wavetable" }
+    ] },
+    { "id": "samples", "title": "Samples", "menu": true, "pages": [
+      { "id": "granular", "title": "Granular" },
+      { "id": "sampler", "title": "Sampler" }
+    ] },
+    { "id": "physical", "title": "Physical", "menu": true, "pages": [
+      { "id": "physical-models", "title": "Physical Models and EDIT Pages", "intro": true },
+      { "id": "brass", "title": "Brass" },
+      { "id": "choir", "title": "Choir" },
+      { "id": "drum-model", "title": "Drum Model" },
+      { "id": "electric-keys", "title": "Electric Keys" },
+      { "id": "electric-piano", "title": "Electric Piano" },
+      { "id": "free-reeds", "title": "Free Reeds" },
+      { "id": "harp", "title": "Harp & Dulcimer" },
+      { "id": "mallets", "title": "Mallets" },
+      { "id": "objects", "title": "Objects" },
+      { "id": "organ", "title": "Organ" },
+      { "id": "percussion", "title": "Percussion" },
+      { "id": "physical-string", "title": "Physical String" },
+      { "id": "piano", "title": "Piano" },
+      { "id": "plucked", "title": "Plucked" },
+      { "id": "tine-piano", "title": "Tine Piano" },
+      { "id": "strings", "title": "Strings" },
+      { "id": "woodwinds", "title": "Woodwinds" }
+    ] },
+    { "id": "analog", "title": "Analog", "menu": true, "pages": [
+      { "id": "analog-models", "title": "The Analog Models", "intro": true },
+      { "id": "acid-line", "title": "Acid Line" },
+      { "id": "dco-poly", "title": "DCO Poly" },
+      { "id": "divide-down-poly", "title": "Divide-Down Poly" },
+      { "id": "dual-layer-poly", "title": "Dual Layer Poly" },
+      { "id": "duo-mono", "title": "Duo Mono" },
+      { "id": "ladder-mono", "title": "Ladder Mono" },
+      { "id": "modular", "title": "Modular" },
+      { "id": "pedal-bass", "title": "Pedal Bass" },
+      { "id": "poly-mod", "title": "Poly Mod" },
+      { "id": "screaming-mono", "title": "Screaming Mono" },
+      { "id": "semi-modular", "title": "Semi-Modular" },
+      { "id": "stack-poly", "title": "Stack Poly" },
+      { "id": "state-variable", "title": "State Variable" },
+      { "id": "twin-poly-8", "title": "Twin Poly 8" },
+      { "id": "wave-scanner", "title": "Wave Scanner" },
+      { "id": "string-ensemble", "title": "String Ensemble" },
+      { "id": "tape-replay", "title": "Tape Replay" },
+      { "id": "theremin", "title": "Theremin" },
+      { "id": "ondes-martenot", "title": "Ondes Martenot" }
+    ] },
+    { "id": "chip", "title": "Chip", "menu": true, "pages": [
+      { "id": "chip", "title": "The Chip Engine", "intro": true },
+      { "id": "chip-sid-6581", "title": "SID 6581" },
+      { "id": "chip-sid-8580", "title": "SID 8580" },
+      { "id": "chip-nes-2a03", "title": "NES 2A03" },
+      { "id": "chip-game-boy", "title": "Game Boy" },
+      { "id": "chip-ay-3-8910", "title": "AY-3-8910" },
+      { "id": "chip-ym2149", "title": "YM2149" },
+      { "id": "chip-pokey", "title": "POKEY" },
+      { "id": "chip-paula", "title": "Paula (Amiga)" },
+      { "id": "chip-ym2612", "title": "YM2612 (FM)" }
+    ] },
+    { "id": "tal", "title": "Tal", "menu": true, "pages": [
+      { "id": "tal-engine", "title": "Tal" }
+    ] },
+    { "id": "global", "title": "GLOBAL", "pages": [
+      { "id": "global", "title": "The GLOBAL Page" },
+      { "id": "voices", "title": "Voices, Trigger and Glide" }
+    ] },
+    { "id": "mod", "title": "MOD", "pages": [
+      { "id": "modulators", "title": "Modulators" },
+      { "id": "matrix", "title": "The Matrix and Right-Click Routing" },
+      { "id": "morph-macros", "title": "Morph and Macros" }
+    ] },
+    { "id": "mix", "title": "MIX", "pages": [
+      { "id": "mix-page", "title": "The MIX Page" },
+      { "id": "effects", "title": "Inserts, Auxes and Effect Editors" },
+      { "id": "effect-list", "title": "The Effects" }
+    ] },
+    { "id": "play", "title": "PLAY", "pages": [
+      { "id": "play-page", "title": "The PLAY Page" },
+      { "id": "players", "title": "Players" },
+      { "id": "ensemble-player", "title": "The Ensemble Player" },
+      { "id": "mpe", "title": "MIDI, MPE and Keyswitches" }
+    ] },
+    { "id": "multi", "title": "MULTI", "pages": [
+      { "id": "multi", "title": "Multis" }
+    ] },
+    { "id": "ai", "title": "The AI", "pages": [
+      { "id": "ai-chat", "title": "Talking to the AI" },
+      { "id": "mcp", "title": "Your Own AI App (MCP)" }
+    ] },
+    { "id": "reference", "title": "Reference", "pages": [
+      { "id": "cpu", "title": "CPU and Memory" },
+      { "id": "shortcuts", "title": "Keys and Mouse" },
+      { "id": "specifications", "title": "Specifications" },
+      { "id": "glossary", "title": "Glossary" },
+      { "id": "tal-reference", "title": "Tal Reference", "generated": "tal" },
+      { "id": "trademarks", "title": "Trademarks" }
+    ] }
+  ]
+}

@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MIDI, MPE and Keyswitches · Tesseract User Manual</title>
+<link rel="stylesheet" href="manual.css">
+</head>
+<body>
+<header class="topbar">
+  <button class="menu" aria-label="Contents">☰</button>
+  <a class="brand" href="index.html"><svg class="mark" viewBox="0 0 153.33 100" aria-hidden="true"><defs><linearGradient id="ra-mark" x1="0" y1="0" x2="1" y2="0.09"><stop offset="0" style="stop-color:var(--mark-from,#ff3b0a)"/><stop offset="1" style="stop-color:var(--mark-to,#ffb23e)"/></linearGradient></defs><path fill="url(#ra-mark)" fill-rule="evenodd" d="M0 50L0 0L34.55 0C71.85 0 71.3 -0.02 75.69 1.48C81.41 3.43 85.99 6.97 89.8 12.36C90.88 13.89 93.34 17.33 95.28 20C101.56 28.67 124.77 60.64 126.25 62.64C127.04 63.71 128.99 66.4 130.6 68.61C132.21 70.83 137.98 78.74 143.43 86.2C148.88 93.66 153.33 99.82 153.33 99.89C153.33 99.95 133.18 99.97 108.54 99.93L63.75 99.86L61.1 98.56C56.36 96.24 56.3 96.18 31.86 70.02C23.41 60.97 23.19 60.62 23.19 55.97C23.19 53.06 23.24 52.81 24.12 51.03C25.71 47.79 28.53 45.52 32.09 44.59C33.47 44.23 36.3 44.17 50.13 44.16C68.18 44.16 68.75 44.11 71.97 42.49C74.42 41.25 76.87 38.73 78.15 36.11C82.26 27.75 77.44 17.6 68.47 15.7C66.84 15.35 62.45 15.29 40.9 15.28L15.28 15.28L15.28 57.64L15.28 100L7.64 100L0 100L0 50ZM123.89 85.97C123.89 85.86 116.91 76.19 108.75 65C106.82 62.36 103.07 57.17 97.4 49.31C95.31 46.4 93.31 43.66 92.96 43.2L92.32 42.38L91.43 44.04C88.58 49.37 83.12 54.37 77.63 56.65C72.85 58.64 72.42 58.7 60 58.87C51.79 58.99 48.59 59.12 48.15 59.37C46.04 60.58 46.1 61.85 48.4 64.4C53.32 69.86 67.88 84.71 68.7 85.1C69.22 85.34 69.94 85.66 70.31 85.81C70.99 86.08 123.89 86.24 123.89 85.97Z"/></svg><span class="words"><span class="ra">ROBOTIC AUDIO</span><span class="product">Tesseract</span></span><span class="doc">User Manual</span></a>
+  <div class="search"><input id="search" type="search" placeholder="Search the manual" autocomplete="off" spellcheck="false" aria-label="Search the manual"><kbd>/</kbd><div class="results" hidden></div></div>
+</header>
+<div class="layout">
+<nav class="sidebar" aria-label="Contents"><ol class="chapters"><li class="chapter"><button class="chapter-title" aria-expanded="false"><span class="num">1</span>Introduction</button><ol class="pages"><li><a href="index.html">Welcome to Tesseract</a></li><li><a href="conventions.html">About This Manual</a></li></ol></li><li class="chapter"><button class="chapter-title" aria-expanded="false"><span class="num">2</span>Getting Started</button><ol class="pages"><li><a href="install.html">Installing Tesseract</a></li><li><a href="licence.html">Licence, Trial and Updates</a></li><li><a href="first-sound.html">A First Sound</a></li><li><a href="signal-flow.html">How Tesseract Makes Sound</a></li></ol></li><li class="chapter"><button class="chapter-title" aria-expanded="false"><span class="num">3</span>The Window</button><ol class="pages"><li><a href="window-overview.html">The Window and Its Pages</a></li><li><a href="header-menu.html">The Header and Its Menu</a></li><li><a href="looks.html">Looks and Zoom</a></li><li><a href="controls.html">Controls, Typed Values and Tooltips</a></li><li><a href="browser.html">The Browser</a></li><li><a href="presets.html">Presets and Searching</a></li><li><a href="undo.html">Undo</a></li></ol></li><li class="chapter"><button class="chapter-title" aria-expanded="false"><span class="num">4</span>SYNTH</button><ol class="pages"><li><a href="layers.html">The Four Layers</a></li><li><a href="engines.html">Choosing an Engine</a></li><li><a href="oscillator.html">The ENGINE Card</a></li><li><a href="sample-map.html">The Sample Map Editor</a></li><li><a href="sampler-playback.html">Slices, Loops and Scrub</a></li><li><a href="auto-sampler.html">Auto-Sampling and One-Shot Instruments</a></li><li><a href="filters.html">Filters</a></li><li><a href="envelopes.html">Envelopes and the Low-Pass Gate</a></li><li><a href="layer-mix.html">MIX, RANGE and OUTPUT</a></li><li><a href="cross-modulation.html">Cross-Modulation and Series Routing</a></li><li><a href="resample.html">Resampling</a></li></ol></li><li class="chapter"><button class="chapter-title" aria-expanded="false"><span class="num">5</span>Synthesis</button><ol class="pages"><li><a href="synthesis-engines.html">The Synthesis Engines</a></li><li><a href="additive.html">Additive</a></li><li><a href="chaos.html">Chaos</a></li><li><a href="drum-machine.html">Drum Machine</a></li><li><a href="fm.html">FM</a></li><li><a href="formant.html">Formant</a></li><li><a href="noise.html">Noise</a></li><li><a href="phase-dist.html">Phase Dist</a></li><li><a href="spectral.html">Spectral</a></li><li><a href="speech.html">Speech</a></li><li><a href="supersaw.html">Supersaw</a></li><li><a href="virtual-analog.html">Virtual Analog</a></li><li><a href="wavetable.html">Wavetable</a></li></ol></li><li class="chapter"><button class="chapter-title" aria-expanded="false"><span class="num">6</span>Samples</button><ol class="pages"><li><a href="granular.html">Granular</a></li><li><a href="sampler.html">Sampler</a></li></ol></li><li class="chapter"><button class="chapter-title" aria-expanded="false"><span class="num">7</span>Physical</button><ol class="pages"><li><a href="physical-models.html">Physical Models and EDIT Pages</a></li><li><a href="brass.html">Brass</a></li><li><a href="choir.html">Choir</a></li><li><a href="drum-model.html">Drum Model</a></li><li><a href="electric-keys.html">Electric Keys</a></li><li><a href="electric-piano.html">Electric Piano</a></li><li><a href="free-reeds.html">Free Reeds</a></li><li><a href="harp.html">Harp &amp; Dulcimer</a></li><li><a href="mallets.html">Mallets</a></li><li><a href="objects.html">Objects</a></li><li><a href="organ.html">Organ</a></li><li><a href="percussion.html">Percussion</a></li><li><a href="physical-string.html">Physical String</a></li><li><a href="piano.html">Piano</a></li><li><a href="plucked.html">Plucked</a></li><li><a href="tine-piano.html">Tine Piano</a></li><li><a href="strings.html">Strings</a></li><li><a href="woodwinds.html">Woodwinds</a></li></ol></li><li class="chapter"><button class="chapter-title" aria-expanded="false"><span class="num">8</span>Analog</button><ol class="pages"><li><a href="analog-models.html">The Analog Models</a></li><li><a href="acid-line.html">Acid Line</a></li><li><a href="dco-poly.html">DCO Poly</a></li><li><a href="divide-down-poly.html">Divide-Down Poly</a></li><li><a href="dual-layer-poly.html">Dual Layer Poly</a></li><li><a href="duo-mono.html">Duo Mono</a></li><li><a href="ladder-mono.html">Ladder Mono</a></li><li><a href="modular.html">Modular</a></li><li><a href="pedal-bass.html">Pedal Bass</a></li><li><a href="poly-mod.html">Poly Mod</a></li><li><a href="screaming-mono.html">Screaming Mono</a></li><li><a href="semi-modular.html">Semi-Modular</a></li><li><a href="stack-poly.html">Stack Poly</a></li><li><a href="state-variable.html">State Variable</a></li><li><a href="twin-poly-8.html">Twin Poly 8</a></li><li><a href="wave-scanner.html">Wave Scanner</a></li><li><a href="string-ensemble.html">String Ensemble</a></li><li><a href="tape-replay.html">Tape Replay</a></li><li><a href="theremin.html">Theremin</a></li><li><a href="ondes-martenot.html">Ondes Martenot</a></li></ol></li><li class="chapter"><button class="chapter-title" aria-expanded="false"><span class="num">9</span>Chip</button><ol class="pages"><li><a href="chip.html">The Chip Engine</a></li><li><a href="chip-sid-6581.html">SID 6581</a></li><li><a href="chip-sid-8580.html">SID 8580</a></li><li><a href="chip-nes-2a03.html">NES 2A03</a></li><li><a href="chip-game-boy.html">Game Boy</a></li><li><a href="chip-ay-3-8910.html">AY-3-8910</a></li><li><a href="chip-ym2149.html">YM2149</a></li><li><a href="chip-pokey.html">POKEY</a></li><li><a href="chip-paula.html">Paula (Amiga)</a></li><li><a href="chip-ym2612.html">YM2612 (FM)</a></li></ol></li><li class="chapter"><button class="chapter-title" aria-expanded="false"><span class="num">10</span>Tal</button><ol class="pages"><li><a href="tal-engine.html">Tal</a></li></ol></li><li class="chapter"><button class="chapter-title" aria-expanded="false"><span class="num">11</span>GLOBAL</button><ol class="pages"><li><a href="global.html">The GLOBAL Page</a></li><li><a href="voices.html">Voices, Trigger and Glide</a></li></ol></li><li class="chapter"><button class="chapter-title" aria-expanded="false"><span class="num">12</span>MOD</button><ol class="pages"><li><a href="modulators.html">Modulators</a></li><li><a href="matrix.html">The Matrix and Right-Click Routing</a></li><li><a href="morph-macros.html">Morph and Macros</a></li></ol></li><li class="chapter"><button class="chapter-title" aria-expanded="false"><span class="num">13</span>MIX</button><ol class="pages"><li><a href="mix-page.html">The MIX Page</a></li><li><a href="effects.html">Inserts, Auxes and Effect Editors</a></li><li><a href="effect-list.html">The Effects</a></li></ol></li><li class="chapter open"><button class="chapter-title" aria-expanded="true"><span class="num">14</span>PLAY</button><ol class="pages"><li><a href="play-page.html">The PLAY Page</a></li><li><a href="players.html">Players</a></li><li><a href="ensemble-player.html">The Ensemble Player</a></li><li class="active"><a href="mpe.html">MIDI, MPE and Keyswitches</a><ol class="sections"><li><a href="#midi-in">MIDI In</a></li><li><a href="#expression">Expression</a></li><li><a href="#mpe">MPE</a></li><li><a href="#keyswitches">Keyswitches</a></li><li><a href="#song-key">The Song&#x27;s Key</a></li></ol></li></ol></li><li class="chapter"><button class="chapter-title" aria-expanded="false"><span class="num">15</span>MULTI</button><ol class="pages"><li><a href="multi.html">Multis</a></li></ol></li><li class="chapter"><button class="chapter-title" aria-expanded="false"><span class="num">16</span>The AI</button><ol class="pages"><li><a href="ai-chat.html">Talking to the AI</a></li><li><a href="mcp.html">Your Own AI App (MCP)</a></li></ol></li><li class="chapter"><button class="chapter-title" aria-expanded="false"><span class="num">17</span>Reference</button><ol class="pages"><li><a href="cpu.html">CPU and Memory</a></li><li><a href="shortcuts.html">Keys and Mouse</a></li><li><a href="specifications.html">Specifications</a></li><li><a href="glossary.html">Glossary</a></li><li><a href="tal-reference.html">Tal Reference</a></li><li><a href="trademarks.html">Trademarks</a></li></ol></li></ol></nav>
+<main>
+<article>
+<div class="crumbs"><a href="index.html">Tesseract Manual</a><span>›</span>PLAY</div>
+<h1>MIDI, MPE and Keyswitches</h1>
+<p class="lead">What Tesseract does with the MIDI it receives: notes and velocity, the pitch wheel and the mod wheel, aftertouch, pedals, MPE's per-note expression, and the keyswitches that change the Strings' and Percussion engines' articulations.</p>
+
+<h2 id="midi-in">MIDI In</h2>
+<p>Tesseract takes MIDI on every channel. With MPE off, all channels play as one instrument. Each layer plays the notes within its key and velocity ranges (<a href="layer-mix.html">MIX, RANGE and OUTPUT</a>), after the PLAY page's note effects (<a href="play-page.html">The PLAY Page</a>).</p>
+<table>
+  <thead><tr><th>Message</th><th>What it does</th></tr></thead>
+  <tbody>
+    <tr><td>Note on, velocity</td><td>Plays a note on every layer whose ranges include it. Velocity sets each layer's level through its Velocity knob and curve, and is a matrix source.</td></tr>
+    <tr><td>Pitch wheel</td><td>Bends every note by up to <strong>Bend</strong> semitones (GLOBAL page's VOICE card, 0–24 st, default 2). Also the source Pitch Bend.</td></tr>
+    <tr><td>Mod wheel (CC 1)</td><td>The source Mod Wheel; it does nothing until routed, or chosen as a layer's Expression.</td></tr>
+    <tr><td>Channel aftertouch</td><td>The source Aftertouch, for every note on the channel.</td></tr>
+    <tr><td>Polyphonic aftertouch</td><td>Each key's own pressure: the sources Pressure and Aftertouch for that note, with MPE on or off.</td></tr>
+    <tr><td>CC 74</td><td>Each note's Slide (MPE: its own channel's; otherwise its channel's). Slide starts at the middle. CC 74 is also CC A's number until you learn another.</td></tr>
+    <tr><td>CC A, CC B</td><td>Two controllers of your choice, learned on the MOD page (<a href="matrix.html#midi-learn">MIDI LEARN</a>); 74 and 71 to start.</td></tr>
+    <tr><td>Sustain pedal (CC 64)</td><td>Holds notes after their keys are let go, on every engine.</td></tr>
+    <tr><td>CC 32</td><td>Articulations for the Strings and Percussion engines (<a href="#keyswitches">below</a>).</td></tr>
+    <tr><td>All Notes Off</td><td>Ends every note (and a Granular Drone).</td></tr>
+  </tbody>
+</table>
+<p>Tesseract's MIDI output carries only the auto-sampler's notes (<a href="auto-sampler.html">Auto-Sampling and One-Shot Instruments</a>). Nothing you play into it is passed on.</p>
+
+<h3 id="pedals">Pedals and Engines</h3>
+<p>Some engines read pedals more closely than holding notes:</p>
+<ul>
+  <li><strong>Piano</strong>: the sustain pedal (CC 64) is continuous, so half-pedalling lifts the dampers partly; with the dampers lifted the other strings ring in sympathy. CC 66 is the sostenuto, which holds the dampers lifted at the moment it goes down. CC 67 is una corda: the hammer misses a string and meets the others with softer felt. See <a href="piano.html">Piano</a>.</li>
+  <li><strong>Harp &amp; Dulcimer</strong>: the sustain pedal holds off the hand's damping, and lifts the cimbalom's damper bar (<a href="harp.html">Harp &amp; Dulcimer</a>).</li>
+  <li><strong>Free Reeds</strong>: with the EDIT page's Pedal Turns, the sustain pedal turns the bellows: down pulls, up pushes (<a href="free-reeds.html">Free Reeds</a>).</li>
+</ul>
+
+<h2 id="expression">Expression</h2>
+<p>Wind, brass and bowed engines need a continuous control while a note is held: the breath, the lips' push or the bow. Each layer's <strong>Expression</strong> menu, in the PLAY page's MPE card, chooses what it follows:</p>
+<dl class="params">
+  <dt>Velocity</dt><dd>The note's velocity, held for the note.</dd>
+  <dt>Mod Wheel</dt><dd>The mod wheel.</dd>
+  <dt>Aftertouch</dt><dd>Each note's own pressure with MPE or polyphonic aftertouch, else the channel's.</dd>
+  <dt>CC A</dt><dd>The learnable controller CC A: a breath controller or an expression pedal.</dd>
+  <dt>Slide</dt><dd>Each note's CC 74.</dd>
+  <dt>Dynamics</dt><dd>The dynamics an Ensemble part gives the layer (<a href="ensemble-player.html">The Ensemble Player</a>).</dd>
+</dl>
+<p>Engines that don't use a continuous control ignore the menu. See <a href="woodwinds.html">Woodwinds</a>, <a href="brass.html">Brass</a>, <a href="strings.html">Strings and Physical String</a> and <a href="free-reeds.html">Free Reeds</a>.</p>
+
+<h2 id="mpe">MPE</h2>
+<p>MPE (MIDI Polyphonic Expression) sends each note on a channel of its own, so each can bend, press and slide by itself. Tesseract plays the lower zone: channel 1 carries what applies to the whole instrument, channels 2 to 16 a note each.</p>
+<dl class="params">
+  <dt>MPE cube</dt><dd>In the PLAY page's MPE card title: MPE on or off. Off by default. Tesseract does not switch it on from the controller's configuration messages: switch it on by hand when you play an MPE controller.</dd>
+  <dt>Note Bend</dt><dd>Each note's own pitch-bend range: the bend on a note's channel moves that note alone. <span class="range">1–96 st, default 48</span></dd>
+  <dt>Bend</dt><dd>The pitch wheel's range on channel 1, bending every note (the same setting as on the GLOBAL page). <span class="range">0–24 st</span></dd>
+</dl>
+<p>With MPE on, a note's channel pitch bend, channel pressure and CC 74 are that note's own. They reach the sound three ways:</p>
+<ul>
+  <li><strong>Note Bend</strong> moves the note's pitch directly, and is a matrix source.</li>
+  <li><strong>Pressure</strong> and <strong>Slide</strong> are matrix sources per note: route them to a layer's Level, Cutoff, Position or anything else (<a href="matrix.html">The Matrix</a>).</li>
+  <li>A layer's <strong>Expression</strong> set to Aftertouch or Slide drives a wind, brass or bowed engine from them.</li>
+</ul>
+<p>Notes made by the PLAY page's players keep their key's channel, so an arpeggio's steps bend and swell with the finger holding the key. The factory presets MPE Clarinet and MPE Cello are set up for MPE.</p>
+
+<h2 id="keyswitches">Keyswitches</h2>
+<p>Two engines change articulation from MIDI while playing: the Strings engine between bowed and plucked, the Percussion engine between strokes. Their keyswitches lie below every instrument's range. A keyswitch sounds nothing; it is taken out of the notes only while a layer plays that engine, so other patches can use those keys as notes.</p>
+<p>Names for the keyswitch notes depend on where your host puts middle C. Tesseract names MIDI note 60 C3; many hosts name it C4. The table gives both, and the MIDI note number, which never changes.</p>
+<table>
+  <thead><tr><th>MIDI note</th><th>Middle C = C3</th><th>Middle C = C4</th><th>Engine</th><th>Articulation</th><th>CC 32 value</th></tr></thead>
+  <tbody>
+    <tr><td>12</td><td>C-1</td><td>C0</td><td>Strings</td><td>Arco (bowed)</td><td>any other value</td></tr>
+    <tr><td>13</td><td>C#-1</td><td>C#0</td><td>Strings</td><td>Pizzicato</td><td>56–59</td></tr>
+    <tr><td>14</td><td>D-1</td><td>D0</td><td>Percussion</td><td>Hit</td><td>100</td></tr>
+    <tr><td>15</td><td>D#-1</td><td>D#0</td><td>Percussion</td><td>Roll</td><td>101</td></tr>
+    <tr><td>16</td><td>E-1</td><td>E0</td><td>Percussion</td><td>Damped</td><td>102</td></tr>
+    <tr><td>17</td><td>F-1</td><td>F0</td><td>Percussion</td><td>Rimshot</td><td>103</td></tr>
+    <tr><td>18</td><td>F#-1</td><td>F#0</td><td>Percussion</td><td>Flam</td><td>104</td></tr>
+    <tr><td>19</td><td>G-1</td><td>G0</td><td>Percussion</td><td>Snares Off</td><td>105</td></tr>
+  </tbody>
+</table>
+<ul>
+  <li>A keyswitch is turned into a CC 32 message at its place in time, so it acts exactly where it was played, through the PLAY page's note effects too. You can send CC 32 yourself instead of the keys: for the Strings, 56 to 59 mean pizzicato and any other value arco; for Percussion, 100 to 105 as listed. A Percussion value leaves the Strings' articulation as it is.</li>
+  <li>A keyswitch switches every layer playing that engine.</li>
+  <li>It holds until the layer's own Articulation menu changes (by hand, a preset or automation), which then takes over again. The menu shows its own setting, not the one MIDI chose.</li>
+  <li>A Percussion keyswitch changes a roll already under way.</li>
+</ul>
+<p>The sample map's groups can have keyswitches of their own, for sampled instruments with several articulations (<a href="sample-map.html#group-fields">The GROUP Fields</a>).</p>
+
+<h2 id="song-key">The Song's Key</h2>
+<p>A host that tells its plugins the song's key and scale (Talos does) passes it on to Tesseract, for the parts that follow the song, such as Granular's Song Scale pitch steps (<a href="granular.html#spread">SPREAD</a>). In other hosts, Song Scale allows every note.</p>
+
+<nav class="pager"><a class="prev" href="ensemble-player.html"><span>Previous</span>The Ensemble Player</a><a class="next" href="multi.html"><span>Next</span>Multis</a></nav>
+</article>
+<footer>Tesseract 0.1.0 User Manual · Robotic Audio</footer>
+</main>
+<aside class="onpage"><div class="label">On this page</div><ol><li class="l2"><a href="#midi-in">MIDI In</a></li><li class="l3"><a href="#pedals">Pedals and Engines</a></li><li class="l2"><a href="#expression">Expression</a></li><li class="l2"><a href="#mpe">MPE</a></li><li class="l2"><a href="#keyswitches">Keyswitches</a></li><li class="l2"><a href="#song-key">The Song&#x27;s Key</a></li></ol></aside>
+</div>
+<script src="search-index.js"></script>
+<script src="manual.js"></script>
+</body>
+</html>

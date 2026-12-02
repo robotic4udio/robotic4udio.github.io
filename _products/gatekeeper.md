@@ -52,4 +52,4 @@ specs:
   - name: Price
     value: Free
 ---
-Gatekeeper is the envelope editor from Tektonic, given away as a plugin of its own: draw a volume shape and it plays in time with your song, from slow swells to machine-gun stutters.
+Gatekeeper is a drawn volume shape given away as a plugin of its own: draw a volume shape and it plays in time with your song, from slow swells to machine-gun stutters.

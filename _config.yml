@@ -33,11 +33,11 @@ social:
 
 # The plugin the homepage leads with (its slug: the file name in _products). Its page can give
 # hero_headline (the words before "with <name>") and hero_text; else its title and description.
-hero_plugin: bitstorm
+hero_plugin: tesseract
 
 # The homepage's shop shows the plugins on sale and, of those still to come, only these (product
 # file names); /plugins/ shows every plugin.
-homepage_coming_soon: [tektonic]
+homepage_coming_soon: []
 
 # Newsletter: the address a sign-up form posts to (the field is called "email"),
 # e.g. https://buttondown.com/api/emails/embed-subscribe/<name>.

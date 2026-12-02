@@ -1,0 +1,51 @@
+<p class="lead">The browser is a column at the left of the window holding everything a sound can be made from: presets and their layers, engines' starting points, wavetables, samples, effects and players. Items are heard before they are used, and dragged where they belong.</p>
+
+<figure><img src="images/browser.jpg" alt="The browser column on Presets: the preset keys at its top, the search line and tag chips, the categories and places at its left, the presets' folders"><figcaption>The browser: the preset keys along its top (previous, next, the preset's name, its actions and SAVE), the search line and tags, the categories and places at its left, the tree (here the presets: Favourites, Recent, User, Engines, Categories), and the play key, AUTO and the status line at its foot.</figcaption></figure>
+
+<h2 id="opening-the-browser">Opening the Browser</h2>
+<p>The folder at the left of the page tabs opens and closes the browser. The window grows by the column's width, so the pages keep their size. Drag the column's edge (the three dots) to make it wider or narrower. The browser stays open on every page, and whether it is open, its width and the category shown are kept with the session.</p>
+
+<h3 id="preset-keys">The Preset Keys</h3>
+<p>Along the browser's top: <strong>‹</strong> and <strong>›</strong> step through the presets as the list shows them now (the category, folder or search shown), each loaded at once; the current preset's name (a click finds it in the list); <strong>...</strong>, the preset's actions; and <strong>SAVE</strong>, which suggests the current name and saves where the preset belongs. Clicking the preset's name in the header opens the browser at that preset. See <a href="presets.html">Presets and Searching</a>.</p>
+
+<h2 id="categories-and-places">Categories and Places</h2>
+<p>The sidebar lists the <strong>CATEGORIES</strong> of things Tesseract uses, then the <strong>PLACES</strong> samples are found in:</p>
+<dl class="params">
+<dt>Presets</dt><dd>Your presets, the generated ones awaiting review, and the factory presets by category. A preset folds open to its layers. The factory presets are also listed by instrument: <strong>Physical</strong> has a folder per physical model, <strong>Chip</strong> one per chip.</dd>
+<dt>Sources</dt><dd>Every engine's starting points, sounds for the engine alone, in the engine menu's groups: <strong>Physical › Piano › ...</strong>.</dd>
+<dt>Wavetables</dt><dd>The wavetables, by category.</dd>
+<dt>Effects</dt><dd>Every effect, by category. An effect folds open to its own presets.</dd>
+<dt>Players</dt><dd>The note players of the PLAY page. The Script player folds open to its scripts.</dd>
+<dt>Factory Samples</dt><dd>The samples installed with Tesseract.</dd>
+<dt>Your Samples</dt><dd>Tesseract's Samples folder: the samples you have dropped on layers, and the Generated, Resampled and Auto Sampled folders of sounds Tesseract made for you.</dd>
+<dt>Freesound Library, Freesound</dt><dd>Sounds you have taken from Freesound, and a search of Freesound itself (with a Freesound key set up in the AI menu's connection settings).</dd>
+<dt>+ FOLDER</dt><dd>Adds a folder of your own as a place. Right-click a place for <strong>Show in Finder</strong>, <strong>Read Again</strong> and <strong>Remove From Places</strong>. Your places are shared by every Robotic Audio plugin.</dd>
+</dl>
+
+<h2 id="searching">Searching</h2>
+<p>The search line at the top searches the category shown. Every word must match; typos and the starts of words are forgiven, and the best matches come first. Presets are found by their names, their tags, the engines they play and the effects they use; what matched besides the name is shown at the right of each result ("engine: Choir", "tag: dark").</p>
+<p>In Presets, tag chips under the search line narrow the list: <strong>+ TAGS</strong> lists every tag by kind (Kind, Engines, Character, Yours, Effects) with how many presets have it. Lit chips narrow together: a preset must have every one. See <a href="presets.html">Presets and Searching</a>.</p>
+
+<h2 id="hearing">Hearing Before Using</h2>
+<p>The play key at the browser's foot plays the selected item; with <strong>AUTO</strong> on, each item plays as it is selected. A sample plays as it is. A preset or a preset's layer is rendered in the background and played as a short phrase that suits it (a chord for a pad, a line for a bass, a few hits for drums), without loading it: the sound you are working on is not touched. The status line says what is rendering and what a drop did.</p>
+
+<h2 id="using-and-dropping">Using and Dropping</h2>
+<p>A double-click (or <kbd>Return</kbd>) uses an item on the layer shown. Dragging puts it exactly where you drop it; a target that takes it is outlined while it is over it.</p>
+<table><thead><tr><th>Item</th><th>Dropped on</th><th>What happens</th></tr></thead><tbody>
+<tr><td>Preset</td><td>Anywhere</td><td>Loads the whole preset (one undo step).</td></tr>
+<tr><td>A preset's layer</td><td>A layer's tab or page</td><td>Replaces that layer with the preset's layer: its engine, every setting, sample map, EDIT voicing, inserts and PLAY chain. Mute and solo stay; the matrix, the other layers and the global settings are not changed.</td></tr>
+<tr><td>Source</td><td>A layer</td><td>Sets the layer's engine and that starting point.</td></tr>
+<tr><td>Wavetable</td><td>A layer</td><td>Makes it a Wavetable layer playing that table.</td></tr>
+<tr><td>Samples</td><td>A layer</td><td>Puts them in the layer's sample map and makes it a Sampler (unless it already plays samples), switched on. See below.</td></tr>
+<tr><td>Effect</td><td>A layer, or a strip or insert row on the MIX page</td><td>Into that slot, or the first free one, switched on. An effect's preset loads with it.</td></tr>
+<tr><td>Player</td><td>A layer, or a slot of a PLAY chain</td><td>Into that slot, or the chain's first free one.</td></tr>
+</tbody></table>
+<h3 id="samples-on-a-layer">Samples on a Layer</h3>
+<ul>
+<li>One sound plays over every key, rooted at the note its name gives or the pitch measured in it.</li>
+<li>Several sounds named by note (<code>Piano C3</code>, <code>Piano C4</code>) are each placed round their note, sharing the keys between them halfway.</li>
+<li>Several sounds without notes become a kit, one key each from C1.</li>
+<li>Files named as round robins (<code>kick_rr1</code>, <code>kick_rr2</code>...) are one sound whose takes play in turn.</li>
+<li>One short sound on an empty layer can be made a playable instrument in one step. See <a href="auto-sampler.html">Auto-Sampling and One-Shot Instruments</a>.</li>
+</ul>
+<p>Files dropped from elsewhere are copied into Your Samples, so the preset keeps finding them. Samples dragged out of the browser to your desktop or host are files.</p>

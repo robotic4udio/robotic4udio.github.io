@@ -1,0 +1,81 @@
+<p class="lead">The PLAY page is where the notes you play are turned into other notes before they reach the layers: arpeggios, chords, harmonies, echoes, sequences and generated parts, in chains of players. It also holds MPE and each layer's Expression, and Fate, the patch's one number for chance.</p>
+<figure><img src="images/play.jpg" alt="The PLAY page with an arpeggiator in layer B's chain and its step lanes open"><figcaption>The PLAY page of Arp Over Pad: the shared chain and each layer's chain at the left, the selected Arpeggiator's editor at the right, MPE and FATE below.</figcaption></figure>
+
+
+<h2 id="layout">The Page</h2>
+<p>Open the <strong>PLAY</strong> tab. The page has four cards:</p>
+<ul>
+<li><strong>NOTE EFFECTS</strong> (left): the chains. A row for <strong>SHARED</strong> (marked EVERY LAYER) with three slots, then a row for each layer, <strong>LAYER A</strong> to <strong>LAYER D</strong>, with four slots, the layer's engine named beside it and dimmed while the layer is off. Under each layer's row a strip of keys from C2 to C7 lights the keys that layer is sounding now.</li>
+<li><strong>PLAYER</strong> (right): the controls of the slot you picked, titled with its chain, slot number and player (for example LAYER A 2 - ARPEGGIATOR). An empty slot shows every player as a key: click one to load it.</li>
+<li><strong>MPE</strong> (under it): MPE, the bend ranges and each layer's Expression.</li>
+<li><strong>FATE</strong> (beside MPE): the chance in every Tal program the patch plays.</li>
+</ul>
+<p>The players themselves are described on <a href="players.html">Players</a>; the Ensemble player, which takes the whole column while it is shown, on <a href="ensemble-player.html">The Ensemble Player</a>.</p>
+
+<h2 id="chains">How Notes Reach the Layers</h2>
+<ol>
+<li>The keys you play go through the <strong>SHARED</strong> chain first, slot 1, then 2, then 3.</li>
+<li>Its notes then go through each layer's own chain.</li>
+<li>A layer whose own chain is empty plays the shared chain's notes, with the other layers that have none.</li>
+<li>A layer with a player in its own chain plays that chain's notes alone, on its own voices.</li>
+</ol>
+<p>So an arpeggiator in SHARED arpeggiates every layer together, while an arpeggiator in LAYER B's chain arpeggiates only B, under a pad on A that holds the chord. A layer with its own chain does not take part in cross-modulation or series routing with the others (<a href="cross-modulation.html">Cross-Modulation and Series Routing</a>).</p>
+<p>An empty chain passes the notes as they are. Every chain keeps count of the keys held, so a player added while keys are down plays them at once.</p>
+<p>Controllers, pitch bend and pressure pass through to every layer. Notes the players make keep the channel of the key that made them, so MPE bends, pressure and slide follow an arpeggio's steps.</p>
+<h3 id="polyphony">Polyphony</h3>
+<p>A chord player or Harmonia makes several notes from one key. Each layer's polyphony is its Voices setting times the notes its chains make for a key, up to the plugin's 32 voices. See <a href="voices.html">Voices, Trigger and Glide</a>.</p>
+
+<h2 id="slots">Working with Slots</h2>
+<ul>
+<li><strong>Click a slot</strong> to show its player on the PLAYER card.</li>
+<li><strong>+</strong> on an empty slot, or <strong>right-click</strong> any slot, for the menu: every player by name, then <strong>Bypass</strong> (or <strong>Switch On</strong>), <strong>Move Left</strong>, <strong>Move Right</strong> and <strong>Remove</strong>.</li>
+<li>The <strong>dot</strong> on a slot switches it on and off. A bypassed slot passes notes as they are and keeps its settings.</li>
+<li><strong>Drag</strong> a slot onto another to move it.</li>
+<li>A slot keeps each player's settings while you try another: choosing the first player again brings its settings back.</li>
+<li>Drop a player preset from the <a href="browser.html">browser</a> on a slot to load it there (replacing what it held), or elsewhere on a chain to put it in the chain's first free slot.</li>
+</ul>
+<p>Changing a chain while keys are held never leaves a note hanging: the chain ends what it was playing and strikes the held keys again through the new chain. Edits on the PLAY page are steps in the plugin's <a href="undo.html">undo</a> history.</p>
+
+<h2 id="tal-players-and-layers">Tal Players and the Layers' Keys</h2>
+<p>A Tal Player in the SHARED chain can address its notes to particular layers (<code>out.note (..., to: "B")</code>), so the shared chain composes and each layer plays its own part. A Tal Player in a layer's own chain plays only that layer. The Ensemble player addresses its parts to layers in the same way.</p>
+<p>Each layer's <strong>Keys</strong> menu, on the layer's page, decides whether the keys you hold still play that layer beside the notes addressed to it:</p>
+<dl class="params">
+<dt>Auto</dt><dd>Not while a player in the SHARED chain names this layer; otherwise they do.</dd>
+<dt>Keys and Tal</dt><dd>Always: the keys and the addressed notes both play.</dd>
+<dt>Tal Only</dt><dd>Only the addressed notes.</dd>
+</dl>
+
+<h2 id="modulation">Modulating Players</h2>
+<p>Every slot's player has eight matrix destinations, <strong>Knob 1</strong> to <strong>Knob 8</strong>, in the matrix's <strong>Play</strong> group. They are the player's two favourite controls first, then its other controls in order: an arpeggiator's rate and gate, a Tal Player's K1-K8, the Ensemble's Variation and Speed. A route moves the slot's knob whichever player it holds.</p>
+<p>The sources come from the newest sounding voice (its envelopes, LFOs, velocity and so on), or, with no voice sounding, from the global ones: macros, the morph cube, the mod wheel, aftertouch, pitch bend, CC A and CC B. See <a href="matrix.html">The Matrix and Right-Click Routing</a>. The PLAY page's knobs don't show modulation rings yet.</p>
+
+<h2 id="mpe">MPE and Expression</h2>
+<dl class="params">
+<dt>MPE</dt><dd>The card's power switch. On: the lower zone, channel 1 for the whole instrument, channels 2-16 a note each with its own pitch bend, pressure and slide (CC 74). Off by default: every channel plays as one. MPE is switched on here by hand; MPE configuration messages are not read.</dd>
+<dt>NOTE BEND</dt><dd>Each note's own pitch bend range with MPE. <span class="range">1–96 st, 48 by default</span></dd>
+<dt>BEND</dt><dd>The pitch wheel's range (channel 1's while MPE is on). <span class="range">0–24 st, 2 by default</span></dd>
+<dt>Expression A–D</dt><dd>What each layer's breath, bow, volume hand or pressure follows while a note is held: <strong>Velocity</strong>, <strong>Mod Wheel</strong>, <strong>Aftertouch</strong> (each note's own pressure with MPE or polyphonic aftertouch, else the channel's), <strong>CC A</strong>, <strong>Slide</strong> (each note's CC 74) or <strong>Dynamics</strong> (an Ensemble part's dynamics).</dd>
+</dl>
+<p>Polyphonic aftertouch is each key's own pressure whether MPE is on or off, and CC 74 on any channel is its notes' slide. Pressure, Slide and Note Bend are matrix sources. More on <a href="mpe.html">MIDI, MPE and Keyswitches</a>.</p>
+
+<h2 id="fate">Fate</h2>
+<p>Every Tal program in the patch (Tal layers, Tal Players and Tal modulators) draws its random numbers, chances and noise from a series. <strong>FATE</strong> picks the series for the whole patch at once.</p>
+<dl class="params">
+<dt>FATE</dt><dd>0 plays each code as written; any other number gives its own series of random draws, the same every time. It is saved with the patch, automatable, and an undo step like any knob. <span class="range">0–9999</span></dd>
+<dt>ROLL</dt><dd>A new Fate at random, so every Tal program draws again. <kbd>Cmd</kbd>+<kbd>Z</kbd> takes it back; a take you like stays with the patch.</dd>
+<dt>AS WRITTEN</dt><dd>Fate 0.</dd>
+</dl>
+
+<h2 id="presets">PLAY Presets</h2>
+<p>The chains are saved with the preset. Factory presets in the <strong>Play</strong> category show what chains do:</p>
+<ul>
+<li><strong>Arp Over Pad</strong>: an arpeggiator on layer B over a pad.</li>
+<li><strong>Harmonia Pad</strong>, <strong>Diatonic Arp</strong>: Harmonia in the shared chain; Harmonia into an arpeggiator on A.</li>
+<li><strong>Harmonia Into Arp</strong>: shared Harmonia in C major thirds and fifths; A holds the chords as a pad, B arpeggiates them with accents.</li>
+<li><strong>Arp Into Echo</strong>: on A, an Up Down arpeggio over two octaves into Note Echo a dotted eighth later, an octave up, three times.</li>
+<li><strong>Strummed Nylon</strong>: a nylon guitar with a shared Strum, 28 ms, alternating, softer as it goes.</li>
+<li><strong>Four Piece Band</strong>: an arpeggio with a gallop on A, Minor 7 chords in first inversion on B's pad, a bass on C (Transpose an octave down into Note Length a quarter), Note Echo on D's pluck an octave up.</li>
+<li><strong>MPE Clarinet</strong>, <strong>MPE Cello</strong>: played with MPE.</li>
+<li><strong>Tracker Line</strong>: a mono saw on A playing two Tracker patterns, on the keys C3 and C#3, with slides, ratchets, arpeggios, a delayed ghost note and probability.</li>
+</ul>
+<p>The <strong>Ensemble Layers</strong> category plays the Ensemble player on the patch's layers (<a href="ensemble-player.html#presets">its presets</a>). Several classic synth presets carry players too: the Acid Line presets a Bass Line pattern, Arpeggio Pluck an arpeggio (<a href="acid-line.html">Acid Line</a>, <a href="twin-poly-8.html">Twin Poly 8</a>).</p>

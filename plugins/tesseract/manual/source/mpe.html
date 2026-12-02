@@ -1,0 +1,82 @@
+<p class="lead">What Tesseract does with the MIDI it receives: notes and velocity, the pitch wheel and the mod wheel, aftertouch, pedals, MPE's per-note expression, and the keyswitches that change the Strings' and Percussion engines' articulations.</p>
+
+<h2 id="midi-in">MIDI In</h2>
+<p>Tesseract takes MIDI on every channel. With MPE off, all channels play as one instrument. Each layer plays the notes within its key and velocity ranges (<a href="layer-mix.html">MIX, RANGE and OUTPUT</a>), after the PLAY page's note effects (<a href="play-page.html">The PLAY Page</a>).</p>
+<table>
+  <thead><tr><th>Message</th><th>What it does</th></tr></thead>
+  <tbody>
+    <tr><td>Note on, velocity</td><td>Plays a note on every layer whose ranges include it. Velocity sets each layer's level through its Velocity knob and curve, and is a matrix source.</td></tr>
+    <tr><td>Pitch wheel</td><td>Bends every note by up to <strong>Bend</strong> semitones (GLOBAL page's VOICE card, 0–24 st, default 2). Also the source Pitch Bend.</td></tr>
+    <tr><td>Mod wheel (CC 1)</td><td>The source Mod Wheel; it does nothing until routed, or chosen as a layer's Expression.</td></tr>
+    <tr><td>Channel aftertouch</td><td>The source Aftertouch, for every note on the channel.</td></tr>
+    <tr><td>Polyphonic aftertouch</td><td>Each key's own pressure: the sources Pressure and Aftertouch for that note, with MPE on or off.</td></tr>
+    <tr><td>CC 74</td><td>Each note's Slide (MPE: its own channel's; otherwise its channel's). Slide starts at the middle. CC 74 is also CC A's number until you learn another.</td></tr>
+    <tr><td>CC A, CC B</td><td>Two controllers of your choice, learned on the MOD page (<a href="matrix.html#midi-learn">MIDI LEARN</a>); 74 and 71 to start.</td></tr>
+    <tr><td>Sustain pedal (CC 64)</td><td>Holds notes after their keys are let go, on every engine.</td></tr>
+    <tr><td>CC 32</td><td>Articulations for the Strings and Percussion engines (<a href="#keyswitches">below</a>).</td></tr>
+    <tr><td>All Notes Off</td><td>Ends every note (and a Granular Drone).</td></tr>
+  </tbody>
+</table>
+<p>Tesseract's MIDI output carries only the auto-sampler's notes (<a href="auto-sampler.html">Auto-Sampling and One-Shot Instruments</a>). Nothing you play into it is passed on.</p>
+
+<h3 id="pedals">Pedals and Engines</h3>
+<p>Some engines read pedals more closely than holding notes:</p>
+<ul>
+  <li><strong>Piano</strong>: the sustain pedal (CC 64) is continuous, so half-pedalling lifts the dampers partly; with the dampers lifted the other strings ring in sympathy. CC 66 is the sostenuto, which holds the dampers lifted at the moment it goes down. CC 67 is una corda: the hammer misses a string and meets the others with softer felt. See <a href="piano.html">Piano</a>.</li>
+  <li><strong>Harp &amp; Dulcimer</strong>: the sustain pedal holds off the hand's damping, and lifts the cimbalom's damper bar (<a href="harp.html">Harp &amp; Dulcimer</a>).</li>
+  <li><strong>Free Reeds</strong>: with the EDIT page's Pedal Turns, the sustain pedal turns the bellows: down pulls, up pushes (<a href="free-reeds.html">Free Reeds</a>).</li>
+</ul>
+
+<h2 id="expression">Expression</h2>
+<p>Wind, brass and bowed engines need a continuous control while a note is held: the breath, the lips' push or the bow. Each layer's <strong>Expression</strong> menu, in the PLAY page's MPE card, chooses what it follows:</p>
+<dl class="params">
+  <dt>Velocity</dt><dd>The note's velocity, held for the note.</dd>
+  <dt>Mod Wheel</dt><dd>The mod wheel.</dd>
+  <dt>Aftertouch</dt><dd>Each note's own pressure with MPE or polyphonic aftertouch, else the channel's.</dd>
+  <dt>CC A</dt><dd>The learnable controller CC A: a breath controller or an expression pedal.</dd>
+  <dt>Slide</dt><dd>Each note's CC 74.</dd>
+  <dt>Dynamics</dt><dd>The dynamics an Ensemble part gives the layer (<a href="ensemble-player.html">The Ensemble Player</a>).</dd>
+</dl>
+<p>Engines that don't use a continuous control ignore the menu. See <a href="woodwinds.html">Woodwinds</a>, <a href="brass.html">Brass</a>, <a href="strings.html">Strings and Physical String</a> and <a href="free-reeds.html">Free Reeds</a>.</p>
+
+<h2 id="mpe">MPE</h2>
+<p>MPE (MIDI Polyphonic Expression) sends each note on a channel of its own, so each can bend, press and slide by itself. Tesseract plays the lower zone: channel 1 carries what applies to the whole instrument, channels 2 to 16 a note each.</p>
+<dl class="params">
+  <dt>MPE cube</dt><dd>In the PLAY page's MPE card title: MPE on or off. Off by default. Tesseract does not switch it on from the controller's configuration messages: switch it on by hand when you play an MPE controller.</dd>
+  <dt>Note Bend</dt><dd>Each note's own pitch-bend range: the bend on a note's channel moves that note alone. <span class="range">1–96 st, default 48</span></dd>
+  <dt>Bend</dt><dd>The pitch wheel's range on channel 1, bending every note (the same setting as on the GLOBAL page). <span class="range">0–24 st</span></dd>
+</dl>
+<p>With MPE on, a note's channel pitch bend, channel pressure and CC 74 are that note's own. They reach the sound three ways:</p>
+<ul>
+  <li><strong>Note Bend</strong> moves the note's pitch directly, and is a matrix source.</li>
+  <li><strong>Pressure</strong> and <strong>Slide</strong> are matrix sources per note: route them to a layer's Level, Cutoff, Position or anything else (<a href="matrix.html">The Matrix</a>).</li>
+  <li>A layer's <strong>Expression</strong> set to Aftertouch or Slide drives a wind, brass or bowed engine from them.</li>
+</ul>
+<p>Notes made by the PLAY page's players keep their key's channel, so an arpeggio's steps bend and swell with the finger holding the key. The factory presets MPE Clarinet and MPE Cello are set up for MPE.</p>
+
+<h2 id="keyswitches">Keyswitches</h2>
+<p>Two engines change articulation from MIDI while playing: the Strings engine between bowed and plucked, the Percussion engine between strokes. Their keyswitches lie below every instrument's range. A keyswitch sounds nothing; it is taken out of the notes only while a layer plays that engine, so other patches can use those keys as notes.</p>
+<p>Names for the keyswitch notes depend on where your host puts middle C. Tesseract names MIDI note 60 C3; many hosts name it C4. The table gives both, and the MIDI note number, which never changes.</p>
+<table>
+  <thead><tr><th>MIDI note</th><th>Middle C = C3</th><th>Middle C = C4</th><th>Engine</th><th>Articulation</th><th>CC 32 value</th></tr></thead>
+  <tbody>
+    <tr><td>12</td><td>C-1</td><td>C0</td><td>Strings</td><td>Arco (bowed)</td><td>any other value</td></tr>
+    <tr><td>13</td><td>C#-1</td><td>C#0</td><td>Strings</td><td>Pizzicato</td><td>56–59</td></tr>
+    <tr><td>14</td><td>D-1</td><td>D0</td><td>Percussion</td><td>Hit</td><td>100</td></tr>
+    <tr><td>15</td><td>D#-1</td><td>D#0</td><td>Percussion</td><td>Roll</td><td>101</td></tr>
+    <tr><td>16</td><td>E-1</td><td>E0</td><td>Percussion</td><td>Damped</td><td>102</td></tr>
+    <tr><td>17</td><td>F-1</td><td>F0</td><td>Percussion</td><td>Rimshot</td><td>103</td></tr>
+    <tr><td>18</td><td>F#-1</td><td>F#0</td><td>Percussion</td><td>Flam</td><td>104</td></tr>
+    <tr><td>19</td><td>G-1</td><td>G0</td><td>Percussion</td><td>Snares Off</td><td>105</td></tr>
+  </tbody>
+</table>
+<ul>
+  <li>A keyswitch is turned into a CC 32 message at its place in time, so it acts exactly where it was played, through the PLAY page's note effects too. You can send CC 32 yourself instead of the keys: for the Strings, 56 to 59 mean pizzicato and any other value arco; for Percussion, 100 to 105 as listed. A Percussion value leaves the Strings' articulation as it is.</li>
+  <li>A keyswitch switches every layer playing that engine.</li>
+  <li>It holds until the layer's own Articulation menu changes (by hand, a preset or automation), which then takes over again. The menu shows its own setting, not the one MIDI chose.</li>
+  <li>A Percussion keyswitch changes a roll already under way.</li>
+</ul>
+<p>The sample map's groups can have keyswitches of their own, for sampled instruments with several articulations (<a href="sample-map.html#group-fields">The GROUP Fields</a>).</p>
+
+<h2 id="song-key">The Song's Key</h2>
+<p>A host that tells its plugins the song's key and scale (Talos does) passes it on to Tesseract, for the parts that follow the song, such as Granular's Song Scale pitch steps (<a href="granular.html#spread">SPREAD</a>). In other hosts, Song Scale allows every note.</p>

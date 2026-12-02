@@ -1,0 +1,458 @@
+<p class="lead">Objects models things that are bowed, rubbed or struck rather than built as instruments: a glass harmonica, a wine glass, a singing bowl, a vibraphone bar, a cymbal and a tam-tam under the bow, a waterphone and a musical saw. This page covers what the engine computes, its controls, its EDIT page and its starting points, then each object in a section of its own.</p>
+
+<h2 id="what-it-is">What It Is</h2>
+<p>A bow, a wet finger or a stick rubs the object, and friction makes it sing: the contact sticks and slips at the object's own frequency, as a bow does on a string. The object is a body of modes (a glass's or bowl's rim, a bar, a plate, a rod) and the friction finds the mode where it is played. Pressed too hard or played elsewhere, it can choke, flatten or jump to an upper mode and squeal, as the real objects do. A mallet can also strike the object as each note starts.</p>
+<p>Round objects beat: a glass or bowl has pairs of modes slightly apart, and a finger going round the rim turns them, so the tone swells and beats at fixed microphones. Cymbals and tam-tams bloom as they are bowed harder, energy passing from mode to mode into a shimmer.</p>
+<p>The object rings on after the bow lifts and stops by itself: every starting point and factory preset switches the layer's amp envelope off. Choose Objects from the <strong>Physical</strong> group of the engine menu (see <a href="physical-models.html#engine-menu">Physical Models and EDIT Pages</a>), then the object from the <strong>OBJECT</strong> menu.</p>
+<figure><img src="images/objects-edit.jpg" alt="The Objects EDIT page: a singing bowl with its mallet rubbing the rim, three bowls in a row below; the BODY section's knobs"><figcaption>The OBJECTS page for Singing Bowls: THE OBJECT (the bowl, the mallet round its rim, the three objects Unison plays) and the BODY section.</figcaption></figure>
+
+<h2 id="controls">Its Controls</h2>
+<p>The <strong>OBJECT</strong> menu and the <strong>EXPRESSION</strong> menu sit in the ENGINE card's title row, with <strong>EDIT</strong> at its right end.</p>
+<dl class="params">
+  <dt>OBJECT</dt><dd>What is played. See <a href="#instruments">Its Instruments</a>.</dd>
+  <dt>POSITION</dt><dd>Where the bow, finger or stick meets the object: a glass's or bowl's rim down its wall, a bar's end towards its middle, a plate's edge inwards, a rod's tip down. Each place wakes its own modes; a squeal is another mode. The layer's Position. <span class="range">0–100 %</span></dd>
+  <dt>PRESSURE</dt><dd>How hard the bow or finger presses. At 0 it is off the object and only Strike sounds; too much and it chokes, flattens or jumps to an upper mode. The layer's Shape. <span class="range">0–100 %</span></dd>
+  <dt>SPEED</dt><dd>How fast the bow or finger moves: louder, and round a rim faster, so the beating quickens. <span class="range">0–100 %, 50 % as built</span></dd>
+  <dt>OCT, SEMI, FINE</dt><dd>The layer's tuning. See <a href="oscillator.html">The ENGINE Card</a>.</dd>
+  <dt>DAMPING</dt><dd>The material's losses: 50 % is as built; down, it rings longer; up, shorter and duller. <span class="range">0–100 %, 50 % as built</span></dd>
+  <dt>STRIKE</dt><dd>A mallet's blow as each note starts (0: none). With PRESSURE at 0, the object is only struck. <span class="range">0–100 %, 0 as built</span></dd>
+  <dt>GLIDE</dt><dd>The saw's slur, with Voices at 1 on the GLOBAL page (legato).</dd>
+  <dt>EXPRESSION</dt><dd>What sets the playing's strength while a note is held: Velocity, Mod Wheel, Aftertouch, CC A, Slide or Dynamics. It scales the bow's speed and force together. See <a href="mpe.html#expression">MIDI, MPE and Keyswitches</a>.</dd>
+  <dt>PLAYERS, TUNING, SEATING</dt><dd>A set of objects on each note: see <a href="#sets">Sets of Objects</a>.</dd>
+</dl>
+
+<h3 id="playing">Playing It</h3>
+<ul>
+  <li><strong>Velocity</strong> sets how strongly the stroke starts. A soft note's stroke takes longer to come up to speed (Stroke on the EDIT page).</li>
+  <li>For swells, set <strong>EXPRESSION</strong> to the Mod Wheel, Aftertouch or a breath controller on CC A and ride it while the note is held.</li>
+  <li><strong>Key up</strong> lifts the bow (over the EDIT page's Lift); the object rings on and dies by itself.</li>
+  <li>POSITION and PRESSURE are matrix destinations: a slow LFO on POSITION moves the bow over the object and wakes other modes. See <a href="matrix.html">The Matrix and Right-Click Routing</a>.</li>
+  <li>Mode selection is delicate, as on the real objects. If a note squeals or jumps up, lower PRESSURE or move POSITION back towards the starting point's. Very low pressure barely sounds at all.</li>
+</ul>
+
+<h3 id="sets">Sets of Objects</h3>
+<p><strong>PLAYERS</strong> sets how many objects sound each note: 1 is one, up to 6 (a set of glasses or bowls). Each has its own tuning, entry (within 0.3 s at full Looseness) and seat; they stay where they are tuned and do not drift. <strong>TUNING</strong> sets how far apart they are tuned and <strong>SEATING</strong> how wide they sit. Every object in a set is its own model, so a set costs more processing than one.</p>
+
+<h2 id="edit-page">Its EDIT Page</h2>
+<p><strong>EDIT</strong> opens the OBJECTS page (the frame: <a href="physical-models.html#edit-page">Physical Models and EDIT Pages</a>). THE OBJECT shows it: the glass harmonica's bowls on their spindle, a goblet, a bowl on its cushion, a bar, a cymbal on its stand, a tam-tam in its frame, the waterphone's rods round its bowl of water, the saw's curve; the bow or finger where Position puts it, tilted by Pressure; a mallet; two microphones; and the set of objects. While it sounds, the object glows and a rubbed rim's contact goes round. Values marked × multiply the object's own.</p>
+
+<h3 id="body">BODY</h3>
+<dl class="params">
+  <dt>Damping</dt><dd>The layer page's DAMPING.</dd>
+  <dt>Ring</dt><dd>How long its modes ring (the material's losses and its mounting). <span class="range">0.25–4.00 ×</span></dd>
+  <dt>High Damping</dt><dd>How much faster its upper modes die than its principal (more: purer, darker). <span class="range">0.25–3.00 ×</span></dd>
+  <dt>Split</dt><dd>How far each pair of a round object's modes stands apart: its imperfection, the beating. <span class="range">0–4.00 ×</span></dd>
+  <dt>Scatter</dt><dd>How far its upper modes sit from the ideal (a hand-hammered plate's, a hand-blown glass's). <span class="range">0–4.00 ×</span></dd>
+</dl>
+
+<h3 id="exciter">EXCITER</h3>
+<dl class="params">
+  <dt>Position, Pressure, Speed, Vibrato, Rate, Glide</dt><dd>The layer's Position, Pressure and Speed, and the saw's vibrato (its depth and speed: the player's leg shaking the blade) and slur.</dd>
+  <dt>Grip</dt><dd>The friction's peak while the finger, stick or hair sticks (wet fingers grip more). <span class="range">0.50–1.50 ×</span></dd>
+  <dt>Slide</dt><dd>The friction left while it slips (lower: a cleaner, purer tone). <span class="range">0.30–2.00 ×</span></dd>
+  <dt>Slip Curve</dt><dd>How quickly the friction falls as it slips. <span class="range">0.25–4.00 ×</span></dd>
+  <dt>Grit</dt><dd>The rosin's or skin's noise riding on each slip. <span class="range">0–100 %, 30 % as built</span></dd>
+  <dt>Contact</dt><dd>How wide the finger, stick or hair is on the object (wider: its upper modes less). <span class="range">0.25–4.00 ×</span></dd>
+  <dt>Stiffness</dt><dd>How stiff the contact is, soft flesh to rosined hair: stiffer reaches the upper modes and squeals sooner. <span class="range">0.25–4.00 ×</span></dd>
+  <dt>Stroke</dt><dd>How long the bow or finger takes to come up to speed and force (a soft note: half again). <span class="range">0.02–4.00 s, 0.60 s as built</span></dd>
+  <dt>Lift</dt><dd>How long it takes to lift away at key up; the object rings on after. <span class="range">0.02–3.00 s, 0.40 s as built</span></dd>
+  <dt>Rub Rate</dt><dd>How fast a finger or stick goes round a rim; the beating's pace follows it. <span class="range">0.25–4.00 ×</span></dd>
+</dl>
+
+<h3 id="mallet">MALLET</h3>
+<dl class="params">
+  <dt>Strike</dt><dd>The layer page's STRIKE.</dd>
+  <dt>Mallet</dt><dd>How long the mallet touches as it strikes (longer: softer, rounder). <span class="range">0.25–4.00 ×</span></dd>
+</dl>
+
+<h3 id="shimmer">SHIMMER</h3>
+<dl class="params">
+  <dt>Coupling</dt><dd>How strongly a cymbal's or tam-tam's modes trade energy: the shimmer blooming as it is bowed harder. <span class="range">0–3.00 ×</span></dd>
+  <dt>Stretch</dt><dd>How much a plate stiffens as it swings: its pitch rising, its shimmer held in bounds. <span class="range">0–3.00 ×</span></dd>
+</dl>
+
+<h3 id="water">WATER</h3>
+<dl class="params">
+  <dt>Water</dt><dd>How much water is in the waterphone's bowl (more: its modes lower, duller). <span class="range">0–100 %, 40 % as built</span></dd>
+  <dt>Slosh</dt><dd>How much the player tilts it, the water sloshing and its modes gliding. <span class="range">0–100 %, 30 % as built</span></dd>
+  <dt>Mount</dt><dd>How much of a rod's motion the bowl takes at its rim. <span class="range">0–3.00 ×</span></dd>
+</dl>
+
+<h3 id="mics">MICS</h3>
+<dl class="params">
+  <dt>Mic Spread</dt><dd>How far round the object the right microphone stands from the left (0: one microphone). Wider makes a rubbed rim's swell move between the speakers. <span class="range">0–3.14 rad, 1.00 as built</span></dd>
+</dl>
+
+<h3 id="ensemble-card">ENSEMBLE</h3>
+<p>Players, Intonation and Seating, with Looseness (15 % here), Vibrato Sync, Variation and the Seating layout: see <a href="physical-models.html#ensemble-card">Physical Models and EDIT Pages</a>.</p>
+
+<h3 id="curves">ACROSS THE KEYS and SNAPSHOTS</h3>
+<p>Curves (see <a href="physical-models.html#across-the-keys">ACROSS THE KEYS</a>): <strong>LEVEL</strong>, each note's loudness (−12 to +12 dB); <strong>RING</strong>, how long each note rings, each glass, bar or rod its own (−2 to +2 oct); <strong>TUNE</strong>, each note a little sharp or flat, as a glass tuned by grinding (−30 to +30 ct).</p>
+<dl class="params">
+  <dt>As Built</dt><dd>The object as built.</dd>
+  <dt>Wet Fingers</dt><dd>More grip, little grit, a soft, wide contact.</dd>
+  <dt>Rosined Bow</dt><dd>More grip and grit, a stiff, narrow contact.</dd>
+  <dt>Long Ring</dt><dd>Twice the ring, less high damping, a slower lift.</dd>
+  <dt>Wild Shimmer</dt><dd>Strong coupling and stretch, scattered modes.</dd>
+  <dt>Stormy Water</dt><dd>More water, sloshing hard.</dd>
+</dl>
+
+<h2 id="how-it-differs">How It Differs</h2>
+<p>Objects is the engine for sustained, bowed and rubbed sounds of glass and metal. Struck bars and tubes are better in <a href="mallets.html">Mallets</a>, and struck cymbals, gongs and the tam-tam in <a href="percussion.html">Percussion</a>, whose tam-tam is the struck one; bowed strings are <a href="strings.html">Strings</a>. Choose Objects when a sound should swell, beat, shimmer or squeal under the bow.</p>
+
+<h2 id="instruments">Its Instruments</h2>
+<p>The <strong>OBJECT</strong> menu, each with a section of its own below:</p>
+<table>
+  <thead><tr><th>Object</th><th>How it is played</th><th>Pitch</th></tr></thead>
+  <tbody>
+    <tr><td><a href="#objects-glass-harmonica">Glass Harmonica</a></td><td>Nested glass bowls on a spindle, rubbed round the rim by a wet finger.</td><td>The key</td></tr>
+    <tr><td><a href="#objects-wine-glass">Wine Glass</a></td><td>A goblet rubbed round its rim.</td><td>The key</td></tr>
+    <tr><td><a href="#objects-singing-bowl">Singing Bowl</a></td><td>A metal bowl rubbed round its rim by a stick, or struck.</td><td>The key</td></tr>
+    <tr><td><a href="#objects-bowed-vibraphone">Bowed Vibraphone</a></td><td>A vibraphone bar bowed at its end.</td><td>The key</td></tr>
+    <tr><td><a href="#objects-bowed-cymbal">Bowed Cymbal</a></td><td>A cymbal bowed at its edge.</td><td>The key sets its size round middle C</td></tr>
+    <tr><td><a href="#objects-bowed-tam-tam">Bowed Tam-tam</a></td><td>A tam-tam bowed at its edge.</td><td>The key sets its size round middle C</td></tr>
+    <tr><td><a href="#objects-waterphone">Waterphone</a></td><td>Rods round a bowl of water, bowed; the water sloshes as the player tilts it.</td><td>The key (the bowl keeps its own)</td></tr>
+    <tr><td><a href="#objects-musical-saw">Musical Saw</a></td><td>A bent saw blade bowed on its edge, the player's leg shaking it for vibrato.</td><td>The key (not the lowest keys)</td></tr>
+  </tbody>
+</table>
+
+<h2 id="objects-glass-harmonica">Glass Harmonica</h2>
+<p>The Glass Harmonica is the Objects engine's nested glass bowls on a spindle, rubbed round the rim by wet fingers: a pure, ethereal tone that swells and beats.html">Objects</a> page.</p>
+
+<h3 id="objects-glass-harmonica-what-it-is">What It Is</h3>
+<p>The glass harmonica (or armonica) was invented in the 1760s: glass bowls of graded sizes nested on a horizontal spindle turned by a treadle, played by wet fingertips touching the turning rims. Its tone is nearly a pure sine, soft and floating; Mozart and Beethoven wrote for it.</p>
+<p>Tesseract models one bowl a note, tuned to the key. Its modes are a glass shell's, the upper ones about 2.35, 4.2 and 6.5 times the principal, and each comes as a pair very slightly apart, so the tone beats gently as the finger goes round. The finger is wet: it grips hard and slips cleanly, with a soft, wide contact, and it goes round the rim faster than on a wine glass. The principal rings about 3 s as built, shorter on higher notes.</p>
+<p>The EDIT page is pictured under <a href="#what-it-is">What It Is</a> above.</p>
+
+<h3 id="objects-glass-harmonica-controls">Its Controls</h3>
+<dl class="params">
+  <dt>POSITION</dt><dd>Where the finger sits down the bowl's wall from the rim. The starting point's 25 % speaks the principal.</dd>
+  <dt>PRESSURE</dt><dd>The finger's weight. Between about 25 % and 60 % the bowl speaks its principal; lower barely sounds.</dd>
+  <dt>SPEED</dt><dd>Louder, and the finger round the rim faster, so the beating quickens.</dd>
+  <dt>STRIKE</dt><dd>A light tap on the rim as each note starts.</dd>
+</dl>
+<p>GLIDE and the EDIT page's Vibrato and Rate do nothing on it, and neither does the WATER section or SHIMMER.</p>
+
+<h3 id="objects-glass-harmonica-edit-page">Its EDIT Page</h3>
+<ul>
+  <li><strong>Split</strong> sets how far each pair of modes stands apart: up, a faster, deeper beat.</li>
+  <li><strong>Rub Rate</strong> sets how fast the finger goes round, and with it the beating's pace.</li>
+  <li><strong>Lift</strong> sets how long the finger takes to leave the rim at key up; Glass Harmonica Dream uses 0.8 s.</li>
+  <li><strong>Mic Spread</strong> wider moves the swell between the speakers.</li>
+</ul>
+
+<h3 id="objects-glass-harmonica-how-it-differs">How It Differs</h3>
+<p>Against the <a href="#objects-wine-glass">Wine Glass</a> it is purer and steadier, its bowls nearly round, its finger quicker round the rim. Against the <a href="#objects-singing-bowl">Singing Bowl</a> it is lighter and higher, with a shorter ring. Choose it for floating, glassy melodies and soft pads.</p>
+
+<h3 id="objects-glass-harmonica-starting-points">Starting Points and Presets</h3>
+<ul>
+  <li>Starting point: <strong>Glass Harmonica</strong> (in the Rubbed category).</li>
+  <li>Factory preset: <strong>Glass Harmonica Dream</strong> (a slower lift, a reverb).</li>
+</ul>
+
+<h3 id="objects-glass-harmonica-tips">Tips</h3>
+<ul>
+  <li>Play it in the upper middle of the keyboard, where the real instrument's bowls are.</li>
+  <li>The Wet Fingers snapshot keeps the tone clean if grit creeps in.</li>
+  <li>A slow LFO on SPEED makes the beating breathe.</li>
+</ul>
+
+<h2 id="objects-wine-glass">Wine Glass</h2>
+<p>The Wine Glass is the Objects engine's goblet rubbed round its rim with a wet finger, or tapped: a singing glass that beats as the finger goes round, alone or in a set.html">Objects</a> page.</p>
+
+<h3 id="objects-wine-glass-what-it-is">What It Is</h3>
+<p>A wine glass sings when a wet finger is drawn round its rim: the finger sticks and slips, and the glass rings at its own pitch. Sets of glasses tuned with water or by grinding make the glass harp, a street and concert instrument.</p>
+<p>Tesseract models one goblet a note, tuned to the key. Its modes are a glass shell's, the upper ones about 2.32, 4.05, 6.3 and 9.0 times the principal. A hand-blown glass is less round than a glass harmonica's bowl, so its pairs of modes stand further apart and the beat as the finger goes round is clearer. The principal rings about 4 s as built, shorter on higher notes.</p>
+<p>The EDIT page is pictured under <a href="#what-it-is">What It Is</a> above.</p>
+
+<h3 id="objects-wine-glass-controls">Its Controls</h3>
+<dl class="params">
+  <dt>POSITION</dt><dd>Where the finger sits down the wall from the rim; 25 % in the starting points.</dd>
+  <dt>PRESSURE</dt><dd>The finger's weight; 40 % in the starting points. At 0 only STRIKE sounds: the glass tapped.</dd>
+  <dt>STRIKE</dt><dd>A tap on the glass as each note starts. Struck Glass uses 55 % with no pressure.</dd>
+  <dt>PLAYERS</dt><dd>A set of glasses on each note, each tuned a little apart: Wine Glass Set and Crystal Glasses use four.</dd>
+</dl>
+<p>GLIDE and the EDIT page's Vibrato and Rate do nothing on it, and neither does WATER or SHIMMER.</p>
+
+<h3 id="objects-wine-glass-edit-page">Its EDIT Page</h3>
+<ul>
+  <li><strong>Split</strong>: the glass's imperfection and so the beat.</li>
+  <li><strong>Scatter</strong>: how far its upper modes sit from the ideal, a hand-blown glass's.</li>
+  <li>The <strong>TUNE</strong> curve sets each glass a little sharp or flat, as glasses tuned by grinding are.</li>
+  <li><strong>Mallet</strong> in MALLET sets how hard the tap sounds when STRIKE is up.</li>
+</ul>
+
+<h3 id="objects-wine-glass-how-it-differs">How It Differs</h3>
+<p>Against the <a href="#objects-glass-harmonica">Glass Harmonica</a> it beats more and rings a little longer. Against the <a href="#objects-singing-bowl">Singing Bowl</a> it is higher and glassier, with a shorter ring. Choose it for a glass harp, for sets of singing glasses and for tapped glass.</p>
+
+<h3 id="objects-wine-glass-starting-points">Starting Points and Presets</h3>
+<ul>
+  <li>Starting points: <strong>Wine Glass</strong> and <strong>Wine Glass Set</strong> (four glasses), both Rubbed, and <strong>Struck Glass</strong>.</li>
+  <li>Factory preset: <strong>Crystal Glasses</strong> (four glasses, a reverb).</li>
+</ul>
+
+<h3 id="objects-wine-glass-tips">Tips</h3>
+<ul>
+  <li>A set of four with TUNING near 25 % and SEATING wide makes a shimmering glass harp chord.</li>
+  <li>Struck Glass with a little PRESSURE added keeps singing after the tap.</li>
+</ul>
+
+<h2 id="objects-singing-bowl">Singing Bowl</h2>
+<p>The Singing Bowl is the Objects engine's metal bowl rubbed round its rim by a stick, or struck: a long, warm ring that swells and beats slowly.html">Objects</a> page.</p>
+
+<h3 id="objects-singing-bowl-what-it-is">What It Is</h3>
+<p>A singing bowl is a standing bell: a metal bowl resting on a cushion, struck with a padded mallet or rubbed round its rim with a wooden stick until it sings. Its sound is a deep principal with clear upper tones, ringing for a long time and beating slowly as the bowl's imperfections turn under the stick.</p>
+<p>Tesseract models one bowl a note, tuned to the key. Its modes come from a measured bowl: the upper ones about 2.55, 4.70, 7.45 and 10.7 times the principal. The principal rings about 11 s as built and the next one about 5 s, shorter on higher notes. Its pairs of modes stand further apart than a glass's, so it beats slowly and deeply. The stick grips less than a wet finger, is wider on the rim and goes round more slowly.</p>
+<p>The EDIT page with Singing Bowls loaded is pictured under <a href="#what-it-is">What It Is</a> above.</p>
+
+<h3 id="objects-singing-bowl-controls">Its Controls</h3>
+<dl class="params">
+  <dt>POSITION</dt><dd>Where the stick meets the bowl's wall; 30 % in the starting points.</dd>
+  <dt>PRESSURE</dt><dd>How hard the stick presses; 0 leaves only STRIKE (Struck Bowl).</dd>
+  <dt>STRIKE</dt><dd>The mallet's blow as each note starts. Singing Bowl starts each note with a light strike (20 %) before the stick takes over; Struck Bowl uses 70 %.</dd>
+  <dt>DAMPING</dt><dd>Down from 50 %, the bowl rings even longer.</dd>
+</dl>
+<p>GLIDE and the EDIT page's Vibrato and Rate do nothing on it, and neither does WATER or SHIMMER.</p>
+
+<h3 id="objects-singing-bowl-edit-page">Its EDIT Page</h3>
+<ul>
+  <li><strong>Split</strong> and <strong>Rub Rate</strong> set the slow beat as the stick goes round.</li>
+  <li><strong>Lift</strong> sets how long the stick leaves at key up; Bowls Round and Singing Bowls use 1.5 s.</li>
+  <li><strong>Mallet</strong> sets the strike's softness: the bowl's mallet touches longer than a glass's tap.</li>
+  <li><strong>Ring</strong> and <strong>High Damping</strong> set how long it rings and how quickly the upper tones fade.</li>
+</ul>
+
+<h3 id="objects-singing-bowl-how-it-differs">How It Differs</h3>
+<p>Against the <a href="#objects-wine-glass">Wine Glass</a> and <a href="#objects-glass-harmonica">Glass Harmonica</a> it is lower, warmer and rings far longer, with a slower beat. Choose it for meditative drones, long rings and struck bell tones.</p>
+
+<h3 id="objects-singing-bowl-starting-points">Starting Points and Presets</h3>
+<ul>
+  <li>Starting points: <strong>Singing Bowl</strong> and <strong>Bowls Round</strong> (three bowls), both Rubbed, and <strong>Struck Bowl</strong>.</li>
+  <li>Factory preset: <strong>Singing Bowls</strong> (three bowls, a reverb).</li>
+</ul>
+
+<h3 id="objects-singing-bowl-tips">Tips</h3>
+<ul>
+  <li>Three bowls a few cents apart (PLAYERS 3) beat against each other as well as within each bowl.</li>
+  <li>For a struck bowl that keeps singing, raise PRESSURE a little from Struck Bowl.</li>
+  <li>Play low and hold: the bowl's long ring rewards slow chords.</li>
+</ul>
+
+<h2 id="objects-bowed-vibraphone">Bowed Vibraphone</h2>
+<p>The Bowed Vibraphone is the Objects engine's vibraphone bar bowed at its end: a pure, glassy sustain that rings on for many seconds after the bow lifts.html">Objects</a> page.</p>
+
+<h3 id="objects-bowed-vibraphone-what-it-is">What It Is</h3>
+<p>Percussionists bow the bars of a vibraphone with a double bass bow drawn up against the bar's end. The bar sings its fundamental almost alone, a pure tone with no mallet attack, and rings on long after the bow leaves. Composers use it for still, glowing sustained notes.</p>
+<p>Tesseract models one aluminium bar a note, tuned to the key, free at both ends as a bar on its cord is. Its modes come from a measured vibraphone bar: 1, 4.02 and 9.93 times the principal, the principal ringing about 14 s as built, the second about 2 s and the third a tenth of a second. The motor and its tremolo are not part of this object; that is the <a href="mallets.html">Mallets</a> engine's vibraphone.</p>
+<p>The EDIT page is pictured under <a href="#what-it-is">What It Is</a> above.</p>
+
+<h3 id="objects-bowed-vibraphone-controls">Its Controls</h3>
+<dl class="params">
+  <dt>POSITION</dt><dd>Where the bow meets the bar, from its end (0 %) towards its middle. From 0 to about 30 % the bar speaks its principal; at its middle it jumps to the second mode, about two octaves and a little higher.</dd>
+  <dt>PRESSURE</dt><dd>35 % in the starting point. Too much and the bar chokes or squeals.</dd>
+  <dt>STRIKE</dt><dd>A mallet's blow as each note starts: a struck and bowed bar.</dd>
+</dl>
+<p>GLIDE and the EDIT page's Vibrato and Rate do nothing on it, and neither does WATER or SHIMMER. Rub Rate and Split do nothing either: a bar is not round.</p>
+
+<h3 id="objects-bowed-vibraphone-edit-page">Its EDIT Page</h3>
+<ul>
+  <li><strong>Ring</strong> and the <strong>RING</strong> curve set how long each bar rings on.</li>
+  <li><strong>Stiffness</strong> and <strong>Contact</strong>: a stiffer, narrower bow reaches the upper modes and squeals sooner; the Rosined Bow snapshot does this.</li>
+  <li><strong>Stroke</strong> sets how slowly the bow comes up to speed: a slow stroke swells the note in.</li>
+</ul>
+
+<h3 id="objects-bowed-vibraphone-how-it-differs">How It Differs</h3>
+<p>Against the round objects (<a href="#objects-wine-glass">Wine Glass</a>, <a href="#objects-singing-bowl">Singing Bowl</a>) it does not beat: a bar has no pairs of modes. Against the <a href="#objects-waterphone">Waterphone</a>, whose rods are also bowed, it is pure and still. Choose it for glowing sustained notes and soft, bell-like pads.</p>
+
+<h3 id="objects-bowed-vibraphone-starting-points">Starting Points and Presets</h3>
+<ul>
+  <li>Starting point: <strong>Bowed Vibraphone</strong> (in the Bowed category; POSITION 10 %).</li>
+  <li>No factory preset uses it.</li>
+</ul>
+
+<h3 id="objects-bowed-vibraphone-tips">Tips</h3>
+<ul>
+  <li>Keep POSITION low; on the highest notes the bar can jump to its second mode even bowed at its end.</li>
+  <li>Add a little STRIKE for the sound of a bar struck and then bowed.</li>
+  <li>Long Ring and a reverb make each note a long glowing tail.</li>
+</ul>
+
+<h2 id="objects-bowed-cymbal">Bowed Cymbal</h2>
+<p>The Bowed Cymbal is the Objects engine's cymbal bowed at its edge: a high, piercing tone that blooms into shimmer and screams when pressed hard.html">Objects</a> page.</p>
+
+<h3 id="objects-bowed-cymbal-what-it-is">What It Is</h3>
+<p>A cymbal bowed at its edge with a double bass bow sings a high, eerie tone, often a single clear pitch at first, then opening into a mass of upper partials. It is a familiar sound in contemporary and film music.</p>
+<p>Tesseract models a domed cymbal plate: many pairs of modes spaced as a domed plate's are, scattered a little as a hand-hammered plate's are. Bowed harder, energy passes from mode to mode and the shimmer blooms, held in bounds as the plate stiffens with its swing. The cymbal is unpitched: the key sets its size, as built at middle C, larger below and smaller above. Its principal rings about 6 s as built.</p>
+<p>The EDIT page is pictured under <a href="#what-it-is">What It Is</a> above.</p>
+
+<h3 id="objects-bowed-cymbal-controls">Its Controls</h3>
+<dl class="params">
+  <dt>POSITION</dt><dd>From the edge inwards; the starting points bow near the edge (5–10 %).</dd>
+  <dt>PRESSURE</dt><dd>The bloom's strength: 45 % sings, 70 % screams (Cymbal Scream).</dd>
+  <dt>SPEED</dt><dd>Louder and brighter as it rises.</dd>
+  <dt>The keys</dt><dd>Lower keys make a larger, darker cymbal; higher keys a smaller, brighter one.</dd>
+</dl>
+<p>GLIDE, the EDIT page's Vibrato and Rate, Rub Rate and the WATER section do nothing on it.</p>
+
+<h3 id="objects-bowed-cymbal-edit-page">Its EDIT Page</h3>
+<ul>
+  <li><strong>Coupling</strong> and <strong>Stretch</strong> in SHIMMER set how strongly the modes trade energy and how the shimmer is held; the Wild Shimmer snapshot raises both and scatters the modes.</li>
+  <li><strong>Grit</strong> adds the rosin's noise; Cymbal Scream uses 60 %.</li>
+  <li><strong>Scatter</strong> sets how irregular the plate's modes are.</li>
+</ul>
+
+<h3 id="objects-bowed-cymbal-how-it-differs">How It Differs</h3>
+<p>Against the <a href="#objects-bowed-tam-tam">Bowed Tam-tam</a> it is higher, brighter and quicker to bloom, with a shorter ring. Choose it for high, tense sustains, screams and eerie tones.</p>
+
+<h3 id="objects-bowed-cymbal-starting-points">Starting Points and Presets</h3>
+<ul>
+  <li>Starting points: <strong>Bowed Cymbal</strong> and <strong>Cymbal Scream</strong> (in the Bowed category).</li>
+  <li>Factory preset: <strong>Tam-tam Bloom</strong>, where a bowed cymbal an octave up sits beside the tam-tam on a second layer.</li>
+</ul>
+
+<h3 id="objects-bowed-cymbal-tips">Tips</h3>
+<ul>
+  <li>Ride PRESSURE with the mod wheel (a matrix route) to bloom the shimmer within a note.</li>
+  <li>Plates cost the most processing of the objects; keep PLAYERS at 1.</li>
+  <li>For a struck cymbal, use the <a href="percussion.html">Percussion</a> engine.</li>
+</ul>
+
+<h2 id="objects-bowed-tam-tam">Bowed Tam-tam</h2>
+<p>The Bowed Tam-tam is the Objects engine's large flat gong bowed at its edge: a deep, slow bloom from a whisper to a roar.html">Objects</a> page.</p>
+
+<h3 id="objects-bowed-tam-tam-what-it-is">What It Is</h3>
+<p>A tam-tam is a large, flat bronze gong without a definite pitch. Bowed at its edge, it starts as a low hum and blooms, as energy spreads through its modes, into a roaring wash of high partials. It is a sound of film scores and orchestral climaxes.</p>
+<p>Tesseract models a flat plate: pairs of modes spaced as a flat plate's are, scattered as a hand-made gong's are, strongly coupled so that energy passes upwards as it is bowed harder, and held in bounds as the plate stiffens with its swing. The tam-tam is unpitched: the key sets its size, as built at middle C, larger below and smaller above. Its principal rings about 12 s as built.</p>
+<p>The EDIT page is pictured under <a href="#what-it-is">What It Is</a> above.</p>
+
+<h3 id="objects-bowed-tam-tam-controls">Its Controls</h3>
+<dl class="params">
+  <dt>PRESSURE</dt><dd>The bloom's strength: 30 % whispers (Tam-tam Whisper), 70 % blooms into a roar (Tam-tam Bloom).</dd>
+  <dt>SPEED</dt><dd>With PRESSURE, how much energy goes in.</dd>
+  <dt>POSITION</dt><dd>From the edge inwards; 10 % in the starting points.</dd>
+  <dt>The keys</dt><dd>Lower keys make a larger, deeper tam-tam.</dd>
+</dl>
+<p>GLIDE, the EDIT page's Vibrato and Rate, Rub Rate and the WATER section do nothing on it.</p>
+
+<h3 id="objects-bowed-tam-tam-edit-page">Its EDIT Page</h3>
+<ul>
+  <li><strong>Stroke</strong> sets how slowly the bow comes up to speed: Tam-tam Bloom uses 1.5 s, Tam-tam Whisper 2 s.</li>
+  <li><strong>Coupling</strong> and <strong>Stretch</strong> in SHIMMER: how far and how fast the bloom goes.</li>
+  <li><strong>Ring</strong> and <strong>High Damping</strong>: how long the wash rings on after the bow lifts.</li>
+</ul>
+
+<h3 id="objects-bowed-tam-tam-how-it-differs">How It Differs</h3>
+<p>Against the <a href="#objects-bowed-cymbal">Bowed Cymbal</a> it is deeper, slower to bloom and rings longer. Its bloom needs the bow: struck, it blooms only weakly, so for a struck tam-tam use the <a href="percussion.html">Percussion</a> engine. Choose it for swelling washes, rising tension and dark drones.</p>
+
+<h3 id="objects-bowed-tam-tam-starting-points">Starting Points and Presets</h3>
+<ul>
+  <li>Starting points: <strong>Tam-tam Bloom</strong> and <strong>Tam-tam Whisper</strong> (in the Bowed category).</li>
+  <li>Factory preset: <strong>Tam-tam Bloom</strong> (with a bowed cymbal an octave up beside it, a reverb).</li>
+</ul>
+
+<h3 id="objects-bowed-tam-tam-tips">Tips</h3>
+<ul>
+  <li>Route the mod wheel to PRESSURE and push it slowly for a bloom you control.</li>
+  <li>Hold one low note: a single tam-tam fills a lot of space.</li>
+  <li>Plates cost the most processing of the objects; keep PLAYERS at 1.</li>
+</ul>
+
+<h2 id="objects-waterphone">Waterphone</h2>
+<p>The Waterphone is the Objects engine's ring of rods round a bowl of water, bowed: eerie, gliding tones that bend as the water sloshes.html">Objects</a> page.</p>
+
+<h3 id="objects-waterphone-what-it-is">What It Is</h3>
+<p>A waterphone is a steel bowl with a neck, its rim ringed by bronze rods of different lengths, a little water inside. The rods are bowed or struck, and the bowl and the moving water colour and bend their sound as the player tilts the instrument. Its haunting, wavering tones are often heard in suspense and horror film scores.</p>
+<p>Tesseract models the bowed rod as a bar clamped at its root, tuned to the key, its upper modes far apart (about 6.3, 17.6 and 34.4 times the principal). The rod drives a bowl with its own fixed modes, which do not follow the key. The water in the bowl lowers the bowl's modes, and as the player tilts it the water sloshes and the modes glide. The rod's principal rings about 4 s as built.</p>
+<p>The EDIT page is pictured under <a href="#what-it-is">What It Is</a> above.</p>
+
+<h3 id="objects-waterphone-controls">Its Controls</h3>
+<dl class="params">
+  <dt>POSITION</dt><dd>Where the bow meets the rod, from its tip down; 25–30 % in the starting points.</dd>
+  <dt>PRESSURE</dt><dd>40 % in the starting point. Pressed hard at the tip, the rod can jump to an upper mode and squeal.</dd>
+  <dt>STRIKE</dt><dd>A blow on the rod as each note starts; Waterphone Storm adds a little.</dd>
+</dl>
+<p>GLIDE, the EDIT page's Vibrato and Rate, Rub Rate and SHIMMER do nothing on it.</p>
+
+<h3 id="objects-waterphone-edit-page">Its EDIT Page</h3>
+<ul>
+  <li><strong>Water</strong> sets how much water is in the bowl (40 % as built): more lowers and dulls the bowl's modes.</li>
+  <li><strong>Slosh</strong> sets how much the player tilts it: the water moving and the bowl's modes gliding. The Waterphone preset uses 60 %, Waterphone Storm 90 %; the Stormy Water snapshot does much the same.</li>
+  <li><strong>Mount</strong> sets how much of the rod's motion reaches the bowl: up, more of the bowl's gliding colour.</li>
+</ul>
+
+<h3 id="objects-waterphone-how-it-differs">How It Differs</h3>
+<p>It is the only object whose sound moves by itself: the water bends it even on a held note. Against the <a href="#objects-bowed-vibraphone">Bowed Vibraphone</a> it is restless and metallic where the bar is pure. Choose it for unease, suspense and textures that waver.</p>
+
+<h3 id="objects-waterphone-starting-points">Starting Points and Presets</h3>
+<ul>
+  <li>Starting points: <strong>Waterphone</strong> and <strong>Waterphone Storm</strong> (more water, sloshing hard, a light strike), in the Bowed category.</li>
+  <li>Factory preset: <strong>Waterphone</strong> (Slosh 60 %, a reverb).</li>
+</ul>
+
+<h3 id="objects-waterphone-tips">Tips</h3>
+<ul>
+  <li>Play clusters of nearby keys: each rod speaks over the same bowl.</li>
+  <li>Route a slow LFO to POSITION for squeals that come and go.</li>
+</ul>
+
+<h2 id="objects-musical-saw">Musical Saw</h2>
+<p>The Musical Saw is the Objects engine's bent saw blade bowed on its edge: a voice-like, singing tone that slides between notes, with a vibrato from the player's leg.html">Objects</a> page.</p>
+
+<h3 id="objects-musical-saw-what-it-is">What It Is</h3>
+<p>A musical saw is an ordinary hand saw held between the knees, its blade bent into an S and bowed on its smooth edge. Bending the blade further raises the pitch, and shaking the leg gives the vibrato. Its tone is close to a sine, often compared to a soprano voice or a theremin, and it slides from note to note.</p>
+<p>Tesseract models the blade as a strip whose S-bend traps a few modes, nearly evenly spaced (about 1.9 and 2.85 times the principal), the upper ones leaking out quickly. The principal rings about 3 s as built. It is the only object whose pitch bends as it is played: it has a vibrato and a slur. Like the real saw, it does not speak on the lowest keys.</p>
+<p>The EDIT page is pictured under <a href="#what-it-is">What It Is</a> above.</p>
+
+<h3 id="objects-musical-saw-controls">Its Controls</h3>
+<dl class="params">
+  <dt>GLIDE</dt><dd>The slide between notes, with Voices at 1 on the GLOBAL page (legato). 50 % in the starting point.</dd>
+  <dt>POSITION</dt><dd>Where the bow meets the blade; 50 % in the starting point.</dd>
+  <dt>PRESSURE</dt><dd>35–40 % in the starting point and preset.</dd>
+  <dt>STRIKE</dt><dd>A tap on the blade as each note starts.</dd>
+</dl>
+<p>Rub Rate, Split, SHIMMER and WATER do nothing on it.</p>
+
+<h3 id="objects-musical-saw-edit-page">Its EDIT Page</h3>
+<ul>
+  <li><strong>Vibrato</strong> and <strong>Rate</strong> in EXCITER: the depth and speed of the player's leg shaking the blade. The starting point uses Vibrato 45 % at 5 Hz.</li>
+  <li><strong>Glide</strong> in EXCITER is the front's GLIDE.</li>
+  <li><strong>Grit</strong>: the rosin on the bow; lower for a purer tone.</li>
+</ul>
+
+<h3 id="objects-musical-saw-how-it-differs">How It Differs</h3>
+<p>Every other object holds its pitch; the saw sings a melody, sliding and wavering as a voice does. Against the <a href="#objects-glass-harmonica">Glass Harmonica</a>, also nearly pure, it is warmer and moves. Choose it for eerie solo melodies and slides.</p>
+
+<h3 id="objects-musical-saw-starting-points">Starting Points and Presets</h3>
+<ul>
+  <li>Starting point: <strong>Musical Saw</strong> (in the Bowed category).</li>
+  <li>Factory preset: <strong>Musical Saw</strong> (one voice, legato, an octave up, a reverb).</li>
+</ul>
+
+<h3 id="objects-musical-saw-tips">Tips</h3>
+<ul>
+  <li>Set Voices to 1 on the GLOBAL page and play overlapping notes: the saw slides between them.</li>
+  <li>Play it in the middle and upper keys; an octave up, as the preset is, suits it.</li>
+  <li>A longer Stroke on the EDIT page swells each note in, as a slow bow does.</li>
+</ul>
+
+<h2 id="starting-points">Starting Points and Presets</h2>
+<h3 id="engine-menu">In the Engine Menu</h3>
+<p>The engine menu's <strong>Objects</strong> submenu starts with <strong>Objects (as set)</strong>, which chooses the engine and keeps its settings as they are, then lists its starting points under these headings:</p>
+<p>The Objects submenu of the engine menu's starting points. Each switches the amp envelope off.</p>
+<table>
+  <thead><tr><th>Category</th><th>Starting points</th></tr></thead>
+  <tbody>
+    <tr><td>Rubbed</td><td>Glass Harmonica, Wine Glass, Wine Glass Set (four glasses), Singing Bowl, Bowls Round (three bowls)</td></tr>
+    <tr><td>Struck</td><td>Struck Bowl, Struck Glass</td></tr>
+    <tr><td>Bowed</td><td>Bowed Vibraphone, Bowed Cymbal, Cymbal Scream, Tam-tam Bloom, Tam-tam Whisper, Waterphone, Waterphone Storm, Musical Saw</td></tr>
+  </tbody>
+</table>
+<p>The factory presets in the Objects category, each with a reverb on the layer's inserts: Glass Harmonica Dream, Singing Bowls (three bowls), Crystal Glasses (four glasses), Tam-tam Bloom (a cymbal an octave up beside it), Waterphone, and Musical Saw (one voice, legato, an octave up).</p>
+
+<h2 id="tips">Tips</h2>
+<ul>
+  <li>Start from a starting point and change PRESSURE and POSITION a little at a time: the objects speak their principal only in a window, as the real ones do.</li>
+  <li>Set PRESSURE to 0 and raise STRIKE to play a glass or bowl as a struck bell (Struck Bowl, Struck Glass).</li>
+  <li>Long Ring and a long Lift turn any object into a sustained bed; the amp envelope stays off.</li>
+  <li>Cymbals and tam-tams cost the most processing of the objects; use fewer PLAYERS on them.</li>
+</ul>

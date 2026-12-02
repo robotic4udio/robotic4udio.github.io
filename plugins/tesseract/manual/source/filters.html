@@ -1,0 +1,42 @@
+<p class="lead">Each layer has two filters in series, Filter 1 and Filter 2, each of any of more than forty types. A third, the global filter on the GLOBAL page, follows them on every layer.</p>
+
+<h2 id="the-filter-card">The FILTER Card</h2>
+<dl class="params">
+<dt>F1 cube, Filter 1 menu</dt><dd>Filter 1 on or off, and its type. Off, the sound passes it untouched. On by default, a Ladder LP 24 wide open.</dd>
+<dt>F2 cube, Filter 2 menu</dt><dd>Filter 2 on or off, and its type. It follows Filter 1. Off by default.</dd>
+<dt>Graph</dt><dd>The two filters' combined response on a frequency scale from 20 Hz to 20 kHz. A dot marks Filter 1's cutoff where the newest note has it, envelope and modulation included. A filter that is off is left out of the curve.</dd>
+<dt>CUTOFF</dt><dd>Filter 1's frequency. <span class="range">20 Hz – 20 kHz</span></dd>
+<dt>RESO</dt><dd>Filter 1's resonance: a peak at the cutoff. <span class="range">0–100 %</span></dd>
+<dt>ENV</dt><dd>How far the filter envelope moves Filter 1's cutoff, either way. <span class="range">−8 to +8 octaves</span></dd>
+<dt>KEY</dt><dd>How far Filter 1's cutoff follows the key played: at 100 % it rises an octave for each octave up the keyboard. <span class="range">0–100 %</span></dd>
+<dt>CUTOFF 2, RESO 2</dt><dd>Filter 2's frequency and resonance. Filter 2 has no envelope or key tracking of its own; modulate it from the matrix. <span class="range">20 Hz – 20 kHz; 0–100 %</span></dd>
+<dt>Morph knobs</dt><dd>Types that have a third control show a knob for it, named for what it does there (Mode, Vowel, Damp, Spread, Voice, Bar). Filter 2's has "2" after its name. <span class="range">0–100 %, 50 % to start</span></dd>
+</dl>
+<p>A filter switched off has its menu and knobs dimmed; they can still be set. On some types the knobs' names change too: a comb's Cutoff is its Pitch, a Vowel filter's is the Vowel.</p>
+
+<h2 id="types">The Types</h2>
+<p>The type menu lists the plain types first and the classic synthesizers' own filters in an <strong>Analog</strong> submenu.</p>
+<table><thead><tr><th>Type</th><th>What it is</th></tr></thead><tbody>
+<tr><td>Ladder LP 24, LP 12, HP 24, HP 12, BP 24, BP 12</td><td>A transistor-ladder filter in low-pass, high-pass and band-pass forms, 24 or 12 dB an octave. Warm; the bass thins as the resonance rises.</td></tr>
+<tr><td>SVF Morph, SVF Morph 24</td><td>A state-variable filter whose <strong>Mode</strong> blends low-pass (0) to band-pass (50 %) to high-pass (100 %). 12 or 24 dB an octave.</td></tr>
+<tr><td>SVF Notch, SVF Notch 24</td><td>A notch at the cutoff.</td></tr>
+<tr><td>Diode</td><td>A diode ladder filter.</td></tr>
+<tr><td>Scream</td><td>An aggressive two-pole filter that screams at high resonance.</td></tr>
+<tr><td>Soft Clip 24</td><td>A 24 dB low-pass that saturates softly inside.</td></tr>
+<tr><td>Formant</td><td>Vowel formants: <strong>Tone</strong> a gentle low-pass, <strong>Focus</strong> the formants' narrowness, <strong>Vowel</strong> morphs A, E, I, O, U.</td></tr>
+<tr><td>Vowel</td><td>Sung vowels' formants: <strong>Vowel</strong> sweeps U, O, A, E, I (A at 1 kHz), <strong>Sharp</strong> how sharp the formants are (50 % as sung), <strong>Voice</strong> whose vowels, bass (0) to child (100 %). Put an envelope or LFO on Vowel to make it talk.</td></tr>
+<tr><td>Formant Shift</td><td>A voice's formants moved together: <strong>Throat</strong> from a bigger, deeper voice to a smaller one (1 kHz as sung), <strong>Vowel</strong> U to I.</td></tr>
+<tr><td>Comb +, Comb −</td><td>A comb filter: <strong>Pitch</strong>, <strong>Feedback</strong> (positive metallic, negative hollow), <strong>Damp</strong>.</td></tr>
+<tr><td>Comb Tuned +, Comb Tuned −</td><td>A comb tuned to the note: with KEY at 100 % and Pitch at C4 (262 Hz) it rings at the note played. <strong>Decay</strong> 10 ms to 10 s (short: a flanged colour; long: a plucked string), <strong>Damp</strong> darkens it. Comb Tuned − rings odd harmonics only: hollow, reedy.</td></tr>
+<tr><td>Resonators</td><td>Eight tuned resonators on the note's partials: <strong>Pitch</strong> the first partial, <strong>Decay</strong> 20 ms to 12 s, <strong>Bar</strong> from a string's partials (0) to a struck bar's (100 %), bells between.</td></tr>
+<tr><td>Phaser</td><td>Six all-pass stages: <strong>Centre</strong>, <strong>Feedback</strong>, <strong>Spread</strong> of the notches.</td></tr>
+<tr><td>SID 6581, SID 8580</td><td>The two versions of a home computer sound chip's filter: <strong>Mode</strong> steps through LP, LP+BP, BP, BP+HP, HP; its resonance in 16 steps. The 6581 rises further and growls.</td></tr>
+</tbody></table>
+<h3 id="analog-types">The Analog Types</h3>
+<p>The filters of the Analog group's engines, available on any layer: Transistor Ladder, OTA 4-Pole, CEM 4-Pole, 4012 Ladder, 4072 Ladder, 2-Pole SVF Morph, 2-Pole SVF Band Pass, OTA 2-Pole LP and HP, OTA 4-Pole 12 dB, CEM 4-Pole 12 dB, Sallen-Key LP and HP, Diode Ladder, Acid Ladder, SSM 4-Pole, 4023 2-Pole, 4035 Ladder and 4075 Ladder. Each is the same circuit the engine it comes from plays, and most sing by themselves at full resonance; Drive overdrives them. Their tooltips describe each one, and the engines' pages say how they sound in context: <a href="analog-models.html">The Analog Models</a> lists them, each linked to its engine.</p>
+
+<h2 id="striking-a-filter">Striking a Filter from Another Layer</h2>
+<p>The tuned combs, the resonators and the vowels ring best when something short strikes them. Because a layer's amp envelope comes after its filters, the strike can come from another layer: set layer B to a short noise burst or pluck, set its <strong>OUT</strong> (X-MOD card) to <strong>A Filter</strong>, and give layer A a comb or resonators with a long amp envelope. The factory presets Comb Pluck and Resonator Bell are made this way. See <a href="cross-modulation.html#series-routing">Series Routing</a>.</p>
+
+<h2 id="filter-modulation">Modulation</h2>
+<p>Cutoff, Reso, Cutoff 2, Reso 2 and both Morph knobs are matrix destinations; right-click to route a source. Filter 1's cutoff also has the filter envelope (ENV) and key tracking (KEY) built in. See <a href="envelopes.html">Envelopes and the Low-Pass Gate</a> and <a href="matrix.html">The Matrix and Right-Click Routing</a>.</p>

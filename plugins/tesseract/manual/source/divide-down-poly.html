@@ -1,0 +1,88 @@
+<p class="modelled-on">Modelled on Moog Polymoog with Vako Orchestron's vox humana</p>
+<p class="modelled">Moog and Polymoog are trademarks of Moog Music Inc.; Vako and Orchestron of their respective owners. They are used only to identify the instruments studied; Robotic Audio is not affiliated with, sponsored or endorsed by any of them.</p>
+<p class="lead">Divide-Down Poly is a fully polyphonic divider instrument: two top-octave generators divided down to every key, a filter and envelopes for each key, three fixed resonators and a vox movement. This page lists its front panel and its EDIT page value by value.</p>
+
+<h2 id="what-it-is">What It Is</h2>
+<p>The main original is a 1970s keyboard that played every key at once by dividing a few high oscillators down, as organs did, yet gave each key its own filter and envelopes. Its fixed resonators and its vox humana setting, a choral sound also known from an optical-disc keyboard of the same years, gave it strings, organs and choirs from one circuit.</p>
+<p>Tesseract computes two top-octave generators divided down by flip-flops, so every key, octave and footage is locked to one count. Each key has its own filter, swept by its own envelope, and its own VCA envelope. Three fixed resonators follow, in parallel or in series. The vox movement sweeps both generators a third of a turn apart.</p>
+<p>The pitch is the key's: per-note bends (MPE, the matrix's Pitch) and glide don't reach the dividers, and the layer's fine tune and pitch bend move every key together. Its tuning is the dividers' own, a little off equal temperament. Each note is one voice: Unison would only double it. What the classic synths share is on <a href="analog-models.html">The Analog Models</a>.</p>
+<figure><img src="images/divide-edit.jpg" alt="Divide-Down Poly's EDIT page: the knob panel and keyboard, the path of dividers, VCF and VCA, resonators and vox; the GENERATORS section's two banks"><figcaption>Divide-Down Poly's page for Divided Strings Pad: THE PANEL and its path (DIVIDERS, VCF / VCA, RESONATORS, VOX), the GENERATORS section.</figcaption></figure>
+
+<h2 id="controls">Its Controls</h2>
+<dl class="params">
+<dt>FREQ</dt><dd>Brilliance: each key's filter, 20 Hz to 20 kHz (the layer's Position).</dd>
+<dt>RES</dt><dd>Emphasis: its peak (the layer's Shape).</dd>
+<dt>ENV</dt><dd>Contour: each key's filter envelope's depth. <span class="range">−100–100 %</span></dd>
+<dt>KEY</dt><dd>The filters following the keys. <span class="range">0–100 %, 67 % by default</span></dd>
+<dt>DRIVE</dt><dd>The banks' level into each key's filter, a quarter to four times.</dd>
+<dt>OCT, SEMI, FINE</dt><dd>OCT and SEMI move the key; FINE retunes every key together.</dd>
+<dt>Bank 1, Bank 2</dt><dd>The two generators' banks (their footage and wave on the EDIT page).</dd>
+<dt>Resonators</dt><dd>In parallel: from dry to the three resonators. In series: their peaks' depth.</dd>
+<dt>Beat</dt><dd>Bank 2's generator against bank 1's, up to 25 ct.</dd>
+<dt>Vox</dt><dd>The vox movement's depth.</dd>
+</dl>
+<p>There is no GLIDE and no Noise knob. Each key's filter and VCA envelopes are the model's own, set in KEYING on the EDIT page.</p>
+
+<h2 id="edit-page">Its EDIT Page</h2>
+<p>The frame is described on <a href="analog-models.html#edit-page">The Analog Models</a>. Divide-Down Poly has four sections.</p>
+<h3 id="edit-generators">GENERATORS</h3>
+<dl class="params">
+<dt>Bank 1 Footage, Bank 2 Footage</dt><dd>Which divider each key reads: 16' one division more, 8', 4' one less. <span class="range">8' by default</span></dd>
+<dt>Bank 1 Wave, Bank 2 Wave</dt><dd>Saw (the staircase), Pulse (taken from it by a comparator) or Both. <span class="range">bank 1 Saw, bank 2 Pulse by default</span></dd>
+<dt>Pulse Width</dt><dd>The pulses' width. <span class="range">6–50 %, 25 % by default</span></dd>
+<dt>PWM Rate</dt><dd>The LFO sweeping the width. <span class="range">0.05–10 Hz</span></dd>
+<dt>PWM Depth</dt><dd>How far it sweeps it. <span class="range">0–100 %</span></dd>
+<dt>Steps</dt><dd>How many dividers make each staircase: 4 gives 16 steps a cycle, as built; 1 a square. <span class="range">1–4</span></dd>
+</dl>
+<p>The section also holds Bank 1, Bank 2 and Beat.</p>
+<h3 id="edit-keying">KEYING</h3>
+<dl class="params">
+<dt>VCA Attack, VCA Decay, VCA Sustain, VCA Release</dt><dd>Each key's VCA envelope; the filter's envelope lets go with its release. <span class="range">attack 1 ms–4 s; decay 20 ms–8 s; sustain 0–100 %; release 5 ms–8 s</span></dd>
+<dt>VCF Attack, VCF Decay, VCF Sustain</dt><dd>Each key's filter envelope; Contour is its depth. <span class="range">attack 1 ms–4 s; decay 20 ms–8 s; sustain 0–100 %</span></dd>
+<dt>Velocity</dt><dd>How far the strike opens each key's VCA and filter: a soft strike darkens and quietens a key. <span class="range">0–100 %, 50 % by default</span></dd>
+<dt>Headroom</dt><dd>The key filters' signal scale: below 1 they overdrive sooner. <span class="range">0.5–2 x</span></dd>
+</dl>
+<p>The section also holds Brilliance, Emphasis, Contour, Key and Drive.</p>
+<h3 id="edit-resonators">RESONATORS</h3>
+<dl class="params">
+<dt>Mode</dt><dd><strong>Parallel</strong>: a resonant low-pass, a band-pass and a resonant high-pass summed. <strong>Series</strong>: three peaks in a chain.</dd>
+<dt>Low Freq, Low Q, Low Level</dt><dd>The low resonator. <span class="range">40 Hz–1 kHz; Q 0.5–20; −24 to +12 dB</span></dd>
+<dt>Mid Freq, Mid Q, Mid Level</dt><dd>The middle resonator. <span class="range">200 Hz–4 kHz; Q 0.5–20; −24 to +12 dB</span></dd>
+<dt>High Freq, High Q, High Level</dt><dd>The high resonator. <span class="range">800 Hz–12 kHz; Q 0.5–20; −24 to +12 dB</span></dd>
+</dl>
+<p>The section also holds Resonators.</p>
+<h3 id="edit-vox">VOX</h3>
+<dl class="params">
+<dt>Vox Rate</dt><dd>The LFO sweeping both generators' clocks, a third of a turn apart. <span class="range">0.1–12 Hz, 5.5 Hz by default</span></dd>
+<dt>Vox Depth</dt><dd>How far it sweeps them at full Vox. <span class="range">0–50 ct, 15 ct by default</span></dd>
+</dl>
+<p>The section also holds Vox.</p>
+<h3 id="edit-snapshots">Snapshots</h3>
+<p><strong>SNAPSHOTS</strong>: As Built, Vox Humana, Strings, Organ, Series Peaks, Square Dividers.</p>
+
+<h2 id="how-it-differs">How It Differs</h2>
+<p>Divide-Down Poly shares its dividers with <a href="string-ensemble.html">String Ensemble</a>, but gives every key its own filter and envelopes, so it plays plucks, keys and brass as well as sustained sections. Unlike the voltage-controlled models, every note is locked to one clock: no glide, no per-note bends, no drift. Choose it for choirs, divided strings, organs, vibes and funky keys played with many notes at once.</p>
+
+<h2 id="starting-points">Starting Points and Presets</h2>
+<h3 id="engine-menu">In the Engine Menu</h3>
+<p>The engine menu's <strong>Divide-Down Poly</strong> submenu starts with <strong>Divide-Down Poly (as set)</strong>, which chooses the engine and keeps its settings as they are, then lists its starting points under these headings:</p>
+<table>
+  <thead><tr><th>Category</th><th>Starting points</th></tr></thead>
+  <tbody>
+    <tr><td>Strings</td><td>Divided Strings</td></tr>
+    <tr><td>Pad</td><td>Vox Humana</td></tr>
+    <tr><td>Organ</td><td>Divided Organ</td></tr>
+    <tr><td>Brass</td><td>Divided Brass</td></tr>
+    <tr><td>Keys</td><td>Plucked Dividers, Funk Dividers</td></tr>
+    <tr><td>Bell</td><td>Divided Vibes</td></tr>
+    <tr><td>Pluck</td><td>Pizzicato Dividers</td></tr>
+  </tbody>
+</table>
+<p>Factory presets (category Analog): Vox Choir Pad, Divided Strings Pad, Resonant Brass Poly, Plucked Poly Keys, Divided Vibes. Their macros are Brilliance, Emphasis, Formant and Release.</p>
+
+<h2 id="tips">Tips</h2>
+<ul>
+<li>For the vox humana, use the Vox Humana snapshot: a slow vox with a raised mid resonator near 700 Hz.</li>
+<li>Steps 1 turns the staircases into squares, for a hollow, organ-like tone.</li>
+<li>Series mode with the levels raised gives pronounced formants; move Mid Freq for a different vowel.</li>
+</ul>

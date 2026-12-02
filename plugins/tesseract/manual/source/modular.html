@@ -1,0 +1,99 @@
+<p class="lead">The Modular engine plays a patch: modules in a rack, joined by cables, built from the same circuits as the analog models. Each layer has a patch of its own, with eight front knobs on the layer's page and every module's controls reachable from the matrix.</p>
+
+<h2 id="what-it-is">What It Is</h2>
+<p>A modular synthesizer is a rack of separate modules (oscillators, filters, envelopes, sequencers, effects) joined by patch cables, so the player builds the instrument as well as playing it. Tesseract's Modular is its own rack, not a copy of any system: its oscillators and filters are the classic synths' circuits, with modules for sequencing, logic, effects and Tal code beside them.</p>
+<p>Choose <strong>Analog › Modular</strong> from the layer's engine menu. The layer's display shows the patch: its name, its modules and cables, and a scope of the newest voice. The patch is saved with the preset; a preset without one starts from Init. The other analog engines are on <a href="analog-models.html">The Analog Models</a>.</p>
+<figure><img src="images/modular.jpg" alt="A Modular layer: the patch's name, module and cable count in the display, and its knobs Cutoff, Resonance, Decay, Contour, Echo and Length"><figcaption>Berlin Sequence on the SYNTH page: the patch summarised in the display, its knobs named by the patch, EDIT in the card's title.</figcaption></figure>
+
+<h2 id="controls">Its Controls</h2>
+<h3 id="knobs">The Eight Knobs</h3>
+<p>The layer's front panel shows eight knobs: the layer's Position and Shape and six more. A patch names them and gives each its targets: a knob sweeps one or more module controls between a low and a high point. Hover over a knob to read which controls it moves. The knobs are host parameters and matrix destinations (<strong>Layer A › Knobs</strong> in the matrix's menus while the layer plays Modular or Tal). <strong>OCT</strong>, <strong>SEMI</strong> and <strong>FINE</strong> tune the layer as for every engine.</p>
+<h3 id="module-controls">Module Controls on the Matrix</h3>
+<p>Every continuous control in the patch that no knob holds gets a slot of its own, up to 64, and appears in the matrix by the patch's names (for example <strong>A Modular vcf1 Cutoff</strong>). Routes, per-note modulation, macros and the morph cube reach them as they reach any engine's values. Empty slots are left out of the menus. See <a href="matrix.html">The Matrix and Right-Click Routing</a>.</p>
+
+<h2 id="edit-page">Its EDIT Page: the Patch</h2>
+<p>Press <strong>EDIT</strong> on the layer, or double-click its display, to open the patch page, titled <strong>MODULAR: LAYER A</strong> (or B, C, D). The rack fills the page; it is fitted to the view as the page opens.</p>
+<figure><img src="images/modular-patch.jpg" alt="The MODULAR page: modules in three rows joined by coloured cables, and the KNOBS card below"><figcaption>The MODULAR page for Berlin Sequence: clock, sequencer, oscillators, mixer, filter and envelope patched together; PATCHES, ADD, TAL, UNDO, REDO and KNOBS in the title.</figcaption></figure>
+<h3 id="patch-bar">The Bar</h3>
+<dl class="params">
+<dt>PATCHES</dt><dd>Start from a factory patch; the knobs go where it has them.</dd>
+<dt>ADD</dt><dd>Add a module, by category. You can also right-click an empty place in the rack.</dd>
+<dt>TAL</dt><dd>The patch as Tal code to read, copy or export: <strong>View as Tal (the front knobs as params)</strong> or <strong>View as Tal (every knob a param)</strong>. See <a href="#tal">The Patch as Tal</a>.</dd>
+<dt>UNDO, REDO</dt><dd>Take back the last change, or redo it (<kbd>Cmd</kbd>+<kbd>Z</kbd>, <kbd>Cmd</kbd>+<kbd>Shift</kbd>+<kbd>Z</kbd>). They are the plugin's own undo, so a patch edit sits in the same history as every other change (<a href="undo.html">Undo</a>).</dd>
+<dt>KNOBS</dt><dd>Fold the eight front knobs' row away, so the rack takes the height, or show it again.</dd>
+<dt>−, +</dt><dd>Zoom out and in.</dd>
+<dt>DONE</dt><dd>Back to the layer's page.</dd>
+</dl>
+<h3 id="rack">The Rack</h3>
+<p>Modules are panels of one height mounted on rails, each as wide as its controls need. Its knobs sit in a grid, its jacks along the bottom: inputs on the left, outputs on the right on a tinted plate. Each category has its own panel finish.</p>
+<ul>
+<li><strong>Move a module</strong>: drag its panel (not its knobs, menus or jacks). The others open a gap where it would land; let go and it takes it. Empty rails close up.</li>
+<li><strong>Set a control</strong>: drag its knob, or click it and type a value (each typed value is one undo step). A choice opens a menu when clicked; a switch toggles. A ring shows where the matrix is taking a control. Hover over a control for what it does.</li>
+<li><strong>Patch a cable</strong>: drag from an output jack to an input jack. Drag an input's plug away to move its newest cable to another input, or let go in empty space to unpatch it.</li>
+<li><strong>Cables</strong>: they hang with a slight dip, coloured, and glow while their source carries sound. Hover over a cable or a jack to bring its cables to the front. Right-click a cable to unpatch it or change its colour; right-click a jack for its cables, <strong>Unpatch all</strong> and colours.</li>
+<li><strong>Module menu</strong>: right-click a panel for <strong>Front knob</strong> (put any of its continuous controls on Knob 1-8, or <strong>Clear knob</strong>), <strong>Edit code...</strong> (a Tal Code module) and <strong>Remove</strong>.</li>
+</ul>
+<h3 id="signals">Signals and Cables</h3>
+<ul>
+<li>Every cable carries any signal. Audio runs about ±1. Pitch is in octaves from C4, one unit an octave. Gates are high past 0.5. Control signals run 0 to 1 or −1 to 1.</li>
+<li>Several cables into one input add up.</li>
+<li>An input left unpatched takes its normal value, or the voice's own where its help says so: a VCO's or filter's pitch input takes the key, an envelope's gate and a pluck's trigger take the note.</li>
+<li>A cable back to an earlier module makes a feedback loop. It is allowed: the loop runs a sample at a time, one cable a sample late.</li>
+</ul>
+<h3 id="voice-and-layer">Voice Modules and Layer Modules</h3>
+<p>Most modules play once for every note. The sequencing modules, the global LFO and the effects play once for the whole layer:</p>
+<ul>
+<li>Layer modules that feed the voices (a clock driving a sequencer driving a VCO's pitch, for example) run before the voices, and every voice reads them.</li>
+<li>Modules after <strong>Voices</strong> run on the layer's summed sound, ending at <strong>Layer Out</strong>: a spring reverb or tape echo on the whole layer goes there.</li>
+<li>A cable from a voice module into a layer module before the voices is refused, with a warning.</li>
+</ul>
+<p>The <strong>Keyboard</strong> module is each note's way in: Pitch, Gate, Velocity, Pressure, Slide, Trig (2 ms at each note) and Env (the layer's filter envelope). <strong>Out</strong> is each note's way out. A note ends once it has been silent for a quarter of a second after its key.</p>
+<h3 id="modules">The Modules</h3>
+<table>
+<thead><tr><th>Category</th><th>Modules</th></tr></thead>
+<tbody>
+<tr><td>In / Out</td><td>Keyboard, Out, Voices, Layer Out</td></tr>
+<tr><td>Sources</td><td>Ladder VCO, Poly VCO, Semi-Mod VCO, Dual VCO, Twin VCO, Acid VCO, Duo VCO, DCO, Wave Scanner, Divide-Down, Complex Oscillator, Chaos Pair, Noise</td></tr>
+<tr><td>Physical</td><td>String, Resonator</td></tr>
+<tr><td>Filters</td><td>Ladder Filter, OTA Filter, State Variable, OTA 2-Pole, Sallen-Key, Diode Ladder, Acid Ladder, SSM 4-Pole, Duo Filter, Resonators</td></tr>
+<tr><td>Amplifiers</td><td>Low Pass Gate, VCA, Ring Modulator</td></tr>
+<tr><td>Shapers</td><td>Wavefolder</td></tr>
+<tr><td>Envelopes</td><td>ADSR, AD Envelope, Function Generator</td></tr>
+<tr><td>Modulation</td><td>LFO, Global LFO, Sample &amp; Hold, Slew</td></tr>
+<tr><td>Sequencing</td><td>Clock, Clock Divider, Sequencer 8, Sequencer 16, Chance, Quantizer</td></tr>
+<tr><td>Utilities</td><td>Mixer, Attenuverter, Offset, Logic, Comparator</td></tr>
+<tr><td>Code</td><td>Tal Code, Tal Code (Layer)</td></tr>
+<tr><td>Effects</td><td>Spring Reverb, Tape Echo, BBD Chorus, BBD Delay, Speech Coder, Modal Resonator, Spectral Warp</td></tr>
+</tbody>
+</table>
+<ul>
+<li>The VCOs are the classic synths' oscillator cores (<a href="analog-models.html">The Analog Models</a>), with their drift and trims, hard sync, exponential and through-zero FM, and pulse-width modulation. The filters are the classic synths' filters, with cutoff, resonance, key tracking, envelope amount and drive.</li>
+<li><strong>Complex Oscillator</strong>: a modulator into a principal oscillator's FM and AM, then a wavefolder. <strong>Low Pass Gate</strong>: struck (pinged) by the note, or opened by a control signal when its CV input is patched.</li>
+<li><strong>Clock</strong> follows the song's tempo or runs free, with swing. <strong>Quantizer</strong> keeps pitches to the song's scale where the host gives one.</li>
+<li><strong>Tal Code</strong> runs a few lines of Tal inside the patch: four inputs, four outputs, and its first eight number params on knobs K1–K8. Double-click its title to edit the code; it compiles as you type and is taken once it compiles. See <a href="tal-engine.html">The Tal Engine</a>.</li>
+</ul>
+<p>Hover over any module's control for its own description.</p>
+<h3 id="tal">The Patch as Tal</h3>
+<p><strong>TAL</strong> shows the patch written as Tal code, read-only: every module as a Tal object, each knob as a param named as the knob. With <strong>every knob a param</strong>, each module's other continuous controls become params too. <strong>COPY</strong> puts the code on the clipboard and <strong>EXPORT</strong> saves it as a <code>.tal</code> file; opened in the Tal engine, the params are its knobs. Every module is also a Tal object of its own (<code>mod.vcf.ladder</code> and so on): see the <a href="tal-reference.html">Tal Reference</a>.</p>
+
+<h2 id="how-it-differs">How It Differs</h2>
+<p>The classic synths are fixed voices with a few switchable routings; Modular lets you wire the same oscillators and filters freely, mix circuits from different models in one voice, and add sequencers, logic and effects inside the patch. The <a href="tal-engine.html">Tal engine</a> writes a voice as code instead of cables; a patch can be exported to it. Choose Modular for sounds no single classic synth makes, for self-playing sequences, and for learning how a patch is built.</p>
+
+<h2 id="starting-points">Starting Points and Presets</h2>
+<p>The starting points are the factory patches (category Patches), each marked <strong>+ AMP ENV</strong>: they open the layer's amp envelope wide, so the patch shapes its own notes, and set the knobs where the patch has them. The factory patches: Init, West Coast Bongo, Complex Drone, Matrix Bleeps, Three VCO Bass, Three VCO Lead, Generative Garden, Berlin Sequence, Folded Drone, Plucked Resonator, Sync Lead, DCO Strings, Tal Code Shaper.</p>
+<h3 id="engine-menu">In the Engine Menu</h3>
+<p>The engine menu's <strong>Modular</strong> submenu starts with <strong>Modular (as set)</strong>, which chooses the engine and keeps its settings as they are, then lists its starting points under these headings:</p>
+<table>
+  <thead><tr><th>Category</th><th>Starting points</th></tr></thead>
+  <tbody>
+    <tr><td>Patches</td><td>Init, West Coast Bongo, Complex Drone, Matrix Bleeps, Three VCO Bass, Three VCO Lead, Generative Garden, Berlin Sequence, Folded Drone, Plucked Resonator, Sync Lead, DCO Strings, Tal Code Shaper</td></tr>
+  </tbody>
+</table>
+<p>The factory presets (category Modular) play them: Modular Bongos, Complex Drone Pad, Matrix Bleeps, Three VCO Bass, Three VCO Lead, Generative Garden, Berlin Sequence, Folded Drone, Plucked Resonator, Sync Lead, DCO Strings, Tal Code Shaper. Their macros 1-4 move the patch's first four knobs. Generative Garden and Berlin Sequence play from their own sequencers.</p>
+
+<h2 id="tips">Tips</h2>
+<ul>
+<li>Start from a factory patch with <strong>PATCHES</strong> and change one cable at a time; UNDO takes back any step.</li>
+<li>Right-click a module and choose <strong>Front knob</strong> to put the controls you play most on the layer's page and the host's automation.</li>
+<li>Put reverb or echo modules after <strong>Voices</strong> so they run once for the layer, not once a note.</li>
+</ul>

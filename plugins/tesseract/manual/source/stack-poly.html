@@ -1,0 +1,90 @@
+<p class="modelled-on">Modelled on Oberheim OB-X and OB-Xa</p>
+<p class="modelled">Oberheim, OB-X and OB-Xa are trademarks of their respective owners. They are used only to identify the instruments studied; Robotic Audio is not affiliated with, sponsored or endorsed by them.</p>
+<p class="lead">Stack Poly is a two-VCO polysynth with sync and cross-modulation, the filter envelope sweeping VCO 2, a two-pole or four-pole filter, and voices that each stray in their own way. This page lists its front panel and its EDIT page value by value.</p>
+
+<h2 id="what-it-is">What It Is</h2>
+<p>The originals are polysynths of the turn of the 1980s from a maker of stackable synth modules: two VCOs a voice, an earlier model with a two-pole filter and a later one with a four-pole. Their voices, each trimmed by hand and never quite alike, and their stacked unison gave a broad brass and a stacked, jumping lead.</p>
+<p>In Tesseract, VCO 2 can be synced to VCO 1 and cross-modulate it, and the filter envelope can sweep VCO 2's pitch. The filter is a 12 dB state-variable, or a four-pole at 24 dB or tapped at 12 dB. Every voice has its own trims: <strong>Slop</strong> sets how far each voice's tuning, cutoff and envelope times stray, fixed by the voice's place. For the stacked unison sound, raise the layer's <strong>UNISON</strong>: whole voices stack on one key, each with its own slop.</p>
+<p>The layer's filter envelope is the filter contour and the amp envelope the VCA. What every classic synth shares is on <a href="analog-models.html">The Analog Models</a>.</p>
+<figure><img src="images/stack-edit.jpg" alt="Stack Poly's EDIT page: the knob panel and keyboard, the path of two VCOs, sync and cross-mod, VCF, LFO and voices; the OSCILLATORS section"><figcaption>Stack Poly's page for Stacked Horns: THE PANEL and its path (VCO 1 / 2, SYNC / X-MOD, VCF, LFO, VOICES), the OSCILLATORS section.</figcaption></figure>
+
+<h2 id="controls">Its Controls</h2>
+<dl class="params">
+<dt>FREQ</dt><dd>The filter's cutoff, 20 Hz to 20 kHz (the layer's Position).</dd>
+<dt>RES</dt><dd>Its resonance (the layer's Shape).</dd>
+<dt>ENV</dt><dd>The filter envelope into the cutoff, up to six octaves either way. <span class="range">−100–100 %</span></dd>
+<dt>KEY</dt><dd>The filter following the keys. <span class="range">0–100 %, 67 % by default</span></dd>
+<dt>DRIVE</dt><dd>The mixer's level into the filter, a quarter to four times.</dd>
+<dt>GLIDE</dt><dd>The portamento, about 2 ms to 2 s.</dd>
+<dt>OCT, SEMI, FINE</dt><dd>The layer's tuning.</dd>
+<dt>VCO 1, VCO 2</dt><dd>The two VCOs' levels.</dd>
+<dt>Width</dt><dd>The pulses' width.</dd>
+<dt>Noise</dt><dd>The noise.</dd>
+<dt>Detune</dt><dd>VCO 2 against VCO 1.</dd>
+<dt>LFO</dt><dd>The LFO's vibrato.</dd>
+<dt>UNISON, DETUNE, SPREAD</dt><dd>Whole voices stacked on a key, each with its own slop, spread and panned.</dd>
+</dl>
+
+<h2 id="edit-page">Its EDIT Page</h2>
+<p>The frame is described on <a href="analog-models.html#edit-page">The Analog Models</a>. Stack Poly has five sections.</p>
+<h3 id="edit-oscillators">OSCILLATORS</h3>
+<dl class="params">
+<dt>VCO 1 Wave, VCO 2 Wave</dt><dd>Saw, Pulse, or Saw + Pulse.</dd>
+<dt>VCO 2 Tune</dt><dd>VCO 2 against VCO 1; Detune spreads it further. <span class="range">−12 to +12 st</span></dd>
+</dl>
+<p>The section also holds VCO 1, VCO 2 and Detune.</p>
+<h3 id="edit-modulation">MODULATION</h3>
+<dl class="params">
+<dt>Sync</dt><dd>VCO 2 synced to VCO 1. <span class="range">Off, On</span></dd>
+<dt>Cross Mod</dt><dd>VCO 2 into VCO 1's pitch. <span class="range">0–100 %</span></dd>
+<dt>Env VCO 2</dt><dd>The filter envelope into VCO 2's pitch: with Sync, the sync sweep. <span class="range">−24 to +24 st</span></dd>
+<dt>PWM</dt><dd>The LFO into the pulses' width. <span class="range">0–100 %</span></dd>
+</dl>
+<p>The section also holds Width.</p>
+<h3 id="edit-filter">FILTER</h3>
+<dl class="params">
+<dt>Filter</dt><dd><strong>2-Pole 12 dB</strong> (the earlier state-variable), <strong>4-Pole 24 dB</strong> or <strong>4-Pole 12 dB</strong> (the later four-pole, tapped). <span class="range">4-Pole 24 dB by default</span></dd>
+<dt>Headroom</dt><dd>The filter's signal scale: below 1 the mixer overdrives it sooner. <span class="range">0.5–2 x</span></dd>
+</dl>
+<p>The section also holds Cutoff, Resonance, Env and Drive.</p>
+<h3 id="edit-lfo">LFO</h3>
+<dl class="params">
+<dt>LFO Wave</dt><dd>Sine, Saw, Square, Random.</dd>
+<dt>LFO Rate</dt><dd>The LFO's rate. <span class="range">0.1–30 Hz, 5.5 Hz by default</span></dd>
+<dt>LFO VCF</dt><dd>The LFO into the cutoff. <span class="range">0–3 oct</span></dd>
+</dl>
+<p>The section also holds Vibrato (the front's LFO).</p>
+<h3 id="edit-voices">VOICES</h3>
+<dl class="params">
+<dt>Slop</dt><dd>Each voice's own trims: detune (±6 ct at 100 %), cutoff and envelope times. <span class="range">0–100 %, 50 % by default</span></dd>
+<dt>Drift</dt><dd>Each VCO's slow wander. <span class="range">0–20 ct, 3 ct by default</span></dd>
+<dt>Reset</dt><dd>The sawtooth core's reset time (<a href="analog-models.html#drift-and-slop">Drift, Temperature and Trims</a>). <span class="range">0–10 µs, 4 µs by default</span></dd>
+<dt>HF Trim</dt><dd>How much of the reset's flattening is made up. <span class="range">0–100 %, 85 % by default</span></dd>
+</dl>
+<p>The section also holds Glide.</p>
+<h3 id="edit-snapshots">Snapshots</h3>
+<p><strong>SNAPSHOTS</strong>: As Built, Early Two-Pole, Sync Sweep, Tight Trims, Loose Trims.</p>
+
+<h2 id="how-it-differs">How It Differs</h2>
+<p>Stack Poly is the classic synth for stacked unison and broad brass. Its two-pole choice is close to <a href="state-variable.html">State Variable</a>'s filter without the mode sweep; its four-pole is brighter than <a href="ladder-mono.html">Ladder Mono</a>'s ladder. <a href="twin-poly-8.html">Twin Poly 8</a> has a similar pair of VCOs with an LFO delay and a high-pass; <a href="poly-mod.html">Poly Mod</a>'s Vintage does what Slop does here.</p>
+
+<h2 id="starting-points">Starting Points and Presets</h2>
+<h3 id="engine-menu">In the Engine Menu</h3>
+<p>The engine menu's <strong>Stack Poly</strong> submenu starts with <strong>Stack Poly (as set)</strong>, which chooses the engine and keeps its settings as they are, then lists its starting points under these headings:</p>
+<table>
+  <thead><tr><th>Category</th><th>Starting points</th></tr></thead>
+  <tbody>
+    <tr><td>Brass</td><td>Stack Brass</td></tr>
+    <tr><td>Lead</td><td>Jump Stack (four voices stacked), Stack Sync</td></tr>
+    <tr><td>Pad</td><td>Two-Pole Pad</td></tr>
+    <tr><td>Bass</td><td>Stack Bass</td></tr>
+  </tbody>
+</table>
+<p>Factory presets (category Analog): Stacked Horns, Jump Unison Lead, Two-Pole Glow, Sync Stack Lead. Their macros are Cutoff, Resonance, Sync Sweep and Slop.</p>
+
+<h2 id="tips">Tips</h2>
+<ul>
+<li>Raise UNISON to 4 or more with Slop near 50 % for the stacked lead; DETUNE adds to Slop's own detune.</li>
+<li>Loose Trims makes an older, wider instrument; Tight Trims an even one.</li>
+<li>With Sync on, sweep Env VCO 2 from a macro for a lead that opens as you play.</li>
+</ul>

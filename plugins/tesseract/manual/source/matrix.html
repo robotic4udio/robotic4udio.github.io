@@ -1,0 +1,87 @@
+<p class="lead">The modulation matrix connects sources (modulator slots, macros, MIDI, the layers' envelopes) to destinations (almost any continuous value in Tesseract, effects and EDIT pages included). This page describes the MATRIX card, its sources and destinations, right-click routing on knobs, and the rings that show modulation as it plays.</p>
+
+<h2 id="routes">Routes</h2>
+<p>A route is one row of the matrix: a <strong>source</strong> moving a <strong>destination</strong> by an <strong>amount</strong>, optionally scaled by a second source (<strong>via</strong>), shifted by an <strong>offset</strong> and smoothed. A patch has 32 rows. Routes are saved with the preset, by name, so a route keeps pointing at the same thing however the lists grow.</p>
+<p>Modulation is worked out for each note on its own, every 32 samples: two notes with different velocities, keys or random values move their destinations differently. What one layer or effect shares across notes (an effect, a piano's soundboard, a section's ensemble settings) follows the newest note. A patch with nothing routed does no modulation work at all.</p>
+
+<h2 id="matrix-card">The MATRIX Card</h2>
+<p>The card on the MOD page is a table with the columns <strong>#</strong>, <strong>SOURCE</strong>, <strong>VIA</strong>, <strong>DESTINATION</strong>, <strong>AMT</strong>, <strong>OFFSET</strong> and <strong>SMOOTH</strong>. It shows the rows in use; <strong>+ ADD ROW</strong> under the last adds one, and a scroll bar appears when they don't fit.</p>
+<dl class="params">
+  <dt>SOURCE</dt><dd>Click to choose what modulates, from a menu in groups.</dd>
+  <dt>VIA</dt><dd>Scales the row by a second source: the mod wheel bringing in an envelope, velocity deepening an LFO. <em>-</em> (none): always on.</dd>
+  <dt>DESTINATION</dt><dd>Click to choose what is modulated, from a menu in groups (Layer A › Cutoff, A Insert › an effect › its control). A route that is asleep (below) is shown off.</dd>
+  <dt>AMT</dt><dd>How far, either way: 100 % moves the destination by its whole range. Shown in the destination's units where it has them (semitones for a pitch). Drag up or down; hold <kbd>Cmd</kbd> for fine steps; double-click for 0. <span class="range">−100 to +100 %</span></dd>
+  <dt>OFFSET</dt><dd>A fixed shift added to the destination while the row is set, whatever the source does, in the same units. <span class="range">−100 to +100 %</span></dd>
+  <dt>SMOOTH</dt><dd>Glides the row's output over this time, softening steps and jumps (a stepped shape, a MIDI controller). <em>-</em> is none. <span class="range">0–2000 ms</span></dd>
+</dl>
+<p>Right-click a row for <strong>Insert Row Above</strong> (not while the last row is in use), <strong>Remove Row</strong> (the rows below move up) and <strong>Clear Row</strong>.</p>
+
+<h3 id="midi-learn">MIDI LEARN: CC A and CC B</h3>
+<p>Beside the table, the <strong>MIDI LEARN</strong> column holds the two controller sources' numbers: CC A (74 to start) and CC B (71). Click <strong>LEARN</strong> beside one, then move a knob or fader on your controller: its controller number becomes CC A (or B), and the label reads it. Click LEARN again to cancel. The numbers are saved with the patch.</p>
+
+<h2 id="sources">Sources</h2>
+<table>
+  <thead><tr><th>Group</th><th>Sources</th><th>What they are</th></tr></thead>
+  <tbody>
+    <tr><td>Mod Slots</td><td>Mod 1 – Mod 16</td><td>The modulator slots (<a href="modulators.html">Modulators</a>), per note or global as each is set.</td></tr>
+    <tr><td>Macros</td><td>Macro 1 – Macro 8</td><td>The MACROS card's knobs (<a href="morph-macros.html#macros">Macros</a>).</td></tr>
+    <tr><td>Morph</td><td>Morph X, Morph Y</td><td>The morph pad's dot.</td></tr>
+    <tr><td>MIDI</td><td>Velocity</td><td>The note's velocity.</td></tr>
+    <tr><td>MIDI</td><td>Note</td><td>The key played, bipolar: low keys below the middle, high keys above.</td></tr>
+    <tr><td>MIDI</td><td>Mod Wheel, Aftertouch, Pitch Bend</td><td>The controllers. Pitch Bend is bipolar. Aftertouch is a note's own pressure where it has one, else the channel's.</td></tr>
+    <tr><td>MIDI</td><td>CC A, CC B</td><td>The two learnable controllers.</td></tr>
+    <tr><td>MIDI</td><td>Random</td><td>A random value per note, bipolar, new on each note.</td></tr>
+    <tr><td>MIDI</td><td>Pressure, Slide, Note Bend</td><td>Each note's own pressure (MPE or polyphonic aftertouch), slide (CC 74) and pitch bend (MPE). See <a href="mpe.html">MIDI, MPE and Keyswitches</a>.</td></tr>
+    <tr><td>MIDI</td><td>Dynamics</td><td>The dynamics an Ensemble part gives the layer it plays (<a href="ensemble-player.html">The Ensemble Player</a>, <a href="multi.html">Multis</a>); 100 % without one.</td></tr>
+    <tr><td>Layer A – D</td><td>Amp Env, Filter Env</td><td>Each layer's own amp and filter envelopes, per note.</td></tr>
+    <tr><td>Tal</td><td>Tal Out 1 – Tal Out 4</td><td>The values a Tal layer's code sends with <code>out.mod (n, value)</code>, per note (<a href="tal-engine.html">The Tal Engine</a>).</td></tr>
+  </tbody>
+</table>
+<p>The Scripts group (Script Note 1–4, Player Mod 1–4) is kept so older patches load; those sources give nothing.</p>
+
+<h2 id="destinations">Destinations</h2>
+<p>The destination menu lists only what plays now: an FM operator's level appears while its layer plays FM, an effect's controls while that effect is loaded. A route whose destination stops playing (the layer switched to another engine, the effect swapped out) <strong>sleeps</strong>: it is kept, shown off, and wakes when the engine or effect is back.</p>
+<table>
+  <thead><tr><th>Group</th><th>Destinations</th></tr></thead>
+  <tbody>
+    <tr><td>Layer A – D</td><td>Position, Shape, Pitch (100 % is 24 st), Cutoff, Resonance, Filter Env, Cutoff 2, Resonance 2, Drive, Level, Pan, X-Mod, Morph, Morph 2, Detune.</td></tr>
+    <tr><td>Layer › FM</td><td>Op 1–4 Level, Op 1–4 Pitch, Chaos, Loop Shift (<a href="fm.html">FM and the FM Page</a>).</td></tr>
+    <tr><td>Layer › Additive</td><td>Tilt, Odd/Even, Stretch, Formant, Formant Depth, Spread (<a href="additive.html">Additive and Resynthesis</a>).</td></tr>
+    <tr><td>Layer › Knobs</td><td>A Tal or Modular layer's Knob 3 to Knob 8.</td></tr>
+    <tr><td>Layer › engine groups</td><td>Each engine's own front-page knobs: the Sampler's Start, Speed, Pitch and Slice; Granular's Density, Spray and Pitch; the classic synths' controls; the models' own knobs (a piano's Decay, a reed's Bellows, a drum's Body...); the low-pass gate's Strike and Decay.</td></tr>
+    <tr><td>Layer › instrument</td><td>Every continuous value of a modelled engine's EDIT page, e.g. A Piano Lid (<a href="physical-models.html">Physical Models and EDIT Pages</a>).</td></tr>
+    <tr><td>Global</td><td>Global Cutoff, Global Resonance (<a href="global.html">The GLOBAL Page</a>).</td></tr>
+    <tr><td>Morph</td><td>Morph X, Morph Y: the pad's dot.</td></tr>
+    <tr><td>Play</td><td>Two knobs of each PLAY page slot: the player's first two (<a href="players.html">Players</a>).</td></tr>
+    <tr><td>Effects</td><td>Every continuous control of every loaded effect, and each slot's Mix, in each layer's inserts, Aux A, Aux B and the master (<a href="effects.html">Inserts, Auxes and Effect Editors</a>).</td></tr>
+    <tr><td>Mod Slots</td><td>A slot's own fields: Mod 3 Rate, Attack, Decay, Sustain, Release, A, B, C, Glide, Smooth, Chaos, Gain, Knob 1–8 (<a href="modulators.html#targets">A Slot's Own Targets</a>).</td></tr>
+  </tbody>
+</table>
+<p>Engine destinations are offered only on layers playing that engine; an EDIT page value only while its layer plays that model. Each moves the note's own value while it plays, so per-note sources such as Velocity, Random or Pressure give every note its own setting. A few values are read only when a note starts (a piano hammer's felt, a pluck), so a route changes the next note rather than the one sounding.</p>
+
+<h2 id="right-click">Right-Click Routing</h2>
+<p>Right-click a knob that can be modulated to route a source to it without leaving the page. That covers the layer page's Position, Shape, Cutoff, Reso, Env, Cutoff 2, Reso 2, Drive, Level, Pan and each engine's own knobs; the GLOBAL page's Cutoff and Reso; every value on an EDIT page; every control in an effect's editor; and the knobs of a modulator slot. The menu reads:</p>
+<dl class="params">
+  <dt>Modulate <em>name</em> by</dt><dd>The heading, then every source in its groups. A source already routed here is ticked with its amount; pick one to route it, or to remove its route.</dd>
+  <dt>Adjust <em>source</em>...</dt><dd>For each route here: a small panel beside the knob with the route's <strong>Amount</strong>, <strong>Offset</strong> and <strong>Smooth</strong> as faders, and <strong>REMOVE</strong>. Double-click a fader for its default.</dd>
+  <dt>Remove All Modulation</dt><dd>Takes every route to this knob out.</dd>
+  <dt>Edit in the Matrix...</dt><dd>Opens the MOD page.</dd>
+</dl>
+<p>An effect control's menu also has <strong>Reset to Default</strong>. Macros reach effects the same way: pick a Macro as the source.</p>
+<p>The PLAY page's player knobs have no right-click routing; route to them from the MATRIX card (the Play group).</p>
+
+<h2 id="rings">Rings</h2>
+<p>A knob that is modulated shows a ring round it: the range its routes can reach, and the value the newest note plays now. Displays follow modulation the same way: a filter graph draws the cutoff as the newest note hears it, the Granular and Wavetable views their modulated position, an instrument drawing its modulated values. When nothing sounds, they show the knobs' own values.</p>
+
+<h2 id="examples">Examples</h2>
+<table>
+  <thead><tr><th>Source</th><th>Via</th><th>Destination</th><th>Amount</th><th>Result</th></tr></thead>
+  <tbody>
+    <tr><td>Mod 5 (an LFO)</td><td>Mod Wheel</td><td>A Pitch</td><td>2 %</td><td>Vibrato on the mod wheel.</td></tr>
+    <tr><td>Velocity</td><td>-</td><td>A Cutoff</td><td>40 %</td><td>Harder notes brighter.</td></tr>
+    <tr><td>Random</td><td>-</td><td>B Pan</td><td>30 %</td><td>Each note its own place.</td></tr>
+    <tr><td>Macro 1</td><td>-</td><td>Aux B › reverb's size</td><td>60 %</td><td>One knob for the room.</td></tr>
+    <tr><td>Pressure</td><td>-</td><td>A Level</td><td>50 %</td><td>Swell by pressing into the keys.</td></tr>
+    <tr><td>Mod 6 (an LFO, Sync on)</td><td>-</td><td>Global Cutoff</td><td>30 %</td><td>The whole patch filtered in time with the song.</td></tr>
+  </tbody>
+</table>

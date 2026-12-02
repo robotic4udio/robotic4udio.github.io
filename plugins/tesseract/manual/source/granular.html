@@ -1,0 +1,112 @@
+<p class="lead">The Granular engine plays a sound as a cloud of grains: short, overlapping pieces read round a moving head, each with its own pitch, pan, level and direction. It reads the layer's sample map, its wavetable or the sidechain's live input. This page covers its front-page knobs, its display and its EDIT page.</p>
+
+<h2 id="how-it-works">How a Cloud Works</h2>
+<p>Each note has a cloud of its own of up to 64 grains at once. A <strong>scan head</strong> sits in the sound (at Scan) and may travel through it. New grains start at a rate you set (the density), independent of how long each grain lasts (the size). Each grain is a windowed read of the sound near the head: Spray scatters where it starts, Pitch Spread its pitch, and the EDIT page adds reversal, level and filter spread, stereo width, a second head for FM or ring modulation, and feedback.</p>
+<p>The cloud's level is kept near the sound's own whatever the density, so thinning or thickening the cloud doesn't jump in level.</p>
+<p>Pick <strong>Granular</strong> in the ENGINE card's engine menu, in its Samples group. It shares the layer's sample map with the <a href="sampler.html">Sampler</a>: switch between the two and the samples stay. While the map is empty, Granular reads the layer's wavetable instead, at the note's pitch.</p>
+
+<h2 id="front">The Front Page</h2>
+<p>Unison and Detune are hidden: a cloud's density is its own.</p>
+<dl class="params">
+  <dt>Scan</dt><dd>Where the grains' head is in the sound. Drag on the display for the same. The EDIT page's SCAN section moves it on from here. <span class="range">0–100 %</span></dd>
+  <dt>Size</dt><dd>Each grain's length: from 1 ms (a buzz, a tone at the grains' rate) to 2 s (whole phrases smeared together). <span class="range">1 ms – 2 s</span></dd>
+  <dt>Grains</dt><dd>How many grains start a second: the density, whatever their size. The EDIT page's Density Sync puts them on the song's grid instead. <span class="range">0.5–1000 a second, default 40</span></dd>
+  <dt>Spray</dt><dd>How far round the head each grain starts: 0 all at the head (a steady tone), higher scattered through the sound, half either way. <span class="range">0–100 %, default 10 %</span></dd>
+  <dt>Pitch</dt><dd>Each grain's pitch spread, in semitones either way: free, or stepped to octaves, fifths, a chord or the song's scale on the EDIT page. <span class="range">Off – 24 st</span></dd>
+  <dt>Oct, Semi, Fine</dt><dd>The layer's tuning.</dd>
+  <dt>Spread</dt><dd>How widely the grains are panned, each its own place.</dd>
+</dl>
+<p>Grains, Spray and Pitch are matrix destinations (listed under the layer's Granular group); Scan and Size are the layer's Position and Shape destinations.</p>
+
+<h2 id="display">The Display</h2>
+<p>The ENGINE card's display draws the cloud: the sound's waveform, the head, the zone Spray covers, and each grain as it sounds. The heads of other notes sounding are drawn faint beside the newest's. It follows modulation: what you see is what the clouds last played, not only the knobs.</p>
+<figure><img src="images/granular.jpg" alt="A Granular layer: the display showing Ice Song's waveform with the scan head, EDIT MAP and EDIT in the card's title, the knobs Scan, Size, Grains, Spray and Pitch"><figcaption>A Granular layer with the starting point Grain Cloud on Ice Song from the factory samples: the sample in the display with the scan head and its grains, EDIT MAP and EDIT in the ENGINE card's title.</figcaption></figure>
+<ul>
+  <li>Drag in the display to move Scan; drag the zone's edges to set Spray.</li>
+  <li><strong>EDIT MAP</strong> in the card's title, or a double-click on the display, opens <a href="sample-map.html">the sample map editor</a>.</li>
+  <li><strong>EDIT</strong> opens the engine's EDIT page (below).</li>
+</ul>
+
+<h2 id="edit-page">The EDIT Page</h2>
+<p>The EDIT page is the frame every modelled engine shares (<a href="physical-models.html">Physical Models and EDIT Pages</a>): the cloud's drawing at the left, the section tabs <strong>SCAN</strong>, <strong>GRAINS</strong>, <strong>SPREAD</strong>, <strong>CHARACTER</strong> and <strong>SOURCE</strong> at the right, <strong>SNAPSHOTS</strong>, <strong>RESET</strong> and <strong>DONE</strong> in its title, and <strong>ACROSS THE KEYS</strong> below. Its settings are the layer's and are saved with the preset; every continuous one is a matrix destination (right-click its knob).</p>
+<figure><img src="images/granular-edit.jpg" alt="The Granular EDIT page: the cloud's grains drawn by pitch over Ice Song's waveform, the scan head and the zone Spray covers; the SCAN section's menus and knobs"><figcaption>The GRANULAR page with the starting point Grain Cloud on Ice Song from the factory samples: THE CLOUD (each grain by its pitch, the window HANN, 8 grains at 35 a second, 113 ms each, the scan head over the sample) and the SCAN section.</figcaption></figure>
+
+<h3 id="scan">SCAN</h3>
+<dl class="params">
+  <dt>Direction</dt><dd>Which way the head moves: Forward, Backward, Ping-Pong between Scan and the range's end, or Scrub: it stays where Scan puts it, gliding there over the layer's Scrub Smoothing (SMOOTH in the map editor's title). Route modulation to Scan to move it.</dd>
+  <dt>Speed</dt><dd>How fast the head moves: 1 as recorded, 0.1 stretched ten times, 0 the head stays at Scan. <span class="range">0–4x</span></dd>
+  <dt>Freeze</dt><dd>The head held where it is. Reading the live input, Freeze also stops the recording: the moment is kept.</dd>
+  <dt>Tempo Lock</dt><dd>The head locked to the song: the range lasts Bars, in time however long the note plays, and follows the host's position. Speed is set aside.</dd>
+  <dt>Bars</dt><dd>How many bars of the song the range lasts with Tempo Lock. <span class="range">0.25–64, default 4</span></dd>
+  <dt>Range</dt><dd>How much of the sound the head moves through, from Scan. <span class="range">0–100 %</span></dd>
+  <dt>Note Start</dt><dd>Where each note's head starts: From Scan, or Random (every note a different part).</dd>
+</dl>
+
+<h3 id="grains">GRAINS</h3>
+<dl class="params">
+  <dt>Density Sync</dt><dd>Grains on the song's grid at a note value (1/4 to 1/64, triplets too) instead of Grains' free rate, one at the note's start. With Jitter 0, a stutter. <span class="range">Free, 1/4 … 1/64</span></dd>
+  <dt>Window</dt><dd>Each grain's envelope: Hann smooth, Gauss soft, Tukey full, Triangle, Rectangle hard, Exponential a pluck. Rectangle and Exponential keep short ramps, so they don't click.</dd>
+  <dt>Skew</dt><dd>The window's peak early (attacks, −1) or late (swells, +1). <span class="range">−1 to +1</span></dd>
+  <dt>Jitter</dt><dd>The grains' timing: 0 a steady stream (a tone at high density), 100 % a cloud, each grain anywhere in its slot. <span class="range">0–100 %</span></dd>
+  <dt>Max Grains</dt><dd>The most grains a note plays at once; fewer is lighter and sparser. <span class="range">1–64</span></dd>
+</dl>
+
+<h3 id="spread">SPREAD</h3>
+<dl class="params">
+  <dt>Pitch Steps</dt><dd>The pitches Pitch Spread picks from: Free (any), Octaves, Fifths, Major Chord, Minor Chord (the note's), Pentatonic, or Song Scale (the host's key and scale, where it gives one).</dd>
+  <dt>Pitch Direction</dt><dd>The spread both ways, only up, or only down.</dd>
+  <dt>Reverse</dt><dd>Each grain's chance of playing backwards. <span class="range">0–100 %</span></dd>
+  <dt>Level Spread</dt><dd>Each grain a random level, up to 24 dB down: a sparkle. <span class="range">0–100 %</span></dd>
+  <dt>Width</dt><dd>A stereo sound's width in each grain: 0 mono, 200 % wider. <span class="range">0–200 %</span></dd>
+</dl>
+
+<h3 id="character">CHARACTER</h3>
+<dl class="params">
+  <dt>Grain Filter</dt><dd>Off, Low-Pass, Band-Pass or High-Pass on every grain, each with its own cutoff.</dd>
+  <dt>Cutoff</dt><dd>The grain filter's frequency. <span class="range">20 Hz – 20 kHz, default 2 kHz</span></dd>
+  <dt>Cutoff Spread</dt><dd>Each grain's cutoff this many octaves either way: a shimmer of colours. <span class="range">0–4 oct</span></dd>
+  <dt>Resonance</dt><dd>The grain filter's resonance. <span class="range">0–100 %</span></dd>
+  <dt>Modulation</dt><dd>A second head through the sound moving the grains: Off, FM (bends their reads) or Ring (multiplies them: metallic, bell-like).</dd>
+  <dt>Mod Depth</dt><dd>How far the second head moves the grains. <span class="range">0–100 %</span></dd>
+  <dt>Mod Offset</dt><dd>How far ahead of the head the second one reads. <span class="range">0–100 %</span></dd>
+  <dt>Mod Ratio</dt><dd>The second head's speed against the grains' pitch: 1 the same, 2 an octave up. <span class="range">0.25–4x</span></dd>
+  <dt>Feedback</dt><dd>The cloud fed back into what its grains read: smeared, regenerating, pitched grains climbing. It stays bounded at any setting. <span class="range">0–95 %</span></dd>
+  <dt>Feedback Time</dt><dd>How far back the grains reach into the cloud. <span class="range">0.01–0.3 s</span></dd>
+  <dt>Feedback Tone</dt><dd>The feedback's brightness; lower, each pass is darker. <span class="range">0–100 %</span></dd>
+  <dt>Level</dt><dd>The cloud's level. <span class="range">−24 to +12 dB</span></dd>
+</dl>
+
+<h3 id="source">SOURCE</h3>
+<dl class="params">
+  <dt>Source</dt><dd>What the grains read: the layer's Sample Map (its wavetable while the map is empty), the Wavetable, or the Live Input (the sidechain).</dd>
+  <dt>Blend Zones</dt><dd>Each grain from the key's zone or its neighbour's, by the key's place between their roots: a multisample crossfaded across the keys.</dd>
+  <dt>Pitch</dt><dd>Keys: the grains at the note's pitch. Fixed: the sound's own pitch, the keys only picking zones (Pitch Spread still moves them).</dd>
+  <dt>Live Length</dt><dd>How far back into the live input the grains reach: at Scan 100 % now, at 0 % this long ago. <span class="range">0.25–8 s</span></dd>
+  <dt>Voices</dt><dd>Poly: a cloud a note. Mono: one cloud for the layer, each new note moving it on without restarting. Drone: the cloud keeps going after the key is let go, until the next note.</dd>
+</dl>
+
+<h3 id="across-keys">ACROSS THE KEYS and SNAPSHOTS</h3>
+<p>ACROSS THE KEYS draws three curves over the keyboard: <strong>Size</strong> and <strong>Density</strong> in octaves (longer, sparser grains low, shorter and denser high, or the reverse) and <strong>Spray</strong> added. Double-click a curve to flatten it. SHOW and HIDE fold the card.</p>
+<p>SNAPSHOTS sets the EDIT page to a character at once: As Built, Cloud, Stutter, Shimmer, Frozen, Reverse Swell, Glitch and Stretch. RESET goes back to As Built.</p>
+
+<h2 id="live-input">The Live Input</h2>
+<p>With Source set to Live Input, the grains read Tesseract's sidechain: the last 8 s of whatever your host sends it, so you can play a cloud of a singer, a guitar or another track from the keys. Turn the sidechain on in your host first (it is off by default). The input itself is never heard, only the grains; bypassed, nothing passes. Freeze holds the moment and stops the recording until it is let go.</p>
+
+<h2 id="matrix">On the Matrix</h2>
+<p>Scan (the layer's Position), Size (Shape), Grains, Spray, Pitch and every continuous EDIT value can be modulated. Useful routes:</p>
+<ul>
+  <li>A slow LFO or a drawn envelope on Scan, with Direction set to Scrub, to move through a sound by hand.</li>
+  <li>Random (per note) on Scan with Note Start at From Scan, so every note picks a different place.</li>
+  <li>The mod wheel on Spray or Jitter, from a steady tone to a cloud.</li>
+</ul>
+
+<h2 id="starting-points">Starting Points</h2>
+<p>The ENGINE card's preset menu and the browser's Sources hold Granular starting points in the categories Clouds, Frozen, Glitch, Stretch and Textures, among them Grain Cloud, Shimmer Grains, Granular Strings, Frozen Vowel, Octave Shimmer, Cloud Pad, Frozen Glass, Reverse Swell, Tape Stretch, Bar Stretch (Tempo Lock over four bars), Stutter 16ths, Fifths Glitch, Feedback Haze and Ring Particles. Tesseract ships factory samples made for grains, which its Granular presets use.</p>
+
+<h2 id="tips">Tips</h2>
+<ul>
+  <li>Grains all read from one place at a steady rate comb the sound: a pure tone can cancel itself. A little Spray or Jitter breaks it up.</li>
+  <li>For a stretched sound that keeps its pitch, set Speed low (0.1–0.2), Size around 100 ms, Grains 40–60 and Jitter about 40 %.</li>
+  <li>For a shimmer, set Pitch Steps to Octaves, Pitch to 12 st, and add Feedback with Feedback Time near 0.2 s.</li>
+  <li>To make grains of another layer's sound, render it into this layer with <a href="resample.html">RESAMPLE</a> and choose Granular as its engine.</li>
+</ul>

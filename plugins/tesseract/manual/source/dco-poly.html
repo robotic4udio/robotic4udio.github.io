@@ -1,0 +1,85 @@
+<p class="modelled-on">Modelled on Roland Juno-60</p>
+<p class="modelled">Roland and Juno-60 are trademarks of Roland Corporation. They are used only to identify the instrument studied; Robotic Audio is not affiliated with, sponsored or endorsed by Roland Corporation.</p>
+<p class="lead">DCO Poly is a polysynth with one digitally controlled oscillator a voice, a sub oscillator, a four-pole OTA filter and a stereo bucket-brigade chorus. This page lists its front panel and its EDIT page value by value.</p>
+
+<h2 id="what-it-is">What It Is</h2>
+<p>The original is an early-1980s polysynth whose oscillators are set by counters on a clock, so it stays in tune where earlier polysynths drifted. One oscillator a voice, a sub oscillator, a resonant four-pole filter and a two-button chorus give its bright, steady pads, strings and basses.</p>
+<p>In Tesseract a counter divides an 8 MHz clock to set each period, so the pitch is exact and never drifts. The ramp, the pulse taken from it by a comparator and a sub oscillator an octave down (a square) feed a four-pole OTA filter, which makes up some of the bass it loses to resonance. A high-pass switch sits before the filter, and a stereo chorus of two bucket-brigade lines follows on the layer. One free-running LFO serves the whole layer, each note fading it in after its own delay.</p>
+<p>The layer's filter envelope is the filter contour and its amp envelope the VCA. What every classic synth shares is on <a href="analog-models.html">The Analog Models</a>.</p>
+<figure><img src="images/dco-edit.jpg" alt="DCO Poly's EDIT page: the instrument's slider panel and keyboard, the signal path of DCO, LFO, filter and chorus below; the DCO section's menus and knobs"><figcaption>DCO Poly's page for DCO Sub Bass: THE PANEL and its signal path (DCO, LFO, HPF + VCF, CHORUS), the DCO section with RANGE and PWM SOURCE.</figcaption></figure>
+
+<h2 id="controls">Its Controls</h2>
+<dl class="params">
+<dt>FREQ</dt><dd>The OTA filter's cutoff, 20 Hz to 20 kHz (the layer's Position).</dd>
+<dt>RES</dt><dd>Its resonance (the layer's Shape). The filter oscillates at the top; Bass Makeup keeps some of the bass as it rises.</dd>
+<dt>ENV</dt><dd>Contour: the filter envelope into the cutoff, up to six octaves either way. <span class="range">−100–100 %</span></dd>
+<dt>KEY</dt><dd>The filter following the keys. <span class="range">0–100 %, 67 % by default</span></dd>
+<dt>DRIVE</dt><dd>The mixer's level into the filter, a quarter to four times.</dd>
+<dt>GLIDE</dt><dd>The portamento, about 2 ms to 2 s.</dd>
+<dt>OCT, SEMI, FINE</dt><dd>The layer's tuning.</dd>
+<dt>Saw</dt><dd>The DCO's ramp.</dd>
+<dt>Pulse</dt><dd>The comparator's pulse (its width and modulation on the EDIT page).</dd>
+<dt>Sub</dt><dd>The sub oscillator, a square an octave down.</dd>
+<dt>Noise</dt><dd>The noise.</dd>
+<dt>PWM</dt><dd>How far the LFO, the envelope or nothing (PWM Source) moves the pulse's width.</dd>
+<dt>UNISON, DETUNE, SPREAD</dt><dd>Whole voices stacked on a key, spread and panned. DCO Poly has no detune knob of its own.</dd>
+</dl>
+
+<h2 id="edit-page">Its EDIT Page</h2>
+<p>The frame is described on <a href="analog-models.html#edit-page">The Analog Models</a>. DCO Poly has four sections.</p>
+<h3 id="edit-dco">DCO</h3>
+<dl class="params">
+<dt>Clock</dt><dd>The master clock the counters divide: every pitch is it over a whole number. <span class="range">4–12 MHz, 8 MHz by default</span></dd>
+<dt>Range</dt><dd>The DCO's footage: 16', 8', 4'. <span class="range">8' by default</span></dd>
+<dt>Pulse Width</dt><dd>The comparator's threshold: 0 is a square, up to a narrow pulse. <span class="range">0–100 %</span></dd>
+<dt>PWM Source</dt><dd>What the front's PWM moves the width by: LFO, Manual or Envelope.</dd>
+<dt>Slope Steps</dt><dd>The resolution of the DAC setting each ramp's height: at low values each note's level is a little off. <span class="range">4–10 bits, 7 by default</span></dd>
+</dl>
+<p>The section also holds PWM and Sub.</p>
+<h3 id="edit-lfo">LFO</h3>
+<dl class="params">
+<dt>LFO Rate</dt><dd>The layer's free-running LFO, a triangle. <span class="range">0.1–30 Hz, 3 Hz by default</span></dd>
+<dt>LFO Delay</dt><dd>How long after a key its LFO fades in. <span class="range">0–3 s</span></dd>
+<dt>LFO Pitch</dt><dd>The LFO into the DCO (vibrato). <span class="range">0–100 ct</span></dd>
+<dt>LFO Filter</dt><dd>The LFO into the cutoff. <span class="range">0–4 oct</span></dd>
+</dl>
+<h3 id="edit-filter">FILTER</h3>
+<dl class="params">
+<dt>HPF</dt><dd>The high-pass switch before the filter: <strong>0 (Boost)</strong> lifts the bass under 120 Hz, <strong>1 (Flat)</strong>, <strong>2</strong> and <strong>3</strong> are high-passes at 240 and 720 Hz. <span class="range">1 (Flat) by default</span></dd>
+<dt>Headroom</dt><dd>The OTAs' input range: below 1 they saturate sooner. <span class="range">0.5–2 x</span></dd>
+<dt>Bass Makeup</dt><dd>The input fed round the resonance loop: how much of the bass the resonance takes is made up. <span class="range">0–100 %, 30 % by default</span></dd>
+</dl>
+<p>The section also holds Cutoff, Resonance and Contour.</p>
+<h3 id="edit-chorus">CHORUS</h3>
+<dl class="params">
+<dt>Chorus</dt><dd>The two bucket-brigade lines on the layer: Off, I, II or I + II. <span class="range">I by default</span></dd>
+<dt>Hiss</dt><dd>The chorus chips' own noise. <span class="range">Off, On; On by default</span></dd>
+<dt>Width</dt><dd>Each chip to its own side; 0 puts both in the middle. <span class="range">0–100 %</span></dd>
+</dl>
+<h3 id="edit-snapshots">Snapshots</h3>
+<p><strong>SNAPSHOTS</strong>: As Built, Chorus II, Both Choruses, No Chorus, Thin Strings (HPF 2 with chorus II), Bass Boost (HPF 0, no chorus), Vibrato, Slow Sweep.</p>
+
+<h2 id="how-it-differs">How It Differs</h2>
+<p>DCO Poly is the only classic synth that does not drift, and the only one with a chorus of its own. It has one oscillator a voice, so it is thinner and steadier than <a href="poly-mod.html">Poly Mod</a>, <a href="twin-poly-8.html">Twin Poly 8</a> or <a href="stack-poly.html">Stack Poly</a>; the sub oscillator gives its weight. Choose it for chorused pads, string sections, square keys and clean sub basses.</p>
+
+<h2 id="starting-points">Starting Points and Presets</h2>
+<h3 id="engine-menu">In the Engine Menu</h3>
+<p>The engine menu's <strong>DCO Poly</strong> submenu starts with <strong>DCO Poly (as set)</strong>, which chooses the engine and keeps its settings as they are, then lists its starting points under these headings:</p>
+<table>
+  <thead><tr><th>Category</th><th>Starting points</th></tr></thead>
+  <tbody>
+    <tr><td>Strings</td><td>PWM Strings</td></tr>
+    <tr><td>Pad</td><td>Chorus Pad</td></tr>
+    <tr><td>Bass</td><td>Sub Bass</td></tr>
+    <tr><td>Brass</td><td>DCO Brass</td></tr>
+    <tr><td>Keys</td><td>Square Keys</td></tr>
+  </tbody>
+</table>
+<p>Factory presets (category Analog): Chorus Strings, Dream Pad, DCO Sub Bass, Stab Brass.</p>
+
+<h2 id="tips">Tips</h2>
+<ul>
+<li>For strings, set PWM Source to LFO with a slow LFO Rate and raise PWM, then pick chorus I or II.</li>
+<li>HPF 0 (Boost) with the chorus off gives a fuller bass; HPF 2 or 3 thins pads so they sit above other layers.</li>
+<li>LFO Delay fades the vibrato in on each note, as the original's delay did.</li>
+</ul>

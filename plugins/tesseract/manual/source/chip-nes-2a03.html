@@ -1,0 +1,50 @@
+<p class="modelled-on">Modelled on Ricoh 2A03</p>
+<p class="modelled">Ricoh is a trademark of its respective owner. It is used only to identify the chip studied; Robotic Audio is not affiliated with, sponsored or endorsed by it.</p>
+<p class="lead">The NES 2A03 chip type plays the sound of a mid-1980s home games console: pulse channels with four duty cycles, a stepped triangle and a noise channel, with the chip's hardware envelope and pitch sweep. The controls shared by every chip are on <a href="chip.html">The Chip Engine</a>.</p>
+
+<h2 id="what-it-is">What It Is</h2>
+<p>The 2A03 was the processor of a home games console, with its sound built in: two pulse channels, a triangle channel and a noise channel (and a sample channel Tesseract leaves out). Its music was written as fast-changing tables of volume, pitch and duty, the tracker macros this engine has. The sound is bright and square, the triangle a soft, stepped bass.</p>
+<p>Tesseract computes each channel as the chip did: the pulses' 11-bit timers and four duties, the triangle as a 32-step staircase, the noise from a 15-bit shift register in its long or short mode, the hardware envelope and the sweep unit, clocked at the machine's frame rate. With <strong>CHIP LIMITS</strong> on, notes land on the chip's own timer values, a little out of tune as the original was.</p>
+<p>See the <a href="chip.html#what-it-is">Chip engine's picture</a> and <a href="chip.html#edit-page">its EDIT CHIP page</a>.</p>
+
+<h2 id="controls">Its Controls</h2>
+<p>On the NES, the layer's Position is <strong>Duty</strong> and its Shape <strong>Decay</strong>:</p>
+<dl class="params">
+<dt>Duty (Position)</dt><dd>The pulse's duty: 12.5 % thin and nasal, 25 %, 50 % hollow (a square), 75 %. 25 % and 75 % sound the same. Only the Pulse channel uses it. <span class="range">12.5, 25, 50, 75 %</span></dd>
+<dt>Decay (Shape)</dt><dd>The chip's hardware decay, longer as it rises. At 0 the channel's envelope plays as set; above 0 it decays (a Constant envelope becomes Decay) with the period the knob sets.</dd>
+</dl>
+<p>The <strong>NES CHANNEL</strong> card:</p>
+<dl class="params">
+<dt>CHANNEL</dt><dd>Pulse (with duty, envelope and sweep), Triangle (the bass: no volume control of its own, only on or off) or Noise. <span class="range">Pulse, Triangle, Noise</span></dd>
+<dt>NOISE</dt><dd>On the Noise channel: Long is hiss; Short loops a few steps, a metallic, pitched buzz. <span class="range">Long, Short</span></dd>
+<dt>ENVELOPE</dt><dd>The chip's own volume envelope. Constant holds the volume (the VOLUME macro shapes it), Decay falls from 15 to silence (the pluck or drum), Loop falls and starts again. Not on the Triangle. <span class="range">Constant, Decay, Loop</span></dd>
+<dt>Period</dt><dd>How slowly the envelope falls. <span class="range">0 (a click) – 15 (about a second)</span></dd>
+<dt>Sweep</dt><dd>The pulse's sweep unit: bends the pitch up or down by itself, faster for low numbers. Pulse only. <span class="range">Down 7 – Off – Up 7</span></dd>
+<dt>Speed</dt><dd>How many half frames the sweep waits between steps. <span class="range">0 (fastest) – 7</span></dd>
+</dl>
+<p>The macros' fourth lane is <strong>DUTY</strong>: the pulse's duty step by step, as the old tunes changed it for an attack.</p>
+
+<h2 id="edit-page">Its EDIT Page</h2>
+<p>The NES has no filter of its own and no SID FILTER button. FRAMES in the MACHINE card sets how fast the envelope, the sweep and the macros step; CLOCK sets the tuning table (<a href="chip.html#machine">MACHINE</a>). The most-used settings are the channel, the envelope with its Period, and the VOLUME and DUTY macros.</p>
+
+<h2 id="how-it-differs">How It Differs</h2>
+<p>The <a href="chip-game-boy.html">Game Boy</a> has the same four duties but a wave channel you draw instead of the fixed triangle, and its own volume envelope. The <a href="chip-sid-6581.html">SID</a> has a free pulse width, more waves and a filter. Choose the NES for square leads, triangle basses, noise drums and game sounds such as coins and power-ups.</p>
+
+<h2 id="starting-points">Starting Points and Presets</h2>
+<p>The NES 2A03 group of the starting points (19), each + AMP ENV:</p>
+<ul>
+<li>Basses: NES Pulse Bass, NES Triangle Bass (an octave drawn in the ARP macro).</li>
+<li>Plucks and leads: NES Plucked Pulse, NES Duty Sweep, NES Square Lead, NES Thin Lead, NES Duty Attack Lead, NES Triangle Flute, NES Slide Lead.</li>
+<li>Arpeggios: NES Major Arp, NES Minor Arp, NES Pluck Arp.</li>
+<li>Drums: NES Kick (the triangle with a falling PITCH macro), NES Snare, NES Hat, NES Crash.</li>
+<li>Effects: NES Sweep Laser, NES Coin, NES Power Up.</li>
+</ul>
+<p>Factory presets: Chip NES Arp (NES Square Lead under the PLAY page's arpeggiator, two octaves) and Chip NES Drums (NES Kick, NES Snare and NES Hat on three layers, split by key).</p>
+
+<h2 id="tips">Tips</h2>
+<ul>
+<li>For a bass, use the Triangle: it has no volume control, so let the layer's amp envelope shape it.</li>
+<li>Draw 12.5 % in the first steps of the DUTY macro and 50 % after it for a lead with a bright attack.</li>
+<li>A Sweep of Down 1 or Up 1 with Speed 0 makes the falling and rising zaps of game sound effects.</li>
+<li>Split drums across layers by key, as Chip NES Drums does, so each sound has its own channel and envelope.</li>
+</ul>

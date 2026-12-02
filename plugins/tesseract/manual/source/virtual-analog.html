@@ -1,0 +1,48 @@
+<p class="lead">The Virtual Analog engine is an analog synth's oscillator: a band-limited wave that morphs from triangle to saw to square to a narrow pulse, with the slow drift of old oscillators. This page covers its two knobs, its starting points and the presets that use it.</p>
+
+
+<figure><img src="images/eng-virtual-analog.jpg" alt="The ENGINE card with Virtual Analog chosen"><figcaption>Virtual Analog on the ENGINE card: its display and knobs.</figcaption></figure>
+<h2 id="what-it-is">What It Is</h2>
+<p>The oscillators of an analog synthesizer offer a few classic shapes: the soft triangle, the bright saw, the hollow square and the thin, nasal pulse whose width can be moved. The Virtual Analog engine makes one oscillator whose wave morphs continuously through those shapes, band-limited so high notes do not alias. Its unison copies can drift in pitch and pulse width on their own, as the oscillators of an old synth do.</p>
+<p>Choose <strong>Virtual Analog</strong> from the engine menu's <strong>Synthesis</strong> group. It shares the <a href="oscillator.html">ENGINE card</a>'s unison, tuning and drive, and feeds the layer's <a href="filters.html">filters</a> and <a href="envelopes.html">envelopes</a>.</p>
+
+<h2 id="controls">Its Controls</h2>
+<dl class="params">
+<dt>WAVE</dt><dd>The layer's Position. Triangle at 0 %, saw at 33 %, square at 67 %, then a pulse narrowing to 4 % at 100 %. In between, the neighbouring shapes blend, so a slow LFO on Wave sweeps through timbres, and the range above 67 % is pulse-width modulation. <span class="range">0–100 %</span></dd>
+<dt>DRIFT</dt><dd>The layer's Shape. Each unison copy's pitch and pulse width wander on their own, slowly, and each copy gets a tuning of its own, as the oscillators of an old synth do. At 0 the oscillator is steady. <span class="range">0–100 %</span></dd>
+</dl>
+<p>Virtual Analog has no sync of its own. To sync it, or ring-modulate it, from another layer, use <a href="cross-modulation.html">cross-modulation</a>. Wave and Drift are the layer's Position and Shape on <a href="matrix.html">the matrix</a>.</p>
+
+<h2 id="edit-page">Its EDIT Page</h2>
+<p>Virtual Analog has no EDIT page: everything it has is on the ENGINE card.</p>
+
+<h2 id="how-it-differs">How It Differs</h2>
+<ul>
+<li><strong>Virtual Analog</strong> for single-oscillator basses, leads and anything that needs pulse-width movement. Two or three unison copies with Drift give the slightly unstable thickness of an old polysynth.</li>
+<li><a href="supersaw.html">Supersaw</a> for big stacked leads, stabs and pads in one layer.</li>
+<li><a href="phase-dist.html">Phase Dist</a> for bright, digital-sounding brass and keys, and resonant sweeps without a filter.</li>
+</ul>
+<p>Virtual Analog is a clean oscillator feeding the layer's own filters. For whole analog synthesizers with their circuits modelled, filters and envelopes included, see the engines of the <strong>Analog</strong> group (<a href="engines.html">Choosing an Engine</a>).</p>
+
+<h2 id="starting-points">Starting Points and Presets</h2>
+<p>The bar over the display offers these starting points. Each sets Wave, Drift and the unison on this layer only; those marked <strong>+ AMP ENV</strong> set the layer's amp envelope too.</p>
+<table>
+<thead><tr><th>Category</th><th>Starting points</th></tr></thead>
+<tbody>
+<tr><td>Classic Waves</td><td>Triangle, Saw, Square, Saw and Square</td></tr>
+<tr><td>Pulse</td><td>Pulse 25 %, Thin Pulse, Pulse Ensemble</td></tr>
+<tr><td>Detuned Stacks</td><td>Two Saws, Three Oscillator Saw, Wide Saw Stack, Square Stack</td></tr>
+<tr><td>Bass</td><td>Sub Triangle, Saw Bass, Hollow Square Bass</td></tr>
+<tr><td>Vintage</td><td>Drifting Saw, Unstable Old Synth</td></tr>
+<tr><td>Plucks &amp; Keys</td><td>Saw Pluck, Square Keys (both + AMP ENV)</td></tr>
+<tr><td>Pads</td><td>Analog Pad (+ AMP ENV)</td></tr>
+</tbody>
+</table>
+<p><strong>Default</strong>, the first preset, plays Virtual Analog on layer A. Virtual Analog is also the plain synth voice of many factory presets that show other parts of Tesseract: in <strong>Play</strong>, Arp Into Echo, Arp Over Pad, Diatonic Arp, Four Piece Band, Harmonia Into Arp and Tracker Line; in <strong>Ensemble</strong>, Brass Swell Pad, Chip Arrangement, Cinematic Pulse, Percussion Build, Pizzicato Waltz, Strings Ostinato and Timpani Ostinato; in <strong>Multis</strong>, Band, Chamber Strings, Modelled Orchestra, Split Bass and Lead, Synth Stack and Velocity Keys; in <strong>Filters</strong>, Flanged Comb Lead and Vocal Bass; in <strong>Analog</strong>, LPG Woodpluck.</p>
+
+<h2 id="tips">Tips</h2>
+<ul>
+<li>Set Wave a little above 67 % and put a slow LFO on it for classic pulse-width modulation.</li>
+<li>Two or three unison copies, a little Detune and Drift around 30 % give an old polysynth's width without a chorus.</li>
+<li>For hard sync, sync this layer to another through <a href="cross-modulation.html">cross-modulation</a>.</li>
+</ul>

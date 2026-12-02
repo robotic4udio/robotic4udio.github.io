@@ -1,0 +1,487 @@
+<p class="lead">The Brass engine is a lip-blown instrument modelled as lips, tube and bell: trumpets, cornet, flugelhorn, trombones, French horn, euphonium and tuba, with five mutes. This page covers what the engine shares across its instruments: the layer page's controls, how to play it, its EDIT page, sections, its starting points and presets, then each instrument in a section of its own.</p>
+
+<h2 id="what-it-is">What It Is</h2>
+<p>Each note is a player buzzing their lips into a mouthpiece. The lips open and close against the pressure in the mouthpiece, the tube answers with its series of resonances (the partials), and the bell lets the sound out. Nothing is a recording: the tone, the attack and the way one note joins the next come from the model, so the sound changes with how hard you blow.</p>
+<p>Each key picks its partial and tube length as a player's valves or slide would, so the notes of an instrument behave as fingered on it: some jump a partial, some move the tube. A key outside an instrument's range still plays, on the nearest partial of a longer or shorter tube.</p>
+<p>Loudness and brightness are tied together, as on a real instrument. Soft notes are round; loud notes open up, and on the trumpet and trombone the wave steepens as it travels down the tube into a brassy blare.</p>
+<p>Choose the engine from the <strong>Physical</strong> group of the engine menu (see <a href="physical-models.html#engine-menu">Physical Models and EDIT Pages</a>), then the instrument from the <strong>BRASS</strong> menu beside it.</p>
+
+<h2 id="controls">Its Controls</h2>
+<p>The <strong>BRASS</strong> and <strong>EXPRESSION</strong> menus sit in the ENGINE card's title row, with <strong>EDIT</strong> at its right end. The <strong>MUTE</strong> menu sits beside the starting points' bar above the display.</p>
+<dl class="params">
+  <dt>BREATH</dt><dd>The blowing pressure at full expression (the layer's Position). Soft to hard is a range of about 20 dB, the tone opening as it rises. <span class="range">0–100 %</span></dd>
+  <dt>LIPS</dt><dd>The embouchure (the layer's Shape): loose and dark to firm and buzzing. <span class="range">0–100 %</span></dd>
+  <dt>BLARE</dt><dd>How brassy loud notes get: the wave steepening as it travels down the tube. Strong on the trumpet and trombone, slight on the flugelhorn and tuba. Soft notes stay round whatever it is set to. <span class="range">0–100 %</span></dd>
+  <dt>TONGUE</dt><dd>The attack of a note from silence: a soft breath attack ("da") to a hard tongued one ("ta"). Velocity sharpens it too. <span class="range">0–100 %</span></dd>
+  <dt>VIBRATO</dt><dd>The vibrato's depth, in the breath, the pitch and the lips. <span class="range">0–100 %</span></dd>
+  <dt>GLIDE</dt><dd>A slur's length: the lips moving between partials, a trombone's slide between positions. <span class="range">0–100 %</span></dd>
+  <dt>OCT, SEMI, FINE</dt><dd>The layer's tuning. See <a href="oscillator.html">The ENGINE Card</a>.</dd>
+  <dt>PLAYERS, TUNING, SEATING</dt><dd>The section. See <a href="#section">Sections</a> below.</dd>
+</dl>
+<p>Breath noise and the vibrato's rate and delay are on the EDIT page. The starting points and presets switch the amp envelope off: the breath shapes each note and its end. Switch it on to shape the notes further. See <a href="envelopes.html#amp-envelope-off">Envelopes and the Low-Pass Gate</a>.</p>
+
+<h3 id="mutes">The MUTE Menu</h3>
+<p>The <strong>MUTE</strong> menu puts a mute in the bell. A mute makes the instrument a few decibels quieter, as a real one does: the straight and harmon mutes about 3 dB, the cup and bucket about 5 dB.</p>
+<dl class="params">
+  <dt>Open</dt><dd>No mute. On the <a href="#brass-muted-trumpet">Muted Trumpet</a>, Open keeps its own harmon.</dd>
+  <dt>Straight</dt><dd>Thin and nasal.</dd>
+  <dt>Cup</dt><dd>Muffled and hollow.</dd>
+  <dt>Harmon</dt><dd>Buzzing and thin: the jazz trumpet's sound.</dd>
+  <dt>Bucket</dt><dd>Soft and dark.</dd>
+</dl>
+
+<h3 id="expression">Expression</h3>
+<p>The <strong>EXPRESSION</strong> menu chooses what sets the dynamics while a note is held. Velocity always sets how the note starts.</p>
+<table>
+  <thead><tr><th>Choice</th><th>What sets the dynamics</th></tr></thead>
+  <tbody>
+    <tr><td>Velocity</td><td>The note's velocity alone, for the whole note.</td></tr>
+    <tr><td>Mod Wheel</td><td>The mod wheel (CC 1). At 0 the instrument is silent: move the wheel to blow.</td></tr>
+    <tr><td>Aftertouch</td><td>Each note's own pressure where it has one (MPE or polyphonic aftertouch), else the channel's.</td></tr>
+    <tr><td>CC A</td><td>The controller learned as CC A on the MOD page's matrix: a breath controller, an expression pedal or a fader. At 0 the instrument is silent.</td></tr>
+    <tr><td>Slide</td><td>Each note's own CC 74 (MPE), else the channel's.</td></tr>
+    <tr><td>Dynamics</td><td>The drawn swell of the Ensemble player or a Multi's Ensemble part playing this layer. See <a href="ensemble-player.html">The Ensemble Player</a>.</td></tr>
+  </tbody>
+</table>
+<p>With a controller as the expression, the breath follows it continuously: swells and fades within a note brighten and darken as on the real instrument. See <a href="mpe.html">MIDI, MPE and Keyswitches</a> for learning a controller and <a href="matrix.html#midi-learn">The Matrix</a>.</p>
+
+<h3 id="slurs">Slurs, Valves and the Slide</h3>
+<p>Set <strong>Voices</strong> to 1 on the GLOBAL page to play legato (see <a href="voices.html">Voices, Trigger and Glide</a>). A note played while the previous key is held is slurred, with the breath kept:</p>
+<ul>
+  <li>To another partial on the same tube, it is a lip slur: the old resonance breaks and the new partial speaks.</li>
+  <li>A note that needs another valve combination moves the tube in a few milliseconds, as a valve does.</li>
+  <li>On the trombones, notes within a partial glide by the slide over the GLIDE time; across partials the slide moves at once, a natural slur.</li>
+</ul>
+<p>A detached note, or any note in polyphonic play, is tongued: the tongue holds the lips shut, then releases them and the note speaks. A tongued note on a voice still sounding lets the old note ring off first, so repeated notes do not click.</p>
+
+<h3 id="section">Sections</h3>
+<p><strong>PLAYERS</strong> (1 to 8), <strong>TUNING</strong> and <strong>SEATING</strong> (the layer's Unison, Detune and Spread) make a section on each note. Each player has their own breath, lips, tonguing, vibrato and entry, and their pitch drifts a little round their own. At 30 % Tuning the players lie about 6 cents apart, a good section's spread. One player is the solo instrument as built. Each player costs about as much as a voice. See <a href="physical-models.html#ensemble">Physical Models and EDIT Pages</a>.</p>
+
+<h3 id="limits">Limits</h3>
+<p>The engine has no falls, doits, rips, flutter tonguing, growl or plunger wah, and no double or triple tonguing. There is no pedal tone: the lowest keys play the second partial of a longer tube.</p>
+
+<h2 id="edit-page">Its EDIT Page</h2>
+<p><strong>EDIT</strong> opens the brass voicing, drawn as the instrument chosen: the trumpets' lead pipe, loop and three pistons; the trombone's slide (the bass trombone's rotor); the French horn's coil, rotors and wide bell; the tuba's and euphonium's upright loop. The mouthpiece, the breath, the bell (with the mute in it when one is chosen) and the vibrato are drawn too. While a note plays, the air column lights along the tube and the valves of its usual fingering are pressed. Click a part to open its section. The frame (SNAPSHOTS, RESET, DONE, the tabs, ACROSS THE KEYS) is described on <a href="physical-models.html#edit-page">Physical Models and EDIT Pages</a>.</p>
+<figure><img src="images/brass-edit.jpg" alt="The Brass EDIT page: a trumpet with lips at the mouthpiece, its three pistons and bell, the vibrato trace above; the LIPS &amp; MOUTHPIECE section's knobs"><figcaption>The BRASS page for Solo Trumpet: THE INSTRUMENT (lips, tube and pistons, bell) and LIPS &amp; MOUTHPIECE, with TUBE, BELL, BREATH, PLAYER and ENSEMBLE beside it.</figcaption></figure>
+<p>Every value applies to whichever instrument the layer plays. Multipliers (x) scale that instrument's own value, so 1.00 x is the instrument as built.</p>
+
+<h3 id="edit-lips">LIPS &amp; MOUTHPIECE</h3>
+<dl class="params">
+  <dt>Lips</dt><dd>The front's LIPS knob.</dd>
+  <dt>Lip Tune</dt><dd>How far under the note the lips are tuned. More: looser, darker, slower to speak. <span class="range">0.25–2.00 x</span></dd>
+  <dt>Lip Q</dt><dd>How sharply the lips resonate on their own: the embouchure's firmness. <span class="range">0.25–4.00 x</span></dd>
+  <dt>Compliance</dt><dd>How far the mouth's pressure pushes the lips apart. <span class="range">0.10–1.00, 0.40 as built</span></dd>
+  <dt>Aperture</dt><dd>The lips' opening at rest (the mouthpiece's rim): a big one lets more air through. <span class="range">0.25–4.00 x</span></dd>
+  <dt>Threshold</dt><dd>The pressure a note needs to speak; its curve over the notes is kept. <span class="range">0.50–2.00 x</span></dd>
+  <dt>Lip Vibrato</dt><dd>How much the vibrato moves the lips' tuning. <span class="range">0.0–2.0 %, 0.4 % as built</span></dd>
+</dl>
+
+<h3 id="edit-tube">TUBE</h3>
+<dl class="params">
+  <dt>Blare</dt><dd>The front's BLARE knob.</dd>
+  <dt>Walls</dt><dd>The corner of the tube's wall losses. Lower: duller, softer resonances. <span class="range">2000–16000 Hz, 8000 Hz as built</span></dd>
+  <dt>Bell Return</dt><dd>How much of the lows the bell sends back: the resonances' strength. <span class="range">90.0–100.0 %, 99.5 % as built</span></dd>
+  <dt>Slur Kick</dt><dd>How hard a lip slur breaks the old note's resonance. <span class="range">0.00–3.00, 1.40 as built</span></dd>
+  <dt>Kick Rise</dt><dd>How fast that break comes in. <span class="range">0.1–5.0 ms, 0.5 ms as built</span></dd>
+  <dt>Shock</dt><dd>How far a loud wave can steepen down the tube: the blare's reach. <span class="range">2–24, 12 as built</span></dd>
+</dl>
+
+<h3 id="edit-bell">BELL</h3>
+<dl class="params">
+  <dt>Bell</dt><dd>The bell's turnover. Higher: brighter, the highs held in longer. <span class="range">0.50–2.00 x</span></dd>
+  <dt>Air</dt><dd>The air between the bell and the ear. <span class="range">2000–20000 Hz, 9000 Hz as built</span></dd>
+  <dt>Brilliance</dt><dd>How far a loud note's highs open over a soft one's. <span class="range">2.0–20.0 x, 10.0 x as built</span></dd>
+</dl>
+
+<h3 id="edit-breath">BREATH &amp; TONGUE</h3>
+<dl class="params">
+  <dt>Breath, Tongue</dt><dd>The front's knobs.</dd>
+  <dt>Noise</dt><dd>The breath noise. <span class="range">0–100 %</span></dd>
+  <dt>Turbulence</dt><dd>The breath noise on the flow at full Noise. <span class="range">0.000–0.150, 0.040 as built</span></dd>
+  <dt>Air</dt><dd>The breath heard beside the note at full Noise. <span class="range">0.000–0.020</span></dd>
+  <dt>Tongue</dt><dd>The second Tongue knob, a time: how fast the tongue lets go at a hard attack. <span class="range">1–20 ms, 3 ms as built</span></dd>
+  <dt>Tongue Soft</dt><dd>How long it takes at a soft attack. <span class="range">5–80 ms, 25 ms as built</span></dd>
+  <dt>Rise</dt><dd>How fast the breath comes in at a hard attack. <span class="range">2–50 ms, 6 ms as built</span></dd>
+  <dt>Rise Soft</dt><dd>How long it takes at a soft one. <span class="range">20–300 ms, 90 ms as built</span></dd>
+  <dt>Fall</dt><dd>How fast the breath falls away at key up. <span class="range">20–300 ms, 70 ms as built</span></dd>
+  <dt>Pop</dt><dd>How far the tongue's release throws the lips open: the "t". <span class="range">0.00–1.50, 0.70 as built</span></dd>
+</dl>
+
+<h3 id="edit-player">PLAYER</h3>
+<dl class="params">
+  <dt>Vibrato, Rate, Delay</dt><dd>The vibrato's depth, its speed and how long a note is held before it blooms. <span class="range">Rate 3–8 Hz, Delay 0–2 s</span></dd>
+  <dt>Glide</dt><dd>The front's knob.</dd>
+  <dt>Vib Breath</dt><dd>How much of the vibrato is in the breath. <span class="range">0–30 %, 8 % as built</span></dd>
+  <dt>Vib Pitch</dt><dd>How much is in the pitch (1.2 % is about 20 cents either way). <span class="range">0.0–4.0 %</span></dd>
+  <dt>Bloom</dt><dd>How long the vibrato takes to bloom after its delay. <span class="range">0.05–1.50 s, 0.35 s as built</span></dd>
+  <dt>Lipping</dt><dd>How quickly the player lips each note into tune. <span class="range">0–100 %, 50 % as built</span></dd>
+</dl>
+<p>Noise and the vibrato's Rate and Delay are host parameters, so they can be automated and modulated like the knobs on the front.</p>
+
+<h3 id="edit-ensemble">ENSEMBLE</h3>
+<p>Players, Intonation and Seating (the layer's Unison, Detune and Spread), then Looseness (25 % as built), Vibrato Sync, Variation (40 %) and the Seating layout. See <a href="physical-models.html#ensemble">Physical Models and EDIT Pages</a>.</p>
+
+<h3 id="edit-curves">Curves and Snapshots</h3>
+<p>ACROSS THE KEYS has three curves:</p>
+<dl class="params">
+  <dt>LEVEL</dt><dd>Each note's loudness. <span class="range">−12 to +12 dB</span></dd>
+  <dt>BELL</dt><dd>The bell's turnover note by note. <span class="range">−1 to +1 oct</span></dd>
+  <dt>TUNE</dt><dd>Each note a little sharp or flat, as its valve combination's own intonation. <span class="range">−30 to +30 ct</span></dd>
+</dl>
+<p><strong>SNAPSHOTS</strong> offers As Built, Big Mouthpiece, Lead Player, Dark Section and Breathy.</p>
+
+<h2 id="instruments">Its Instruments</h2>
+<p>The <strong>BRASS</strong> menu lists nine instruments. Each has its own tube, range, bell, blare and lips; its section below says what the controls do on it.</p>
+<table>
+  <thead><tr><th>Instrument</th><th>Character</th></tr></thead>
+  <tbody>
+    <tr><td><a href="#brass-trumpet">Trumpet</a></td><td>Bright and cutting, a strong blare.</td></tr>
+    <tr><td><a href="#brass-flugelhorn">Flugelhorn</a></td><td>A wide cone: mellow, little blare.</td></tr>
+    <tr><td><a href="#brass-cornet">Cornet</a></td><td>Between the trumpet and the flugelhorn.</td></tr>
+    <tr><td><a href="#brass-trombone">Trombone</a></td><td>A slide: glides within a partial, a strong roar when loud.</td></tr>
+    <tr><td><a href="#brass-bass-trombone">Bass Trombone</a></td><td>The trombone's lower, heavier sibling.</td></tr>
+    <tr><td><a href="#brass-french-horn">French Horn</a></td><td>A long coiled tube and a wide bell: warm and round, a double horn's two sides.</td></tr>
+    <tr><td><a href="#brass-tuba">Tuba</a></td><td>The bass of the section: dark, little blare.</td></tr>
+    <tr><td><a href="#brass-euphonium">Euphonium</a></td><td>A tenor tuba: mellow and singing.</td></tr>
+    <tr><td><a href="#brass-muted-trumpet">Muted Trumpet</a></td><td>A trumpet with a harmon mute in its bell.</td></tr>
+  </tbody>
+</table>
+
+<h2 id="brass-trumpet">Trumpet</h2>
+<p>The Trumpet is the Brass engine's brightest instrument: a B-flat trumpet with three valves, a narrow bell and the strongest blare of the trumpet family.</p>
+
+<h3 id="brass-trumpet-what-it-is">What It Is</h3>
+<p>The trumpet is the high voice of the brass: a mostly cylindrical tube about one and a half metres long, wound once, with three valves and a flared bell. Its sound is bright and cutting, and it carries over a full orchestra or band when played loud.</p>
+<p>Tesseract plays it on a B-flat tube. Its three valves lower the open tube by up to six semitones, and the lips choose partials 2 to 12 of the tube's series. The lowest key it plays as fingered is E3 (the second partial with all three valves down); the 12th partial lies near F6. Keys outside that range still play, on the nearest partial of a longer or shorter tube.</p>
+<p>Its bell turns over at about 1250 Hz, the highest of the engine's instruments, and its blare is full: a loud note's wave steepens down the tube into the brassy edge of a fortissimo trumpet. Its soft notes are not held round on purpose, as the cone instruments' are, so the tone opens from the first increase in breath.</p>
+<p>The picture of its EDIT page is under <a href="#edit-page">Its EDIT Page</a> above: it shows the Solo Trumpet preset.</p>
+
+<h3 id="brass-trumpet-controls">Its Controls</h3>
+<p>Every control works as described under <a href="#controls">Its Controls</a> above. On the trumpet:</p>
+<dl class="params">
+  <dt>BREATH</dt><dd>Low values give the soft, round trumpet of a ballad; from about 70 % the tone turns bright and hard.</dd>
+  <dt>LIPS</dt><dd>Firm lips (high values) give the buzzing lead tone; loose lips a darker, slower-speaking note.</dd>
+  <dt>BLARE</dt><dd>At its strongest here. Leave it high for fanfares; turn it down for a rounder loud tone without losing the breath's brightness.</dd>
+  <dt>GLIDE</dt><dd>Sets how long a lip slur takes; valve changes always move the tube in a few milliseconds.</dd>
+  <dt>MUTE</dt><dd>Straight, Cup, Harmon and Bucket all fit the trumpet. For a harmon sound with its own level and tone, the <a href="#brass-muted-trumpet">Muted Trumpet</a> is ready made.</dd>
+</dl>
+<p>On its EDIT page, <strong>Bell</strong> and <strong>Brilliance</strong> decide how bright the loud notes get, <strong>Shock</strong> how far the blare reaches, and <strong>Pop</strong> how hard the "t" of a tongued attack is.</p>
+
+<h3 id="brass-trumpet-how-it-differs">How It Differs</h3>
+<p>The <a href="#brass-cornet">Cornet</a> and the <a href="#brass-flugelhorn">Flugelhorn</a> share its tube and range but have darker bells, less blare and rounder soft notes. Choose the trumpet for a lead line that should cut, a big-band section or a fanfare; the cornet for a softer, more vocal line; the flugelhorn for a mellow ballad. For the jazz harmon sound, use the <a href="#brass-muted-trumpet">Muted Trumpet</a>.</p>
+
+<h3 id="brass-trumpet-starting-points">Starting Points and Presets</h3>
+<ul>
+  <li>Starting points (Brass › Trumpets): <strong>Bright Trumpet</strong> (firm lips, strong blare, hard tongued) and <strong>Lyrical Trumpet</strong> (softer, more vibrato, longer slurs). Brass › Muted: <strong>Straight Mute</strong> (the trumpet with a straight mute).</li>
+  <li>Presets: Solo Trumpet, Straight Mute, Mod Wheel Trumpet (silent until the mod wheel moves).</li>
+  <li>Sections and stacks: Brass Section (trumpets over trombones), Fanfare (trumpets over horns and trombones), Brass Swell Pad.</li>
+</ul>
+
+<h3 id="brass-trumpet-tips">Tips</h3>
+<ul>
+  <li>For a fanfare, raise TONGUE and BREATH together: a hard attack with a soft breath sounds pinched.</li>
+  <li>Mod Wheel Trumpet shows the instrument with the breath on the wheel: swell into a note and the tone brightens as it gets louder.</li>
+  <li>Two or three <strong>PLAYERS</strong> at 30 % TUNING make a trumpet section in unison; more becomes a choir of trumpets.</li>
+</ul>
+
+<h2 id="brass-flugelhorn">Flugelhorn</h2>
+<p>The Flugelhorn is the trumpet's mellow relative: the same B-flat tube on a wide cone with a large bell, round in the soft notes and with little blare when loud.</p>
+
+<h3 id="brass-flugelhorn-what-it-is">What It Is</h3>
+<p>The flugelhorn is a valved bugle pitched like the trumpet, with a wider, conical bore and a broad bell. It speaks softly and darkly, and is heard most in jazz ballads and in brass bands, where its warm tone fills the space between the cornets and the horns.</p>
+<p>Tesseract plays it on the trumpet's B-flat tube, lowered up to six semitones by its three valves, on partials 2 to 10: from E3 as fingered up to about D6, two partials short of the trumpet. Keys outside that range still play, on a longer or shorter tube.</p>
+<p>Three things make it a flugelhorn in the model. Its bell turns over at about 820 Hz, so the highs come out less. Its soft notes keep to the fundamental, as a cone's do, and open only as the breath rises. Its blare is about a third of the trumpet's, so even loud notes stay smooth. Its lips are a little looser too (a larger mouthpiece), which makes the attack softer.</p>
+<p>The picture of its EDIT page is under <a href="#edit-page">Its EDIT Page</a> above.</p>
+
+<h3 id="brass-flugelhorn-controls">Its Controls</h3>
+<p>Every control works as described under <a href="#controls">Its Controls</a> above. On the flugelhorn:</p>
+<dl class="params">
+  <dt>BREATH</dt><dd>Around 50 % keeps the tone dark and breathy; higher values brighten it gradually rather than with an edge.</dd>
+  <dt>LIPS</dt><dd>Lower values suit it: loose lips are its sound.</dd>
+  <dt>BLARE</dt><dd>Has a small effect here, by design: the cone barely steepens a loud wave.</dd>
+  <dt>NOISE</dt><dd>On the EDIT page; a little more breath noise than on the trumpet suits its soft playing.</dd>
+</dl>
+
+<h3 id="brass-flugelhorn-how-it-differs">How It Differs</h3>
+<p>Against the <a href="#brass-trumpet">Trumpet</a> it is darker, rounder and quieter at the top, with no real blare. The <a href="#brass-cornet">Cornet</a> lies between the two. In the low brass, the <a href="#brass-euphonium">Euphonium</a> has the same mellow, singing character an octave down. Choose the flugelhorn for a ballad, a soft solo over a pad, or the top of a gentle section.</p>
+
+<h3 id="brass-flugelhorn-starting-points">Starting Points and Presets</h3>
+<ul>
+  <li>Starting point (Brass › Trumpets): <strong>Flugelhorn</strong>: soft breath, loose lips, little blare, slow vibrato.</li>
+  <li>Preset: Flugelhorn Ballad, in a large room.</li>
+</ul>
+
+<h3 id="brass-flugelhorn-tips">Tips</h3>
+<ul>
+  <li>Keep TONGUE low for a ballad: the soft "da" attack is a large part of the flugelhorn's sound.</li>
+  <li>A long Vibrato Delay on the EDIT page lets short notes stay plain while held notes bloom.</li>
+  <li>Set EXPRESSION to a breath controller or the mod wheel and play swells: the cone's tone opens slowly and evenly.</li>
+</ul>
+
+<h2 id="brass-cornet">Cornet</h2>
+<p>The Cornet sits between the trumpet and the flugelhorn: the same B-flat tube with a medium bell, a moderate blare and a softer, more vocal tone than the trumpet's.</p>
+
+<h3 id="brass-cornet-what-it-is">What It Is</h3>
+<p>The cornet is a compact valved brass instrument pitched like the trumpet, with more of its tube conical. It is the lead voice of the brass band and of early jazz: agile, warm and singing rather than piercing.</p>
+<p>Tesseract plays it on the trumpet's B-flat tube with three valves (up to six semitones lower), on partials 2 to 11: from E3 as fingered up to the 11th partial, one short of the trumpet's top. Keys outside that range still play, on a longer or shorter tube.</p>
+<p>Its bell turns over at about 1050 Hz, between the trumpet's and the flugelhorn's. Its blare is about two thirds of the trumpet's, and its soft notes keep a little more to the fundamental. Its lips are slightly looser than the trumpet's.</p>
+<p>The picture of its EDIT page is under <a href="#edit-page">Its EDIT Page</a> above.</p>
+
+<h3 id="brass-cornet-controls">Its Controls</h3>
+<p>Every control works as described under <a href="#controls">Its Controls</a> above. On the cornet:</p>
+<dl class="params">
+  <dt>BREATH</dt><dd>A middle setting gives its typical tone; high values approach the trumpet's brightness without its full edge.</dd>
+  <dt>BLARE</dt><dd>Moderate: a loud cornet hardens but does not roar.</dd>
+  <dt>VIBRATO</dt><dd>A faster, fairly wide vibrato suits its brass-band style.</dd>
+  <dt>MUTE</dt><dd>Every mute fits it as it fits the trumpet.</dd>
+</dl>
+
+<h3 id="brass-cornet-how-it-differs">How It Differs</h3>
+<p>Brighter than the <a href="#brass-flugelhorn">Flugelhorn</a>, rounder than the <a href="#brass-trumpet">Trumpet</a>. Choose the cornet for a melodic lead that should sing without cutting, a brass-band texture, or an early-jazz line.</p>
+
+<h3 id="brass-cornet-starting-points">Starting Points and Presets</h3>
+<ul>
+  <li>Starting point (Brass › Trumpets): <strong>Cornet</strong>: a middle breath, a moderate blare, a 5.8 Hz vibrato.</li>
+  <li>Preset: Cornet, in a medium room.</li>
+</ul>
+
+<h3 id="brass-cornet-tips">Tips</h3>
+<ul>
+  <li>Play it legato with one voice and a short GLIDE: lip slurs give the line its fluency.</li>
+  <li>For a band texture, give it three or four <strong>PLAYERS</strong> and put a <a href="#brass-euphonium">Euphonium</a> and a <a href="#brass-tuba">Tuba</a> on other layers.</li>
+</ul>
+
+<h2 id="brass-trombone">Trombone</h2>
+<p>The Trombone is the Brass engine's slide instrument: a tenor trombone in B-flat whose slide glides between notes, with the engine's strongest blare when played loud.</p>
+
+<h3 id="brass-trombone-what-it-is">What It Is</h3>
+<p>The trombone is a long cylindrical tube with a telescopic slide instead of valves. Moving the slide out through its seven positions lowers the open tube a semitone at a time, so the player can glide continuously between notes. Played softly it is smooth and vocal; played hard, its long cylinder turns the sound into a roar.</p>
+<p>Tesseract plays it on a B-flat tube an octave under the trumpet's. The slide lowers it by up to six semitones, and the lips choose partials 2 to 10: from E2 as fingered up to about D5. Keys outside that range still play, on a longer or shorter tube.</p>
+<p>Its bell turns over at about 900 Hz. Its blare is the strongest of the engine (a quarter more than the trumpet's), so loud notes snarl. Its soft notes stay round only a little, so the tone follows the breath closely.</p>
+<p>The EDIT page draws the trombone with its slide and bell section. The picture of the EDIT page is under <a href="#edit-page">Its EDIT Page</a> above.</p>
+
+<h3 id="brass-trombone-controls">Its Controls</h3>
+<p>Every control works as described under <a href="#controls">Its Controls</a> above. On the trombone:</p>
+<dl class="params">
+  <dt>GLIDE</dt><dd>The slide's travel. With Voices 1 on the GLOBAL page, a slurred note within the same partial glides there by the slide over this time (about 6 to 76 ms over the knob's range); a note on another partial moves the slide at once, a natural slur. Turn it up for a glissando feel; down for clean legato.</dd>
+  <dt>BLARE</dt><dd>Strongest here. High values with a high BREATH give the blaring trombone; at 0 loud notes stay smooth.</dd>
+  <dt>BREATH, LIPS</dt><dd>Low values give the smooth ballad trombone; high values the bright, hard one.</dd>
+  <dt>MUTE</dt><dd>Its starting points use Cup and Bucket: the cup's hollow tone, the bucket's soft dark one.</dd>
+</dl>
+
+<h3 id="brass-trombone-how-it-differs">How It Differs</h3>
+<p>The <a href="#brass-bass-trombone">Bass Trombone</a> shares its tube but reaches lower with its rotor, has a bigger mouthpiece and a darker bell. The <a href="#brass-euphonium">Euphonium</a> plays the same register with valves and a cone: rounder, no slide and little blare. The <a href="#brass-french-horn">French Horn</a> overlaps its upper range with a warmer, more distant tone. Choose the trombone for slides, a section's middle, or a roaring loud line.</p>
+
+<h3 id="brass-trombone-starting-points">Starting Points and Presets</h3>
+<ul>
+  <li>Starting points: Brass › Low Brass: <strong>Smooth Trombone</strong> (soft, long slides) and <strong>Blaring Trombone</strong> (hard breath and lips, a strong blare); Brass › Muted: <strong>Cup Trombone</strong> and <strong>Bucket Trombone</strong>.</li>
+  <li>Presets: Trombone, Cup Mute Trombone.</li>
+  <li>Sections and stacks: Trombone Choir (four trombones over two bass trombones), Brass Ensemble (four horns and four trombones), Brass Section, Fanfare, Brass Swell Pad.</li>
+</ul>
+
+<h3 id="brass-trombone-tips">Tips</h3>
+<ul>
+  <li>For a glissando, overlap two notes that lie on the same partial (no more than six semitones apart) with GLIDE high: the slide carries the note across.</li>
+  <li>A slurred jump to another partial is quick even with GLIDE high, as on the real slide.</li>
+  <li>Blaring Trombone with EXPRESSION on the mod wheel lets you push single notes from smooth into a roar.</li>
+</ul>
+
+<h2 id="brass-bass-trombone">Bass Trombone</h2>
+<p>The Bass Trombone is the trombone's lower, heavier sibling: the same B-flat tube with a valve rotor that reaches nearly an octave lower, a bigger mouthpiece and a darker bell.</p>
+
+<h3 id="brass-bass-trombone-what-it-is">What It Is</h3>
+<p>The bass trombone is built on the tenor trombone's tube but with a wider bore, a larger bell and mouthpiece, and one or two rotary valves that add tubing to fill the gap down to the pedal notes. It gives a section its weight: dark and solid when soft, a heavy blare when loud.</p>
+<p>Tesseract plays it on the trombone's B-flat tube with the slide and rotor together lowering it by up to eleven semitones, on partials 2 to 8: from B1 as fingered up to about B-flat4. Keys outside that range still play, on a longer or shorter tube.</p>
+<p>Its bell turns over at about 760 Hz, lower than the tenor trombone's 900 Hz. Its lips are looser (a large mouthpiece), so notes speak a little softer and darker. Its blare is nearly as strong as the trombone's. Like the trombone, it glides within a partial by the slide.</p>
+<p>The EDIT page draws it with its slide and rotor. The picture of the EDIT page is under <a href="#edit-page">Its EDIT Page</a> above.</p>
+
+<h3 id="brass-bass-trombone-controls">Its Controls</h3>
+<p>Every control works as described under <a href="#controls">Its Controls</a> above. On the bass trombone:</p>
+<dl class="params">
+  <dt>GLIDE</dt><dd>The slide, as on the <a href="#brass-trombone">Trombone</a>: within a partial a slurred note glides; across partials it moves at once.</dd>
+  <dt>BREATH, BLARE</dt><dd>A middle breath gives its dark section tone; high breath and blare its heavy, rasping fortissimo.</dd>
+  <dt>LIPS</dt><dd>Already loose as built; raise it to firm up the attack on low notes.</dd>
+</dl>
+
+<h3 id="brass-bass-trombone-how-it-differs">How It Differs</h3>
+<p>Lower and darker than the <a href="#brass-trombone">Trombone</a>, with a heavier attack. The <a href="#brass-tuba">Tuba</a> reaches lower still and is rounder, with much less blare. Choose the bass trombone for the bottom of a trombone section or a low line that should bite; the tuba for a round, sustained bass.</p>
+
+<h3 id="brass-bass-trombone-starting-points">Starting Points and Presets</h3>
+<ul>
+  <li>Starting point (Brass › Low Brass): <strong>Bass Trombone</strong>: a firm breath and a strong blare, no vibrato.</li>
+  <li>Preset: Bass Trombone.</li>
+  <li>Sections: Trombone Choir (two bass trombones under four trombones).</li>
+</ul>
+
+<h3 id="brass-bass-trombone-tips">Tips</h3>
+<ul>
+  <li>Play it an octave under a trombone layer, with the same TONGUE, for a section that speaks together.</li>
+  <li>Low notes take a moment longer to speak; a little more TONGUE tightens them.</li>
+</ul>
+
+<h2 id="brass-french-horn">French Horn</h2>
+<p>The French Horn is a double horn: a long coiled tube in F with a shorter B-flat side for its upper notes, a wide bell and a warm, round tone.</p>
+
+<h3 id="brass-french-horn-what-it-is">What It Is</h3>
+<p>The horn is a long, narrow tube coiled into a circle, ending in a very wide bell. The player's hand rests in the bell and the bell faces away from the listener, so the sound reaches the room indirectly: warm, round and blending. Most orchestral horns are double horns, with an F side for the low and middle register and a shorter B-flat side, switched by a thumb valve, for the high one.</p>
+<p>Tesseract plays it as a double horn. Below about middle C (260 Hz) it plays on the F tube; from there up it switches to the B-flat side, as a player would. Its rotary valves lower the tube by up to six semitones, and the lips choose partials 2 to 10: from B1 as fingered up to about D5 on the B-flat side. Keys outside that range still play, on a longer or shorter tube.</p>
+<p>Its bell turns over at about 750 Hz. Its soft notes stay round, as a cone's do, and its blare is moderate: a loud horn turns brassy ("cuivré") without the trumpet's edge.</p>
+<p>The EDIT page draws its coil, rotors and wide bell. The picture of the EDIT page is under <a href="#edit-page">Its EDIT Page</a> above.</p>
+
+<h3 id="brass-french-horn-controls">Its Controls</h3>
+<p>Every control works as described under <a href="#controls">Its Controls</a> above. On the horn:</p>
+<dl class="params">
+  <dt>BREATH, BLARE</dt><dd>Low values keep the horn round and distant; high values with BLARE above about 80 % give the brassy, open horn of a film score.</dd>
+  <dt>LIPS</dt><dd>Lower values suit its soft, round tone.</dd>
+  <dt>VIBRATO</dt><dd>Horns are usually played with little or no vibrato; the starting points use very little.</dd>
+  <dt>MUTE</dt><dd>Every mute in the menu works on the horn; its starting points and presets play it open.</dd>
+</dl>
+
+<h3 id="brass-french-horn-how-it-differs">How It Differs</h3>
+<p>Warmer and less direct than the <a href="#brass-trombone">Trombone</a>, which shares much of its range. The <a href="#brass-euphonium">Euphonium</a> is similarly mellow but rounder and more focused. Choose the horn for sustained harmony, cinematic swells, or the middle of a full brass section.</p>
+
+<h3 id="brass-french-horn-starting-points">Starting Points and Presets</h3>
+<ul>
+  <li>Starting points (Brass › Horns): <strong>Warm Horn</strong> (soft breath, loose lips) and <strong>Brassy Horn</strong> (hard breath, a strong blare).</li>
+  <li>Preset: French Horn, in a large room.</li>
+  <li>Sections and stacks: Horn Section (six horns), Brass Ensemble (four horns on the left, four trombones on the right), Fanfare (horns an octave under the trumpets), Brass Swell Pad.</li>
+</ul>
+
+<h3 id="brass-french-horn-tips">Tips</h3>
+<ul>
+  <li>A large reverb is part of the horn's sound: the factory presets give it one of the longest rooms.</li>
+  <li>For a horn section, raise <strong>PLAYERS</strong> to four or six and set SEATING wide; the Horn Section preset seats them on the left as in an orchestra.</li>
+  <li>The switch to the B-flat side near middle C is automatic: slurs across it move the tube as a valve change does.</li>
+</ul>
+
+<h2 id="brass-tuba">Tuba</h2>
+<p>The Tuba is the bass of the Brass engine: a large F tuba with four valves, a dark bell and little blare.</p>
+
+<h3 id="brass-tuba-what-it-is">What It Is</h3>
+<p>The tuba is the largest and lowest of the common brass: a wide conical tube wound into an upright loop with the bell pointing up. It anchors a brass section or band with a round, dark bass that speaks softly and blends.</p>
+<p>Tesseract plays it on an F tube. Its four valves lower the open tube by up to eleven semitones, and the lips choose partials 2 to 8: from F♯1 as fingered up to about F4. Keys outside that range still play, on a longer or shorter tube.</p>
+<p>Its bell turns over at about 400 Hz, the lowest of the engine, so its highs are few. Its soft notes stay round, and its blare is less than half the trumpet's. Its lips are the loosest of the engine (the biggest mouthpiece).</p>
+<p>The EDIT page draws its upright loop with the bell up. The picture of the EDIT page is under <a href="#edit-page">Its EDIT Page</a> above.</p>
+
+<h3 id="brass-tuba-controls">Its Controls</h3>
+<p>Every control works as described under <a href="#controls">Its Controls</a> above. On the tuba:</p>
+<dl class="params">
+  <dt>BREATH</dt><dd>Sets how much it growls when loud; at middle values it is round and soft.</dd>
+  <dt>BLARE</dt><dd>Has little effect here: the cone barely steepens a loud wave.</dd>
+  <dt>TONGUE</dt><dd>A firmer tongue helps its low notes speak promptly in a fast bass line.</dd>
+  <dt>VIBRATO</dt><dd>Usually off: the starting point and preset play without it.</dd>
+</dl>
+
+<h3 id="brass-tuba-how-it-differs">How It Differs</h3>
+<p>Lower and rounder than the <a href="#brass-bass-trombone">Bass Trombone</a>, which bites where the tuba blends. The <a href="#brass-euphonium">Euphonium</a> is its tenor, an octave up and more singing. Choose the tuba for a sustained bass under a section, a brass-band bass line or the floor of a cinematic swell.</p>
+
+<h3 id="brass-tuba-starting-points">Starting Points and Presets</h3>
+<ul>
+  <li>Starting point (Brass › Low Brass): <strong>Tuba</strong>: a firm breath and tongue, no vibrato.</li>
+  <li>Preset: Tuba.</li>
+  <li>Stacks: Brass Swell Pad (the tuba under trombones, horn and trumpets).</li>
+</ul>
+
+<h3 id="brass-tuba-tips">Tips</h3>
+<ul>
+  <li>Keep the room small on the tuba: a long reverb muddies the low end.</li>
+  <li>For a fuller bass, two <strong>PLAYERS</strong> with low TUNING thicken it without a chorus effect.</li>
+</ul>
+
+<h2 id="brass-euphonium">Euphonium</h2>
+<p>The Euphonium is a tenor tuba in B-flat: a conical tube with a medium-dark bell, mellow and singing, with little blare.</p>
+
+<h3 id="brass-euphonium-what-it-is">What It Is</h3>
+<p>The euphonium is a small, upright tuba pitched an octave under the trumpet, in the trombone's register. Its wide conical bore gives it a warm, lyrical tone, and it is the tenor soloist of brass bands and concert bands.</p>
+<p>Tesseract plays it on a B-flat tube an octave under the trumpet's. Its valves lower the open tube by up to eleven semitones, and the lips choose partials 2 to 10: from B1 as fingered up to about D5. Keys outside that range still play, on a longer or shorter tube.</p>
+<p>Its bell turns over at about 650 Hz. Its soft notes stay round (more than the horn's), its blare is low, and its lips are loose (a large mouthpiece).</p>
+<p>The EDIT page draws its upright loop with the bell up. The picture of the EDIT page is under <a href="#edit-page">Its EDIT Page</a> above.</p>
+
+<h3 id="brass-euphonium-controls">Its Controls</h3>
+<p>Every control works as described under <a href="#controls">Its Controls</a> above. On the euphonium:</p>
+<dl class="params">
+  <dt>BREATH</dt><dd>Middle values give its singing tone; it brightens gently as the breath rises.</dd>
+  <dt>VIBRATO</dt><dd>A moderate vibrato suits its lyrical style; the starting point uses 30 %.</dd>
+  <dt>BLARE</dt><dd>Has a small effect here, as on the flugelhorn and tuba.</dd>
+  <dt>GLIDE</dt><dd>Lip slurs and valve changes only: it has no slide.</dd>
+</dl>
+
+<h3 id="brass-euphonium-how-it-differs">How It Differs</h3>
+<p>It plays the <a href="#brass-trombone">Trombone</a>'s register with valves instead of a slide, rounder and with little blare. It is the low counterpart of the <a href="#brass-flugelhorn">Flugelhorn</a> and an octave above the <a href="#brass-tuba">Tuba</a>. Choose it for a warm tenor melody or the middle of a band.</p>
+
+<h3 id="brass-euphonium-starting-points">Starting Points and Presets</h3>
+<ul>
+  <li>Starting point (Brass › Low Brass): <strong>Euphonium</strong>: a middle breath, loose lips, a 5.2 Hz vibrato.</li>
+  <li>Preset: Euphonium.</li>
+</ul>
+
+<h3 id="brass-euphonium-tips">Tips</h3>
+<ul>
+  <li>Play it legato with one voice: its slurs are smooth lip slurs and valve changes.</li>
+  <li>Under a <a href="#brass-cornet">Cornet</a> layer it gives a brass-band pair.</li>
+</ul>
+
+<h2 id="brass-muted-trumpet">Muted Trumpet</h2>
+<p>The Muted Trumpet is the Trumpet with a harmon mute built into its bell: the buzzing, thin jazz trumpet sound, levelled to sit beside the other instruments.</p>
+
+<h3 id="brass-muted-trumpet-what-it-is">What It Is</h3>
+<p>A harmon mute is a metal mute that seals the trumpet's bell with cork, so all the sound passes through its small chamber. It removes the low end and leaves a buzzing, intimate tone, the sound of the cool-jazz trumpet ballad.</p>
+<p>Tesseract plays the <a href="#brass-trumpet">Trumpet</a>'s tube, range and lips (E3 to about F6, partials 2 to 12, a full blare) with a harmon mute in the bell. With the <strong>MUTE</strong> menu on Open, the Muted Trumpet keeps its own harmon. Choose another mute in the menu and it plays that one instead.</p>
+<p>The picture of the Brass EDIT page is under <a href="#edit-page">Its EDIT Page</a> above; with this instrument the bell is drawn with its mute.</p>
+
+<h3 id="brass-muted-trumpet-controls">Its Controls</h3>
+<p>Every control works as described under <a href="#controls">Its Controls</a> above. On the muted trumpet:</p>
+<dl class="params">
+  <dt>MUTE</dt><dd>Open: its own harmon. Straight, Cup, Harmon and Bucket: that mute.</dd>
+  <dt>BREATH, LIPS</dt><dd>Middle values give the soft, buzzing jazz tone; the mute keeps even loud notes thin.</dd>
+  <dt>NOISE</dt><dd>On the EDIT page: a little breath noise adds to the intimate sound.</dd>
+</dl>
+
+<h3 id="brass-muted-trumpet-how-it-differs">How It Differs</h3>
+<p>The <a href="#brass-trumpet">Trumpet</a> with its MUTE menu on Harmon plays the same mute. The Muted Trumpet is that setting kept with the instrument, so a starting point or preset that sets MUTE to Open keeps the harmon. Choose it for a jazz ballad, a quiet lead or a muted line under a mix.</p>
+
+<h3 id="brass-muted-trumpet-starting-points">Starting Points and Presets</h3>
+<ul>
+  <li>Starting point (Brass › Muted): <strong>Harmon Jazz</strong>: a middle breath, a soft attack, a gentle vibrato.</li>
+  <li>Preset: Harmon Trumpet, in a small room.</li>
+</ul>
+
+<h3 id="brass-muted-trumpet-tips">Tips</h3>
+<ul>
+  <li>A slow vibrato with a long delay suits the harmon ballad: held notes bloom, phrases stay plain.</li>
+  <li>The mute takes a few decibels off; the Harmon Trumpet preset raises the layer's level to make up for it.</li>
+</ul>
+
+<h2 id="how-it-differs">How It Differs</h2>
+<p>The Brass engine and the <a href="woodwinds.html">Woodwinds</a> engine are played the same way: breath, tongue, vibrato, slurs and the same EXPRESSION choices. The difference is the exciter. A woodwind's reed closes as the pressure rises; a brass player's lips are pushed open by it, and the tube's partials, not tone holes, choose the note. So brass notes jump between partials, lip slurs break and land, and loud notes blare.</p>
+<p>Choose Brass for a lead line that should respond to the breath, a section on <strong>PLAYERS</strong>, or a fanfare stacked on layers. For a held, smooth brass pad without a player's attack, a synth layer from the <a href="virtual-analog.html">Virtual Analog</a> engine is lighter.</p>
+
+<h2 id="starting-points">Starting Points and Presets</h2>
+<h3 id="engine-menu">In the Engine Menu</h3>
+<p>The engine menu's <strong>Brass</strong> submenu starts with <strong>Brass (as set)</strong>, which chooses the engine and keeps its settings as they are, then lists its starting points under these headings:</p>
+<p>The Brass submenu of the engine menu lists its starting points by category. Each sets the instrument, the mute, the front knobs, the vibrato's rate and delay, and the amp envelope (off).</p>
+<table>
+  <thead><tr><th>Category</th><th>Starting points</th></tr></thead>
+  <tbody>
+    <tr><td>Trumpets</td><td>Bright Trumpet, Lyrical Trumpet, Cornet, Flugelhorn</td></tr>
+    <tr><td>Muted</td><td>Harmon Jazz, Straight Mute, Cup Trombone, Bucket Trombone</td></tr>
+    <tr><td>Low Brass</td><td>Smooth Trombone, Blaring Trombone, Bass Trombone, Euphonium, Tuba</td></tr>
+    <tr><td>Horns</td><td>Warm Horn, Brassy Horn</td></tr>
+  </tbody>
+</table>
+<p>Factory presets in the Brass category, each with a room on its layer's inserts:</p>
+<ul>
+  <li>Solo Trumpet, Harmon Trumpet, Straight Mute, Flugelhorn Ballad, Cornet, Mod Wheel Trumpet (silent until the mod wheel moves), Trombone, Cup Mute Trombone, Bass Trombone, French Horn, Euphonium, Tuba.</li>
+  <li>Brass Section: trumpets over trombones an octave down, on two layers.</li>
+  <li>Fanfare: trumpets, horns an octave down and trombones two octaves down, hard tongued.</li>
+  <li>Brass Ensemble (four horns on the left, four trombones an octave down on the right), Horn Section (six horns) and Trombone Choir (four trombones over two bass trombones): soft sections in a large room.</li>
+</ul>
+<p>Brass Swell Pad (category Ensemble, a Multi) has tuba, trombones, horn and trumpets swelling in their own drawn curves, played by the Ensemble player; Brass Swell Pad Layers (category Ensemble Layers) is the same as one patch. See <a href="ensemble-player.html">The Ensemble Player</a>.</p>
+
+<h2 id="tips">Tips</h2>
+<ul>
+  <li>Play the solo presets with one voice and overlap the notes: a slur keeps the breath, a detached note is tongued.</li>
+  <li>Set EXPRESSION to CC A and learn a breath controller or an expression pedal on the MOD page: the instrument then plays only while you blow, and swells brighten as they do on a real horn.</li>
+  <li>For a section, raise <strong>PLAYERS</strong> rather than stacking voices: each player breathes, tongues and drifts on their own.</li>
+  <li>A soft line that sounds too buzzy usually wants less BREATH and LIPS, not less BLARE: the blare only appears on loud notes.</li>
+</ul>

@@ -1,0 +1,86 @@
+<p class="lead">A Multi is eight parts in one Tesseract, each a whole patch with its own MIDI channel, key range and velocity range, mixed together with sends into the plugin's two auxes. It plays splits, stacks, a band on separate channels, or an arrangement through the Multi's Ensemble.</p>
+
+<h2 id="synth-and-multi">SYNTH and MULTI</h2>
+<p>Two keys in the header choose what the plugin plays:</p>
+<dl class="params">
+<dt>SYNTH</dt><dd>One patch: four layers played together, with the SYNTH, PLAY, MIX and other pages.</dd>
+<dt>MULTI</dt><dd>Eight parts, each a whole patch. The patch you had becomes part 1. The pages become <strong>MULTI</strong>, <strong>PART</strong>, <strong>MIX</strong> and <strong>ENSEMBLE</strong>, and the window grows if it is shorter than a part's editor needs.</dd>
+</dl>
+<p>Switching back to SYNTH plays the single patch again as it was; the parts are kept for when you come back to MULTI. Loading a single patch from the header's preset bar also makes the plugin a single patch again (one undo step, as every load).</p>
+<div class="note"><p>While the plugin is a Multi, the single patch's own host parameters do nothing. A part's sound is automated through its level, pan, sends and two macros (below); a macro reaches anything in that part's matrix.</p></div>
+
+<h2 id="multi-page">The MULTI Page</h2>
+<h3 id="parts">PARTS</h3>
+<p>A row for each of the eight parts, under the column titles PART, PATCH, CHANNEL, KEYS, VELOCITY, LEVEL, PAN, SEND A, SEND B and M S:</p>
+<figure><img src="images/multi.jpg" alt="The MULTI page of a three-part Multi, with the parts' rows and the splits over the keyboard"><figcaption>The MULTI page: one row per part with its patch, channel, keys, velocities, level, pan and sends; the SPLITS below.</figcaption></figure>
+
+<dl class="params">
+<dt>PART</dt><dd>The part's number in its own colour, lit as it takes notes.</dd>
+<dt>PATCH</dt><dd>The part's own preset bar: its patch menu, previous and next, and <strong>SAVE</strong>, lit only while the part's patch is changed or under the mouse.</dd>
+<dt>CHANNEL</dt><dd>The MIDI channel it listens to: Omni or 1–16 (a menu, or typed). Parts may share a channel: they stack.</dd>
+<dt>KEYS</dt><dd>The lowest and highest key it plays, typed as a note (C3) or a number. Ranges side by side make a split.</dd>
+<dt>VELOCITY</dt><dd>The lowest and highest velocity it plays. Two parts on the same keys with velocity ranges side by side switch sounds by how hard you play.</dd>
+<dt>LEVEL</dt><dd>The part's level in the Multi. <span class="range">−60 to +12 dB</span></dd>
+<dt>PAN</dt><dd>Its place in the stereo field.</dd>
+<dt>SEND A, SEND B</dt><dd>The part into Aux A (a delay at first) and Aux B (a reverb at first), after its level.</dd>
+<dt>M, S</dt><dd>Mute (the part takes no new notes and is silent) and Solo (only the soloed parts play).</dd>
+<dt>EDIT</dt><dd>The part's whole patch, on the PART page.</dd>
+<dt>...</dt><dd><strong>Copy To</strong> another part, <strong>Edit</strong>, or <strong>Clear Part</strong>.</dd>
+</dl>
+<p>An empty part shows <strong>+ ADD PART</strong>: it makes the part, playing Default, and you pick its patch from its preset bar.</p>
+<h3 id="splits">SPLITS</h3>
+<p>Under the parts, each part's key range is drawn as a bar in its colour, with its channel, patch and velocities on it, over a keyboard of all 128 keys. The keys sounding light in their part's colour.</p>
+
+<h2 id="routing">How Notes Reach the Parts</h2>
+<ul>
+<li>A note-on goes to every part whose channel, keys and velocities take it, unless the part is muted or left out by a solo.</li>
+<li>A note-off goes to every part that took that note, so notes held while you change a part's channel or range, or mute it, still end.</li>
+<li>Controllers, pitch bend and pressure go to every part listening on their channel.</li>
+<li>Loading a patch into a part first ends its notes and lifts its sustain pedal.</li>
+</ul>
+<p>Within each part, its patch's own PLAY chains, layers and effects play as they would in a single patch.</p>
+
+<h2 id="part-page">The PART Page</h2>
+<p>The parts are keys <strong>1</strong> to <strong>8</strong> along the top, lit as they play; click one to show it. Below are the part's preset bar and its whole editor, with every page a single patch has. An empty part says so, with <strong>+ ADD PART</strong>.</p>
+<p>The <strong>&gt;_</strong> in the header opens the chat of the part shown on the PART page. That chat can set up the Multi's parts too (their patches, channels, ranges, levels and sends), as well as change the part's own sound. See <a href="ai-chat.html">Talking to the AI</a>.</p>
+
+<h2 id="mix">The MIX Page</h2>
+<p>As a Multi, the MIX page has a strip for each part (no inserts: a part's effects are in its own patch), then Aux A, Aux B and Master. The auxes' and master's effects are the Multi's. See <a href="mix-page.html">The MIX Page</a>.</p>
+
+<h2 id="host-parameters">Automating the Parts</h2>
+<p>Each part has eight host parameters, sixty-four in all: Level, Pan, Send A, Send B, Mute, Solo, and <strong>Macro 1</strong> and <strong>Macro 2</strong>. The two macros are the part's own first two macros, kept in step both ways (<a href="morph-macros.html">Morph and Macros</a>).</p>
+
+<h2 id="ensemble">The ENSEMBLE Page</h2>
+<p>The Multi has an Ensemble of its own: eight parts whose targets are the Multi's parts. Switch it on with the power key on the <strong>ENSEMBLE</strong> card. While it is on, the chords you play become its parts' phrases, and its note-ons are no longer routed by channel. The editor is the same as the Ensemble player's: variations, parts, phrases on chord steps, dynamics lanes and settings (<a href="ensemble-player.html">The Ensemble Player</a>). Two Ensemble parts may play into the same Multi part.</p>
+<ul>
+<li>A part's <strong>Target</strong> is a Multi part by number, shown with its patch's name.</li>
+<li>Set the Ensemble's <strong>Channel</strong> to one channel (for example 16) to keep the others free: notes on the other channels reach the parts by channel as without the Ensemble, so you can play parts directly beside it.</li>
+<li>Switching the Ensemble off ends its notes.</li>
+</ul>
+<h3 id="articulations">Articulations</h3>
+<p>Each Ensemble part can ask its Multi part for an articulation before its notes: a keyswitch, a controller, or both. The menu offers <strong>(As It Is)</strong>, <strong>Arco (C0)</strong>, <strong>Pizzicato (C#0)</strong>, <strong>Hit (D0)</strong>, <strong>Roll (D#0)</strong>, <strong>Damped (E0)</strong>, <strong>Rimshot (F0)</strong>, <strong>Flam (F#0)</strong>, <strong>Snares Off (G0)</strong> and <strong>Custom...</strong>, where you type a key (<code>C#0</code>) and/or a controller (<code>CC32=56</code>). Tesseract's Strings and Percussion engines take these keys (<a href="mpe.html">MIDI, MPE and Keyswitches</a>).</p>
+<p>An articulation is sent only when that Multi part was last given another one, and again after the transport stops, an all-notes-off, a patch loaded into the part, or a keyswitch you play into the part yourself.</p>
+<h3 id="ensemble-dynamics">Dynamics</h3>
+<p>Each Ensemble part's dynamics go out on Dynamics Out (CC 11, or the mod wheel where a preset says so) into its Multi part, and as that part's <strong>Dynamics</strong> matrix source. A part's own Expression is not switched to Dynamics for you; the factory Multis use the mod wheel, which their bowed, blown and rolled patches follow.</p>
+<p>Drag a part's grip to export its notes as MIDI, as with the player.</p>
+
+<h2 id="presets">Multi Presets</h2>
+<p>A Multi is saved as a preset like any patch. A part playing a factory patch as it shipped is stored by name; a changed patch is stored with only the settings that differ from the defaults. Factory Multis, in the <strong>Multis</strong> category:</p>
+<table>
+<thead><tr><th>Multi</th><th>Parts (channel)</th></tr></thead>
+<tbody>
+<tr><td>Modelled Orchestra</td><td>String Section 1, Pizzicato Section 2, Concert Flute 3, Brass Section 4, Orchestral Percussion 5, Concert Marimba 6</td></tr>
+<tr><td>Band</td><td>Fingered Bass 1, Neo Soul Keys 2, Full Organ 3, FM Drum Kit 10</td></tr>
+<tr><td>Synth Stack</td><td>Evolving FM Pad, Glassy Bell, Vowel Choir, all on 1</td></tr>
+<tr><td>Split Bass and Lead</td><td>Fingered Bass (up to B2) and Tal Sync Lead (C3 up), both on 1</td></tr>
+<tr><td>Chamber Strings</td><td>Solo Violin 1, Solo Cello 2, Double Bass Arco 3, Concert Harp 4</td></tr>
+<tr><td>Velocity Keys</td><td>Mellow Ballad (velocity 1–89) and Barking Stage (90–127), both on 1</td></tr>
+</tbody>
+</table>
+<p>The <strong>Ensemble</strong> category holds Multis played by the Multi's Ensemble: Strings Ostinato, Brass Swell Pad, Chip Arrangement, Cinematic Pulse, Pizzicato Waltz, Timpani Ostinato and Percussion Build. Hold chords on any channel to hear them.</p>
+
+<h2 id="limits">Limits</h2>
+<ul>
+<li>Eight parts, one stereo output.</li>
+<li>A part can't itself be a Multi: a Multi chosen from a part's own preset menu loads into the plugin instead.</li>
+</ul>

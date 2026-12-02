@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Speech · Tesseract User Manual</title>
+<link rel="stylesheet" href="manual.css">
+</head>
+<body>
+<header class="topbar">
+  <button class="menu" aria-label="Contents">☰</button>
+  <a class="brand" href="index.html"><svg class="mark" viewBox="0 0 153.33 100" aria-hidden="true"><defs><linearGradient id="ra-mark" x1="0" y1="0" x2="1" y2="0.09"><stop offset="0" style="stop-color:var(--mark-from,#ff3b0a)"/><stop offset="1" style="stop-color:var(--mark-to,#ffb23e)"/></linearGradient></defs><path fill="url(#ra-mark)" fill-rule="evenodd" d="M0 50L0 0L34.55 0C71.85 0 71.3 -0.02 75.69 1.48C81.41 3.43 85.99 6.97 89.8 12.36C90.88 13.89 93.34 17.33 95.28 20C101.56 28.67 124.77 60.64 126.25 62.64C127.04 63.71 128.99 66.4 130.6 68.61C132.21 70.83 137.98 78.74 143.43 86.2C148.88 93.66 153.33 99.82 153.33 99.89C153.33 99.95 133.18 99.97 108.54 99.93L63.75 99.86L61.1 98.56C56.36 96.24 56.3 96.18 31.86 70.02C23.41 60.97 23.19 60.62 23.19 55.97C23.19 53.06 23.24 52.81 24.12 51.03C25.71 47.79 28.53 45.52 32.09 44.59C33.47 44.23 36.3 44.17 50.13 44.16C68.18 44.16 68.75 44.11 71.97 42.49C74.42 41.25 76.87 38.73 78.15 36.11C82.26 27.75 77.44 17.6 68.47 15.7C66.84 15.35 62.45 15.29 40.9 15.28L15.28 15.28L15.28 57.64L15.28 100L7.64 100L0 100L0 50ZM123.89 85.97C123.89 85.86 116.91 76.19 108.75 65C106.82 62.36 103.07 57.17 97.4 49.31C95.31 46.4 93.31 43.66 92.96 43.2L92.32 42.38L91.43 44.04C88.58 49.37 83.12 54.37 77.63 56.65C72.85 58.64 72.42 58.7 60 58.87C51.79 58.99 48.59 59.12 48.15 59.37C46.04 60.58 46.1 61.85 48.4 64.4C53.32 69.86 67.88 84.71 68.7 85.1C69.22 85.34 69.94 85.66 70.31 85.81C70.99 86.08 123.89 86.24 123.89 85.97Z"/></svg><span class="words"><span class="ra">ROBOTIC AUDIO</span><span class="product">Tesseract</span></span><span class="doc">User Manual</span></a>
+  <div class="search"><input id="search" type="search" placeholder="Search the manual" autocomplete="off" spellcheck="false" aria-label="Search the manual"><kbd>/</kbd><div class="results" hidden></div></div>
+</header>
+<div class="layout">
+<nav class="sidebar" aria-label="Contents"><ol class="chapters"><li class="chapter"><button class="chapter-title" aria-expanded="false"><span class="num">1</span>Introduction</button><ol class="pages"><li><a href="index.html">Welcome to Tesseract</a></li><li><a href="conventions.html">About This Manual</a></li></ol></li><li class="chapter"><button class="chapter-title" aria-expanded="false"><span class="num">2</span>Getting Started</button><ol class="pages"><li><a href="install.html">Installing Tesseract</a></li><li><a href="licence.html">Licence, Trial and Updates</a></li><li><a href="first-sound.html">A First Sound</a></li><li><a href="signal-flow.html">How Tesseract Makes Sound</a></li></ol></li><li class="chapter"><button class="chapter-title" aria-expanded="false"><span class="num">3</span>The Window</button><ol class="pages"><li><a href="window-overview.html">The Window and Its Pages</a></li><li><a href="header-menu.html">The Header and Its Menu</a></li><li><a href="looks.html">Looks and Zoom</a></li><li><a href="controls.html">Controls, Typed Values and Tooltips</a></li><li><a href="browser.html">The Browser</a></li><li><a href="presets.html">Presets and Searching</a></li><li><a href="undo.html">Undo</a></li></ol></li><li class="chapter"><button class="chapter-title" aria-expanded="false"><span class="num">4</span>SYNTH</button><ol class="pages"><li><a href="layers.html">The Four Layers</a></li><li><a href="engines.html">Choosing an Engine</a></li><li><a href="oscillator.html">The ENGINE Card</a></li><li><a href="sample-map.html">The Sample Map Editor</a></li><li><a href="sampler-playback.html">Slices, Loops and Scrub</a></li><li><a href="auto-sampler.html">Auto-Sampling and One-Shot Instruments</a></li><li><a href="filters.html">Filters</a></li><li><a href="envelopes.html">Envelopes and the Low-Pass Gate</a></li><li><a href="layer-mix.html">MIX, RANGE and OUTPUT</a></li><li><a href="cross-modulation.html">Cross-Modulation and Series Routing</a></li><li><a href="resample.html">Resampling</a></li></ol></li><li class="chapter open"><button class="chapter-title" aria-expanded="true"><span class="num">5</span>Synthesis</button><ol class="pages"><li><a href="synthesis-engines.html">The Synthesis Engines</a></li><li><a href="additive.html">Additive</a></li><li><a href="chaos.html">Chaos</a></li><li><a href="drum-machine.html">Drum Machine</a></li><li><a href="fm.html">FM</a></li><li><a href="formant.html">Formant</a></li><li><a href="noise.html">Noise</a></li><li><a href="phase-dist.html">Phase Dist</a></li><li><a href="spectral.html">Spectral</a></li><li class="active"><a href="speech.html">Speech</a><ol class="sections"><li><a href="#what-it-is">What It Is</a></li><li><a href="#controls">Its Controls</a></li><li><a href="#edit-page">Its EDIT Page</a></li><li><a href="#how-it-differs">How It Differs</a></li><li><a href="#starting-points">Starting Points and Presets</a></li><li><a href="#tips">Tips</a></li></ol></li><li><a href="supersaw.html">Supersaw</a></li><li><a href="virtual-analog.html">Virtual Analog</a></li><li><a href="wavetable.html">Wavetable</a></li></ol></li><li class="chapter"><button class="chapter-title" aria-expanded="false"><span class="num">6</span>Samples</button><ol class="pages"><li><a href="granular.html">Granular</a></li><li><a href="sampler.html">Sampler</a></li></ol></li><li class="chapter"><button class="chapter-title" aria-expanded="false"><span class="num">7</span>Physical</button><ol class="pages"><li><a href="physical-models.html">Physical Models and EDIT Pages</a></li><li><a href="brass.html">Brass</a></li><li><a href="choir.html">Choir</a></li><li><a href="drum-model.html">Drum Model</a></li><li><a href="electric-keys.html">Electric Keys</a></li><li><a href="electric-piano.html">Electric Piano</a></li><li><a href="free-reeds.html">Free Reeds</a></li><li><a href="harp.html">Harp &amp; Dulcimer</a></li><li><a href="mallets.html">Mallets</a></li><li><a href="objects.html">Objects</a></li><li><a href="organ.html">Organ</a></li><li><a href="percussion.html">Percussion</a></li><li><a href="physical-string.html">Physical String</a></li><li><a href="piano.html">Piano</a></li><li><a href="plucked.html">Plucked</a></li><li><a href="tine-piano.html">Tine Piano</a></li><li><a href="strings.html">Strings</a></li><li><a href="woodwinds.html">Woodwinds</a></li></ol></li><li class="chapter"><button class="chapter-title" aria-expanded="false"><span class="num">8</span>Analog</button><ol class="pages"><li><a href="analog-models.html">The Analog Models</a></li><li><a href="acid-line.html">Acid Line</a></li><li><a href="dco-poly.html">DCO Poly</a></li><li><a href="divide-down-poly.html">Divide-Down Poly</a></li><li><a href="dual-layer-poly.html">Dual Layer Poly</a></li><li><a href="duo-mono.html">Duo Mono</a></li><li><a href="ladder-mono.html">Ladder Mono</a></li><li><a href="modular.html">Modular</a></li><li><a href="pedal-bass.html">Pedal Bass</a></li><li><a href="poly-mod.html">Poly Mod</a></li><li><a href="screaming-mono.html">Screaming Mono</a></li><li><a href="semi-modular.html">Semi-Modular</a></li><li><a href="stack-poly.html">Stack Poly</a></li><li><a href="state-variable.html">State Variable</a></li><li><a href="twin-poly-8.html">Twin Poly 8</a></li><li><a href="wave-scanner.html">Wave Scanner</a></li><li><a href="string-ensemble.html">String Ensemble</a></li><li><a href="tape-replay.html">Tape Replay</a></li><li><a href="theremin.html">Theremin</a></li><li><a href="ondes-martenot.html">Ondes Martenot</a></li></ol></li><li class="chapter"><button class="chapter-title" aria-expanded="false"><span class="num">9</span>Chip</button><ol class="pages"><li><a href="chip.html">The Chip Engine</a></li><li><a href="chip-sid-6581.html">SID 6581</a></li><li><a href="chip-sid-8580.html">SID 8580</a></li><li><a href="chip-nes-2a03.html">NES 2A03</a></li><li><a href="chip-game-boy.html">Game Boy</a></li><li><a href="chip-ay-3-8910.html">AY-3-8910</a></li><li><a href="chip-ym2149.html">YM2149</a></li><li><a href="chip-pokey.html">POKEY</a></li><li><a href="chip-paula.html">Paula (Amiga)</a></li><li><a href="chip-ym2612.html">YM2612 (FM)</a></li></ol></li><li class="chapter"><button class="chapter-title" aria-expanded="false"><span class="num">10</span>Tal</button><ol class="pages"><li><a href="tal-engine.html">Tal</a></li></ol></li><li class="chapter"><button class="chapter-title" aria-expanded="false"><span class="num">11</span>GLOBAL</button><ol class="pages"><li><a href="global.html">The GLOBAL Page</a></li><li><a href="voices.html">Voices, Trigger and Glide</a></li></ol></li><li class="chapter"><button class="chapter-title" aria-expanded="false"><span class="num">12</span>MOD</button><ol class="pages"><li><a href="modulators.html">Modulators</a></li><li><a href="matrix.html">The Matrix and Right-Click Routing</a></li><li><a href="morph-macros.html">Morph and Macros</a></li></ol></li><li class="chapter"><button class="chapter-title" aria-expanded="false"><span class="num">13</span>MIX</button><ol class="pages"><li><a href="mix-page.html">The MIX Page</a></li><li><a href="effects.html">Inserts, Auxes and Effect Editors</a></li><li><a href="effect-list.html">The Effects</a></li></ol></li><li class="chapter"><button class="chapter-title" aria-expanded="false"><span class="num">14</span>PLAY</button><ol class="pages"><li><a href="play-page.html">The PLAY Page</a></li><li><a href="players.html">Players</a></li><li><a href="ensemble-player.html">The Ensemble Player</a></li><li><a href="mpe.html">MIDI, MPE and Keyswitches</a></li></ol></li><li class="chapter"><button class="chapter-title" aria-expanded="false"><span class="num">15</span>MULTI</button><ol class="pages"><li><a href="multi.html">Multis</a></li></ol></li><li class="chapter"><button class="chapter-title" aria-expanded="false"><span class="num">16</span>The AI</button><ol class="pages"><li><a href="ai-chat.html">Talking to the AI</a></li><li><a href="mcp.html">Your Own AI App (MCP)</a></li></ol></li><li class="chapter"><button class="chapter-title" aria-expanded="false"><span class="num">17</span>Reference</button><ol class="pages"><li><a href="cpu.html">CPU and Memory</a></li><li><a href="shortcuts.html">Keys and Mouse</a></li><li><a href="specifications.html">Specifications</a></li><li><a href="glossary.html">Glossary</a></li><li><a href="tal-reference.html">Tal Reference</a></li><li><a href="trademarks.html">Trademarks</a></li></ol></li></ol></nav>
+<main>
+<article>
+<div class="crumbs"><a href="index.html">Tesseract Manual</a><span>›</span>Synthesis</div>
+<h1>Speech</h1>
+<p class="lead">The Speech engine makes a layer talk. A sound, a word or your own sample, is analysed once into the shapes of a vocal tract, frame by frame; each note then speaks those frames from its own source at the note's pitch, the way the talking chips of early computers and toys did.</p>
+
+<h2 id="what-it-is">What It Is</h2>
+<p>The engine separates a voice into two parts: the throat and mouth, which shape the sound, and the source that drives them. The analysis keeps only the shapes, as a series of frames. When you play, each note feeds those frames with its own excitation (a buzz, a saw, a square or noise) at the note's pitch. So the words keep their vowels and consonants while the pitch, the tone and the timing are yours.</p>
+<p>A Speech layer never ends a note by itself: the layer's amp envelope ends it. Its filters, drive, low-pass gate and effects follow as for any oscillator.</p>
+
+<h2 id="controls">Its Controls</h2>
+<p>Choose <strong>Speech</strong> from the engine menu's <strong>Synthesis</strong> group. The ENGINE card's title then holds the Sound and Excitation menus and a field for typed words; the card shows the frames and the knobs Scan, Formant, Speed, Bits, Oct, Semi and Fine. Speech has no unison.</p>
+<dl class="params">
+<dt>Sound</dt><dd>What the layer speaks. A word made of the engine's own phonemes, spoken by the Choir's vocal tract: <strong>Vowels</strong>, <strong>Yoi</strong>, <strong>Wow</strong>, <strong>Yeah</strong>, <strong>Talk</strong>, <strong>Speak</strong>, <strong>Robot</strong>, <strong>Hiss</strong>, <strong>Shout</strong>, <strong>Mmm</strong>, <strong>Ooh-Ee</strong> or <strong>Aah-Oh</strong>. Or <strong>Typed</strong>, your own phonemes from the field beside it. Or <strong>Sample Map</strong>, the first sample in the layer's <a href="sample-map.html">sample map</a>, analysed whole, up to 12 s. A new Speech layer says Yoi.</dd>
+<dt>Excitation</dt><dd>What speaks through the frames at the note's pitch. <strong>Buzz</strong>: the speech chips' pulse, the most speech-like. <strong>Saw</strong> and <strong>Square</strong>: the formants on a synth's tone, for talking basses and leads. <strong>Noise</strong>: a whisper.</dd>
+<dt>Words</dt><dd>The field for typed phonemes. Type them separated by spaces and press <kbd>Return</kbd>: the layer's Sound switches to Typed and speaks them. See <a href="#typed-words">Typed Words</a>.</dd>
+<dt>SCAN</dt><dd>The layer's Position: where in the sound each note starts reading. With Speed at 0, it is the frame held: move Scan to talk. <span class="range">0–100 %</span></dd>
+<dt>FORMANT</dt><dd>The layer's Shape: the throat moved, −12 to +12 st, while the pitch stays. Down, a giant's voice; up, a small creature's. The middle leaves it as analysed. <span class="range">0–100 %</span></dd>
+<dt>SPEED</dt><dd>How fast the frames are read from Scan: 1 as spoken, slower stretches the word, 0 holds the frame at Scan. <span class="range">0–4</span></dd>
+<dt>BITS</dt><dd>The resolution of the frames' coefficients, as the speech chips quantised them. 4 to 6 is the talking toy; 2 or 3 broken and grinding; at the top it reads <strong>Off</strong>, clean. <span class="range">2–16</span></dd>
+</dl>
+<p>The display draws the frames as a strip of formants with Scan and the newest note's reading head on it, the reading's level, and the tube at the head, from glottis to lips. While a sound is being analysed it reads <strong>ANALYSING THE SOUND</strong> and the layer is silent for a moment.</p>
+
+<h3 id="typed-words">Typed Words</h3>
+<p>The phonemes you can type:</p>
+<table>
+<thead><tr><th>Kind</th><th>Phonemes</th></tr></thead>
+<tbody>
+<tr><td>Vowels</td><td><code>Mm</code> <code>Ooh</code> <code>Oh</code> <code>Aah</code> <code>Eh</code> <code>Ee</code></td></tr>
+<tr><td>Hisses</td><td><code>S</code> <code>Sh</code> <code>F</code> <code>H</code></td></tr>
+<tr><td>Stops</td><td><code>T</code> <code>K</code> <code>P</code></td></tr>
+</tbody>
+</table>
+<p>Give a phoneme a length in seconds after a colon if you like: <code>S P Ee:0.4 K</code> speaks "speak" with a long vowel. The typed words are kept with the preset. They are spoken by the engine's own tract and consonants of shaped noise; nothing is recorded from anyone.</p>
+
+<h3 id="modulation">On the Matrix</h3>
+<p>Scan and Formant are the layer's Position and Shape. Speed and Bits are destinations in the layer's Speech group of <a href="matrix.html">the matrix</a>. With Speed at 0, an LFO, envelope or macro on Scan does the talking: the classic talking bass.</p>
+
+<h2 id="edit-page">Its EDIT Page</h2>
+<p><strong>EDIT</strong> in the ENGINE card's title opens the layer's Speech voicing: <strong>SPEECH / LAYER A</strong> (or the layer shown). It uses the same frame as the physical models' EDIT pages (see <a href="physical-models.html">Physical Models and EDIT Pages</a>): the drawing <strong>THE FRAMES</strong>, three sections of values, a curve across the keys, <strong>SNAPSHOTS</strong>, <strong>RESET</strong> and <strong>DONE</strong>. The page also has the layer's own Bits, Formant, Scan and Speed.</p>
+<figure><img src="images/speech-edit.jpg" alt="The Speech EDIT page: the word's frames as a spectrogram with the scan line, the pitch line below and the vocal tract from glottis to lips; the CODER section with Band and its knobs"><figcaption>The SPEECH page playing the word Yoi: THE FRAMES (the word's frames over time with SCAN and the newest voice's place, LOOP and SPEED, the pitch, THE TUBE from GLOTTIS to LIPS) and the CODER section.</figcaption></figure>
+<h3 id="coder">CODER</h3>
+<dl class="params">
+<dt>ORDER</dt><dd>The number of sections in the modelled tube. 10 is the speech chips'; 32 the finest the frames hold. <span class="range">8–32, as built 24</span></dd>
+<dt>BAND</dt><dd>The coder's bandwidth: 4 kHz, the chips' and the telephone's; 8 kHz, wideband speech; 12 kHz, brighter. Changing it analyses the sound again.</dd>
+<dt>FRAME RATE</dt><dd>Frames read a second. 100 reads every analysed frame; 40 is the chips'; under 20 it steps like a broken toy. <span class="range">5–200 /s</span></dd>
+<dt>SMOOTH</dt><dd>Each frame glided into (100 %) or stepped to at once (0). <span class="range">0–100 %</span></dd>
+</dl>
+<h3 id="voice">VOICE</h3>
+<dl class="params">
+<dt>BREATH</dt><dd>Noise under the excitation always: a whisper in the voice. <span class="range">0–100 %</span></dd>
+<dt>VOICED / UNVOICED</dt><dd>On, the frames the analysis heard as unvoiced (s, sh, f, t) are spoken from noise; off, everything is spoken from the excitation, which keeps a talking bass tonal throughout.</dd>
+<dt>PITCH GLIDE</dt><dd>How long a note takes to slide to its pitch. <span class="range">0–300 ms</span></dd>
+</dl>
+<h3 id="reading">READING</h3>
+<dl class="params">
+<dt>SCAN MODE</dt><dd>How the reading goes on from Scan at Speed: <strong>Loop</strong> round, <strong>Bounce</strong> back and forth, <strong>Once</strong> to the end and held, or <strong>Hold</strong> at Scan.</dd>
+<dt>LEVEL</dt><dd>The spoken sound's level. <span class="range">−24 to +12 dB</span></dd>
+</dl>
+<p>Across the keys, the <strong>LEVEL</strong> curve sets each register's loudness (±12 dB). The snapshots: <strong>As Built</strong>, <strong>Speech Chip</strong>, <strong>Hi-Fi</strong>, <strong>Stepped Robot</strong>, <strong>Whisper</strong> and <strong>Talking Bass</strong>.</p>
+<p>Every continuous voicing value is a matrix destination: an LFO on Frame Rate makes the speech stutter and smooth in turn.</p>
+
+<h2 id="how-it-differs">How It Differs</h2>
+<p>Speech keeps only the shape of the throat and mouth, so the words take any pitch, tone and timing, with the lo-fi grain of the early talking chips when Bits and Order are low. <a href="formant.html">Formant</a> sings vowels with no consonants; <a href="choir.html">Choir</a> models singers and their breath; <a href="spectral.html">Spectral</a> keeps a whole recorded sound. Choose Speech for talking basses and leads, robot voices and words played as a melody.</p>
+
+<h2 id="starting-points">Starting Points and Presets</h2>
+<p>Each sets the sound, the excitation, the four knobs, the voicing and a short amp envelope on this layer.</p>
+<table>
+<thead><tr><th>Category</th><th>Starting points</th></tr></thead>
+<tbody>
+<tr><td>Voices</td><td>Speech Chip (Speak, Buzz, 5 bits), Robot Words (Talk), Whisper (Hiss through noise), Vowel Scanner (Vowels held: move Scan)</td></tr>
+<tr><td>Basses</td><td>Talking Saw (Yoi on a saw, bouncing), Yoi Square, Wow Bass (Wow held: move Scan)</td></tr>
+<tr><td>Lo-fi</td><td>Broken Toy (Robot, 3 bits, 14 frames a second)</td></tr>
+</tbody>
+</table>
+
+<p>No factory preset uses Speech yet.</p>
+
+<h2 id="tips">Tips</h2>
+<ul>
+<li>For a wobble bass that talks, choose Yoi or Wow, Saw excitation, Speed 0, and put an LFO synced to the song on Scan.</li>
+<li>Formant down a few semitones and a low Order thicken a bass voice without changing its note.</li>
+<li>Drop a recording of your own voice into the layer's sample map and choose Sound: Sample Map; then speak it from a saw for a vocoded lead.</li>
+<li>The <a href="effect-list.html">effects</a> include a speech coder too, for running any layer's sound through the same kind of frames.</li>
+</ul>
+
+<nav class="pager"><a class="prev" href="spectral.html"><span>Previous</span>Spectral</a><a class="next" href="supersaw.html"><span>Next</span>Supersaw</a></nav>
+</article>
+<footer>Tesseract 0.1.0 User Manual · Robotic Audio</footer>
+</main>
+<aside class="onpage"><div class="label">On this page</div><ol><li class="l2"><a href="#what-it-is">What It Is</a></li><li class="l2"><a href="#controls">Its Controls</a></li><li class="l3"><a href="#typed-words">Typed Words</a></li><li class="l3"><a href="#modulation">On the Matrix</a></li><li class="l2"><a href="#edit-page">Its EDIT Page</a></li><li class="l3"><a href="#coder">CODER</a></li><li class="l3"><a href="#voice">VOICE</a></li><li class="l3"><a href="#reading">READING</a></li><li class="l2"><a href="#how-it-differs">How It Differs</a></li><li class="l2"><a href="#starting-points">Starting Points and Presets</a></li><li class="l2"><a href="#tips">Tips</a></li></ol></aside>
+</div>
+<script src="search-index.js"></script>
+<script src="manual.js"></script>
+</body>
+</html>

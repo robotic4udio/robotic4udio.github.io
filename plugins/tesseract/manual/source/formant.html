@@ -1,0 +1,39 @@
+<p class="lead">The Formant engine is a voice-like source: a pulse through three vowel formants, restarted every cycle so the vowel stays in tune at any pitch. This page covers its two knobs, its starting points and its uses.</p>
+
+
+<figure><img src="images/eng-formant.jpg" alt="The ENGINE card with Formant chosen"><figcaption>Formant on the ENGINE card, playing Talk Hatchling: its display and knobs.</figcaption></figure>
+<h2 id="what-it-is">What It Is</h2>
+<p>A sung vowel is a buzz from the throat shaped by the mouth: the mouth's resonances, the formants, lift a few bands of the buzz and make it read as A, E, I, O or U. The Formant engine makes that directly: a voice-like pulse through three vowel formants, restarted every cycle, so the formants stay in tune with the note and the sound reads as a sung vowel at any pitch.</p>
+<p>Choose <strong>Formant</strong> from the engine menu's <strong>Synthesis</strong> group. It shares the <a href="oscillator.html">ENGINE card</a>'s unison, tuning and drive, and feeds the layer's <a href="filters.html">filters</a> and <a href="envelopes.html">envelopes</a>.</p>
+
+<h2 id="controls">Its Controls</h2>
+<dl class="params">
+<dt>VOWEL</dt><dd>The layer's Position: A at 0 %, E at 25 %, I at 50 %, O at 75 % and U at 100 %, morphing in between. An LFO or envelope on Vowel makes the source talk. <span class="range">0–100 %</span></dd>
+<dt>SIZE</dt><dd>The layer's Shape: the formants shifted from half their frequency to twice it, as a larger or smaller throat would. At 50 % they sit where a sung vowel puts them; lower is deeper and more male, higher is brighter, towards a child's voice. <span class="range">0–100 %</span></dd>
+</dl>
+<p>Vowel and Size are the layer's Position and Shape on <a href="matrix.html">the matrix</a>.</p>
+
+<h2 id="edit-page">Its EDIT Page</h2>
+<p>Formant has no EDIT page.</p>
+
+<h2 id="how-it-differs">How It Differs</h2>
+<p>Formant is the lightest of the voice engines: a synth oscillator that sings vowels. For a modelled vocal tract with singers, sections and breath, see <a href="choir.html">Choir</a>; for words and consonants, see <a href="speech.html">Speech</a>. For a vowel on any other oscillator, use the Vowel filter (see <a href="filters.html">Filters</a>).</p>
+
+<h2 id="starting-points">Starting Points and Presets</h2>
+<p>The bar over the display offers these starting points. Those marked <strong>+ AMP ENV</strong> set the layer's amp envelope too.</p>
+<table>
+<thead><tr><th>Category</th><th>Starting points</th></tr></thead>
+<tbody>
+<tr><td>Vowels</td><td>Vowel A, Vowel E, Vowel I, Vowel O, Vowel U</td></tr>
+<tr><td>Voices</td><td>Deep Male Ah, Bright Female Eh, Child Voice, Throat Bass, Robot Talk</td></tr>
+<tr><td>Choirs</td><td>Male Choir, Female Choir (both + AMP ENV, four unison copies)</td></tr>
+</tbody>
+</table>
+<p>No factory preset uses Formant yet.</p>
+
+<h2 id="tips">Tips</h2>
+<ul>
+<li>Four unison copies with some Detune and Spread turn one voice into a small choir.</li>
+<li>A slow random or LFO source on Vowel keeps a held pad moving between vowels.</li>
+<li>Size low and the note low make a throat-like bass; add drive for growl.</li>
+</ul>

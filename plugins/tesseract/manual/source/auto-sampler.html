@@ -1,0 +1,74 @@
+<p class="lead">Tesseract can make sampled instruments for you: the auto-sampler records another synth or plugin note by note into a layer's map, and the one-shot tools turn a single sound into an instrument playable over the whole keyboard, or into a set of round robins.</p>
+
+<h2 id="auto-sampling">Auto-Sampling an Instrument</h2>
+<p>The auto-sampler plays notes to an external instrument (a hardware synth, or another plugin in your host), records what comes back through Tesseract's sidechain input, and builds a map from it: each take trimmed, tuned by its pitch, levelled, looped where it holds and mapped over the keys. The result is the layer's map, replacing what was there; <kbd>Cmd</kbd>+<kbd>Z</kbd> takes it back.</p>
+<p>Open it from the map editor: <strong>AUTO-SAMPLE</strong> in the toolbar's row (<a href="sample-map.html#toolbar">The Toolbar</a>). The panel, titled <strong>AUTO-SAMPLE / LAYER A</strong>, covers the map; <strong>ESC</strong> closes it, and a run carries on while it is closed.</p>
+
+<h3 id="sidechain">The Sidechain</h3>
+<p>Tesseract has a sidechain input, off by default so hosts open none unless asked. Turn it on in your host and send the instrument's audio to it. While it is off, the panel says <em>The sidechain is off: turn it on in the host first.</em> The <strong>SIDECHAIN</strong> meter shows the level coming in; a run reports <em>nothing comes in</em> when it hears silence.</p>
+<p>The sidechain never reaches Tesseract's output by itself: it only feeds the auto-sampler and <a href="granular.html#live-input">Granular's live input</a>.</p>
+
+<h3 id="plan">The Plan</h3>
+<p>The left side sets what is played. A keyboard shows the keys as dots (the one recording lit, the reach of the lowest and highest shaded), with what the plan comes to: keys, layers, takes and the time it takes. A plan over 20 minutes is refused (<em>Too long</em>): use fewer keys, layers or takes. The plan is kept while the plugin is open.</p>
+<dl class="params">
+  <dt>NAME</dt><dd>The instrument's name, and the folder its takes go into: Samples / Auto Sampled / <em>name</em>.</dd>
+  <dt>LOW</dt><dd>The lowest key played. <span class="range">default C1</span></dd>
+  <dt>HIGH</dt><dd>The highest key played, reached in steps from Low. <span class="range">default C6</span></dd>
+  <dt>STEP</dt><dd>Semitones between the keys played; each take is played back at most half a step either way. <span class="range">1–24 st, default 3</span></dd>
+  <dt>LAYERS</dt><dd>Velocity layers, each played at the top velocity of its range (3 layers: 42, 85, 127). <span class="range">1–8</span></dd>
+  <dt>ROUND ROBINS</dt><dd>Each note played this many times, the takes taking turns. <span class="range">1–8</span></dd>
+  <dt>HOLD</dt><dd>How long each note is held. <span class="range">0.05–30 s, default 2 s</span></dd>
+  <dt>RELEASE</dt><dd>How long the release is recorded after the note ends. <span class="range">0–30 s, default 1 s</span></dd>
+  <dt>CHANNEL</dt><dd>The MIDI channel the notes go out on. <span class="range">1–16</span></dd>
+  <dt>CHECK PITCH</dt><dd>Each take's root set where its pitch measures: a take a few cents off is tuned; a whole run off by semitones (a transposed synth) is rooted where it plays.</dd>
+  <dt>FIND LOOPS</dt><dd>A sustain loop in each take that holds steady, in the second half of its hold, crossfaded.</dd>
+  <dt>KEEP DYNAMICS</dt><dd>The takes levelled as one set, so soft layers stay soft; off, each take is brought to full level.</dd>
+</dl>
+
+<h3 id="midi-modes">MIDI OUT and MIDI FILE</h3>
+<p>The right side chooses how the notes reach the instrument, and lists the three steps for each.</p>
+<dl class="params">
+  <dt>MIDI OUT</dt><dd>The notes come from Tesseract's own MIDI output. Put the instrument on a track whose MIDI comes from Tesseract, send its audio to Tesseract's sidechain, then press START. Only the auto-sampler's notes leave that output: nothing you play into Tesseract is passed on.</dd>
+  <dt>MIDI FILE</dt><dd>For hosts that pass no MIDI out of a plugin. <strong>SAVE MIDI...</strong> writes the notes as a MIDI file, or drag the grip beside it onto the instrument's track. Send its audio to the sidechain, press START, then play the host: recording starts with the first sound and times every note from it.</dd>
+</dl>
+
+<h3 id="running">Running It</h3>
+<ol class="steps">
+  <li>Set the plan and choose MIDI OUT or MIDI FILE.</li>
+  <li>Check the SIDECHAIN meter moves when the instrument plays.</li>
+  <li>Press <strong>START</strong>. The status reads e.g. <em>Recording C3 v127 take 1 (5 of 34)</em>, with a progress bar. <strong>STOP</strong> lets go early.</li>
+  <li>Once the last note has rung out, the status reads <em>Trimming, tuning, levelling and mapping the takes...</em>, then <em>Mapped</em> with what was made.</li>
+</ol>
+<p>Held, pitched takes become gate zones (looped where FIND LOOPS found a loop); hits become one-shots. Each key's take is spread over the keys towards its neighbours, the ends an octave (or a step) further. Velocity layers get their ranges; round robins become takes of one zone. Takes are written as 24-bit WAV files named like <code>C3 v127 rr1.wav</code>, mono when both sides are the same.</p>
+<p>The recorded release is part of each take, so it plays in one-shot takes; gate takes fade over the layer's Release instead.</p>
+
+<h2 id="one-shot-instruments">One-Shot Instruments</h2>
+<p>A single sound, a pluck, a hit, a sung note, a bowed note, can become an instrument over the whole keyboard in one step. Tesseract finds its pitch, cleans it (no DC, the silence before and after trimmed, short fades, levelled), and makes takes of it spread over the keys from A0 to C8, each repitched at most seven semitones so it keeps its character, with its length kept. Then it gives it a sustain:</p>
+<dl class="params">
+  <dt>Auto</dt><dd>A loop if the sound holds steady (pitched, long enough and even in level), else a modal body.</dd>
+  <dt>Loop</dt><dd>A sustain loop found in the sound, each take's at its own pitch.</dd>
+  <dt>Modal Body</dt><dd>A body of the sound's own resonances, rung by the hit and singing on after it, looped in its last part. A pluck or a strike gains a sustain it never had.</dd>
+  <dt>One-Shot</dt><dd>No sustain: each take plays out.</dd>
+</dl>
+<p>The instrument's takes go into Samples / Instruments / <em>name sustain</em>. Making it runs in the background; the map shows the sound as it is meanwhile, and the result is one undo step. A layer that plays no samples is made a Sampler.</p>
+
+<h3 id="making-one">Making One</h3>
+<ul>
+  <li><strong>Drop a short sound on an empty layer</strong>: one sound under 4 s, dropped on a layer whose map is empty, is made an instrument with Auto at once. The browser's status line says so.</li>
+  <li><strong>INSTRUMENT</strong> in the map editor's toolbar row: a menu headed MAKE AN INSTRUMENT OF THE SOUND, with Auto (a loop if it holds, else a body), Loop, Modal Body and One-Shot. It uses the selected sound, else the map's first. The key reads <em>MAKING...</em> while it works.</li>
+  <li><strong>TOOLS › Instrument</strong> in the map editor: Make Instrument, Make Instrument with a Loop, Make Instrument with a Modal Body, Make Instrument, One-Shot.</li>
+</ul>
+
+<h3 id="switching-sustain">Switching the Sustain</h3>
+<p>Once made, INSTRUMENT reads <em>SUSTAIN: LOOP</em> (or MODAL BODY, or NONE for a one-shot) while the map is still the one made. Its menu, now headed SUSTAIN (THE INSTRUMENT MADE AGAIN), makes the same sound again with another sustain, the current one ticked. <strong>Make One of the Selected Sound Instead</strong> starts over from another sound in the map. Edit the map by hand and the key goes back to reading INSTRUMENT.</p>
+
+<h2 id="round-robins">Round Robins from One Take</h2>
+<p>A drum hit or a pluck repeated from one sample sounds mechanical. TOOLS › <strong>Make 4 Round Robins</strong> (or 6, or 8) in the map editor takes the selected take as it plays and adds takes made from it, each a little off in pitch, start, timing, tone and attack, played in turn. They are written into a folder of their own, <em>name</em> Round Robins, in your Samples folder, and added as takes of the zone in one undo step.</p>
+
+<h2 id="tips">Tips</h2>
+<ul>
+  <li>For a synth whose sound changes with velocity, use 2 or 3 LAYERS with KEEP DYNAMICS on; for a sound that doesn't, one layer is enough.</li>
+  <li>A STEP of 3 (a minor third) keeps each take close to its pitch; 6 or 12 records faster for sounds that transpose well.</li>
+  <li>Give pads and strings a HOLD longer than the loop you want, and keep FIND LOOPS on.</li>
+  <li>To sample a patch of Tesseract itself, use <a href="resample.html">RESAMPLE</a> instead: it renders offline, with no routing.</li>
+</ul>

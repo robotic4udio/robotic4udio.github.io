@@ -1,0 +1,78 @@
+<p class="lead">The Theremin is a heterodyne instrument played without touch: each note is the difference between two radio-frequency oscillators, one detuned by the right hand's distance from an antenna, the level set by the left hand over a loop. Tesseract models the circuits and the player's hands.</p>
+
+<h2 id="what-it-is">What It Is</h2>
+<p>The theremin, invented in the 1920s, is played by moving the hands near two antennas: the pitch rod and the volume loop. Its gliding, voice-like tone became the sound of film soundtracks and early electronic music.</p>
+<p>In Tesseract the right hand's distance from the pitch antenna detunes one of two oscillators; the beat between them is the note. The field is not linear: the octaves crowd together towards the antenna, so a glide's pitch moves slowly far out and fast near the rod, and the same hand vibrato is wider in cents near the antenna. The left hand over the volume loop sets the level. The two oscillators pull on each other: at the lowest notes they lock (silence) and the wave skews a little above.</p>
+<ul>
+<li>It is a monophonic instrument. Its presets play Voices 1: a note played while one still sounds glides there; from silence the hand is placed and the note starts at once. Played polyphonically, each voice is a theremin of its own.</li>
+<li>The volume hand is the layer's <strong>Expression</strong>, chosen per layer on the PLAY page's MPE card (<a href="play-page.html#mpe">The PLAY Page</a>). With Velocity, the note's velocity sets it; Aftertouch, Slide, CC A and Dynamics move it while the note is held, per note with MPE. The mod wheel adds vibrato, unless it is the Expression.</li>
+<li>Pitch bend, MPE per-note pitch and the matrix's Pitch all reach the hand.</li>
+<li><strong>UNISON</strong> is hidden. The amp envelope is off in every starting point and preset: the volume hand back at its loop ends a note.</li>
+</ul>
+<p>Choose <strong>Analog › Theremin</strong> from the layer's engine menu. Its sibling <a href="ondes-martenot.html">Ondes Martenot</a> uses the same beat; the other analog engines are on <a href="analog-models.html">The Analog Models</a>.</p>
+<figure><img src="images/theremin-edit.jpg" alt="The Theremin's EDIT page: the instrument with its pitch antenna and volume loop, the pitch field's curve, the volume curve, vibrato and speaker; the PITCH FIELD section's knobs"><figcaption>The THEREMIN page for Haunted Theremin: THE INSTRUMENT (the hands at the antenna and loop, PITCH FIELD, VOLUME, VIBRATO, SPEAKER) and the PITCH FIELD section.</figcaption></figure>
+
+<h2 id="controls">Its Controls</h2>
+<dl class="params">
+<dt>WAVEFORM</dt><dd>The two oscillators' balance at the detector: a pure sine to a bright, buzzing wave. (The layer's Position.)</dd>
+<dt>BRIGHTNESS</dt><dd>The output's tone, mellow to bright: an RC low-pass from 400 Hz to 16 kHz. (The layer's Shape.)</dd>
+<dt>GLIDE</dt><dd>How long the right hand takes to move between notes. A note played while one sounds glides; the field shapes the slide's pitch curve.</dd>
+<dt>VIBRATO</dt><dd>The right hand's vibrato, up to 4 mm each way (wider in pitch near the antenna). The mod wheel adds to it.</dd>
+<dt>ATTACK</dt><dd>How long the left hand takes to rise from the volume loop.</dd>
+<dt>RELEASE</dt><dd>How long it takes to come back down to the loop.</dd>
+<dt>OCT, SEMI, FINE</dt><dd>The layer's tuning.</dd>
+</dl>
+
+<h2 id="edit-page">Its EDIT Page</h2>
+<p>Press <strong>EDIT</strong> on the layer, in the frame shared with the other modelled engines (<a href="physical-models.html#edit-page">the EDIT page</a>). The drawing shows the cabinet with its rod and loop and both hands where they are now, and the pitch field plotted with the hand's place on it.</p>
+<h3 id="edit-pitch-field">PITCH FIELD</h3>
+<dl class="params">
+<dt>Oscillators</dt><dd>The pitch oscillators' frequency; the field's sensitivity goes with it. <span class="range">170–400 kHz</span></dd>
+<dt>Coupling</dt><dd>The hand's capacitance to the antenna (a bigger antenna, more): how far the hand travels for an octave.</dd>
+<dt>Hand Size</dt><dd>Bigger, the octaves near the antenna are less crowded.</dd>
+<dt>Far Point</dt><dd>Where the oscillators were tuned to zero beat: the player's reach. <span class="range">0.4–1.2 m</span></dd>
+<dt>Lock</dt><dd>How strongly the oscillators pull each other. <span class="range">0–20 Hz</span></dd>
+</dl>
+<p>The section also holds Waveform.</p>
+<h3 id="edit-volume">VOLUME ANTENNA</h3>
+<dl class="params">
+<dt>Loop Q</dt><dd>The volume circuit's Q; higher, the volume hand's useful range lies closer to the loop.</dd>
+<dt>Loop</dt><dd>Where the left hand silences it.</dd>
+<dt>Full At</dt><dd>The left hand's height for full volume.</dd>
+</dl>
+<p>The section also holds Attack and Release.</p>
+<h3 id="edit-hands">HANDS</h3>
+<dl class="params">
+<dt>Vibrato Rate</dt><dd>The right hand's vibrato rate, wandering a little as a hand's does. <span class="range">3–8 Hz</span></dd>
+<dt>Tremor</dt><dd>The hand's own unsteadiness.</dd>
+</dl>
+<p>The section also holds Glide and Vibrato.</p>
+<h3 id="edit-output">OUTPUT</h3>
+<dl class="params">
+<dt>Drive</dt><dd>The output stage's drive. <span class="range">−12 to +18 dB</span></dd>
+<dt>Speaker</dt><dd>The cabinet speaker's resonance, its low end. <span class="range">40–200 Hz</span></dd>
+</dl>
+<p>The section also holds Brightness.</p>
+<h3 id="edit-curves">Curves and Snapshots</h3>
+<p><strong>ACROSS THE KEYS</strong> has the Level curve. <strong>SNAPSHOTS</strong>: As Built, Wide Field, Tight Field, Steady Hands, Nervous Hands, Pulled Oscillators, Hot Output.</p>
+
+<h2 id="how-it-differs">How It Differs</h2>
+<p>The Theremin always glides between notes and its pitch follows a field rather than a keyboard, so intervals and vibrato change with the register. The <a href="ondes-martenot.html">Ondes Martenot</a> uses the same beat but can jump between keys, shapes its wave with six timbres and plays through loudspeakers of its own. Choose the Theremin for gliding, vocal melodies and eerie leads.</p>
+
+<h2 id="starting-points">Starting Points and Presets</h2>
+<h3 id="engine-menu">In the Engine Menu</h3>
+<p>The engine menu's <strong>Theremin</strong> submenu starts with <strong>Theremin (as set)</strong>, which chooses the engine and keeps its settings as they are, then lists its starting points under these headings:</p>
+<table>
+  <thead><tr><th>Category</th><th>Starting points</th></tr></thead>
+  <tbody>
+    <tr><td>Theremin</td><td>Theremin, Haunted Theremin, Sine Theremin, Bright Theremin, Quick Hands, Wide Field, Nervous Hands</td></tr>
+  </tbody>
+</table>
+<p>Factory presets (category Analog, a reverb in layer A's rack): Haunted Theremin, Bright Theremin Lead, Saucer Theremin.</p>
+
+<h2 id="tips">Tips</h2>
+<ul>
+<li>Play legato: every note played while another sounds glides there, at GLIDE's pace.</li>
+<li>Set Expression to Aftertouch or Dynamics to swell notes while they are held, as the left hand does.</li>
+<li>Steady Hands takes the tremor out for a cleaner line; Nervous Hands adds it.</li>
+</ul>

@@ -1,0 +1,37 @@
+<p class="lead">How Tesseract's knobs, keys, menus and value fields respond to the mouse and the keyboard, how values are typed, and what the tooltip bar shows.</p>
+
+<h2 id="knobs">Knobs</h2>
+<ul>
+<li>Drag up or down to turn a knob. Its value shows in place of its name while you hold it.</li>
+<li>Double-click a knob to return it to its default value.</li>
+<li>Right-click a knob that can be modulated to route a modulation source to it. A ring round the knob then shows how far the newest note's modulation moves it. See <a href="matrix.html">The Matrix and Right-Click Routing</a>.</li>
+<li>A knob that the current engine, type or mode doesn't use is dimmed. It can still be set, and takes effect when it is used again.</li>
+</ul>
+
+<h2 id="typed-values">Typed Values</h2>
+<p>Every control that takes a value takes it typed too: a knob, a fader, a bar, a value field.</p>
+<ol class="steps">
+<li>Click the control. It takes the keyboard's focus; a knob shows its value.</li>
+<li>Type the value and press <kbd>Return</kbd>. <kbd>Escape</kbd> drops what was typed. <kbd>Up</kbd> and <kbd>Down</kbd> nudge the value instead.</li>
+</ol>
+<p>A value is read the way the control shows it: with or without its unit, and in other units it understands.</p>
+<table><thead><tr><th>Type</th><th>For</th></tr></thead><tbody>
+<tr><td><code>2.5k</code>, <code>2500</code>, <code>2.5 kHz</code></td><td>2.5 kHz on a cutoff</td></tr>
+<tr><td><code>1.2 s</code>, <code>300 ms</code>, <code>300</code></td><td>Times on an envelope</td></tr>
+<tr><td><code>-6</code>, <code>-6 dB</code></td><td>A level</td></tr>
+<tr><td><code>30L</code>, <code>C</code></td><td>A pan</td></tr>
+<tr><td><code>C3</code>, <code>60</code></td><td>A note, on a key range</td></tr>
+<tr><td>A choice's name, or its start</td><td>A menu shown as a value (Retrigger, Legato)</td></tr>
+</tbody></table>
+
+<h2 id="keys-and-switches">Keys and Switches</h2>
+<p>Keys written in capitals (<strong>LPG</strong>, <strong>EDIT</strong>, <strong>RESAMPLE</strong>) act on a click. A key that switches something on is lit while it is on. The small cubes in card titles and beside filter and insert menus are power switches: a lit cube is on. A card whose cube is off is dimmed, its settings kept.</p>
+
+<h2 id="menus">Menus</h2>
+<p>A menu opens on a click and lists its choices; the one in use is ticked. Long menus are grouped into submenus (the engines by group, the filters' Analog types, the effects by category). Context menus open where you right-clicked.</p>
+
+<h2 id="graphs">Envelope Graphs and Displays</h2>
+<p>The envelope graphs on the SYNTH and GLOBAL pages are dragged: each point moves the time or level it stands for, and the knobs under the graph follow. A moving dot shows where the newest note is in its envelope. Displays such as the oscillator's waveform, the filter's curve and the output scope show what is playing, and stop redrawing while nothing sounds.</p>
+
+<h2 id="tooltip-bar">The Tooltip Bar</h2>
+<p>The bar along the bottom of the window names the control under the mouse and says what it does, for every control on every page, effect editors included. It is the quickest reference while you work; this manual expands on it.</p>

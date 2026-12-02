@@ -1,0 +1,73 @@
+<p class="lead">The Spectral engine analyses a sound once into frames of its spectrum and plays it from the keys, its partials moved to each note. It can freeze a moment, scan through the sound at any speed, morph towards a second sound, and push the partials off their harmonics.</p>
+
+<h2 id="what-it-is">What It Is</h2>
+<p>The analysis splits the sound into short overlapping frames, each a snapshot of which frequencies are present and how loud. Playing rebuilds sound from those frames. Because time and pitch are kept apart, you can read the frames slowly, backwards or not at all without changing the pitch, and move every partial to the note you play without changing the timing.</p>
+<p>A Spectral layer never ends a note by itself: the layer's amp envelope ends it. Its filters, drive, low-pass gate and effects follow as for any oscillator.</p>
+
+<h2 id="controls">Its Controls</h2>
+<p>Choose <strong>Spectral</strong> from the engine menu's <strong>Synthesis</strong> group. The ENGINE card's title then holds the Sound and Morph With menus; the card shows the spectrum and the knobs Scan, Morph, Speed, Shift, Oct, Semi and Fine. Spectral has no unison.</p>
+<dl class="params">
+<dt>Sound</dt><dd>What the layer plays. The built-in sounds, all at A2: <strong>Vowels</strong>, <strong>Yoi</strong> and <strong>Talk</strong> (spoken by the Choir's vocal tract), <strong>Saw Sweep</strong>, <strong>FM Growl</strong>, <strong>Metal Hit</strong> (a struck steel plate), <strong>Bell</strong> and <strong>Noise Wind</strong>. Or <strong>Sample Map</strong>: the first sample in the layer's <a href="sample-map.html">sample map</a>, analysed whole, up to 6 s, at its zone's root key. A new Spectral layer plays FM Growl.</dd>
+<dt>Morph With</dt><dd>The second sound Morph goes towards, read at the same share of its length as the first. The same choices as Sound. A new layer morphs with Metal Hit.</dd>
+<dt>SCAN</dt><dd>The layer's Position: where in the sound each note starts reading. With Speed at 0, it is the spectrum frozen: move Scan to scan through the sound by hand or by modulator. <span class="range">0–100 %</span></dd>
+<dt>MORPH</dt><dd>The layer's Shape: from the sound (0 %) to the Morph With sound (100 %). How the two meet is the voicing's Morph Mode: blended, or the sound's partials through the second's envelope. <span class="range">0–100 %</span></dd>
+<dt>SPEED</dt><dd>How fast the frames are read from Scan: 1 as recorded, slower stretches the sound with its pitch kept, 0 freezes the spectrum at Scan. <span class="range">0–4</span></dd>
+<dt>SHIFT</dt><dd>Every partial moved by the same number of Hz. Harmonics turn inharmonic: metallic, alien. Past 0 Hz they fold back. <span class="range">−1000 to +1000 Hz</span></dd>
+</dl>
+<p>The display draws the sound's spectrogram with Scan and the newest note's reading head, the spectrum at the head, and the second sound's spectrogram with Morph's share. While a sound is analysed it reads <strong>ANALYSING THE SOUND</strong>, and the layer is silent for a moment.</p>
+<div class="note"><p>Notes far below the sound's root squeeze its partials together. From a built-in sound at A2, notes below about E1 lose detail.</p></div>
+
+<h3 id="modulation">On the Matrix</h3>
+<p>Scan and Morph are the layer's Position and Shape. Speed and Shift are destinations in the layer's Spectral group of <a href="matrix.html">the matrix</a>, and every continuous voicing value is a destination too (Stretch, Smear, Scramble and the rest).</p>
+
+<h2 id="edit-page">Its EDIT Page</h2>
+<p><strong>EDIT</strong> in the ENGINE card's title opens the layer's Spectral voicing: <strong>SPECTRAL / LAYER A</strong> (or the layer shown), on the same frame as the physical models' EDIT pages (see <a href="physical-models.html">Physical Models and EDIT Pages</a>), with the drawing <strong>THE SPECTRUM</strong>. The page also has the layer's own Shift, Morph, Scan and Speed.</p>
+<figure><img src="images/spectral-edit.jpg" alt="The Spectral EDIT page: the sound's spectrogram with the scan line, the spectrum at that place, the morph target's spectrum; the PARTIALS section with Keep Formants and its knobs"><figcaption>The SPECTRAL page playing FM Growl: THE SPECTRUM (the sound over its 3 s with SCAN, the spectrum read there, the morph target Metal Hit at MORPH 0 %) and the PARTIALS section.</figcaption></figure>
+<h3 id="partials">PARTIALS</h3>
+<dl class="params">
+<dt>PARTIALS</dt><dd>Every partial moved by a ratio on top of the note, the timing kept. <span class="range">−24 to +24 st</span></dd>
+<dt>KEEP FORMANTS</dt><dd>On, the sound's spectral outline stays in place while its partials move to the note: a voice without the chipmunk.</dd>
+<dt>STRETCH</dt><dd>The partials remapped around the Anchor: above 1 spread apart (bells, metal), under 1 squeezed (clang). <span class="range">0.5–2</span></dd>
+<dt>ANCHOR</dt><dd>The frequency Stretch leaves in place. <span class="range">20–2000 Hz</span></dd>
+</dl>
+<h3 id="gate">GATE</h3>
+<dl class="params">
+<dt>SMEAR</dt><dd>Each frequency's level glided over time: blurred, washed, tails hanging on. <span class="range">0–3 s</span></dd>
+<dt>KEEP</dt><dd>Only the loudest this many frequencies of each frame are kept: a few sines left, a ghost. At 0 all are kept. <span class="range">0–256</span></dd>
+<dt>THRESHOLD</dt><dd>Frequencies this far under the frame's loudest are silenced. At −96 dB it is off. <span class="range">−96 to 0 dB</span></dd>
+<dt>SCRAMBLE</dt><dd>The levels shuffled among their neighbours: torn, glittering. <span class="range">0–100 %</span></dd>
+<dt>SCRAMBLE RATE</dt><dd>How often the shuffle is drawn again. <span class="range">0.1–40 Hz</span></dd>
+<dt>SEED</dt><dd>Which shuffle. <span class="range">1–99</span></dd>
+</dl>
+<h3 id="reading">READING</h3>
+<dl class="params">
+<dt>MORPH MODE</dt><dd><strong>Blend</strong> mixes the two sounds' spectra. <strong>Cross</strong> plays the sound's partials through the second sound's envelope: wind through bells, a saw through speech.</dd>
+<dt>SCAN MODE</dt><dd>How the reading goes on from Scan at Speed: <strong>Loop</strong>, <strong>Bounce</strong>, <strong>Once</strong> to the end and held, or <strong>Hold</strong> at Scan (frozen).</dd>
+<dt>LEVEL</dt><dd>The engine's level. Cross morphs can be quieter: raise it to match. <span class="range">−24 to +12 dB</span></dd>
+</dl>
+<p>Across the keys, the <strong>LEVEL</strong> curve sets each register's loudness (±12 dB). The snapshots: <strong>As Built</strong>, <strong>Metal</strong>, <strong>Ghost</strong>, <strong>Frozen</strong>, <strong>Shattered</strong> and <strong>Clang</strong>.</p>
+
+<h2 id="how-it-differs">How It Differs</h2>
+<p>Spectral keeps a whole recorded sound, its noise and its movement included, and lets you play it from the keys with time and pitch apart: frozen, slowed, read backwards, moved off its harmonics. <a href="additive.html">Additive</a>'s resynthesis keeps only the harmonics of one pitch, and is cheaper; the <a href="granular.html">Granular</a> engine plays a sound as small grains, keeping its texture rather than its spectrum; <a href="speech.html">Speech</a> keeps only the shape of a vocal tract. Choose Spectral for frozen moments, inharmonic metal and morphs between two sounds.</p>
+
+<h2 id="starting-points">Starting Points and Presets</h2>
+<p>Each sets both sounds, the four knobs, the voicing and a short amp envelope on this layer.</p>
+<table>
+<thead><tr><th>Category</th><th>Starting points</th></tr></thead>
+<tbody>
+<tr><td>Basses</td><td>Growl Spectrum (FM Growl towards Metal Hit), Metal Growl (shifted and stretched), Frozen Saw (the saw sweep frozen: move Scan)</td></tr>
+<tr><td>Voices</td><td>Talking Spectrum (Talk, bouncing, formants kept), Vowel Freeze (Vowels frozen: move Scan)</td></tr>
+<tr><td>Textures</td><td>Spectral Ghost (a few partials, smeared), Shattered Bell (scrambled), Wind Through Bells (Cross morph)</td></tr>
+<tr><td>Metallic</td><td>Inharmonic Plate (Metal Hit shifted and stretched, read once)</td></tr>
+</tbody>
+</table>
+
+<p>No factory preset uses Spectral yet.</p>
+
+<h2 id="tips">Tips</h2>
+<ul>
+<li>Speed 0 with an LFO on Scan turns any sound into a wavetable of its own moments.</li>
+<li>A little Shift (10 to 60 Hz) on a bass gives beating and grit that a filter cannot; large Shift is bell-like or alien.</li>
+<li>Smear with Keep at 10 to 20 makes a sound into a soft, singing ghost of itself.</li>
+<li>With Morph Mode at Cross, Sound at Noise Wind and Morph up, the wind is shaped by the second sound's spectrum: wind through bells, through a voice.</li>
+</ul>

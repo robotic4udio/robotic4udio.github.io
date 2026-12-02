@@ -1,0 +1,49 @@
+<p class="lead">The Phase Dist engine reads a cosine with a bent phase, turning it into saws, squares, pulses and resonant peaks without a filter. This page covers its shapes, its knob, its starting points and its uses.</p>
+
+
+<figure><img src="images/eng-phase-dist.jpg" alt="The ENGINE card with Phase Dist chosen"><figcaption>Phase Dist on the ENGINE card, playing Seven Against Four: its display and knobs.</figcaption></figure>
+<h2 id="what-it-is">What It Is</h2>
+<p>Phase distortion was a way of making bright, filter-like sounds digitally in the 1980s home keyboard era. A cosine is read with a bent phase: the cosine's shape stays the same, but the speed at which it is read changes within each cycle, which turns it into other waves. At no bend you hear a pure cosine; as the bend grows, harmonics appear in the shape chosen.</p>
+<p>Choose <strong>Phase Dist</strong> from the engine menu's <strong>Synthesis</strong> group. It shares the <a href="oscillator.html">ENGINE card</a>'s unison, tuning and drive, and feeds the layer's <a href="filters.html">filters</a> and <a href="envelopes.html">envelopes</a>.</p>
+
+<h2 id="controls">Its Controls</h2>
+<dl class="params">
+<dt>AMOUNT</dt><dd>The layer's Position: from a pure cosine (0 %) to the whole shape (100 %). On the resonant shapes it moves the peak up through the harmonics. <span class="range">0–100 %</span></dd>
+</dl>
+<p>Shape does nothing on Phase Dist: its knob is greyed. Route the layer's filter envelope or a drawn envelope to Amount for the classic phase distortion sweep, which brightens at the attack and settles back (see <a href="matrix.html">the matrix</a>).</p>
+
+<h3 id="pd-shape">PD Shape</h3>
+<p>The menu in the ENGINE card's title: what the cosine bends into.</p>
+<dl class="params">
+<dt>Saw</dt><dd>The cosine bent towards a saw: bright, with every harmonic.</dd>
+<dt>Square</dt><dd>Towards a square: hollow, odd harmonics.</dd>
+<dt>Pulse</dt><dd>Towards a narrow pulse: thin and nasal.</dd>
+<dt>Res Saw, Res Triangle, Res Trapezoid</dt><dd>A resonant peak, a sine at a formant, swept up by Amount over a saw, triangle or trapezoid outline: a filter sweep without a filter. The resonant shapes stay clean at any pitch.</dd>
+</dl>
+
+<h2 id="edit-page">Its EDIT Page</h2>
+<p>Phase Dist has no EDIT page.</p>
+
+<h2 id="how-it-differs">How It Differs</h2>
+<p>Choose <strong>Phase Dist</strong> for bright, digital-sounding brass and keys, and for resonant sweeps that are part of the oscillator rather than a filter. For the warmer, drifting shapes of an analog oscillator, see <a href="virtual-analog.html">Virtual Analog</a>; for a resonant sweep through a real filter, put any oscillator through the layer's <a href="filters.html">filters</a>.</p>
+
+<h2 id="starting-points">Starting Points and Presets</h2>
+<p>The bar over the display offers these starting points; each sets the PD Shape and Amount. Those marked <strong>+ AMP ENV</strong> set the layer's amp envelope too.</p>
+<table>
+<thead><tr><th>Category</th><th>Starting points</th></tr></thead>
+<tbody>
+<tr><td>Classic Shapes</td><td>PD Saw, PD Square, PD Pulse, Soft Cosine</td></tr>
+<tr><td>Resonant</td><td>Resonant Saw, Resonant Triangle, Resonant Trapezoid</td></tr>
+<tr><td>Bass</td><td>PD Bass, Resonant Bass (both + AMP ENV)</td></tr>
+<tr><td>Leads &amp; Keys</td><td>Digital Brass, Resonant Pluck (+ AMP ENV)</td></tr>
+<tr><td>Pads</td><td>PD Strings, Resonant Pad (both + AMP ENV)</td></tr>
+</tbody>
+</table>
+<p>No factory preset uses Phase Dist yet.</p>
+
+<h2 id="tips">Tips</h2>
+<ul>
+<li>A short decay envelope on Amount with Res Saw gives a plucked, resonant bass with no filter.</li>
+<li>An LFO on Amount with Res Trapezoid makes a wah-like sweep.</li>
+<li>Low Amount with Square is a soft, flute-like tone; add a little unison for a pad.</li>
+</ul>

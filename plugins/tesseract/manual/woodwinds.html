@@ -1,0 +1,847 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Woodwinds · Tesseract User Manual</title>
+<link rel="stylesheet" href="manual.css">
+</head>
+<body>
+<header class="topbar">
+  <button class="menu" aria-label="Contents">☰</button>
+  <a class="brand" href="index.html"><svg class="mark" viewBox="0 0 153.33 100" aria-hidden="true"><defs><linearGradient id="ra-mark" x1="0" y1="0" x2="1" y2="0.09"><stop offset="0" style="stop-color:var(--mark-from,#ff3b0a)"/><stop offset="1" style="stop-color:var(--mark-to,#ffb23e)"/></linearGradient></defs><path fill="url(#ra-mark)" fill-rule="evenodd" d="M0 50L0 0L34.55 0C71.85 0 71.3 -0.02 75.69 1.48C81.41 3.43 85.99 6.97 89.8 12.36C90.88 13.89 93.34 17.33 95.28 20C101.56 28.67 124.77 60.64 126.25 62.64C127.04 63.71 128.99 66.4 130.6 68.61C132.21 70.83 137.98 78.74 143.43 86.2C148.88 93.66 153.33 99.82 153.33 99.89C153.33 99.95 133.18 99.97 108.54 99.93L63.75 99.86L61.1 98.56C56.36 96.24 56.3 96.18 31.86 70.02C23.41 60.97 23.19 60.62 23.19 55.97C23.19 53.06 23.24 52.81 24.12 51.03C25.71 47.79 28.53 45.52 32.09 44.59C33.47 44.23 36.3 44.17 50.13 44.16C68.18 44.16 68.75 44.11 71.97 42.49C74.42 41.25 76.87 38.73 78.15 36.11C82.26 27.75 77.44 17.6 68.47 15.7C66.84 15.35 62.45 15.29 40.9 15.28L15.28 15.28L15.28 57.64L15.28 100L7.64 100L0 100L0 50ZM123.89 85.97C123.89 85.86 116.91 76.19 108.75 65C106.82 62.36 103.07 57.17 97.4 49.31C95.31 46.4 93.31 43.66 92.96 43.2L92.32 42.38L91.43 44.04C88.58 49.37 83.12 54.37 77.63 56.65C72.85 58.64 72.42 58.7 60 58.87C51.79 58.99 48.59 59.12 48.15 59.37C46.04 60.58 46.1 61.85 48.4 64.4C53.32 69.86 67.88 84.71 68.7 85.1C69.22 85.34 69.94 85.66 70.31 85.81C70.99 86.08 123.89 86.24 123.89 85.97Z"/></svg><span class="words"><span class="ra">ROBOTIC AUDIO</span><span class="product">Tesseract</span></span><span class="doc">User Manual</span></a>
+  <div class="search"><input id="search" type="search" placeholder="Search the manual" autocomplete="off" spellcheck="false" aria-label="Search the manual"><kbd>/</kbd><div class="results" hidden></div></div>
+</header>
+<div class="layout">
+<nav class="sidebar" aria-label="Contents"><ol class="chapters"><li class="chapter"><button class="chapter-title" aria-expanded="false"><span class="num">1</span>Introduction</button><ol class="pages"><li><a href="index.html">Welcome to Tesseract</a></li><li><a href="conventions.html">About This Manual</a></li></ol></li><li class="chapter"><button class="chapter-title" aria-expanded="false"><span class="num">2</span>Getting Started</button><ol class="pages"><li><a href="install.html">Installing Tesseract</a></li><li><a href="licence.html">Licence, Trial and Updates</a></li><li><a href="first-sound.html">A First Sound</a></li><li><a href="signal-flow.html">How Tesseract Makes Sound</a></li></ol></li><li class="chapter"><button class="chapter-title" aria-expanded="false"><span class="num">3</span>The Window</button><ol class="pages"><li><a href="window-overview.html">The Window and Its Pages</a></li><li><a href="header-menu.html">The Header and Its Menu</a></li><li><a href="looks.html">Looks and Zoom</a></li><li><a href="controls.html">Controls, Typed Values and Tooltips</a></li><li><a href="browser.html">The Browser</a></li><li><a href="presets.html">Presets and Searching</a></li><li><a href="undo.html">Undo</a></li></ol></li><li class="chapter"><button class="chapter-title" aria-expanded="false"><span class="num">4</span>SYNTH</button><ol class="pages"><li><a href="layers.html">The Four Layers</a></li><li><a href="engines.html">Choosing an Engine</a></li><li><a href="oscillator.html">The ENGINE Card</a></li><li><a href="sample-map.html">The Sample Map Editor</a></li><li><a href="sampler-playback.html">Slices, Loops and Scrub</a></li><li><a href="auto-sampler.html">Auto-Sampling and One-Shot Instruments</a></li><li><a href="filters.html">Filters</a></li><li><a href="envelopes.html">Envelopes and the Low-Pass Gate</a></li><li><a href="layer-mix.html">MIX, RANGE and OUTPUT</a></li><li><a href="cross-modulation.html">Cross-Modulation and Series Routing</a></li><li><a href="resample.html">Resampling</a></li></ol></li><li class="chapter"><button class="chapter-title" aria-expanded="false"><span class="num">5</span>Synthesis</button><ol class="pages"><li><a href="synthesis-engines.html">The Synthesis Engines</a></li><li><a href="additive.html">Additive</a></li><li><a href="chaos.html">Chaos</a></li><li><a href="drum-machine.html">Drum Machine</a></li><li><a href="fm.html">FM</a></li><li><a href="formant.html">Formant</a></li><li><a href="noise.html">Noise</a></li><li><a href="phase-dist.html">Phase Dist</a></li><li><a href="spectral.html">Spectral</a></li><li><a href="speech.html">Speech</a></li><li><a href="supersaw.html">Supersaw</a></li><li><a href="virtual-analog.html">Virtual Analog</a></li><li><a href="wavetable.html">Wavetable</a></li></ol></li><li class="chapter"><button class="chapter-title" aria-expanded="false"><span class="num">6</span>Samples</button><ol class="pages"><li><a href="granular.html">Granular</a></li><li><a href="sampler.html">Sampler</a></li></ol></li><li class="chapter open"><button class="chapter-title" aria-expanded="true"><span class="num">7</span>Physical</button><ol class="pages"><li><a href="physical-models.html">Physical Models and EDIT Pages</a></li><li><a href="brass.html">Brass</a></li><li><a href="choir.html">Choir</a></li><li><a href="drum-model.html">Drum Model</a></li><li><a href="electric-keys.html">Electric Keys</a></li><li><a href="electric-piano.html">Electric Piano</a></li><li><a href="free-reeds.html">Free Reeds</a></li><li><a href="harp.html">Harp &amp; Dulcimer</a></li><li><a href="mallets.html">Mallets</a></li><li><a href="objects.html">Objects</a></li><li><a href="organ.html">Organ</a></li><li><a href="percussion.html">Percussion</a></li><li><a href="physical-string.html">Physical String</a></li><li><a href="piano.html">Piano</a></li><li><a href="plucked.html">Plucked</a></li><li><a href="tine-piano.html">Tine Piano</a></li><li><a href="strings.html">Strings</a></li><li class="active"><a href="woodwinds.html">Woodwinds</a><ol class="sections"><li><a href="#what-it-is">What It Is</a></li><li><a href="#controls">Its Controls</a></li><li><a href="#edit-page">Its EDIT Page</a></li><li><a href="#instruments">Its Instruments</a></li><li><a href="#woodwinds-clarinet">Clarinet</a></li><li><a href="#woodwinds-bass-clarinet">Bass Clarinet</a></li><li><a href="#woodwinds-oboe">Oboe</a></li><li><a href="#woodwinds-english-horn">English Horn</a></li><li><a href="#woodwinds-bassoon">Bassoon</a></li><li><a href="#woodwinds-contrabassoon">Contrabassoon</a></li><li><a href="#woodwinds-soprano-sax">Soprano Sax</a></li><li><a href="#woodwinds-alto-sax">Alto Sax</a></li><li><a href="#woodwinds-tenor-sax">Tenor Sax</a></li><li><a href="#woodwinds-baritone-sax">Baritone Sax</a></li><li><a href="#woodwinds-flute">Flute</a></li><li><a href="#woodwinds-piccolo">Piccolo</a></li><li><a href="#woodwinds-alto-flute">Alto Flute</a></li><li><a href="#woodwinds-bass-flute">Bass Flute</a></li><li><a href="#woodwinds-recorder">Recorder</a></li><li><a href="#woodwinds-duduk">Duduk</a></li><li><a href="#woodwinds-shakuhachi">Shakuhachi</a></li><li><a href="#woodwinds-ney">Ney</a></li><li><a href="#woodwinds-bansuri">Bansuri</a></li><li><a href="#how-it-differs">How It Differs</a></li><li><a href="#starting-points">Starting Points and Presets</a></li><li><a href="#tips">Tips</a></li></ol></li></ol></li><li class="chapter"><button class="chapter-title" aria-expanded="false"><span class="num">8</span>Analog</button><ol class="pages"><li><a href="analog-models.html">The Analog Models</a></li><li><a href="acid-line.html">Acid Line</a></li><li><a href="dco-poly.html">DCO Poly</a></li><li><a href="divide-down-poly.html">Divide-Down Poly</a></li><li><a href="dual-layer-poly.html">Dual Layer Poly</a></li><li><a href="duo-mono.html">Duo Mono</a></li><li><a href="ladder-mono.html">Ladder Mono</a></li><li><a href="modular.html">Modular</a></li><li><a href="pedal-bass.html">Pedal Bass</a></li><li><a href="poly-mod.html">Poly Mod</a></li><li><a href="screaming-mono.html">Screaming Mono</a></li><li><a href="semi-modular.html">Semi-Modular</a></li><li><a href="stack-poly.html">Stack Poly</a></li><li><a href="state-variable.html">State Variable</a></li><li><a href="twin-poly-8.html">Twin Poly 8</a></li><li><a href="wave-scanner.html">Wave Scanner</a></li><li><a href="string-ensemble.html">String Ensemble</a></li><li><a href="tape-replay.html">Tape Replay</a></li><li><a href="theremin.html">Theremin</a></li><li><a href="ondes-martenot.html">Ondes Martenot</a></li></ol></li><li class="chapter"><button class="chapter-title" aria-expanded="false"><span class="num">9</span>Chip</button><ol class="pages"><li><a href="chip.html">The Chip Engine</a></li><li><a href="chip-sid-6581.html">SID 6581</a></li><li><a href="chip-sid-8580.html">SID 8580</a></li><li><a href="chip-nes-2a03.html">NES 2A03</a></li><li><a href="chip-game-boy.html">Game Boy</a></li><li><a href="chip-ay-3-8910.html">AY-3-8910</a></li><li><a href="chip-ym2149.html">YM2149</a></li><li><a href="chip-pokey.html">POKEY</a></li><li><a href="chip-paula.html">Paula (Amiga)</a></li><li><a href="chip-ym2612.html">YM2612 (FM)</a></li></ol></li><li class="chapter"><button class="chapter-title" aria-expanded="false"><span class="num">10</span>Tal</button><ol class="pages"><li><a href="tal-engine.html">Tal</a></li></ol></li><li class="chapter"><button class="chapter-title" aria-expanded="false"><span class="num">11</span>GLOBAL</button><ol class="pages"><li><a href="global.html">The GLOBAL Page</a></li><li><a href="voices.html">Voices, Trigger and Glide</a></li></ol></li><li class="chapter"><button class="chapter-title" aria-expanded="false"><span class="num">12</span>MOD</button><ol class="pages"><li><a href="modulators.html">Modulators</a></li><li><a href="matrix.html">The Matrix and Right-Click Routing</a></li><li><a href="morph-macros.html">Morph and Macros</a></li></ol></li><li class="chapter"><button class="chapter-title" aria-expanded="false"><span class="num">13</span>MIX</button><ol class="pages"><li><a href="mix-page.html">The MIX Page</a></li><li><a href="effects.html">Inserts, Auxes and Effect Editors</a></li><li><a href="effect-list.html">The Effects</a></li></ol></li><li class="chapter"><button class="chapter-title" aria-expanded="false"><span class="num">14</span>PLAY</button><ol class="pages"><li><a href="play-page.html">The PLAY Page</a></li><li><a href="players.html">Players</a></li><li><a href="ensemble-player.html">The Ensemble Player</a></li><li><a href="mpe.html">MIDI, MPE and Keyswitches</a></li></ol></li><li class="chapter"><button class="chapter-title" aria-expanded="false"><span class="num">15</span>MULTI</button><ol class="pages"><li><a href="multi.html">Multis</a></li></ol></li><li class="chapter"><button class="chapter-title" aria-expanded="false"><span class="num">16</span>The AI</button><ol class="pages"><li><a href="ai-chat.html">Talking to the AI</a></li><li><a href="mcp.html">Your Own AI App (MCP)</a></li></ol></li><li class="chapter"><button class="chapter-title" aria-expanded="false"><span class="num">17</span>Reference</button><ol class="pages"><li><a href="cpu.html">CPU and Memory</a></li><li><a href="shortcuts.html">Keys and Mouse</a></li><li><a href="specifications.html">Specifications</a></li><li><a href="glossary.html">Glossary</a></li><li><a href="tal-reference.html">Tal Reference</a></li><li><a href="trademarks.html">Trademarks</a></li></ol></li></ol></nav>
+<main>
+<article>
+<div class="crumbs"><a href="index.html">Tesseract Manual</a><span>›</span>Physical</div>
+<h1>Woodwinds</h1>
+<p class="lead">The Woodwinds engine is a blown instrument modelled as air, reed or jet, and tube: clarinets, the double reeds (oboe, English horn, bassoon, contrabassoon), saxophones, flutes and recorder, and the duduk, shakuhachi, ney and bansuri. This page covers what the engine shares across its instruments: the layer page's controls, how to play it with breath and legato, its EDIT page, sections, its starting points and presets, then each instrument in a section of its own.</p>
+
+<h2 id="what-it-is">What It Is</h2>
+<p>Each note is a player blowing an instrument. On the reed instruments, the breath pushes air past a reed that opens and closes against the mouthpiece, and the tube's resonances decide which note sounds. On the flutes, an air jet strikes an edge and the pipe does the same. Nothing is a recording: tone, attack, tuning and the way a note joins the next come from the model, so the sound changes with how hard you blow.</p>
+<p>The instruments fall into three families:</p>
+<ul>
+  <li>A cylindrical bore closed at the reed: the clarinets. It favours the odd harmonics, which gives their hollow sound, and overblows a twelfth.</li>
+  <li>A conical bore: the double reeds (oboe, English horn, bassoon, contrabassoon), the saxophones and the duduk. It carries every harmonic, sounds fuller and buzzier, and overblows the octave.</li>
+  <li>An air jet over an edge, with no reed: the flutes, the recorder, the shakuhachi, the ney and the bansuri.</li>
+</ul>
+<p>Each instrument has its own breath window (where it starts to speak and how far before it jumps to the octave) and its own brightness across its registers. The note you play is the note you hear: no instrument transposes. Notes outside an instrument's natural range still play.</p>
+<p>Choose the engine from the <strong>Physical</strong> group of the engine menu (see <a href="physical-models.html#engine-menu">Physical Models and EDIT Pages</a>), then the instrument from the <strong>WOODWIND</strong> menu beside it, which lists them by family: clarinets, double reeds, saxophones, flutes and the world's.</p>
+
+<h2 id="controls">Its Controls</h2>
+<p>The <strong>WOODWIND</strong> and <strong>EXPRESSION</strong> menus sit in the ENGINE card's title row, after the engine menu, with <strong>EDIT</strong> at its right end. The knobs:</p>
+<dl class="params">
+  <dt>BREATH</dt><dd>The blowing pressure at full expression (the layer's Position). Low: near the point where the reed starts, pure and soft. High: buzzing, louder, brighter. <span class="range">0–100 %</span></dd>
+  <dt>REED</dt><dd>The embouchure and reed (the layer's Shape): soft and dark to open and bright. On the flutes, the recorder and the bansuri this knob reads <strong>EMBOUCHURE</strong> and sets the length of the air jet, which decides the register the flute holds. On the shakuhachi and the ney it reads <strong>MERI</strong>: its low half shades the edge with the chin and bends the note down (see <a href="#woodwinds-shakuhachi">Shakuhachi</a>). <span class="range">0–100 %</span></dd>
+  <dt>TONGUE</dt><dd>The attack of a note from silence: a soft breath attack to a sharp tongued one. Velocity sharpens it too. On the flutes it is the chiff, a burst of air at the start. <span class="range">0–100 %</span></dd>
+  <dt>VIBRATO</dt><dd>The vibrato's depth, in the breath and a little in the pitch. 0 is none. <span class="range">0–100 %</span></dd>
+  <dt>GLIDE</dt><dd>How long a slurred note takes to settle at its new pitch. <span class="range">0–100 %</span></dd>
+  <dt>OCT, SEMI, FINE</dt><dd>The layer's tuning, as on every engine. See <a href="oscillator.html">The ENGINE Card</a>.</dd>
+  <dt>PLAYERS, TUNING, SEATING</dt><dd>The section: how many players play each note, how far apart they are tuned, how wide they sit. See <a href="#section">Sections</a> below.</dd>
+</dl>
+<p>Breath noise and the vibrato's rate and delay are on the EDIT page (see <a href="#edit-page">Its EDIT Page</a>). They are host parameters, so they can be automated and modulated like the knobs on the front.</p>
+<p>The factory presets switch the layer's amp envelope off: the breath shapes each note and its end. Switch it on to shape the notes further. See <a href="envelopes.html#amp-envelope-off">Envelopes and the Low-Pass Gate</a>.</p>
+
+<h3 id="expression">Expression and Breath Control</h3>
+<p>The <strong>EXPRESSION</strong> menu chooses what sets the instrument's dynamics while a note is held. Velocity always sets how the note starts.</p>
+<table>
+  <thead><tr><th>Choice</th><th>What sets the dynamics</th></tr></thead>
+  <tbody>
+    <tr><td>Velocity</td><td>The note's velocity alone, for the whole note.</td></tr>
+    <tr><td>Mod Wheel</td><td>The mod wheel (CC 1). At 0 the instrument is silent: move the wheel to blow.</td></tr>
+    <tr><td>Aftertouch</td><td>Each note's own pressure where it has one (MPE or polyphonic aftertouch), else the channel's.</td></tr>
+    <tr><td>CC A</td><td>The controller learned as CC A on the MOD page's matrix: a breath controller, an expression pedal or a fader. At 0 the instrument is silent.</td></tr>
+    <tr><td>Slide</td><td>Each note's own CC 74 (MPE), else the channel's.</td></tr>
+    <tr><td>Dynamics</td><td>The drawn swell of the Ensemble player or a Multi's Ensemble part playing this layer. See <a href="ensemble-player.html">The Ensemble Player</a>.</td></tr>
+  </tbody>
+</table>
+<p>With a controller as the expression, the breath follows it continuously: crescendos, swells and fades within a note behave as on the real instrument, with the tone brightening as the pressure rises. See <a href="mpe.html">MIDI, MPE and Keyswitches</a> and <a href="matrix.html#midi-learn">The Matrix</a> for learning a controller.</p>
+
+<h3 id="legato">Legato and Tonguing</h3>
+<p>Set <strong>Voices</strong> to 1 on the GLOBAL page to play legato. A note played while the previous key is still held is slurred: the breath carries on, the tube glides to the new note over the GLIDE time and the layer's envelopes run on. A detached note, or any note when the layer plays polyphonically, is tongued. Releasing a key while others are held returns to the newest of them, slurred. See <a href="voices.html">Voices, Trigger and Glide</a>.</p>
+<p>A note that jumps to its octave as it starts makes the player ease off the breath for a moment, as a real player does. Short notes and runs stay plain: the vibrato only blooms on notes held past its delay.</p>
+
+<h3 id="section">Sections</h3>
+<p>The layer's Unison, Detune and Spread become a section on this engine: <strong>PLAYERS</strong> (1 to 8), <strong>TUNING</strong> (the intonation: how far apart their pitches are, each drifting a little round their own) and <strong>SEATING</strong>. Each player is a model of their own with their own breath, embouchure, tonguing, vibrato rate and delay and moment of entry. The first player is the lead: in tune, on time and as built, so one player is the solo instrument. Each player adds roughly the cost of one voice. Every instrument plays as a section, the duduk and the flutes from outside the orchestra too. See <a href="physical-models.html#ensemble">Physical Models and EDIT Pages</a>.</p>
+
+<h2 id="edit-page">Its EDIT Page</h2>
+<p><strong>EDIT</strong> opens the woodwind's voicing: what a repairer or player would set inside the instrument, drawn as the instrument chosen. The drawing shows the clarinets' straight tube (the bass clarinet's bell turned up), the oboe's slim cone, the English horn's with its bent crook and bulb bell, the bassoon folded in two with its bocal (the contrabassoon folded four times, with a metal bell), the saxophones' bent brass cone, the flutes' silver tube, the duduk with its reed, or the shakuhachi, ney and bansuri, with the mouthpiece and reed or the jet, the breath going in, the tone holes closing as each note is fingered, the bell and the vibrato. While a note plays, the air column lights. Click a part of the drawing to open its section. The page's frame (SNAPSHOTS, RESET, DONE, the tabs, ACROSS THE KEYS) is described on <a href="physical-models.html#edit-page">Physical Models and EDIT Pages</a>.</p>
+<figure><img src="images/woodwinds-edit.jpg" alt="The Woodwinds EDIT page: a clarinet drawn from breath and reed through the bore's tone holes to the bell, the vibrato trace above; the REED &amp; MOUTHPIECE section's knobs"><figcaption>The WOODWINDS page for Concert Clarinet: THE INSTRUMENT (breath, reed, bore with its holes closed and open, bell) and REED &amp; MOUTHPIECE.</figcaption></figure>
+<p>Every value applies to whichever instrument the layer plays: multipliers (x) scale that instrument's own value, so 1.00 x is the instrument as built. The reed's values do nothing on the flutes; the flutes' values (Edge, Chiff, Jet, Embouchure, Flute Vib) do nothing on the reed instruments.</p>
+
+<h3 id="edit-reed">REED &amp; MOUTHPIECE</h3>
+<dl class="params">
+  <dt>Reed</dt><dd>The front's REED knob (the layer's Shape).</dd>
+  <dt>Reed Tune</dt><dd>The reed's own resonance against the instrument's. A harder, smaller reed is higher and brighter. <span class="range">0.50–2.00 x</span></dd>
+  <dt>Reed Q</dt><dd>How much the reed rings on its own. Low is well damped by the lip. <span class="range">0.20–2.00, 0.50 as built</span></dd>
+  <dt>Opening</dt><dd>The reed's opening at rest (the mouthpiece's lay): more air, louder, buzzier. <span class="range">0.50–2.00 x</span></dd>
+  <dt>Threshold</dt><dd>The blowing pressure at which the reed starts. A stiffer reed starts later. <span class="range">0.15–0.60, 0.33 as built</span></dd>
+  <dt>Breath Span</dt><dd>How far above the threshold the breath reaches at full BREATH. <span class="range">0.15–0.70, 0.36 as built</span></dd>
+  <dt>Edge</dt><dd>How far an edge-blown flute's jet is blown off the centre of its edge, as a multiple of the instrument's own. Off-centre, the even harmonics appear. It acts on the shakuhachi, the ney and the bansuri, whose jets are blown off centre as built (the shakuhachi far off). <span class="range">0.00–2.00 x</span></dd>
+</dl>
+
+<h3 id="edit-bore">BORE</h3>
+<dl class="params">
+  <dt>Walls</dt><dd>The corner of the bore's wall losses. Higher: the highs live longer, brighter. <span class="range">0.25–4.00 x</span></dd>
+  <dt>Tip Loss</dt><dd>A cone's missing tip: how much of its highs come back. <span class="range">0.30–1.00, 0.70 as built</span></dd>
+  <dt>Tip Return</dt><dd>How much of the wave a cone's tip sends back. <span class="range">90.0–100.0 %, 99.0 % as built</span></dd>
+  <dt>Bell Return</dt><dd>How much of the lows the bell sends back: the strength of the resonances. <span class="range">90.0–100.0 %, 99.5 % as built</span></dd>
+  <dt>Blow Point</dt><dd>A cone's reed further along it or nearer its tip: the colour of its harmonics. <span class="range">−0.060–0.060</span></dd>
+</dl>
+
+<h3 id="edit-bell">BELL</h3>
+<dl class="params">
+  <dt>Bell</dt><dd>The bell's turnover. Higher lets the highs out higher up, darker inside. <span class="range">0.25–4.00 x</span></dd>
+  <dt>Radiation</dt><dd>The air between the bell and the ear. Lower: softer highs. <span class="range">0.10–1.00, 0.50 as built</span></dd>
+</dl>
+
+<h3 id="edit-breath">BREATH &amp; TONGUE</h3>
+<dl class="params">
+  <dt>Breath, Tongue</dt><dd>The front's knobs.</dd>
+  <dt>Noise</dt><dd>The breath: its air in the sound and its turbulence on the reed. <span class="range">0–100 %</span></dd>
+  <dt>Turbulence</dt><dd>The breath noise on the flow at full Noise, heard inside the reed's sound. <span class="range">0.000–0.050</span></dd>
+  <dt>Air</dt><dd>The breath heard beside the note at full Noise. <span class="range">0.000–0.020</span></dd>
+  <dt>Tongue</dt><dd>The second Tongue knob, a time: how fast the tongue leaves the reed at a sharp attack. <span class="range">1–20 ms, 4 ms as built</span></dd>
+  <dt>Tongue Soft</dt><dd>How long it takes at a soft attack. <span class="range">5–60 ms, 20 ms as built</span></dd>
+  <dt>Rise</dt><dd>How fast the breath comes in at a sharp attack. <span class="range">2–50 ms, 10 ms as built</span></dd>
+  <dt>Rise Soft</dt><dd>How long it takes at a soft, gentle one. <span class="range">20–300 ms, 120 ms as built</span></dd>
+  <dt>Fall</dt><dd>How fast the breath falls away at key up. <span class="range">20–300 ms, 70 ms as built</span></dd>
+  <dt>Chiff</dt><dd>The flutes' burst of air as a tongued note starts. <span class="range">0–100 %, 25 % as built</span></dd>
+</dl>
+
+<h3 id="edit-player">PLAYER</h3>
+<dl class="params">
+  <dt>Vibrato, Rate, Delay</dt><dd>The vibrato's depth, its speed and how long a note is held before the vibrato blooms. <span class="range">Rate 3–8 Hz, Delay 0–2 s</span></dd>
+  <dt>Glide</dt><dd>The front's knob.</dd>
+  <dt>Vib Breath</dt><dd>How much of a reed instrument's vibrato is in the breath. <span class="range">0–50 %, 16 % as built</span></dd>
+  <dt>Vib Pitch</dt><dd>How much is in the pitch (0.9 % is about 15 cents either way). <span class="range">0.0–3.0 %</span></dd>
+  <dt>Bloom</dt><dd>How long the vibrato takes to bloom after its delay. <span class="range">0.05–1.50 s, 0.35 s as built</span></dd>
+  <dt>Lipping</dt><dd>How quickly the player lips each note into tune. <span class="range">0–100 %, 30 % as built</span></dd>
+  <dt>Ease Off</dt><dd>How much the player eases the breath when a note jumps to its octave. <span class="range">0–60 %, 25 % as built</span></dd>
+  <dt>Jet</dt><dd>A flute's air jet longer (the low register held) or shorter (it overblows sooner). <span class="range">−0.060–0.060</span></dd>
+  <dt>Embouchure</dt><dd>How far the REED knob moves a flute's jet. <span class="range">0.00–0.30, 0.12 as built</span></dd>
+  <dt>Flute Vib</dt><dd>How much of a flute's vibrato is in the breath. <span class="range">0–20 %, 6 % as built</span></dd>
+</dl>
+
+<h3 id="edit-ornaments">ORNAMENTS &amp; DRONE</h3>
+<p>The last section before ENSEMBLE (its tab reads DRONE) holds the bends, breath bursts and held drone of the duduk and the end-blown flutes. They work on every woodwind and are off as built, so they change nothing on the orchestral instruments unless you set them. The picture of this section is on the <a href="#woodwinds-duduk-edit-page">Duduk</a> section.</p>
+<dl class="params">
+  <dt>Meri</dt><dd>How far the chin's shading (the MERI knob's lower half) lowers an end-blown flute's note, as a multiple of the instrument's own. It acts on the shakuhachi and the ney. <span class="range">0.00–2.00 x</span></dd>
+  <dt>Scoop</dt><dd>Each tongued note starts this far below its pitch and rises into it: a duduk's or shakuhachi's attack. <span class="range">0–200 ct</span></dd>
+  <dt>Scoop Time</dt><dd>How long the rise takes. <span class="range">0.03–0.60 s, 0.15 s as built</span></dd>
+  <dt>Muraiki</dt><dd>A burst of breath as a hard note starts, rough and windy. Its strength follows velocity. <span class="range">0–100 %</span></dd>
+  <dt>Drone</dt><dd>A second player holding the tonic under the melody: the duduk's dam. 0 is none. <span class="range">0–100 %</span></dd>
+  <dt>Drone Key</dt><dd>The drone's note: Song (the song's key from Talos; A without one), or C to B.</dd>
+  <dt>Drone Oct</dt><dd>Its octave, counted from A upwards: 3 places it from A3 to G♯4, an A duduk's low register. <span class="range">1–5</span></dd>
+</dl>
+<p>The drone player plays plainly, without vibrato or ornaments, a little softer than the soloist and seated a little to the left. It swells in over half a second while the melody is held, holds for about 1.6 s after the last note, then fades. A new key slurs it. The EDIT page draws the drone player's instrument under the soloist's.</p>
+
+<h3 id="edit-ensemble">ENSEMBLE</h3>
+<p>Players, Intonation and Seating (the layer's Unison, Detune and Spread), then the shared Looseness (25 % as built), Vibrato Sync, Variation (40 %) and the Seating layout. See <a href="physical-models.html#ensemble">Physical Models and EDIT Pages</a>.</p>
+
+<h3 id="edit-curves">Curves and Snapshots</h3>
+<p>ACROSS THE KEYS has three curves:</p>
+<dl class="params">
+  <dt>LEVEL</dt><dd>Each note's loudness. <span class="range">−12 to +12 dB</span></dd>
+  <dt>BRIGHT</dt><dd>The walls' and bell's corners note by note: an instrument's own registers. <span class="range">−2 to +2 oct</span></dd>
+  <dt>TUNE</dt><dd>Each note a little sharp or flat, as a tone hole's own intonation. <span class="range">−30 to +30 ct</span></dd>
+</dl>
+<p><strong>SNAPSHOTS</strong> offers As Built, Hard Reed, Soft Reed, Dark Wood and Breathy Player.</p>
+
+<h2 id="instruments">Its Instruments</h2>
+<p>The <strong>WOODWIND</strong> menu lists nineteen instruments, by family. Each has its own bore or jet, reed, breath window and brightness; its section below says what the controls do on it.</p>
+<table>
+  <thead><tr><th>Instrument</th><th>Character</th></tr></thead>
+  <tbody>
+    <tr><td><a href="#woodwinds-clarinet">Clarinet</a></td><td>A cylinder with a single reed: hollow, odd harmonics, a dark low register.</td></tr>
+    <tr><td><a href="#woodwinds-bass-clarinet">Bass Clarinet</a></td><td>The same model, a bigger instrument an octave lower.</td></tr>
+    <tr><td><a href="#woodwinds-oboe">Oboe</a></td><td>A double reed on a narrow cone: nasal and focused.</td></tr>
+    <tr><td><a href="#woodwinds-english-horn">English Horn</a></td><td>The oboe's alto, a fifth lower: darker and mellower, its bulb bell's covered tone.</td></tr>
+    <tr><td><a href="#woodwinds-bassoon">Bassoon</a></td><td>The double reeds' bass, a long cone folded in two: reedy, dark, slightly nasal.</td></tr>
+    <tr><td><a href="#woodwinds-contrabassoon">Contrabassoon</a></td><td>The bassoon an octave lower: buzzy and rattling at the bottom.</td></tr>
+    <tr><td><a href="#woodwinds-soprano-sax">Soprano Sax</a></td><td>The smallest saxophone: bright and singing.</td></tr>
+    <tr><td><a href="#woodwinds-alto-sax">Alto Sax</a></td><td>A single reed on a wide cone: full and agile.</td></tr>
+    <tr><td><a href="#woodwinds-tenor-sax">Tenor Sax</a></td><td>Warm and breathy, or a honk when pushed.</td></tr>
+    <tr><td><a href="#woodwinds-baritone-sax">Baritone Sax</a></td><td>The low saxophone: dark and reedy.</td></tr>
+    <tr><td><a href="#woodwinds-flute">Flute</a></td><td>An air jet across an embouchure hole: pure, with a chiff.</td></tr>
+    <tr><td><a href="#woodwinds-piccolo">Piccolo</a></td><td>The small, bright flute.</td></tr>
+    <tr><td><a href="#woodwinds-alto-flute">Alto Flute</a></td><td>A larger flute: darker and breathier.</td></tr>
+    <tr><td><a href="#woodwinds-bass-flute">Bass Flute</a></td><td>The largest flute: soft, dark, much breath.</td></tr>
+    <tr><td><a href="#woodwinds-recorder">Recorder</a></td><td>An air jet through a duct onto an edge: pure and steady.</td></tr>
+    <tr><td><a href="#woodwinds-duduk">Duduk</a></td><td>A large, soft double reed on a wooden bore: breathy and vocal, with its drone.</td></tr>
+    <tr><td><a href="#woodwinds-shakuhachi">Shakuhachi</a></td><td>An end-blown bamboo flute: much breath, meri bends.</td></tr>
+    <tr><td><a href="#woodwinds-ney">Ney</a></td><td>An end-blown reed flute: very breathy and bright.</td></tr>
+    <tr><td><a href="#woodwinds-bansuri">Bansuri</a></td><td>A side-blown bamboo flute: soft and round.</td></tr>
+  </tbody>
+</table>
+
+<h2 id="woodwinds-clarinet">Clarinet</h2>
+<p>The Clarinet is the Woodwinds engine's first instrument: a single reed on a cylindrical bore, hollow in its low register and clear above.</p>
+
+<h3 id="woodwinds-clarinet-what-it-is">What It Is</h3>
+<p>The clarinet is a wooden tube of nearly constant width, played with a single cane reed on a beaked mouthpiece. Its low register (the chalumeau) is dark and hollow, its middle clear and its top bright. It is at home in the orchestra, in klezmer and in early jazz.</p>
+<p>Tesseract models a B-flat clarinet. The bore is a cylinder closed at the reed, which favours the odd harmonics: that is the hollow sound, strongest in the low register and opening as you blow harder. A cylinder overblows a twelfth, not an octave. The reed's own resonance sits high (about 2.5 kHz at the bottom of its range), and the brightness of the walls and bell follows the register, as on the real instrument. The other reed instruments are voiced against the clarinet: it is the engine's reference.</p>
+<p>The engine's EDIT page is pictured with the Concert Clarinet preset under <a href="#edit-page">Its EDIT Page</a> above.</p>
+
+<h3 id="woodwinds-clarinet-controls">Its Controls</h3>
+<p>Every control works as described under <a href="#controls">Its Controls</a> above. On the clarinet:</p>
+<dl class="params">
+  <dt>BREATH</dt><dd>Low values stay close to the reed's threshold: pure and soft, almost no odd overtones. High values buzz and brighten, the 3rd harmonic rising towards the fundamental.</dd>
+  <dt>REED</dt><dd>Low: a soft, dark reed (Dark Chalumeau uses 20 %). High: an open, bright one (Klezmer Cry, Dixie Hot).</dd>
+  <dt>VIBRATO</dt><dd>A classical clarinet uses little or none; klezmer and jazz styles a wide, fast one.</dd>
+</dl>
+<p>On the EDIT page, the cone's values (Tip Loss, Tip Return, Blow Point) and the flutes' values do nothing on the clarinet. <strong>Reed Tune</strong>, <strong>Opening</strong> and the Hard Reed and Soft Reed snapshots change it most.</p>
+
+<h3 id="woodwinds-clarinet-how-it-differs">How It Differs</h3>
+<p>The <a href="#woodwinds-bass-clarinet">Bass Clarinet</a> is the same model an octave lower. The <a href="#woodwinds-oboe">Oboe</a> and the saxophones (<a href="#woodwinds-alto-sax">Alto Sax</a> and its siblings) have a conical bore with every harmonic: fuller, more nasal or buzzier. The <a href="#woodwinds-flute">Flute</a> is purer still, with no reed. Choose the clarinet for a hollow, smooth line, a dark low melody or a wailing klezmer line.</p>
+
+<h3 id="woodwinds-clarinet-starting-points">Starting Points and Presets</h3>
+<ul>
+  <li>Starting points (Woodwinds › Clarinets): <strong>Clarinet</strong>, <strong>Clarinet Legato</strong> (short glide, late vibrato), <strong>Clarinet Staccato</strong> (the hardest tongue, no vibrato), <strong>Breathy Clarinet</strong> (more breath noise, a softer reed).</li>
+  <li>Presets (Clarinet category): Concert Clarinet, Legato Runs, Singing Long Notes, Klezmer Cry, Dark Chalumeau, Dixie Hot, Staccato Woodwind, Mod Wheel Breath (silent until the mod wheel moves), Clarinet Section (eight voices), Clarinet Ensemble (four players in a large room).</li>
+  <li>MPE Clarinet (category Play): each note's own pressure is its breath.</li>
+</ul>
+
+<h3 id="woodwinds-clarinet-tips">Tips</h3>
+<ul>
+  <li>For the chalumeau's darkness, keep BREATH and REED low and play below the middle of the keyboard.</li>
+  <li>Klezmer Cry shows the clarinet pushed: high breath and reed, a fast vibrato and a long glide for the bends between notes.</li>
+  <li>Clarinet Ensemble's four players are a section on one note each; Clarinet Section plays eight voices of one player for chords.</li>
+</ul>
+
+<h2 id="woodwinds-bass-clarinet">Bass Clarinet</h2>
+<p>The Bass Clarinet is the clarinet's model on a bigger instrument, an octave lower: dark, hollow and woody, with a growl when pushed.</p>
+
+<h3 id="woodwinds-bass-clarinet-what-it-is">What It Is</h3>
+<p>The bass clarinet is a long clarinet with an upturned metal bell and a crook to the mouthpiece. It plays from low B-flat, an octave under the clarinet, and is known for its dark, velvety low notes and its reedy edge when played loud.</p>
+<p>Tesseract plays it with the <a href="#woodwinds-clarinet">Clarinet</a>'s cylinder and single reed, scaled to an instrument twice the size: its brightness across the registers follows the bass clarinet's notes, an octave under the clarinet's, and its reed is larger and lower (about 1.6 kHz). Played hard, its 3rd harmonic rises almost to the fundamental's level while its even harmonics stay far down: the hollow growl of the instrument.</p>
+<p>The EDIT page draws it with its bell turned up. The picture of the EDIT page is under <a href="#edit-page">Its EDIT Page</a> above.</p>
+
+<h3 id="woodwinds-bass-clarinet-controls">Its Controls</h3>
+<p>Every control works as described under <a href="#controls">Its Controls</a> above. On the bass clarinet:</p>
+<dl class="params">
+  <dt>BREATH, REED</dt><dd>Low values give the soft, shadowy tone (Bass Clarinet Shadows uses 35 % and 25 %); high values the growl (Bass Clarinet Growl uses 80 % for both).</dd>
+  <dt>TONGUE</dt><dd>At its top, the short, woody staccato of Bass Clarinet Staccato.</dd>
+  <dt>VIBRATO</dt><dd>Usually small: the presets use 15 to 25 %.</dd>
+</dl>
+
+<h3 id="woodwinds-bass-clarinet-how-it-differs">How It Differs</h3>
+<p>An octave under the <a href="#woodwinds-clarinet">Clarinet</a> with the same hollow character. The <a href="#woodwinds-baritone-sax">Baritone Sax</a> covers a similar register with a cone: every harmonic, buzzier and brassier. The <a href="#woodwinds-bass-flute">Bass Flute</a> is softer and breathier. Choose the bass clarinet for a dark bass line, a film-score shadow or a woody staccato ostinato.</p>
+
+<h3 id="woodwinds-bass-clarinet-starting-points">Starting Points and Presets</h3>
+<ul>
+  <li>Starting point (Woodwinds › Clarinets): <strong>Bass Clarinet</strong>.</li>
+  <li>Presets (Clarinet category): Bass Clarinet, Bass Clarinet Legato, Bass Clarinet Shadows, Bass Clarinet Growl, Bass Clarinet Staccato.</li>
+</ul>
+
+<h3 id="woodwinds-bass-clarinet-tips">Tips</h3>
+<ul>
+  <li>For an ostinato, use Bass Clarinet Staccato with several voices on the GLOBAL page so repeated notes overlap cleanly.</li>
+  <li>Bass Clarinet Shadows in a long room sits under strings or a pad without taking space from them.</li>
+</ul>
+
+<h2 id="woodwinds-oboe">Oboe</h2>
+<p>The Oboe is a double reed on a narrow cone: nasal, focused and bright, the most penetrating of the engine's reeds.</p>
+
+<h3 id="woodwinds-oboe-what-it-is">What It Is</h3>
+<p>The oboe is a slim wooden cone played with a double reed: two blades of cane bound together and held between the lips. Its tone is reedy and focused, it cuts through an orchestra at any dynamic, and it is the instrument the orchestra tunes to.</p>
+<p>Tesseract plays it on a conical bore, which carries every harmonic and overblows the octave. Its reed is small: it opens only three quarters as far as the clarinet's and resonates high (about 3.2 kHz). Its walls and bell let out more highs than any other reed of the engine. Its breath window is narrow: the reed starts later than the clarinet's and the note jumps to its octave sooner, as a real oboe needs a controlled breath.</p>
+<p>The EDIT page draws its slim cone. The picture of the EDIT page is under <a href="#edit-page">Its EDIT Page</a> above.</p>
+
+<h3 id="woodwinds-oboe-controls">Its Controls</h3>
+<p>Every control works as described under <a href="#controls">Its Controls</a> above. On the oboe:</p>
+<dl class="params">
+  <dt>BREATH</dt><dd>Its narrow window makes the range from soft to buzzing short. Middle values give its singing tone.</dd>
+  <dt>REED</dt><dd>Lower values soften the nasal edge (Pastoral Oboe uses 30 %).</dd>
+  <dt>VIBRATO</dt><dd>A moderate, fairly fast vibrato is typical; the starting point uses 35 % at 5.4 Hz.</dd>
+</dl>
+<p>On the EDIT page, <strong>Blow Point</strong> moves the reed along the cone and changes the colour of its harmonics; <strong>Tip Loss</strong> and <strong>Tip Return</strong> act on it as a cone.</p>
+
+<h3 id="woodwinds-oboe-how-it-differs">How It Differs</h3>
+<p>More nasal and focused than the <a href="#woodwinds-clarinet">Clarinet</a>, whose cylinder gives a hollow tone. The <a href="#woodwinds-soprano-sax">Soprano Sax</a> shares its register and cone with a wider reed opening: fuller and less pointed. The <a href="#woodwinds-duduk">Duduk</a> is also a double reed, but large and soft. The <a href="#woodwinds-english-horn">English Horn</a> is the oboe's alto, a fifth lower and mellower. Choose the oboe for a pastoral solo, a plaintive melody or a line that must cut through.</p>
+
+<h3 id="woodwinds-oboe-starting-points">Starting Points and Presets</h3>
+<ul>
+  <li>Starting points (Woodwinds › Double Reeds): <strong>Oboe</strong> and <strong>Oboe Staccato</strong> (the hardest tongue, no vibrato).</li>
+  <li>Presets (Oboe category): Oboe, Pastoral Oboe (soft, a large room), Oboe Staccato.</li>
+</ul>
+
+<h3 id="woodwinds-oboe-tips">Tips</h3>
+<ul>
+  <li>If notes jump to the octave as they start, lower BREATH a little: the oboe's window is narrow.</li>
+  <li>Pastoral Oboe over a string pad is a classic orchestral colour.</li>
+</ul>
+
+<h2 id="woodwinds-english-horn">English Horn</h2>
+<p>The English Horn is the oboe's alto: a double reed on a longer cone, a fifth lower, darker and warmer, its tone covered by its bulb bell.</p>
+
+<h3 id="woodwinds-english-horn-what-it-is">What It Is</h3>
+<p>The English horn (cor anglais) is a longer oboe with a bent metal crook to the reed and a pear-shaped bulb bell. It plays from E3 to about C6, a fifth under the oboe, and is known for its melancholy, mellow solos: less pointed than the oboe, more vocal.</p>
+<p>Tesseract plays it on the oboe's model, a conical bore with every harmonic, scaled to the larger instrument: its reed resonates lower (about 2.4 kHz), and its sound leaves through a resonance near 1 kHz, the bulb bell's covered colour. Its spectrum's centre sits about a third lower than the oboe's.</p>
+<p>The EDIT page draws its slim cone with the bent crook and the bulb at its end.</p>
+
+<h3 id="woodwinds-english-horn-controls">Its Controls</h3>
+<p>Every control works as described under <a href="#controls">Its Controls</a> above. On the English horn:</p>
+<dl class="params">
+  <dt>BREATH</dt><dd>A slightly wider window than the oboe's: soft notes stay mellow, loud ones grow reedier.</dd>
+  <dt>REED</dt><dd>Lower values darken it further; the presets use 45 to 50 %.</dd>
+  <dt>VIBRATO</dt><dd>A gentle, singing vibrato suits it (about 30 % at 5.2 Hz in the presets).</dd>
+</dl>
+
+<h3 id="woodwinds-english-horn-how-it-differs">How It Differs</h3>
+<p>Darker and rounder than the <a href="#woodwinds-oboe">Oboe</a>, a fifth lower. Brighter and more nasal than the <a href="#woodwinds-clarinet">Clarinet</a> in the same register, whose cylinder gives a hollow tone. The <a href="#woodwinds-bassoon">Bassoon</a> takes over below it. Choose the English horn for a lonely, pastoral solo or a mellow line over strings.</p>
+
+<h3 id="woodwinds-english-horn-starting-points">Starting Points and Presets</h3>
+<ul>
+  <li>Starting point (Woodwinds › Double Reeds): <strong>English Horn</strong>.</li>
+  <li>Presets (Brass &amp; Winds › Woodwinds): English Horn, English Horn Legato (a short glide, a later vibrato).</li>
+</ul>
+
+<h3 id="woodwinds-english-horn-tips">Tips</h3>
+<ul>
+  <li>English Horn Legato with one voice and overlapping notes gives the long, joined phrases the instrument is known for.</li>
+</ul>
+
+<h2 id="woodwinds-bassoon">Bassoon</h2>
+<p>The Bassoon is the bass of the double reeds: a long, narrow cone folded back on itself, reedy and dark with a slightly nasal edge.</p>
+
+<h3 id="woodwinds-bassoon-what-it-is">What It Is</h3>
+<p>The bassoon is about two and a half metres of conical maple bore folded in two: the wing joint runs down to the boot, turns, and the long joint and bell run back up. A thin metal crook, the bocal, carries the double reed to the player. It plays from B-flat 1 to about E5 and is the orchestra's woodwind bass, its tenor register singing and its low notes reedy, from comic staccato to dark, sustained lines.</p>
+<p>Tesseract plays it on a conical bore with every harmonic. Its sound leaves the instrument through two fixed resonances, near 480 Hz and near 1.1 kHz, whatever the note: that is the bassoon's reedy, slightly nasal colour. On its low notes the fundamental is weaker than the harmonics around the first resonance, as on the real instrument. Each tongued note's release sends a pulse into the long bore, so even the lowest notes speak quickly.</p>
+<p>The EDIT page draws it folded: the bocal curving from the reed to the wing joint, the boot's turn, the long joint and bell above.</p>
+
+<h3 id="woodwinds-bassoon-controls">Its Controls</h3>
+<p>Every control works as described under <a href="#controls">Its Controls</a> above. On the bassoon:</p>
+<dl class="params">
+  <dt>BREATH</dt><dd>Low values give a soft, covered tone; high values a buzzing, reedy one, louder by about 4 dB.</dd>
+  <dt>REED</dt><dd>Low: a dark, soft reed; high: an open, bright one.</dd>
+  <dt>TONGUE</dt><dd>At its top, the short, dry staccato the bassoon is loved for (Bassoon Staccato).</dd>
+  <dt>VIBRATO</dt><dd>Small and slow suits it: the presets use about 20 % at 5 Hz.</dd>
+</dl>
+
+<h3 id="woodwinds-bassoon-how-it-differs">How It Differs</h3>
+<p>Reedier and more nasal than the <a href="#woodwinds-bass-clarinet">Bass Clarinet</a> in the same register, whose cylinder keeps its even harmonics down and sounds hollow. Darker than the <a href="#woodwinds-baritone-sax">Baritone Sax</a>'s brassy cone. The <a href="#woodwinds-contrabassoon">Contrabassoon</a> is an octave under it. Choose the bassoon for a woodwind bass line, a tenor melody, a staccato ostinato or a wry, comic figure.</p>
+
+<h3 id="woodwinds-bassoon-starting-points">Starting Points and Presets</h3>
+<ul>
+  <li>Starting points (Woodwinds › Double Reeds): <strong>Bassoon</strong> and <strong>Bassoon Staccato</strong> (the hardest tongue, no vibrato).</li>
+  <li>Presets (Brass &amp; Winds › Woodwinds): Bassoon, Bassoon Staccato, Bassoon Legato, Bassoon Section (three players a note, eight voices), Low Reeds Section (bassoons with a contrabassoon an octave under them).</li>
+</ul>
+
+<h3 id="woodwinds-bassoon-tips">Tips</h3>
+<ul>
+  <li>Bassoon Staccato with several voices on the GLOBAL page lets repeated notes overlap cleanly in a fast ostinato.</li>
+  <li>Doubling a cello line with Bassoon Legato is a classic orchestral colour.</li>
+</ul>
+
+<h2 id="woodwinds-contrabassoon">Contrabassoon</h2>
+<p>The Contrabassoon is the bassoon an octave lower: the orchestra's deepest woodwind, buzzy and rattling at the bottom.</p>
+
+<h3 id="woodwinds-contrabassoon-what-it-is">What It Is</h3>
+<p>The contrabassoon's bore, nearly six metres long, is folded four times with a metal bell. It plays from B-flat 0 to about B-flat 3. Its lowest notes are felt as much as heard: you hear the reed's buzz, almost each of its beats, over a deep fundamental.</p>
+<p>Tesseract plays it as the <a href="#woodwinds-bassoon">Bassoon</a>'s model at twice the size: its bore reaches down to 25 Hz, its reed is larger and lower (about 1.1 kHz), and its sound leaves through resonances near 280 and 600 Hz.</p>
+<p>The EDIT page draws it folded four times, with its metal bell.</p>
+
+<h3 id="woodwinds-contrabassoon-controls">Its Controls</h3>
+<p>Every control works as described under <a href="#controls">Its Controls</a> above. On the contrabassoon:</p>
+<dl class="params">
+  <dt>BREATH</dt><dd>Higher values bring out the buzz of its low register.</dd>
+  <dt>VIBRATO</dt><dd>Usually none: the preset uses 0.</dd>
+</dl>
+
+<h3 id="woodwinds-contrabassoon-how-it-differs">How It Differs</h3>
+<p>An octave under the <a href="#woodwinds-bassoon">Bassoon</a>, buzzier and darker. Deeper than the <a href="#woodwinds-bass-clarinet">Bass Clarinet</a> and the <a href="#woodwinds-baritone-sax">Baritone Sax</a>. Choose it to double a bass line an octave down, for a menacing low pedal or a grotesque, lumbering figure.</p>
+
+<h3 id="woodwinds-contrabassoon-starting-points">Starting Points and Presets</h3>
+<ul>
+  <li>Starting point (Woodwinds › Double Reeds): <strong>Contrabassoon</strong>.</li>
+  <li>Presets (Brass &amp; Winds › Woodwinds): Contrabassoon, Low Reeds Section (with the bassoons).</li>
+</ul>
+
+<h3 id="woodwinds-contrabassoon-tips">Tips</h3>
+<ul>
+  <li>Played an octave under a bassoon or a cello line, it adds weight without muddying the low end: its energy sits around 250 Hz.</li>
+</ul>
+
+<h2 id="woodwinds-soprano-sax">Soprano Sax</h2>
+<p>The Soprano Sax is the smallest of the engine's four saxophones: a single reed on a narrow cone, bright and singing.</p>
+
+<h3 id="woodwinds-soprano-sax-what-it-is">What It Is</h3>
+<p>The soprano saxophone is a straight (sometimes slightly curved) brass cone with a single-reed mouthpiece, pitched in B-flat like the clarinet. Its tone is bright and penetrating, close to an oboe's in register but sweeter, and it is heard in jazz and smooth soprano solos.</p>
+<p>Tesseract plays all saxophones on a conical bore: every harmonic sounds, the 2nd about as strong as the fundamental, and the note overblows the octave. The soprano is the smallest of them: its reed resonates highest (about 2.3 kHz), its walls let out more highs than the larger saxophones', and its breath window is short, like the oboe's: the note reaches its octave sooner if blown hard.</p>
+<p>The EDIT page draws the saxophones' cone bent into a J. The picture of the EDIT page is under <a href="#edit-page">Its EDIT Page</a> above.</p>
+
+<h3 id="woodwinds-soprano-sax-controls">Its Controls</h3>
+<p>Every control works as described under <a href="#controls">Its Controls</a> above. On the soprano sax:</p>
+<dl class="params">
+  <dt>BREATH</dt><dd>Middle values; the window is short, so high values reach the octave jump sooner than on the alto.</dd>
+  <dt>VIBRATO</dt><dd>A wider vibrato suits it; the starting point uses 45 % at 5.6 Hz.</dd>
+  <dt>REED</dt><dd>Higher values open the tone towards a brighter, edgier sound.</dd>
+</dl>
+<p>On the EDIT page, <strong>Blow Point</strong>, <strong>Tip Loss</strong> and <strong>Tip Return</strong> act on its cone.</p>
+
+<h3 id="woodwinds-soprano-sax-how-it-differs">How It Differs</h3>
+<p>Brighter and higher than the <a href="#woodwinds-alto-sax">Alto Sax</a>; less nasal than the <a href="#woodwinds-oboe">Oboe</a>, which shares its register; fuller than the <a href="#woodwinds-clarinet">Clarinet</a>. The <a href="#woodwinds-tenor-sax">Tenor Sax</a> and <a href="#woodwinds-baritone-sax">Baritone Sax</a> complete the family below. Choose it for a high, singing jazz lead.</p>
+
+<h3 id="woodwinds-soprano-sax-starting-points">Starting Points and Presets</h3>
+<ul>
+  <li>Starting point (Woodwinds › Saxophones): <strong>Soprano Sax</strong>.</li>
+  <li>Preset (Saxophone category): Soprano Sax.</li>
+</ul>
+
+<h3 id="woodwinds-soprano-sax-tips">Tips</h3>
+<ul>
+  <li>Play legato with one voice and a short GLIDE for fluent runs.</li>
+  <li>If held notes jump to the octave, lower BREATH or raise <strong>Breath Span</strong> on the EDIT page.</li>
+</ul>
+
+<h2 id="woodwinds-alto-sax">Alto Sax</h2>
+<p>The Alto Sax is a single reed on a wide cone: full, agile and buzzy, the saxophone of bebop and of most sax solos.</p>
+
+<h3 id="woodwinds-alto-sax-what-it-is">What It Is</h3>
+<p>The alto saxophone is a curved brass cone in E-flat with a single-reed mouthpiece. Its tone is full and flexible, from a sweet ballad to a hard, edgy bebop line, and it is the most common saxophone in jazz, pop and wind bands.</p>
+<p>Tesseract plays it on a conical bore: every harmonic sounds, the 2nd about as strong as the fundamental, and the note overblows the octave. Its brightness across the registers follows an instrument a third larger than the clarinet. Its reed resonates at about 2 kHz, and its breath window is wider than the soprano's, so it keeps its register through a larger range of breath. Soft to hard spans several decibels and a clear brightening.</p>
+<p>The EDIT page draws the saxophones' cone bent into a J. The picture of the EDIT page is under <a href="#edit-page">Its EDIT Page</a> above.</p>
+
+<h3 id="woodwinds-alto-sax-controls">Its Controls</h3>
+<p>Every control works as described under <a href="#controls">Its Controls</a> above. On the alto sax:</p>
+<dl class="params">
+  <dt>BREATH, REED</dt><dd>Middle values give its singing tone; above about 60 % both push it into an edgy, buzzing sound.</dd>
+  <dt>GLIDE</dt><dd>Short for fast runs (Bebop Runs uses 4 %), longer for a smeared, vocal legato.</dd>
+  <dt>TONGUE</dt><dd>High values give the crisp articulation of fast jazz lines.</dd>
+</dl>
+<p>On the EDIT page, <strong>Blow Point</strong>, <strong>Tip Loss</strong> and <strong>Tip Return</strong> act on its cone.</p>
+
+<h3 id="woodwinds-alto-sax-how-it-differs">How It Differs</h3>
+<p>Between the <a href="#woodwinds-soprano-sax">Soprano Sax</a> above and the <a href="#woodwinds-tenor-sax">Tenor Sax</a> below: brighter and tighter than the tenor, fuller than the soprano. Against the <a href="#woodwinds-clarinet">Clarinet</a> in the same register, it carries every harmonic and sounds buzzier. Choose it for jazz lines, a pop sax solo or the lead of a sax section.</p>
+
+<h3 id="woodwinds-alto-sax-starting-points">Starting Points and Presets</h3>
+<ul>
+  <li>Starting points (Woodwinds › Saxophones): <strong>Alto Sax</strong> and <strong>Alto Sax Legato</strong> (a short glide and a late vibrato).</li>
+  <li>Presets (Saxophone category): Alto Sax, Bebop Runs, Sax Section (eight voices).</li>
+</ul>
+
+<h3 id="woodwinds-alto-sax-tips">Tips</h3>
+<ul>
+  <li>Bebop Runs is set up for fast legato lines: overlap the notes, keep a firm touch.</li>
+  <li>For a sax section with independent players on each note, set <strong>PLAYERS</strong> to three or four; Sax Section instead plays eight voices of one player for chords.</li>
+</ul>
+
+<h2 id="woodwinds-tenor-sax">Tenor Sax</h2>
+<p>The Tenor Sax is a larger saxophone: warm and breathy in a ballad, a hard honk when pushed.</p>
+
+<h3 id="woodwinds-tenor-sax-what-it-is">What It Is</h3>
+<p>The tenor saxophone is a B-flat saxophone with a crook at its neck, pitched an octave under the soprano. It has the voice of the great jazz ballads, breathy and warm, and the honk and growl of rhythm and blues.</p>
+<p>Tesseract plays it on a conical bore, every harmonic sounding, at twice the clarinet's size in its brightness curves. Its reed is larger and lower than the alto's (about 1.7 kHz), its walls a little darker, and the reed sits a little further along the cone, which colours its harmonics.</p>
+<p>The EDIT page draws the saxophones' cone bent into a J. The picture of the EDIT page is under <a href="#edit-page">Its EDIT Page</a> above.</p>
+
+<h3 id="woodwinds-tenor-sax-controls">Its Controls</h3>
+<p>Every control works as described under <a href="#controls">Its Controls</a> above. On the tenor sax:</p>
+<dl class="params">
+  <dt>BREATH, REED</dt><dd>Low values with plenty of NOISE give the breathy ballad tone (Breathy Tenor: 48 %, 38 %, Noise 70 %); high values the honk (Tenor Honk: 85 % for both).</dd>
+  <dt>NOISE</dt><dd>On the EDIT page. The tenor's breathiness is much of its character; raise it for ballads.</dd>
+  <dt>VIBRATO</dt><dd>A wide vibrato with a short delay suits a ballad (Tenor Ballad: 50 %).</dd>
+</dl>
+
+<h3 id="woodwinds-tenor-sax-how-it-differs">How It Differs</h3>
+<p>Darker and breathier than the <a href="#woodwinds-alto-sax">Alto Sax</a>, lighter than the <a href="#woodwinds-baritone-sax">Baritone Sax</a>. The <a href="#woodwinds-bass-clarinet">Bass Clarinet</a> sits nearby with a hollow, rounder tone. Choose the tenor for a breathy ballad, a soulful lead or a honking solo.</p>
+
+<h3 id="woodwinds-tenor-sax-starting-points">Starting Points and Presets</h3>
+<ul>
+  <li>Starting points (Woodwinds › Saxophones): <strong>Tenor Sax</strong> and <strong>Breathy Tenor</strong>.</li>
+  <li>Presets (Saxophone category): Tenor Ballad, Tenor Honk.</li>
+</ul>
+
+<h3 id="woodwinds-tenor-sax-tips">Tips</h3>
+<ul>
+  <li>Tenor Honk with EXPRESSION on the mod wheel lets you push single notes from breathy into a honk.</li>
+  <li>The Breathy Player snapshot on the EDIT page adds breath to any tenor sound.</li>
+</ul>
+
+<h2 id="woodwinds-baritone-sax">Baritone Sax</h2>
+<p>The Baritone Sax is the lowest of the engine's saxophones: a large cone with a big, low reed, dark and reedy, punchy when tongued.</p>
+
+<h3 id="woodwinds-baritone-sax-what-it-is">What It Is</h3>
+<p>The baritone saxophone is a large E-flat saxophone with its tube looped above the bell, pitched an octave under the alto. It is the bottom of a sax section and of a horn section in funk and soul: a dark, reedy bass with a strong attack.</p>
+<p>Tesseract plays it on a conical bore, every harmonic sounding, at nearly three times the clarinet's size in its brightness curves. Its reed is the largest and lowest of the saxophones (about 1.4 kHz), its walls the darkest of them, and its reed sits furthest along the cone. Its breath window is the widest of the saxophones: it keeps its register further into a hard breath than they do.</p>
+<p>The EDIT page draws the saxophones' cone. The picture of the EDIT page is under <a href="#edit-page">Its EDIT Page</a> above.</p>
+
+<h3 id="woodwinds-baritone-sax-controls">Its Controls</h3>
+<p>Every control works as described under <a href="#controls">Its Controls</a> above. On the baritone sax:</p>
+<dl class="params">
+  <dt>BREATH</dt><dd>Can go higher than on the other saxophones before the note jumps to its octave; higher values give its punchy, buzzing tone.</dd>
+  <dt>TONGUE</dt><dd>A firm tongue (the starting point uses 70 %) gives the punchy attack of a horn section's bass.</dd>
+  <dt>GLIDE</dt><dd>Short: the starting point uses 12 %.</dd>
+</dl>
+
+<h3 id="woodwinds-baritone-sax-how-it-differs">How It Differs</h3>
+<p>Lower and darker than the <a href="#woodwinds-tenor-sax">Tenor Sax</a>. The <a href="#woodwinds-bass-clarinet">Bass Clarinet</a> covers a similar range with a hollow, smoother tone. Choose the baritone for a riffing bass in a horn section or a dark, reedy low line.</p>
+
+<h3 id="woodwinds-baritone-sax-starting-points">Starting Points and Presets</h3>
+<ul>
+  <li>Starting point (Woodwinds › Saxophones): <strong>Baritone Sax</strong>.</li>
+  <li>Preset (Saxophone category): Baritone Sax.</li>
+</ul>
+
+<h3 id="woodwinds-baritone-sax-tips">Tips</h3>
+<ul>
+  <li>For a horn-section bass, play short, tongued notes and keep VIBRATO low.</li>
+  <li>Stack it with a <a href="brass.html#brass-trombone">Trombone</a> layer for a funk horn section's low end.</li>
+</ul>
+
+<h2 id="woodwinds-flute">Flute</h2>
+<p>The Flute is the concert flute: an air jet blown across an embouchure hole onto its edge, pure and clear, with a chiff on tongued notes. It is the reference for the engine's other flutes.</p>
+
+<h3 id="woodwinds-flute-what-it-is">What It Is</h3>
+<p>The concert flute is a metal tube held sideways; the player blows a flat jet of air across the embouchure hole onto its far edge. The jet flips in and out of the tube, driving the air column, with no reed. Its tone is pure and airy in the low register and clear and brilliant above.</p>
+<p>Tesseract models the jet and the pipe. The breath crosses the hole as a jet, meets the edge and drives the pipe, which is open at both ends; the pipe's returning wave in turn steers the jet. The jet's length decides which register the flute holds: a longer jet keeps the low register, a shorter one overblows to the octave. The level follows the breath over a smaller range than a reed's (about 7 dB from soft to hard), and the tone brightens with it.</p>
+<p>The EDIT page draws the flutes' silver tube with its lip plate. The picture of the EDIT page is under <a href="#edit-page">Its EDIT Page</a> above.</p>
+
+<h3 id="woodwinds-flute-controls">Its Controls</h3>
+<p>Every control works as described under <a href="#controls">Its Controls</a> above. On the flute:</p>
+<dl class="params">
+  <dt>EMBOUCHURE</dt><dd>The REED knob reads EMBOUCHURE: the length of the air jet. Lower values hold the low register; higher values push the flute towards its octave. The middle is the instrument as built.</dd>
+  <dt>TONGUE</dt><dd>The chiff: a burst of air at the start of a tongued note. <strong>Chiff</strong> on the EDIT page sets how much there is at its highest.</dd>
+  <dt>BREATH</dt><dd>Low values are soft and airy; high values bright. Blown too hard, the note jumps up.</dd>
+  <dt>VIBRATO</dt><dd>A flute's vibrato is in the breath; <strong>Flute Vib</strong> on the EDIT page sets how much.</dd>
+</dl>
+<p>On the EDIT page, the reed's values and the cone's do nothing on the flute; <strong>Jet</strong>, <strong>Embouchure</strong>, <strong>Chiff</strong> and <strong>Flute Vib</strong> are its own. <strong>Edge</strong> does nothing on the concert flute: its jet is blown at the centre of the edge.</p>
+
+<h3 id="woodwinds-flute-how-it-differs">How It Differs</h3>
+<p>The <a href="#woodwinds-piccolo">Piccolo</a> is brighter and lighter, the <a href="#woodwinds-alto-flute">Alto Flute</a> and <a href="#woodwinds-bass-flute">Bass Flute</a> darker and breathier. The <a href="#woodwinds-recorder">Recorder</a> has its jet shaped by a duct: steadier and purer. The <a href="#woodwinds-bansuri">Bansuri</a> is also side-blown, a bamboo flute with its jet off centre and more breath. Choose the flute for a clear orchestral line, fast runs or a soft, airy melody.</p>
+
+<h3 id="woodwinds-flute-starting-points">Starting Points and Presets</h3>
+<ul>
+  <li>Starting points (Woodwinds › Flutes): <strong>Flute</strong>, <strong>Breathy Flute</strong> (75 % noise), <strong>Flute Staccato</strong> (the hardest tongue, no vibrato).</li>
+  <li>Presets (Flute category): Concert Flute, Breathy Flute, Flute Runs, Flute Choir (six players, soft, in a large room).</li>
+</ul>
+
+<h3 id="woodwinds-flute-tips">Tips</h3>
+<ul>
+  <li>If low notes jump to the octave, turn EMBOUCHURE down a little or lower BREATH.</li>
+  <li>Flute Runs is set up for fast legato: a very short glide and a late vibrato.</li>
+  <li>For an airier tone, raise NOISE on the EDIT page or choose the Breathy Player snapshot.</li>
+</ul>
+
+<h2 id="woodwinds-piccolo">Piccolo</h2>
+<p>The Piccolo is the small flute: the concert flute's jet and pipe voiced brighter, with less breath noise.</p>
+
+<h3 id="woodwinds-piccolo-what-it-is">What It Is</h3>
+<p>The piccolo is a half-sized flute sounding an octave above the concert flute. Its top notes are the highest of the orchestra, bright and piercing; its low notes are soft and sweet. It is used for brilliance on top of the orchestra and for marches and fifes.</p>
+<p>Tesseract plays it with the <a href="#woodwinds-flute">Flute</a>'s model, voiced as a smaller instrument: the pipe's open end lets out more of the highs (the brightest of the engine's flutes) and its breath noise is lower. Tesseract plays the note you press: the piccolo does not transpose, so play it where it should sound, an octave or more above the flute's line.</p>
+<p>The picture of the EDIT page is under <a href="#edit-page">Its EDIT Page</a> above.</p>
+
+<h3 id="woodwinds-piccolo-controls">Its Controls</h3>
+<p>Every control works as described under <a href="#controls">Its Controls</a> above and as on the <a href="#woodwinds-flute">Flute</a>. On the piccolo:</p>
+<dl class="params">
+  <dt>EMBOUCHURE</dt><dd>The jet's length, as on the flute.</dd>
+  <dt>TONGUE</dt><dd>The chiff. A slightly firmer tongue suits its crisp articulation (the starting point uses 60 %).</dd>
+  <dt>VIBRATO</dt><dd>A faster vibrato suits it; the starting point uses 5.8 Hz.</dd>
+</dl>
+
+<h3 id="woodwinds-piccolo-how-it-differs">How It Differs</h3>
+<p>Brighter and less breathy than the <a href="#woodwinds-flute">Flute</a>; the <a href="#woodwinds-recorder">Recorder</a> is purer and steadier in the same high register. Choose the piccolo for a sparkling top line, a fife or a doubling an octave above another instrument.</p>
+
+<h3 id="woodwinds-piccolo-starting-points">Starting Points and Presets</h3>
+<ul>
+  <li>Starting point (Woodwinds › Flutes): <strong>Piccolo</strong>.</li>
+  <li>Preset (Flute category): Piccolo.</li>
+</ul>
+
+<h3 id="woodwinds-piccolo-tips">Tips</h3>
+<ul>
+  <li>Set the layer's OCT one octave up to double a flute part played on another layer.</li>
+  <li>Keep the room moderate: its highs carry far in a long reverb.</li>
+</ul>
+
+<h2 id="woodwinds-alto-flute">Alto Flute</h2>
+<p>The Alto Flute is a larger flute: the concert flute's jet and pipe voiced darker and breathier, for soft, velvety low lines.</p>
+
+<h3 id="woodwinds-alto-flute-what-it-is">What It Is</h3>
+<p>The alto flute is a wider, longer flute in G, sounding a fourth below the concert flute. Its low register is warm and breathy, and it is often used for soft, intimate melodies in film scores.</p>
+<p>Tesseract plays it with the <a href="#woodwinds-flute">Flute</a>'s model, voiced as a larger instrument: a slightly longer jet, a darker open end and more breath noise. Tesseract plays the note you press; play it a little lower than a flute line for its typical sound.</p>
+<p>The picture of the EDIT page is under <a href="#edit-page">Its EDIT Page</a> above.</p>
+
+<h3 id="woodwinds-alto-flute-controls">Its Controls</h3>
+<p>Every control works as described under <a href="#controls">Its Controls</a> above and as on the <a href="#woodwinds-flute">Flute</a>. On the alto flute:</p>
+<dl class="params">
+  <dt>BREATH</dt><dd>Lower values suit it (the starting point uses 45 %): soft and breathy.</dd>
+  <dt>NOISE</dt><dd>On the EDIT page; the starting point raises it to 50 %.</dd>
+  <dt>EMBOUCHURE</dt><dd>The jet's length, as on the flute.</dd>
+</dl>
+
+<h3 id="woodwinds-alto-flute-how-it-differs">How It Differs</h3>
+<p>Darker and breathier than the <a href="#woodwinds-flute">Flute</a>, lighter than the <a href="#woodwinds-bass-flute">Bass Flute</a>. The <a href="#woodwinds-bansuri">Bansuri</a> has a similar softness with its edge blown off centre. Choose the alto flute for a soft, intimate melody in the middle register.</p>
+
+<h3 id="woodwinds-alto-flute-starting-points">Starting Points and Presets</h3>
+<ul>
+  <li>Starting point (Woodwinds › Flutes): <strong>Alto Flute</strong>.</li>
+  <li>Preset (Flute category): Alto Flute, in a large room.</li>
+</ul>
+
+<h3 id="woodwinds-alto-flute-tips">Tips</h3>
+<ul>
+  <li>Play it with a soft touch and a long room: its breath is part of the sound.</li>
+  <li>Keep TONGUE low for a gentle entry; the chiff gets prominent on hard attacks.</li>
+</ul>
+
+<h2 id="woodwinds-bass-flute">Bass Flute</h2>
+<p>The Bass Flute is the largest of the engine's flutes: the concert flute's model voiced darkest and breathiest, a soft, hushed low tone.</p>
+
+<h3 id="woodwinds-bass-flute-what-it-is">What It Is</h3>
+<p>The bass flute is a long flute, its tube folded back at the head, sounding an octave below the concert flute. It is quiet and dark, much of its sound breath, and is used for hushed, atmospheric low lines.</p>
+<p>Tesseract plays it with the <a href="#woodwinds-flute">Flute</a>'s model, voiced as the largest instrument: the longest jet, the darkest open end and the most breath noise of the orchestral flutes. Tesseract plays the note you press; play it about an octave under a flute line.</p>
+<p>The picture of the EDIT page is under <a href="#edit-page">Its EDIT Page</a> above.</p>
+
+<h3 id="woodwinds-bass-flute-controls">Its Controls</h3>
+<p>Every control works as described under <a href="#controls">Its Controls</a> above and as on the <a href="#woodwinds-flute">Flute</a>. On the bass flute:</p>
+<dl class="params">
+  <dt>NOISE</dt><dd>On the EDIT page; its starting point uses 70 %, the breath a large part of its sound.</dd>
+  <dt>BREATH</dt><dd>Lower values keep it hushed; higher values give its low notes more body.</dd>
+  <dt>VIBRATO</dt><dd>Little and slow: the starting point uses 25 % at 4.8 Hz.</dd>
+</dl>
+
+<h3 id="woodwinds-bass-flute-how-it-differs">How It Differs</h3>
+<p>Darker and breathier than the <a href="#woodwinds-alto-flute">Alto Flute</a>; softer than the <a href="#woodwinds-bass-clarinet">Bass Clarinet</a>, which covers a similar register with a reed. The <a href="#woodwinds-shakuhachi">Shakuhachi</a> is breathier still but brighter, with its edge blown off centre. Choose the bass flute for an atmospheric, breathy low line.</p>
+
+<h3 id="woodwinds-bass-flute-starting-points">Starting Points and Presets</h3>
+<ul>
+  <li>Starting point (Woodwinds › Flutes): <strong>Bass Flute</strong>.</li>
+  <li>Preset (Flute category): Bass Flute, in a large room.</li>
+</ul>
+
+<h3 id="woodwinds-bass-flute-tips">Tips</h3>
+<ul>
+  <li>For a whispering texture, raise NOISE and lower BREATH: the note sits inside the air.</li>
+  <li>Two or three <strong>PLAYERS</strong> make a soft low flute section under a pad.</li>
+</ul>
+
+<h2 id="woodwinds-recorder">Recorder</h2>
+<p>The Recorder is a duct flute: its air jet shaped by a block onto the edge, so it speaks purer and steadier than the side-blown flutes.</p>
+
+<h3 id="woodwinds-recorder-what-it-is">What It Is</h3>
+<p>The recorder is a wooden or plastic flute held straight ahead. The player blows into a windway, a narrow duct formed by a wooden block, which shapes the air into a jet aimed at the edge of a window. Because the duct shapes the jet, the player has less control of the tone than on a side-blown flute, and the sound is simple, pure and steady. It is the flute of Renaissance and Baroque music and of the classroom.</p>
+<p>Tesseract plays it with the <a href="#woodwinds-flute">Flute</a>'s model, with the shortest jet of the engine's flutes, a little less breath noise than the concert flute's and a fairly bright open end.</p>
+<p>The picture of the EDIT page is under <a href="#edit-page">Its EDIT Page</a> above.</p>
+
+<h3 id="woodwinds-recorder-controls">Its Controls</h3>
+<p>Every control works as described under <a href="#controls">Its Controls</a> above and as on the <a href="#woodwinds-flute">Flute</a>. On the recorder:</p>
+<dl class="params">
+  <dt>EMBOUCHURE</dt><dd>The REED knob reads EMBOUCHURE here too; it sets the jet's length, as the shape of the duct would.</dd>
+  <dt>TONGUE</dt><dd>The chiff: a recorder speaks with a clear articulation (the starting point uses 65 %).</dd>
+  <dt>VIBRATO</dt><dd>Little: the starting point uses 15 %, with a long delay.</dd>
+</dl>
+
+<h3 id="woodwinds-recorder-how-it-differs">How It Differs</h3>
+<p>Purer and steadier than the <a href="#woodwinds-flute">Flute</a>, softer than the <a href="#woodwinds-piccolo">Piccolo</a>. Choose the recorder for early music, a simple folk melody or a plain, child-like line.</p>
+
+<h3 id="woodwinds-recorder-starting-points">Starting Points and Presets</h3>
+<ul>
+  <li>Starting point (Woodwinds › Flutes): <strong>Recorder</strong>.</li>
+  <li>Preset (Flute category): Recorder.</li>
+</ul>
+
+<h3 id="woodwinds-recorder-tips">Tips</h3>
+<ul>
+  <li>A recorder consort: three or four layers of Recorder an octave or a fifth apart, each with its own part.</li>
+  <li>Keep the room small and dry for an intimate early-music sound.</li>
+</ul>
+
+<h2 id="woodwinds-duduk">Duduk</h2>
+<p>The Duduk is a large, soft double reed on a short wooden bore: breathy, dark and vocal, with every harmonic sounding. Its drone player, the dam, is one setting away.</p>
+
+<h3 id="woodwinds-duduk-what-it-is">What It Is</h3>
+<p>The duduk is an Armenian double-reed instrument of apricot wood. Its reed is a flattened cane tube several centimetres long, much larger than an oboe's, held loosely between the lips. The bore is a cylinder, yet its tone is warm, breathy and close to a singing voice, full of slow bends into the notes. It is traditionally played with a second duduk, the dam, holding the tonic as a drone under the melody.</p>
+<p>Tesseract models why it sounds as it does. Its wide-open reed holds a volume of air that acts like the missing tip of a cone, so its resonances lie between a cylinder's and a cone's and every harmonic sounds, not a clarinet's odd ones. The reed is huge and soft: low (about 1 kHz), well damped, open half as far again as the clarinet's, with darker walls and bell. Its breath window is higher: it needs a firmer breath before it speaks. And it has a breath noise of its own, low-passed to about 1 kHz, which gives its breathy, vocal tone. Every key from A3 to G5, an A duduk's range, speaks in tune.</p>
+
+<h3 id="woodwinds-duduk-controls">Its Controls</h3>
+<p>Every control works as described under <a href="#controls">Its Controls</a> above. On the duduk:</p>
+<dl class="params">
+  <dt>BREATH</dt><dd>Lower values keep it soft and breathy (Breathy Duduk uses 35 %); it needs more breath than the clarinet before it speaks.</dd>
+  <dt>REED</dt><dd>Low values for its soft, dark sound; the starting points stay between 35 and 45 %.</dd>
+  <dt>NOISE</dt><dd>On the EDIT page: its own breath, a large part of its character (Breathy Duduk uses 75 %).</dd>
+  <dt>GLIDE</dt><dd>Longer than on the orchestral reeds: its slurs bend into the notes (the starting points use 35 to 40 %).</dd>
+  <dt>VIBRATO</dt><dd>A slow vibrato, about 4.7 to 4.8 Hz, with a long delay.</dd>
+</dl>
+
+<h3 id="woodwinds-duduk-edit-page">Its EDIT Page</h3>
+<p>The EDIT page draws the duduk with its reed, and the dam player's duduk under it when the drone is on. Its sections are the engine's (see <a href="#edit-page">Woodwinds</a>); the cone's <strong>Tip Loss</strong>, <strong>Tip Return</strong> and <strong>Blow Point</strong> act on it. Its own colour comes from the <strong>ORNAMENTS &amp; DRONE</strong> section (its tab reads DRONE).</p>
+<figure><img src="images/world-edit.jpg" alt="The Woodwinds EDIT page playing a duduk: the reed, bore and bell with the dam's drone below; the ORNAMENTS &amp; DRONE section with Drone Key and its knobs"><figcaption>The WOODWINDS page for Duduk &amp; Dam: the duduk, the dam's drone under it, and ORNAMENTS &amp; DRONE (its DRONE tab): DRONE KEY, MERI, SCOOP, SCOOP TIME, MURAIKI, DRONE and DRONE OCT.</figcaption></figure>
+<dl class="params">
+  <dt>Scoop, Scoop Time</dt><dd>Each tongued note starts below its pitch and rises into it: the duduk's sung entry. The starting points use 35 to 50 cents over 0.22 to 0.3 s. <span class="range">0–200 ct; 0.03–0.60 s</span></dd>
+  <dt>Muraiki</dt><dd>A burst of breath on hard notes; on the duduk it roughens the attack of the reed.</dd>
+  <dt>Drone</dt><dd>The dam: a second player holding the tonic under the melody. 0 is none; Duduk Dam uses 50 %.</dd>
+  <dt>Drone Key</dt><dd>Song (the song's key from Talos; A without one), or C to B.</dd>
+  <dt>Drone Oct</dt><dd>Its octave counted from A upwards; 3 (as built) places it from A3 to G♯4, an A duduk's low register.</dd>
+</dl>
+<p>The dam plays plainly: no vibrato, no scoop or muraiki, its breath a little softer than the soloist's, seated a little to the left. It swells in over half a second while the melody is held, holds about 1.6 s after the last note, then fades. A new key slurs it. <strong>Meri</strong> does nothing on the duduk.</p>
+
+<h3 id="woodwinds-duduk-how-it-differs">How It Differs</h3>
+<p>The <a href="#woodwinds-oboe">Oboe</a> is also a double reed, but small and tight: nasal where the duduk is soft and vocal. The <a href="#woodwinds-clarinet">Clarinet</a> has its cylinder without the reed's volume: hollow, odd harmonics. Choose the duduk for a mournful, vocal melody over a drone, a film-score lament, or a soft line between a voice and a reed.</p>
+
+<h3 id="woodwinds-duduk-starting-points">Starting Points and Presets</h3>
+<ul>
+  <li>Starting points (Woodwinds › World): <strong>Duduk</strong> (a 35-cent scoop), <strong>Breathy Duduk</strong> (soft breath, much noise, a 50-cent scoop), <strong>Duduk Dam</strong> (the Duduk with its drone at 50 %).</li>
+  <li>Presets (World category): Cinematic Duduk, Duduk &amp; Dam. Both play one voice, legato, in a hall.</li>
+</ul>
+
+<h3 id="woodwinds-duduk-tips">Tips</h3>
+<ul>
+  <li>Set Drone Key to Song inside Talos: the dam follows the song's key.</li>
+  <li>Overlap the notes with one voice: the long glide and the scoop on tongued notes make the line sing.</li>
+  <li>Two <strong>PLAYERS</strong> give two duduks in unison, as they are often played.</li>
+</ul>
+
+<h2 id="woodwinds-shakuhachi">Shakuhachi</h2>
+<p>The Shakuhachi is an end-blown bamboo flute: its jet blown far off the centre of a sharp edge, much breath in the tone, and meri and kari bends on the MERI knob.</p>
+
+<h3 id="woodwinds-shakuhachi-what-it-is">What It Is</h3>
+<p>The shakuhachi is a Japanese flute cut from the root end of a bamboo stalk, held vertically and blown against a sharp edge cut into its top. The player bends notes by shading that edge with the chin (meri, lower) or lifting away from it (kari, higher), and uses bursts of rough breath (muraiki) as part of the music. Its tone is breathy, hollow and expressive, from a whisper to a windy roar.</p>
+<p>Tesseract plays it as an edge-blown flute. The jet, steered by the pipe's wave, splits on an edge it is blown far off the centre of, which brings in the even harmonics. The mouth radiates too: the jet's own flow is heard beside the pipe. Its breath noise is strong, heard through a band around 1.5 kHz, the turbulence at the edge, with its gusts.</p>
+<p>The picture of the engine's EDIT page is under <a href="#edit-page">Its EDIT Page</a> above; the ORNAMENTS &amp; DRONE section is pictured on the <a href="#woodwinds-duduk-edit-page">Duduk</a> section.</p>
+
+<h3 id="woodwinds-shakuhachi-controls">Its Controls</h3>
+<p>Every control works as described under <a href="#controls">Its Controls</a> above. On the shakuhachi:</p>
+<dl class="params">
+  <dt>MERI</dt><dd>The REED knob reads MERI. Its lower half is the chin shading the edge: the note falls, up to about 130 cents at the knob's bottom, darker and softer. Its upper half is kari, raising the note a quarter as far. The middle is the note as fingered.</dd>
+  <dt>NOISE</dt><dd>On the EDIT page; the starting points use 50 to 70 %.</dd>
+  <dt>TONGUE</dt><dd>The chiff, as on the other flutes; with Muraiki on the EDIT page, a hard attack also bursts with breath.</dd>
+</dl>
+<p>On the EDIT page:</p>
+<dl class="params">
+  <dt>Edge</dt><dd>How far off centre the jet is blown, against the shakuhachi's own (far off as built). Less: fewer even harmonics, a plainer flute tone.</dd>
+  <dt>Meri</dt><dd>How far the MERI knob's lower half bends the note, against the shakuhachi's 130 cents. <span class="range">0.00–2.00 x</span></dd>
+  <dt>Scoop, Scoop Time</dt><dd>Each tongued note rises into its pitch from below: a meri attack.</dd>
+  <dt>Muraiki</dt><dd>A burst of breath as a hard note starts, rough and windy, its strength following velocity.</dd>
+</dl>
+
+<h3 id="woodwinds-shakuhachi-how-it-differs">How It Differs</h3>
+<p>Breathier and more even-harmonic than the <a href="#woodwinds-flute">Flute</a>, whose jet hits the centre of its edge. The <a href="#woodwinds-ney">Ney</a> is also end-blown with meri, breathier and brighter, with a strong 3rd harmonic. The <a href="#woodwinds-bansuri">Bansuri</a> is side-blown and rounder. Choose the shakuhachi for meditative, breathy lines with bends and bursts of air.</p>
+
+<h3 id="woodwinds-shakuhachi-starting-points">Starting Points and Presets</h3>
+<ul>
+  <li>Starting points (Woodwinds › World): <strong>Shakuhachi</strong> (a 30-cent scoop), <strong>Shakuhachi Meri</strong> (MERI at 30 %: the note shaded down, a 60-cent scoop), <strong>Shakuhachi Muraiki</strong> (a hard tongue with Muraiki at 80 %).</li>
+  <li>Preset (World category): Shakuhachi Breath: muraiki and a long scoop, one voice, legato, in a hall.</li>
+</ul>
+
+<h3 id="woodwinds-shakuhachi-tips">Tips</h3>
+<ul>
+  <li>Put the MERI knob on the mod wheel or a pedal in the matrix to bend held notes down and back as a player does with the chin.</li>
+  <li>Play hard notes for muraiki, soft ones for a clean tone: its strength follows velocity.</li>
+  <li>A long, dark reverb suits it; the World presets use a hall.</li>
+</ul>
+
+<h2 id="woodwinds-ney">Ney</h2>
+<p>The Ney is an end-blown reed flute: very breathy and bright, with a strong 3rd harmonic and meri bends on the MERI knob.</p>
+
+<h3 id="woodwinds-ney-what-it-is">What It Is</h3>
+<p>The ney is an ancient flute of the Middle East, Turkey and Persia, made from a length of cane open at both ends. The player holds its rim against the side of the lips and blows across it at an angle, so a large part of the sound is breath. Its tone is airy, haunting and bright, central to Sufi and Persian classical music.</p>
+<p>Tesseract plays it as an edge-blown flute, with the jet blown off the centre of its edge (less far than the shakuhachi's), so the even harmonics sound alongside a strong 3rd. Its breath noise is the strongest of the engine's flutes, heard through a band around 2.2 kHz. Its meri bends the note down by up to about 90 cents.</p>
+<p>The picture of the engine's EDIT page is under <a href="#edit-page">Its EDIT Page</a> above; the ORNAMENTS &amp; DRONE section is pictured on the <a href="#woodwinds-duduk-edit-page">Duduk</a> section.</p>
+
+<h3 id="woodwinds-ney-controls">Its Controls</h3>
+<p>Every control works as described under <a href="#controls">Its Controls</a> above. On the ney:</p>
+<dl class="params">
+  <dt>MERI</dt><dd>The REED knob reads MERI. Its lower half shades the edge: the note falls, up to about 90 cents at the bottom, darker and softer. Its upper half raises it a quarter as far. The middle is the note as fingered.</dd>
+  <dt>NOISE</dt><dd>On the EDIT page; the starting point uses 60 %.</dd>
+  <dt>VIBRATO</dt><dd>A moderate vibrato in the breath; the starting point uses 35 % at 5.2 Hz.</dd>
+</dl>
+<p>On the EDIT page, <strong>Edge</strong> sets how far off centre the jet is blown against the ney's own, <strong>Meri</strong> how far the knob bends it, and <strong>Scoop</strong> and <strong>Muraiki</strong> its ornaments, as on the <a href="#woodwinds-shakuhachi">Shakuhachi</a>. See <a href="#edit-ornaments">ORNAMENTS &amp; DRONE</a>.</p>
+
+<h3 id="woodwinds-ney-how-it-differs">How It Differs</h3>
+<p>Breathier and brighter than the <a href="#woodwinds-shakuhachi">Shakuhachi</a>, with a smaller meri. The <a href="#woodwinds-bansuri">Bansuri</a> is rounder and less breathy. Choose the ney for a haunting, airy melody with gentle bends.</p>
+
+<h3 id="woodwinds-ney-starting-points">Starting Points and Presets</h3>
+<ul>
+  <li>Starting point (Woodwinds › World): <strong>Ney</strong> (a 25-cent scoop).</li>
+  <li>Preset (World category): Ney Lament: a 30-cent scoop, one voice, legato, in a hall.</li>
+</ul>
+
+<h3 id="woodwinds-ney-tips">Tips</h3>
+<ul>
+  <li>Play it in its middle and upper register: its breathy brightness carries further there.</li>
+  <li>A drone under it, from the Drone setting on the EDIT page or another layer, sets the mode for a taqsim-like improvisation.</li>
+</ul>
+
+<h2 id="woodwinds-bansuri">Bansuri</h2>
+<p>The Bansuri is a side-blown bamboo flute: soft and round, its jet blown off the centre of its edge, with a gentle breath.</p>
+
+<h3 id="woodwinds-bansuri-what-it-is">What It Is</h3>
+<p>The bansuri is the bamboo flute of North India: a tube of bamboo with six or seven finger holes, held sideways and blown across an embouchure hole. It has no keys; the player slides fingers over the holes for its glides and ornaments. Its tone is soft, round and sweet, and it is heard in Hindustani classical music, folk music and film soundtracks.</p>
+<p>Tesseract plays it as an edge-blown flute, its jet blown off the centre of the edge as on the shakuhachi, so its even harmonics sound. Its breath, heard through a band around 1.2 kHz, is less than the shakuhachi's and ney's, and its open end is fairly dark: soft and round. It has no meri: the REED knob reads <strong>EMBOUCHURE</strong>, as on the orchestral flutes.</p>
+<p>The picture of the engine's EDIT page is under <a href="#edit-page">Its EDIT Page</a> above; the ORNAMENTS &amp; DRONE section is pictured on the <a href="#woodwinds-duduk-edit-page">Duduk</a> section.</p>
+
+<h3 id="woodwinds-bansuri-controls">Its Controls</h3>
+<p>Every control works as described under <a href="#controls">Its Controls</a> above. On the bansuri:</p>
+<dl class="params">
+  <dt>EMBOUCHURE</dt><dd>The jet's length, as on the <a href="#woodwinds-flute">Flute</a>: lower values hold the low register.</dd>
+  <dt>GLIDE</dt><dd>Its glides between notes; the starting point uses 30 %.</dd>
+  <dt>VIBRATO</dt><dd>The starting point uses 35 % at 5.4 Hz.</dd>
+</dl>
+<p>On the EDIT page, <strong>Edge</strong> sets how far off centre the jet is blown against the bansuri's own; <strong>Scoop</strong>, <strong>Muraiki</strong> and the <strong>Drone</strong> work as on every woodwind (see <a href="#edit-ornaments">ORNAMENTS &amp; DRONE</a>). <strong>Meri</strong> does nothing on it.</p>
+
+<h3 id="woodwinds-bansuri-how-it-differs">How It Differs</h3>
+<p>Rounder and less breathy than the <a href="#woodwinds-shakuhachi">Shakuhachi</a> and the <a href="#woodwinds-ney">Ney</a>; with more even harmonics and breath than the <a href="#woodwinds-flute">Flute</a>. Choose the bansuri for a soft, sweet melody, a raga-like line over a drone, or a gentle film-score colour.</p>
+
+<h3 id="woodwinds-bansuri-starting-points">Starting Points and Presets</h3>
+<ul>
+  <li>Starting point (Woodwinds › World): <strong>Bansuri</strong> (a 20-cent scoop).</li>
+  <li>Preset (World category): Bansuri Dawn: a 25-cent scoop and a soft drone (Drone 30 %, Drone Oct 3), one voice, legato, in a hall.</li>
+</ul>
+
+<h3 id="woodwinds-bansuri-tips">Tips</h3>
+<ul>
+  <li>Bansuri Dawn's drone holds the tonic under the melody; set Drone Key to the key you play in, or to Song inside Talos.</li>
+  <li>For its sliding ornaments, overlap notes with one voice and a longer GLIDE.</li>
+</ul>
+
+<h2 id="how-it-differs">How It Differs</h2>
+<p>The <a href="brass.html">Brass</a> engine is played the same way, with the same EXPRESSION choices, slurs and sections, but its lips are pushed open by the pressure and its partials choose the notes. The Woodwinds engine's reed closes as the pressure rises and its tube follows the fingered note directly, so its lines are smoother and its loud notes buzz rather than blare.</p>
+<p>The <a href="free-reeds.html">Free Reeds</a> engine (accordion, harmonica) also blows reeds, but its reeds swing freely in a slot without a tube to tune them, and its bellows play chords. Choose Woodwinds for a single expressive line, a section on <strong>PLAYERS</strong>, or an instrument from outside the orchestra with its ornaments.</p>
+
+<h2 id="starting-points">Starting Points and Presets</h2>
+<h3 id="engine-menu">In the Engine Menu</h3>
+<p>The engine menu's <strong>Woodwinds</strong> submenu starts with <strong>Woodwinds (as set)</strong>, which chooses the engine and keeps its settings as they are, then lists its starting points under these headings:</p>
+<p>The Woodwinds submenu of the engine menu lists its starting points by category. Each sets the instrument, the front knobs and the vibrato's rate and delay; the World ones set their ornaments and drone on the EDIT page too.</p>
+<table>
+  <thead><tr><th>Category</th><th>Starting points</th></tr></thead>
+  <tbody>
+    <tr><td>Clarinets</td><td>Clarinet, Clarinet Legato, Clarinet Staccato, Breathy Clarinet, Bass Clarinet</td></tr>
+    <tr><td>Double Reeds</td><td>Oboe, Oboe Staccato, English Horn, Bassoon, Bassoon Staccato, Contrabassoon</td></tr>
+    <tr><td>Saxophones</td><td>Soprano Sax, Alto Sax, Alto Sax Legato, Tenor Sax, Breathy Tenor, Baritone Sax</td></tr>
+    <tr><td>Flutes</td><td>Flute, Breathy Flute, Flute Staccato, Piccolo, Alto Flute, Bass Flute, Recorder</td></tr>
+    <tr><td>World</td><td>Duduk, Breathy Duduk, Duduk Dam (with the drone), Shakuhachi, Shakuhachi Meri, Shakuhachi Muraiki, Ney, Bansuri</td></tr>
+  </tbody>
+</table>
+<p>Each factory preset has a room after the instrument on its layer's inserts. Most play with one voice, so overlap notes to slur.</p>
+<ul>
+  <li><strong>Clarinet</strong>: Concert Clarinet, Legato Runs, Singing Long Notes, Klezmer Cry, Dark Chalumeau, Dixie Hot, Staccato Woodwind, Mod Wheel Breath (silent until the mod wheel moves), Clarinet Section, Bass Clarinet, Bass Clarinet Legato, Bass Clarinet Shadows, Bass Clarinet Growl, Bass Clarinet Staccato, Clarinet Ensemble (four clarinets, soft, in a large room).</li>
+  <li><strong>Saxophone</strong>: Alto Sax, Bebop Runs, Tenor Ballad, Tenor Honk, Soprano Sax, Baritone Sax, Sax Section.</li>
+  <li><strong>Oboe</strong>: Oboe, Pastoral Oboe, Oboe Staccato.</li>
+  <li><strong>Double reeds below the oboe</strong>: English Horn, English Horn Legato, Bassoon, Bassoon Staccato, Bassoon Legato, Bassoon Section (three players a note), Contrabassoon, Low Reeds Section (bassoons with a contrabassoon an octave under them).</li>
+  <li><strong>Flute</strong>: Concert Flute, Breathy Flute, Flute Runs, Piccolo, Alto Flute, Bass Flute, Recorder, Flute Choir (six flutes, soft, in a large room).</li>
+  <li><strong>World</strong>: Cinematic Duduk, Duduk &amp; Dam, Shakuhachi Breath, Ney Lament, Bansuri Dawn (with a soft drone): one voice, legato, in a hall.</li>
+  <li><strong>Play</strong>: MPE Clarinet, the breath on each note's own pressure. See <a href="mpe.html">MIDI, MPE and Keyswitches</a>.</li>
+</ul>
+
+<h2 id="tips">Tips</h2>
+<ul>
+  <li>Play the solo presets with one voice and overlap the notes: a slur keeps the breath and glides, a detached note is tongued.</li>
+  <li>A breath controller on CC A gives the most life: the tone brightens as the pressure rises, as on the real instrument.</li>
+  <li>For a staccato line, raise TONGUE to the top and set VIBRATO to 0, as the Staccato starting points do.</li>
+  <li>The ornaments work on every woodwind: a small Scoop on a clarinet or saxophone gives its notes a bent entry.</li>
+</ul>
+
+<nav class="pager"><a class="prev" href="strings.html"><span>Previous</span>Strings</a><a class="next" href="analog-models.html"><span>Next</span>The Analog Models</a></nav>
+</article>
+<footer>Tesseract 0.1.0 User Manual · Robotic Audio</footer>
+</main>
+<aside class="onpage"><div class="label">On this page</div><ol><li class="l2"><a href="#what-it-is">What It Is</a></li><li class="l2"><a href="#controls">Its Controls</a></li><li class="l3"><a href="#expression">Expression and Breath Control</a></li><li class="l3"><a href="#legato">Legato and Tonguing</a></li><li class="l3"><a href="#section">Sections</a></li><li class="l2"><a href="#edit-page">Its EDIT Page</a></li><li class="l3"><a href="#edit-reed">REED &amp; MOUTHPIECE</a></li><li class="l3"><a href="#edit-bore">BORE</a></li><li class="l3"><a href="#edit-bell">BELL</a></li><li class="l3"><a href="#edit-breath">BREATH &amp; TONGUE</a></li><li class="l3"><a href="#edit-player">PLAYER</a></li><li class="l3"><a href="#edit-ornaments">ORNAMENTS &amp; DRONE</a></li><li class="l3"><a href="#edit-ensemble">ENSEMBLE</a></li><li class="l3"><a href="#edit-curves">Curves and Snapshots</a></li><li class="l2"><a href="#instruments">Its Instruments</a></li><li class="l2"><a href="#woodwinds-clarinet">Clarinet</a></li><li class="l3"><a href="#woodwinds-clarinet-what-it-is">What It Is</a></li><li class="l3"><a href="#woodwinds-clarinet-controls">Its Controls</a></li><li class="l3"><a href="#woodwinds-clarinet-how-it-differs">How It Differs</a></li><li class="l3"><a href="#woodwinds-clarinet-starting-points">Starting Points and Presets</a></li><li class="l3"><a href="#woodwinds-clarinet-tips">Tips</a></li><li class="l2"><a href="#woodwinds-bass-clarinet">Bass Clarinet</a></li><li class="l3"><a href="#woodwinds-bass-clarinet-what-it-is">What It Is</a></li><li class="l3"><a href="#woodwinds-bass-clarinet-controls">Its Controls</a></li><li class="l3"><a href="#woodwinds-bass-clarinet-how-it-differs">How It Differs</a></li><li class="l3"><a href="#woodwinds-bass-clarinet-starting-points">Starting Points and Presets</a></li><li class="l3"><a href="#woodwinds-bass-clarinet-tips">Tips</a></li><li class="l2"><a href="#woodwinds-oboe">Oboe</a></li><li class="l3"><a href="#woodwinds-oboe-what-it-is">What It Is</a></li><li class="l3"><a href="#woodwinds-oboe-controls">Its Controls</a></li><li class="l3"><a href="#woodwinds-oboe-how-it-differs">How It Differs</a></li><li class="l3"><a href="#woodwinds-oboe-starting-points">Starting Points and Presets</a></li><li class="l3"><a href="#woodwinds-oboe-tips">Tips</a></li><li class="l2"><a href="#woodwinds-english-horn">English Horn</a></li><li class="l3"><a href="#woodwinds-english-horn-what-it-is">What It Is</a></li><li class="l3"><a href="#woodwinds-english-horn-controls">Its Controls</a></li><li class="l3"><a href="#woodwinds-english-horn-how-it-differs">How It Differs</a></li><li class="l3"><a href="#woodwinds-english-horn-starting-points">Starting Points and Presets</a></li><li class="l3"><a href="#woodwinds-english-horn-tips">Tips</a></li><li class="l2"><a href="#woodwinds-bassoon">Bassoon</a></li><li class="l3"><a href="#woodwinds-bassoon-what-it-is">What It Is</a></li><li class="l3"><a href="#woodwinds-bassoon-controls">Its Controls</a></li><li class="l3"><a href="#woodwinds-bassoon-how-it-differs">How It Differs</a></li><li class="l3"><a href="#woodwinds-bassoon-starting-points">Starting Points and Presets</a></li><li class="l3"><a href="#woodwinds-bassoon-tips">Tips</a></li><li class="l2"><a href="#woodwinds-contrabassoon">Contrabassoon</a></li><li class="l3"><a href="#woodwinds-contrabassoon-what-it-is">What It Is</a></li><li class="l3"><a href="#woodwinds-contrabassoon-controls">Its Controls</a></li><li class="l3"><a href="#woodwinds-contrabassoon-how-it-differs">How It Differs</a></li><li class="l3"><a href="#woodwinds-contrabassoon-starting-points">Starting Points and Presets</a></li><li class="l3"><a href="#woodwinds-contrabassoon-tips">Tips</a></li><li class="l2"><a href="#woodwinds-soprano-sax">Soprano Sax</a></li><li class="l3"><a href="#woodwinds-soprano-sax-what-it-is">What It Is</a></li><li class="l3"><a href="#woodwinds-soprano-sax-controls">Its Controls</a></li><li class="l3"><a href="#woodwinds-soprano-sax-how-it-differs">How It Differs</a></li><li class="l3"><a href="#woodwinds-soprano-sax-starting-points">Starting Points and Presets</a></li><li class="l3"><a href="#woodwinds-soprano-sax-tips">Tips</a></li><li class="l2"><a href="#woodwinds-alto-sax">Alto Sax</a></li><li class="l3"><a href="#woodwinds-alto-sax-what-it-is">What It Is</a></li><li class="l3"><a href="#woodwinds-alto-sax-controls">Its Controls</a></li><li class="l3"><a href="#woodwinds-alto-sax-how-it-differs">How It Differs</a></li><li class="l3"><a href="#woodwinds-alto-sax-starting-points">Starting Points and Presets</a></li><li class="l3"><a href="#woodwinds-alto-sax-tips">Tips</a></li><li class="l2"><a href="#woodwinds-tenor-sax">Tenor Sax</a></li><li class="l3"><a href="#woodwinds-tenor-sax-what-it-is">What It Is</a></li><li class="l3"><a href="#woodwinds-tenor-sax-controls">Its Controls</a></li><li class="l3"><a href="#woodwinds-tenor-sax-how-it-differs">How It Differs</a></li><li class="l3"><a href="#woodwinds-tenor-sax-starting-points">Starting Points and Presets</a></li><li class="l3"><a href="#woodwinds-tenor-sax-tips">Tips</a></li><li class="l2"><a href="#woodwinds-baritone-sax">Baritone Sax</a></li><li class="l3"><a href="#woodwinds-baritone-sax-what-it-is">What It Is</a></li><li class="l3"><a href="#woodwinds-baritone-sax-controls">Its Controls</a></li><li class="l3"><a href="#woodwinds-baritone-sax-how-it-differs">How It Differs</a></li><li class="l3"><a href="#woodwinds-baritone-sax-starting-points">Starting Points and Presets</a></li><li class="l3"><a href="#woodwinds-baritone-sax-tips">Tips</a></li><li class="l2"><a href="#woodwinds-flute">Flute</a></li><li class="l3"><a href="#woodwinds-flute-what-it-is">What It Is</a></li><li class="l3"><a href="#woodwinds-flute-controls">Its Controls</a></li><li class="l3"><a href="#woodwinds-flute-how-it-differs">How It Differs</a></li><li class="l3"><a href="#woodwinds-flute-starting-points">Starting Points and Presets</a></li><li class="l3"><a href="#woodwinds-flute-tips">Tips</a></li><li class="l2"><a href="#woodwinds-piccolo">Piccolo</a></li><li class="l3"><a href="#woodwinds-piccolo-what-it-is">What It Is</a></li><li class="l3"><a href="#woodwinds-piccolo-controls">Its Controls</a></li><li class="l3"><a href="#woodwinds-piccolo-how-it-differs">How It Differs</a></li><li class="l3"><a href="#woodwinds-piccolo-starting-points">Starting Points and Presets</a></li><li class="l3"><a href="#woodwinds-piccolo-tips">Tips</a></li><li class="l2"><a href="#woodwinds-alto-flute">Alto Flute</a></li><li class="l3"><a href="#woodwinds-alto-flute-what-it-is">What It Is</a></li><li class="l3"><a href="#woodwinds-alto-flute-controls">Its Controls</a></li><li class="l3"><a href="#woodwinds-alto-flute-how-it-differs">How It Differs</a></li><li class="l3"><a href="#woodwinds-alto-flute-starting-points">Starting Points and Presets</a></li><li class="l3"><a href="#woodwinds-alto-flute-tips">Tips</a></li><li class="l2"><a href="#woodwinds-bass-flute">Bass Flute</a></li><li class="l3"><a href="#woodwinds-bass-flute-what-it-is">What It Is</a></li><li class="l3"><a href="#woodwinds-bass-flute-controls">Its Controls</a></li><li class="l3"><a href="#woodwinds-bass-flute-how-it-differs">How It Differs</a></li><li class="l3"><a href="#woodwinds-bass-flute-starting-points">Starting Points and Presets</a></li><li class="l3"><a href="#woodwinds-bass-flute-tips">Tips</a></li><li class="l2"><a href="#woodwinds-recorder">Recorder</a></li><li class="l3"><a href="#woodwinds-recorder-what-it-is">What It Is</a></li><li class="l3"><a href="#woodwinds-recorder-controls">Its Controls</a></li><li class="l3"><a href="#woodwinds-recorder-how-it-differs">How It Differs</a></li><li class="l3"><a href="#woodwinds-recorder-starting-points">Starting Points and Presets</a></li><li class="l3"><a href="#woodwinds-recorder-tips">Tips</a></li><li class="l2"><a href="#woodwinds-duduk">Duduk</a></li><li class="l3"><a href="#woodwinds-duduk-what-it-is">What It Is</a></li><li class="l3"><a href="#woodwinds-duduk-controls">Its Controls</a></li><li class="l3"><a href="#woodwinds-duduk-edit-page">Its EDIT Page</a></li><li class="l3"><a href="#woodwinds-duduk-how-it-differs">How It Differs</a></li><li class="l3"><a href="#woodwinds-duduk-starting-points">Starting Points and Presets</a></li><li class="l3"><a href="#woodwinds-duduk-tips">Tips</a></li><li class="l2"><a href="#woodwinds-shakuhachi">Shakuhachi</a></li><li class="l3"><a href="#woodwinds-shakuhachi-what-it-is">What It Is</a></li><li class="l3"><a href="#woodwinds-shakuhachi-controls">Its Controls</a></li><li class="l3"><a href="#woodwinds-shakuhachi-how-it-differs">How It Differs</a></li><li class="l3"><a href="#woodwinds-shakuhachi-starting-points">Starting Points and Presets</a></li><li class="l3"><a href="#woodwinds-shakuhachi-tips">Tips</a></li><li class="l2"><a href="#woodwinds-ney">Ney</a></li><li class="l3"><a href="#woodwinds-ney-what-it-is">What It Is</a></li><li class="l3"><a href="#woodwinds-ney-controls">Its Controls</a></li><li class="l3"><a href="#woodwinds-ney-how-it-differs">How It Differs</a></li><li class="l3"><a href="#woodwinds-ney-starting-points">Starting Points and Presets</a></li><li class="l3"><a href="#woodwinds-ney-tips">Tips</a></li><li class="l2"><a href="#woodwinds-bansuri">Bansuri</a></li><li class="l3"><a href="#woodwinds-bansuri-what-it-is">What It Is</a></li><li class="l3"><a href="#woodwinds-bansuri-controls">Its Controls</a></li><li class="l3"><a href="#woodwinds-bansuri-how-it-differs">How It Differs</a></li><li class="l3"><a href="#woodwinds-bansuri-starting-points">Starting Points and Presets</a></li><li class="l3"><a href="#woodwinds-bansuri-tips">Tips</a></li><li class="l2"><a href="#how-it-differs">How It Differs</a></li><li class="l2"><a href="#starting-points">Starting Points and Presets</a></li><li class="l3"><a href="#engine-menu">In the Engine Menu</a></li><li class="l2"><a href="#tips">Tips</a></li></ol></aside>
+</div>
+<script src="search-index.js"></script>
+<script src="manual.js"></script>
+</body>
+</html>
