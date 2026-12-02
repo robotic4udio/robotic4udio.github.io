@@ -46,6 +46,25 @@ layout: default
   </div>
 </section>
 
+{%- if page.videos and page.videos.size > 0 %}
+<section class="section section--line" id="videos">
+  <div class="container">
+    <p class="kicker">Watch</p>
+    <h2 class="display">Videos</h2>
+    <div class="videos">
+      {%- for video in page.videos %}
+      <figure class="video">
+        <div class="video__frame">
+          <iframe src="https://www.youtube-nocookie.com/embed/{{ video.youtube }}?rel=0" title="{{ video.title | escape }}" loading="lazy" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+        </div>
+        <figcaption>{{ video.title }}</figcaption>
+      </figure>
+      {%- endfor %}
+    </div>
+  </div>
+</section>
+{%- endif %}
+
 {%- if page.web_demo %}
 {% include web-demo.html demo=page.web_demo plugin=page %}
 {%- endif %}

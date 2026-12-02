@@ -53,6 +53,25 @@ features:
   - title: Multis, browser and the AI
     text: Play up to eight patches at once as a Multi, each on its own MIDI channel and key range. The browser holds presets, starting points, samples, effects and players, searchable by sound. With your own key, the AI designs and changes a sound from a description and listens to the result.
 
+# Videos: films on YouTube, every sound made with the plugin; shown as privacy-enhanced embeds (youtube-nocookie.com).
+videos:
+  - title: "Dark Score: a cinematic cue made entirely with Tesseract"
+    youtube: 2xitE3rtj6A
+  - title: "Iron Dawn: a dark hybrid cyberpunk score made with Tesseract"
+    youtube: medagV4DG8w
+  - title: "Space March: a dark space-opera march made with Tesseract"
+    youtube: JL058zAsbEc
+  - title: "Space March, visualised: every note of 22 Tesseracts"
+    youtube: GdRAa_MahPE
+  - title: "Enchanted Forest: a playful orchestral cue made with Tesseract"
+    youtube: D6DEVFJeZ0s
+  - title: "Christmas: a festive orchestral score made with Tesseract"
+    youtube: F4qZYRweOZo
+  - title: "Spy Hero: a secret-agent score made with Tesseract"
+    youtube: mndI2gDgGVE
+  - title: "Dark Analog: an 80s analogue synth score made with Tesseract"
+    youtube: BqQMacTkfpE
+
 # Audio demos: put the files in assets/audio/tesseract/ and list them here.
 demos: []
 
