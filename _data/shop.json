@@ -124,7 +124,7 @@
     "tesseract": {
       "name": "Tesseract",
       "released": true,
-      "version": "0.1.0",
+      "version": "1.0.0",
       "price": 149.5,
       "price_text": "€149.50",
       "original_price": 299,
