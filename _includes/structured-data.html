@@ -50,7 +50,7 @@
         {%- endif %}
         "applicationCategory": "MultimediaApplication",
         "applicationSubCategory": {{ page.kind | append: " plugin" | jsonify }},
-        "operatingSystem": "macOS, Windows, Linux",
+        "operatingSystem": {{ page.operating_system | default: "macOS, Windows, Linux" | jsonify }},
         {%- if shop_item.version %}
         "softwareVersion": {{ shop_item.version | jsonify }},
         {%- endif %}
