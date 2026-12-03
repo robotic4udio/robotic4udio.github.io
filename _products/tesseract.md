@@ -17,6 +17,17 @@ hero_facts:
   - { n: "1,800+", what: presets }
   - { n: "8", what: patches in a Multi }
   - { n: "MPE", what: "" }
+# The hero's window, a different engine every few seconds: full-window renders by the plugin repo's
+# TesseractShots (factory presets, the EDIT page where it shows the instrument), WebP 1400 px wide
+hero_shots:
+  - { file: /assets/images/tesseract/engines/piano.webp, group: Physical, engine: Piano }
+  - { file: /assets/images/tesseract/engines/wavetable.webp, group: Synthesis, engine: Wavetable }
+  - { file: /assets/images/tesseract/engines/brass.webp, group: Physical, engine: Brass }
+  - { file: /assets/images/tesseract/engines/dco.webp, group: Analog, engine: DCO Poly }
+  - { file: /assets/images/tesseract/engines/fm.webp, group: Synthesis, engine: FM }
+  - { file: /assets/images/tesseract/engines/choir.webp, group: Physical, engine: Choir }
+  - { file: /assets/images/tesseract/engines/granular.webp, group: Samples, engine: Granular }
+  - { file: /assets/images/tesseract/engines/chip.webp, group: Chip, engine: SID 6581 }
 tagline: A synthesizer of four layers, each playing an engine of its own.
 description: Tesseract is a synthesizer of four layers, each playing one of 52 engines, from wavetables, FM and a sampler to modelled pianos, strings, choirs, classic analogue circuits and sound chips. Sixteen modulators and a matrix that reaches every control, note players, a mixer with about a hundred effects, and Multis of up to eight patches. AU, VST3 and standalone.
 image: /assets/images/tesseract/tesseract.jpg

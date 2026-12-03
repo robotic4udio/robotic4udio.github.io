@@ -1,6 +1,7 @@
 /* Tesseract's showcase (the homepage and its product page; the markup is in _includes/tesseract/):
    - muted loops (the hero's montage, the clips of the plugin in use) load and play only while on screen,
      and never for visitors who prefer reduced motion or save data: their posters stand in;
+   - the hero's window crossfades through the engines while in view (not with reduced motion);
    - the film player loads YouTube's privacy-enhanced embed only when the visitor presses play;
    - the "What's inside" slideshow: swipe, arrows, keys and dots, moving on by itself while in view
      (not with reduced motion, nor while the pointer or focus is on it, nor once the visitor has taken over);
@@ -45,6 +46,49 @@
         else { var p = v.play(); if (p && p.catch) p.catch(function () {}); }
       });
     });
+  }
+
+  /* ---------- The hero's window, a different engine every few seconds ---------- */
+  function setUpShots() {
+    var stack = document.querySelector("[data-tx-shots]");
+    if (!stack || still) return;
+    var shots = stack.querySelectorAll(".tx-shots__img");
+    var label = document.querySelector("[data-tx-shot-label]");
+    var labelBox = label && label.parentNode;
+    if (shots.length < 2) return;
+    var index = 0, timer = null, inView = true, HOLD = 3600;
+
+    function load(img) {
+      if (!img.getAttribute("src") && img.dataset.src) img.src = img.dataset.src;
+      return img.decode ? img.decode().catch(function () {}) : Promise.resolve();
+    }
+    function show(i) {
+      var next = shots[i];
+      load(next).then(function () {
+        shots[index].classList.remove("is-on");
+        shots[index].setAttribute("aria-hidden", "true");
+        next.classList.add("is-on");
+        next.removeAttribute("aria-hidden");
+        index = i;
+        if (label) {
+          labelBox.classList.add("is-changing");
+          setTimeout(function () { label.textContent = next.dataset.label; labelBox.classList.remove("is-changing"); }, 350);
+        }
+        load(shots[(i + 1) % shots.length]); // the one after, ready in time
+        schedule();
+      });
+    }
+    function schedule() {
+      clearTimeout(timer);
+      if (inView && !document.hidden) timer = setTimeout(function () { show((index + 1) % shots.length); }, HOLD);
+    }
+    if (hasIO) {
+      new IntersectionObserver(function (entries) { inView = entries[0].isIntersecting; schedule(); }).observe(stack);
+    }
+    document.addEventListener("visibilitychange", schedule);
+    // Start once the page has loaded, so the first picture and the page come first
+    function start() { load(shots[1]); schedule(); }
+    if (document.readyState === "complete") start(); else window.addEventListener("load", start);
   }
 
   /* ---------- The film player ---------- */
@@ -215,6 +259,7 @@
   }
 
   setUpLoops();
+  setUpShots();
   setUpFilms();
   setUpShow();
   setUpCounters();

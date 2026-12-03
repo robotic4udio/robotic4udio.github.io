@@ -42,11 +42,20 @@
         {%- endif %}
       </p>
     </div>
-    <a class="tx-hero__shot" href="{% if include.home %}{{ t.url | relative_url }}{% else %}{{ t.image | relative_url }}{% endif %}">
-      <picture>
-        <source srcset="{{ '/assets/images/tesseract/tesseract-1400.webp' | relative_url }}" type="image/webp">
-        <img src="{{ t.image | relative_url }}" alt="{{ t.image_alt }}" width="1180" height="780">
-      </picture>
-    </a>
+    {%- comment -%}
+      The window, a different engine every few seconds (t.hero_shots: full-window renders by the plugin repo's
+      TesseractShots). The first is the page's largest picture and loads at once; the others load after the page,
+      and only when they will be shown (assets/js/tesseract.js; never with reduced motion).
+    {%- endcomment -%}
+    <figure class="tx-hero__shot">
+      <a class="tx-shots" href="{% if include.home %}{{ t.url | relative_url }}{% else %}#inside{% endif %}" data-tx-shots>
+        {%- for shot in t.hero_shots %}
+        {%- capture shot_label %}{{ shot.group }} · {{ shot.engine }}{% endcapture %}
+        <img class="tx-shots__img{% if forloop.first %} is-on{% endif %}" {% if forloop.first %}src="{{ shot.file | relative_url }}" fetchpriority="high"{% else %}data-src="{{ shot.file | relative_url }}" aria-hidden="true"{% endif %} alt="{% if forloop.first %}Tesseract's window: layer A playing the {{ shot.engine }} engine{% endif %}" width="1400" height="1016" data-label="{{ shot_label }}">
+        {%- endfor %}
+      </a>
+      {%- assign first_shot = t.hero_shots | first %}
+      <figcaption class="tx-shots__label"><span class="tx-shots__dot" aria-hidden="true"></span><span data-tx-shot-label>{{ first_shot.group }} · {{ first_shot.engine }}</span></figcaption>
+    </figure>
   </div>
 </section>
