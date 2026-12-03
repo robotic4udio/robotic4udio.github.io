@@ -3,35 +3,56 @@
 # (about 155) say what the site sells and for which hosts, in the words people search with.
 seo_title: "Robotic Audio: VST3 & AU synth and effect plugins"
 description: "Synth, reverb, distortion, bass and podcast plugins: VST3, AU and standalone for Mac, Windows and Linux. 14-day free trials, two plugins free."
+scripts: [tesseract]
 ---
+{%- comment -%}
+  The homepage leads with the hero plugin (site.hero_plugin, Tesseract): its hero with the films' montage,
+  the films, everything inside it, a few clips of it in use and how to get it. The other plugins follow,
+  smaller, then the studio. The Tesseract parts are the includes in _includes/tesseract/.
+{%- endcomment -%}
 {%- assign hero = nil %}
 {%- for p in site.products %}{% assign slug = p.url | split: '/' | last %}{% if slug == site.hero_plugin %}{% assign hero = p %}{% endif %}{% endfor %}
 {%- if hero == nil %}{% assign sorted = site.products | sort: "order" %}{% assign hero = sorted | first %}{% endif %}
-<section class="hero hero--product">
-  <div class="container hero-product">
-    <div class="hero-product__text">
-      <p class="kicker">{% include status.html plugin=hero %} · {{ hero.kind }}</p>
-      <h1 class="hero-product__title">{% if hero.hero_headline %}{{ hero.hero_headline }} <span class="fire">with {{ hero.title }}</span>{% else %}<span class="fire">{{ hero.title }}</span>{% endif %}</h1>
-      <p class="lead">{{ hero.hero_text | default: hero.description }}</p>
-      <div class="buy-row">
-        {% include buy.html plugin=hero variant="large" %}
-        {%- include trial.html plugin=hero %}
-        <a class="btn btn--ghost" href="{{ hero.url | relative_url }}">See {{ hero.title }}</a>
-      </div>
-    </div>
-    <a class="hero-product__shot" href="{{ hero.url | relative_url }}">
-      <img src="{{ hero.image | relative_url }}" alt="{{ hero.image_alt }}" fetchpriority="high">
-    </a>
+{%- assign hero_slug = hero.url | split: '/' | last %}
+
+{% include tesseract/hero.html plugin=hero home=true %}
+
+{% include tesseract/films.html plugin=hero %}
+
+{% include tesseract/inside.html plugin=hero %}
+
+<section class="section section--line tx-in-use">
+  <div class="container">
+    <p class="kicker">In use</p>
+    <h2 class="display">Watch it work</h2>
+    {% include tesseract/in-use.html features=hero.home_features style="grid" %}
+    <p class="note"><a class="door__go" href="{{ hero.url | relative_url }}">Everything {{ hero.title }} does</a></p>
   </div>
 </section>
 
-<section class="section section--shop" id="plugins">
+{% include tesseract/get.html plugin=hero %}
+
+<section class="section section--line section--more" id="plugins">
   <div class="container">
-    <p class="kicker">Our plugins</p>
-    <p class="lead shop-intro">Synths, reverbs, distortion, compression and podcast tools: audio plugins in VST3, AU and standalone for macOS, Windows and Linux, every paid one free to try for {{ site.shop.trial_days }} days.</p>
-    {% include shop-grid.html category="instrument" title="Instruments" soon=site.homepage_coming_soon %}
-    {% include shop-grid.html category="effect" title="Effects" soon=site.homepage_coming_soon %}
-    {% include shop-grid.html category="tool" title="Tools" soon=site.homepage_coming_soon %}
+    <p class="kicker">More from Robotic Audio</p>
+    <h2 class="display">More plugins</h2>
+    <p class="lead shop-intro">Reverbs, distortion, compression, bass and podcast tools: audio plugins in VST3, AU and standalone, every paid one free to try for {{ site.shop.trial_days }} days.</p>
+    <div class="more-grid">
+      {%- assign others = site.products | sort: "order" %}
+      {%- for plugin in others %}
+      {%- assign slug = plugin.url | split: '/' | last %}
+      {%- if slug == hero_slug %}{% continue %}{% endif %}
+      {%- include shop-lookup.html plugin=plugin %}
+      {%- if on_sale or site.homepage_coming_soon contains slug %}
+      <a class="more-card" href="{{ plugin.url | relative_url }}">
+        <img src="{{ plugin.image | relative_url }}" alt="" loading="lazy">
+        <span class="more-card__kind">{{ plugin.kind }} · {% include status.html plugin=plugin %}{% if on_sale and shop_free == false %} · <span data-moonbase-render="product.{{ shop_id }}.price">{{ shop_item.price_text }}</span>{% endif %}</span>
+        <strong>{{ plugin.title }}</strong>
+        <span class="more-card__line">{{ plugin.tagline }}</span>
+      </a>
+      {%- endif %}
+      {%- endfor %}
+    </div>
     {%- include bundles.html %}
     <p class="note"><a href="{{ '/plugins/' | relative_url }}">All our plugins</a>, the ones on their way too.</p>
   </div>

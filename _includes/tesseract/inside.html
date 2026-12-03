@@ -1,0 +1,57 @@
+{%- comment -%}
+  "What's inside": counters that tick up as they come into view, then a slideshow of everything Tesseract
+  holds, a slide per group with every item's picture from the real editor. Built from the manual's cards by
+  scripts/make-tesseract-inside.py (_data/tesseract_inside.json, assets/images/tesseract/inside/).
+  The slides scroll sideways (swipe on phones, arrows and keys on desktop) and move on by themselves while
+  in view, unless the visitor prefers reduced motion or the pointer or focus is on them (assets/js/tesseract.js).
+{%- endcomment -%}
+{%- assign inside = site.data.tesseract_inside -%}
+<section class="section section--line tx-inside" id="inside">
+  <div class="container">
+    <p class="kicker">What's inside</p>
+    <h2 class="display">So much synth, <span class="fire-text">it needed a fourth dimension.</span></h2>
+    <ul class="tx-counters">
+      <li><strong data-tx-count="{{ inside.engines }}">{{ inside.engines }}</strong><span>engines</span></li>
+      <li><strong data-tx-count="4">4</strong><span>layers on every note</span></li>
+      <li><strong data-tx-count="{{ inside.effects }}">{{ inside.effects }}</strong><span>effects</span></li>
+      <li><strong data-tx-count="16">16</strong><span>modulators</span></li>
+      <li><strong data-tx-count="{{ inside.players }}">{{ inside.players }}</strong><span>note players</span></li>
+      <li><strong data-tx-count="1800" data-tx-plus>1,800+</strong><span>presets</span></li>
+    </ul>
+
+    <div class="tx-show" data-tx-show role="region" aria-roledescription="carousel" aria-label="Everything in Tesseract">
+      <div class="tx-show__bar">
+        <div class="tx-show__dots" role="tablist" aria-label="Slides">
+          {%- for slide in inside.slides %}
+          <button type="button" role="tab" class="tx-show__dot" data-tx-dot="{{ forloop.index0 }}" aria-label="{{ slide.title }}"{% if forloop.first %} aria-selected="true"{% endif %}><span></span></button>
+          {%- endfor %}
+        </div>
+        <div class="tx-show__nav">
+          <button type="button" class="tx-show__arrow" data-tx-prev aria-label="Previous slide">&#8592;</button>
+          <button type="button" class="tx-show__arrow" data-tx-next aria-label="Next slide">&#8594;</button>
+        </div>
+      </div>
+      <div class="tx-show__track" data-tx-track tabindex="0">
+        {%- for slide in inside.slides %}
+        <article class="tx-slide{% if slide.big %} tx-slide--big{% endif %}" role="group" aria-roledescription="slide" aria-label="{{ forloop.index }} of {{ forloop.length }}: {{ slide.title }}">
+          <header class="tx-slide__head">
+            <p class="tx-slide__kicker">{{ slide.kicker }} <span>{{ forloop.index }} / {{ forloop.length }}</span></p>
+            <p class="tx-slide__count"><strong data-tx-count="{{ slide.count }}"{% if slide.count_plus %} data-tx-plus{% endif %}>{% if slide.count == 1800 %}1,800{% else %}{{ slide.count }}{% endif %}{% if slide.count_plus %}+{% endif %}</strong> <span>{{ slide.unit }}</span></p>
+            <h3>{{ slide.title }}</h3>
+            <p>{{ slide.text }}</p>
+          </header>
+          <ul class="tx-slide__items">
+            {%- for item in slide.items %}
+            <li title="{{ item.name | escape }}: {{ item.line | escape }}">
+              <img src="{{ item.image | relative_url }}" alt="" loading="lazy" decoding="async">
+              <span>{{ item.name }}</span>
+            </li>
+            {%- endfor %}
+          </ul>
+        </article>
+        {%- endfor %}
+      </div>
+    </div>
+    <p class="note">Every picture is the real plugin. <a href="{{ '/plugins/tesseract/manual/engines.html' | relative_url }}">Every engine</a>, <a href="{{ '/plugins/tesseract/manual/effect-list.html' | relative_url }}">every effect</a> and <a href="{{ '/plugins/tesseract/manual/players.html' | relative_url }}">every player</a> is described in the manual.</p>
+  </div>
+</section>

@@ -1,6 +1,22 @@
 ---
 layout: default
 ---
+{%- if page.showcase %}
+{%- comment -%} The flagship's page: hero with the films' montage, the films, everything inside, then each feature beside a clip of it {%- endcomment -%}
+{% include tesseract/hero.html plugin=page %}
+
+{% include tesseract/films.html plugin=page %}
+
+{% include tesseract/inside.html plugin=page %}
+
+<section class="section section--line" id="features">
+  <div class="container">
+    <p class="kicker">What it does</p>
+    <div class="prose prose--intro">{{ content }}</div>
+    {% include tesseract/in-use.html features=page.features style="rows" %}
+  </div>
+</section>
+{%- else %}
 <section class="page-head page-head--plugin">
   <div class="container">
     <p class="kicker">{{ page.kind }} · {% include status.html plugin=page %}</p>
@@ -65,12 +81,14 @@ layout: default
 </section>
 {%- endif %}
 
+{%- endif %}
 {%- if page.web_demo %}
 {% include web-demo.html demo=page.web_demo plugin=page %}
 {%- endif %}
 
-{%- comment %} With a demo to play, "Listen" shows only once there are recordings too {% endcomment %}
-{%- unless page.web_demo and page.demos.size == 0 %}
+{%- comment %} With a demo to play (or a showcase with its films), "Listen" shows only once there are recordings too {% endcomment %}
+{%- assign no_listen = false %}{% if page.web_demo or page.showcase %}{% if page.demos.size == 0 %}{% assign no_listen = true %}{% endif %}{% endif %}
+{%- unless no_listen %}
 <section class="section section--line" id="demos">
   <div class="container">
     <p class="kicker">Listen</p>

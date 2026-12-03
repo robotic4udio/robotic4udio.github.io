@@ -43,6 +43,11 @@
     {{ content }}
   </main>
   {% include footer.html %}
+  {%- comment -%} A page's own scripts (scripts: [name] in its front matter; a showcase product gets tesseract.js) {%- endcomment -%}
+  {%- assign page_scripts = page.scripts %}{% if page.showcase %}{% assign page_scripts = "tesseract" | split: "," %}{% endif %}
+  {%- for script in page_scripts %}
+  <script src="{{ '/assets/js/' | append: script | append: '.js' | relative_url }}" defer></script>
+  {%- endfor %}
   {%- if site.shop.open %}
   {%- comment -%} The shop: Moonbase's embedded storefront (cart, checkout, account, live prices), in the site's colours and fonts {%- endcomment -%}
   <script src="https://assets.moonbase.sh/storefront/moonbase.js"></script>
