@@ -24,7 +24,7 @@
 <p>Tesseract is an instrument plugin and a standalone application:</p>
 <table><thead><tr><th>Format</th><th>Where it runs</th></tr></thead><tbody>
 <tr><td>AU (Audio Unit)</td><td>Logic Pro, GarageBand and other Audio Unit hosts on macOS.</td></tr>
-<tr><td>VST3</td><td>Most hosts on macOS, Windows and Linux.</td></tr>
+<tr><td>VST3</td><td>Most other hosts on macOS.</td></tr>
 <tr><td>Standalone</td><td>On its own, with an on-screen keyboard strip and the computer's audio and MIDI devices.</td></tr>
 </tbody></table>
 <p>Every format is the same instrument and reads the same presets and samples. A session saved in one host with one format opens in another.</p>
@@ -37,16 +37,13 @@
 <li>Tesseract's factory content (the samples some presets play) goes to <code>/Library/Application Support/Robotic Audio/Tesseract/Content</code>.</li>
 <li>Open your host and let it scan for new plugins. Tesseract is listed under Robotic Audio, as an instrument.</li>
 </ol>
-<h3 id="install-windows">Windows</h3>
-<p>The installer puts the VST3 in <code>Common Files\VST3</code>, the standalone application in <code>Program Files\Robotic Audio\Tesseract</code> with an entry in the Start menu, and the factory content in <code>C:\ProgramData\Robotic Audio\Tesseract\Content</code>. It installs for Intel and Arm processors alike. An uninstaller is added to the system's list of applications.</p>
-<h3 id="install-linux">Linux</h3>
-<p>Unpack the archive and run <code>sudo ./install.sh</code> to install for every user (the VST3 in <code>/usr/lib/vst3</code>, the application and content in <code>/opt/Robotic Audio/Tesseract</code>), or <code>./install.sh</code> without <code>sudo</code> to install for yourself alone. <code>./install.sh --uninstall</code> removes it again.</p>
+<p>Tesseract 1.0 is for macOS. A Windows version follows in a later update.</p>
 
 <h2 id="your-files">Where Your Files Are</h2>
 <p>Presets you save, samples you add and sounds Tesseract records for you are kept in one folder per user, shared by every format and host:</p>
-<table><thead><tr><th>What</th><th>macOS</th><th>Windows and Linux</th></tr></thead><tbody>
-<tr><td>Your presets</td><td><code>~/Library/Audio/Presets/Robotic Audio/Tesseract</code></td><td><code>Documents/Presets/Robotic Audio/Tesseract</code></td></tr>
-<tr><td>Your samples</td><td colspan="2">The <code>Samples</code> folder inside the presets folder, with <code>Generated</code>, <code>Resampled</code> and <code>Auto Sampled</code> folders of the sounds Tesseract made for you</td></tr>
+<table><thead><tr><th>What</th><th>Where</th></tr></thead><tbody>
+<tr><td>Your presets</td><td><code>~/Library/Audio/Presets/Robotic Audio/Tesseract</code></td></tr>
+<tr><td>Your samples</td><td>The <code>Samples</code> folder inside the presets folder, with <code>Generated</code>, <code>Resampled</code> and <code>Auto Sampled</code> folders of the sounds Tesseract made for you</td></tr>
 </tbody></table>
 <p>Samples dropped onto a layer from elsewhere are copied into the Samples folder, so a preset that uses them keeps working when the original files move. In the browser the folder is <strong>Your Samples</strong>. See <a href="browser.html">The Browser</a>.</p>
 <p>Settings that are yours rather than a preset's (the look, the zoom, whether to check for updates) are kept in <code>Robotic Audio/Tesseract.settings</code> in the user's application data folder.</p>
@@ -58,7 +55,7 @@
 </article>
 <footer>Tesseract 1.0.0 User Manual · Robotic Audio</footer>
 </main>
-<aside class="onpage"><div class="label">On this page</div><ol><li class="l2"><a href="#formats">Formats</a></li><li class="l2"><a href="#installing">Installing</a></li><li class="l3"><a href="#install-macos">macOS</a></li><li class="l3"><a href="#install-windows">Windows</a></li><li class="l3"><a href="#install-linux">Linux</a></li><li class="l2"><a href="#your-files">Where Your Files Are</a></li><li class="l2"><a href="#requirements">Requirements</a></li></ol></aside>
+<aside class="onpage"><div class="label">On this page</div><ol><li class="l2"><a href="#formats">Formats</a></li><li class="l2"><a href="#installing">Installing</a></li><li class="l3"><a href="#install-macos">macOS</a></li><li class="l2"><a href="#your-files">Where Your Files Are</a></li><li class="l2"><a href="#requirements">Requirements</a></li></ol></aside>
 </div>
 <script src="search-index.js"></script>
 <script src="manual.js"></script>

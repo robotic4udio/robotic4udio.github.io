@@ -98,6 +98,9 @@ thumbnails:
   - { file: /plugins/tesseract/manual/images/play.jpg, caption: PLAY }
   - { file: /plugins/tesseract/manual/images/multi.jpg, caption: Multi }
 
+# Systems it is released for (the page's structured data); Windows comes in 1.0.1.
+operating_system: macOS
+
 specs:
   - name: Type
     value: Synthesizer of four layers, up to 32 voices (instrument plugin)
@@ -106,13 +109,11 @@ specs:
   - name: Factory content
     value: Over 1,800 presets and 63 samples
   - name: Formats
-    value: AU, VST3 and Standalone
+    value: AU, VST3 and Standalone (macOS; Windows to follow)
   - name: macOS
     value: macOS 11 or later, Apple Silicon and Intel
-  - name: Windows and Linux
-    value: VST3 and Standalone
   - name: Sound design with Claude
-    value: "Optional, with your own Anthropic key: describe a sound and Claude sets Tesseract to make it and listens to the result (macOS and Windows)"
+    value: "Optional, with your own Anthropic key: describe a sound and Claude sets Tesseract to make it and listens to the result"
   - name: Status
     value: Released, version 1.0.0
   - name: Price
