@@ -1,0 +1,26 @@
+{%- comment -%}
+  The plugin in use: short muted loops of Tesseract's window (cut from the UI reels; assets/video/tesseract/<clip>.mp4,
+  .webm and a .webp poster), each beside what it shows. They load and play only while on screen and never with
+  "reduced motion" (assets/js/tesseract.js). include.features: a list of {title, text, clip}.
+  include.style: "rows" (the product page: the picture beside the text, alternating) or "grid" (the homepage: tall cards).
+{%- endcomment -%}
+{%- assign style = include.style | default: "rows" -%}
+<div class="tx-use tx-use--{{ style }}">
+  {%- for feature in include.features %}
+  <article class="tx-use__item">
+    {%- if feature.clip %}
+    <div class="tx-use__media">
+      <video muted loop playsinline preload="none" poster="{{ '/assets/video/tesseract/' | append: feature.clip | append: '.webp' | relative_url }}" data-tx-autoplay aria-label="{{ feature.title | escape }}: Tesseract in use">
+        <source src="{{ '/assets/video/tesseract/' | append: feature.clip | append: '.mp4' | relative_url }}" type="video/mp4">
+        <source src="{{ '/assets/video/tesseract/' | append: feature.clip | append: '.webm' | relative_url }}" type="video/webm">
+      </video>
+    </div>
+    {%- endif %}
+    <div class="tx-use__text">
+      {%- if feature.kicker %}<p class="kicker">{{ feature.kicker }}</p>{% endif %}
+      <h3>{{ feature.title }}</h3>
+      <p>{{ feature.text }}</p>
+    </div>
+  </article>
+  {%- endfor %}
+</div>

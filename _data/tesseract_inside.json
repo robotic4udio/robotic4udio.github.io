@@ -1,0 +1,1077 @@
+{
+ "engines": 52,
+ "effects": 100,
+ "modulator_types": 10,
+ "players": 16,
+ "slides": [
+  {
+   "kicker": "Engines",
+   "title": "Synthesis and samples",
+   "count": 14,
+   "unit": "engines",
+   "text": "Wavetables, FM, additive, spectral and speech synthesis, a sampler with a full sample map and a granular cloud.",
+   "items": [
+    {
+     "name": "Additive",
+     "line": "Up to hundreds of partials drawn in two spectra and morphed, or a sound resynthesised from its partials.",
+     "image": "/assets/images/tesseract/inside/eng-additive.webp"
+    },
+    {
+     "name": "Chaos",
+     "line": "Chaotic systems driven at the note's pitch, from a stable tone to noise.",
+     "image": "/assets/images/tesseract/inside/eng-chaos.webp"
+    },
+    {
+     "name": "Drum Machine",
+     "line": "Classic drum circuits as a synth layer: the 808's, 909's, 606's, a rhythm box's, hex pads' and west coast ones.",
+     "image": "/assets/images/tesseract/inside/eng-drum-machine.webp"
+    },
+    {
+     "name": "FM",
+     "line": "Four operators in eight-way algorithms, with its own page.",
+     "image": "/assets/images/tesseract/inside/eng-fm.webp"
+    },
+    {
+     "name": "Formant",
+     "line": "A voice-like tone of formants.",
+     "image": "/assets/images/tesseract/inside/eng-formant.webp"
+    },
+    {
+     "name": "Noise",
+     "line": "Coloured noises.",
+     "image": "/assets/images/tesseract/inside/eng-noise.webp"
+    },
+    {
+     "name": "Phase Dist",
+     "line": "Phase distortion: a cosine bent into other waves.",
+     "image": "/assets/images/tesseract/inside/eng-phase-dist.webp"
+    },
+    {
+     "name": "Spectral",
+     "line": "A sound analysed into its spectrum and played back stretched, frozen, shifted and morphed.",
+     "image": "/assets/images/tesseract/inside/eng-spectral.webp"
+    },
+    {
+     "name": "Speech",
+     "line": "Words spoken through linear prediction, the talking chips' method.",
+     "image": "/assets/images/tesseract/inside/eng-speech.webp"
+    },
+    {
+     "name": "Supersaw",
+     "line": "A stack of detuned sawtooths.",
+     "image": "/assets/images/tesseract/inside/eng-supersaw.webp"
+    },
+    {
+     "name": "Virtual Analog",
+     "line": "An analogue-style oscillator, saw through pulse.",
+     "image": "/assets/images/tesseract/inside/eng-virtual-analog.webp"
+    },
+    {
+     "name": "Wavetable",
+     "line": "Single cycles in a table, scanned by Position.",
+     "image": "/assets/images/tesseract/inside/eng-wavetable.webp"
+    },
+    {
+     "name": "Granular",
+     "line": "Clouds of grains from the sample map, a wavetable or the sidechain input.",
+     "image": "/assets/images/tesseract/inside/eng-granular.webp"
+    },
+    {
+     "name": "Sampler",
+     "line": "The layer's sample map: multisamples, round robins, slices, loops and scrubbing.",
+     "image": "/assets/images/tesseract/inside/eng-sampler.webp"
+    }
+   ]
+  },
+  {
+   "kicker": "Engines",
+   "title": "Physical models",
+   "count": 17,
+   "unit": "engines",
+   "text": "Grand piano, tine and reed pianos, organ, strings, brass, woodwinds, a choir, harps, mallets and percussion, each drawn as it plays.",
+   "items": [
+    {
+     "name": "Brass",
+     "line": "Lips, tube and bell: trumpets, trombones, horns, tubas, with mutes.",
+     "image": "/assets/images/tesseract/inside/eng-brass.webp"
+    },
+    {
+     "name": "Choir",
+     "line": "Singers' vocal tracts, from one voice to a choir.",
+     "image": "/assets/images/tesseract/inside/eng-choir.webp"
+    },
+    {
+     "name": "Drum Model",
+     "line": "Struck membranes, bars, plates, cymbals and shakers.",
+     "image": "/assets/images/tesseract/inside/eng-drum-model.webp"
+    },
+    {
+     "name": "Electric Keys",
+     "line": "The Reed Piano and the Clavi.",
+     "image": "/assets/images/tesseract/inside/eng-electric-keys.webp"
+    },
+    {
+     "name": "Electric Piano",
+     "line": "A plain electric piano of struck tines, without an EDIT page.",
+     "image": "/assets/images/tesseract/inside/eng-electric-piano.webp"
+    },
+    {
+     "name": "Free Reeds",
+     "line": "Accordion, harmonium, reed organ, melodica, bandoneon, concertina, harmonica.",
+     "image": "/assets/images/tesseract/inside/eng-free-reeds.webp"
+    },
+    {
+     "name": "Harp & Dulcimer",
+     "line": "Concert and lever harps, cimbalom and hammered dulcimer.",
+     "image": "/assets/images/tesseract/inside/eng-harp-and-dulcimer.webp"
+    },
+    {
+     "name": "Mallets",
+     "line": "Marimba, vibraphone, xylophone, glockenspiel, bells and more.",
+     "image": "/assets/images/tesseract/inside/eng-mallets.webp"
+    },
+    {
+     "name": "Objects",
+     "line": "Bowed and rubbed glasses, bowls, plates, saws, the waterphone.",
+     "image": "/assets/images/tesseract/inside/eng-objects.webp"
+    },
+    {
+     "name": "Organ",
+     "line": "A tonewheel organ with drawbars, percussion and scanner vibrato.",
+     "image": "/assets/images/tesseract/inside/eng-organ.webp"
+    },
+    {
+     "name": "Percussion",
+     "line": "Orchestral percussion: timpani, drums, cymbals, gongs, metal.",
+     "image": "/assets/images/tesseract/inside/eng-percussion.webp"
+    },
+    {
+     "name": "Physical String",
+     "line": "A plucked or struck string in a compact model.",
+     "image": "/assets/images/tesseract/inside/eng-physical-string.webp"
+    },
+    {
+     "name": "Piano",
+     "line": "An acoustic piano modelled string by string, with its own EDIT page.",
+     "image": "/assets/images/tesseract/inside/eng-piano.webp"
+    },
+    {
+     "name": "Plucked",
+     "line": "Guitars, basses, harp, harpsichord, mandolin, banjo, sitar, oud, koto and more.",
+     "image": "/assets/images/tesseract/inside/eng-plucked.webp"
+    },
+    {
+     "name": "Tine Piano",
+     "line": "The tine electric piano modelled key by key, with its EDIT page.",
+     "image": "/assets/images/tesseract/inside/eng-tine-piano.webp"
+    },
+    {
+     "name": "Strings",
+     "line": "Bowed violin, viola, cello, double bass, erhu and sarangi, arco and pizzicato.",
+     "image": "/assets/images/tesseract/inside/eng-strings.webp"
+    },
+    {
+     "name": "Woodwinds",
+     "line": "Clarinets, saxophones, oboe, flutes, recorder, duduk, shakuhachi, ney and bansuri.",
+     "image": "/assets/images/tesseract/inside/eng-woodwinds.webp"
+    }
+   ]
+  },
+  {
+   "kicker": "Engines",
+   "title": "Analogue circuits",
+   "count": 19,
+   "unit": "engines",
+   "text": "Classic monophonic and polyphonic synthesizers modelled as circuits, a modular with patch cables, a string machine, tape replay, a theremin.",
+   "items": [
+    {
+     "name": "Acid Line",
+     "line": "A bass-line machine's voice, with accent and slide.",
+     "image": "/assets/images/tesseract/inside/eng-acid-line.webp"
+    },
+    {
+     "name": "DCO Poly",
+     "line": "A crystal-clocked polyphonic with sub oscillator and chorus.",
+     "image": "/assets/images/tesseract/inside/eng-dco-poly.webp"
+    },
+    {
+     "name": "Divide-Down Poly",
+     "line": "A fully polyphonic divider instrument with resonators and vox movement.",
+     "image": "/assets/images/tesseract/inside/eng-divide-down-poly.webp"
+    },
+    {
+     "name": "Dual Layer Poly",
+     "line": "Two whole channels a note, played by touch and pressure.",
+     "image": "/assets/images/tesseract/inside/eng-dual-layer-poly.webp"
+    },
+    {
+     "name": "Duo Mono",
+     "line": "A duophonic mono synth with sample and hold.",
+     "image": "/assets/images/tesseract/inside/eng-duo-mono.webp"
+    },
+    {
+     "name": "Ladder Mono",
+     "line": "Three oscillators into a transistor ladder.",
+     "image": "/assets/images/tesseract/inside/eng-ladder-mono.webp"
+    },
+    {
+     "name": "Modular",
+     "line": "A patch of modules for each layer.",
+     "image": "/assets/images/tesseract/inside/eng-modular.webp"
+    },
+    {
+     "name": "Pedal Bass",
+     "line": "A pedalboard bass on the lowest key held.",
+     "image": "/assets/images/tesseract/inside/eng-pedal-bass.webp"
+    },
+    {
+     "name": "Poly Mod",
+     "line": "Two oscillators, poly-mod and sync, each voice a little different.",
+     "image": "/assets/images/tesseract/inside/eng-poly-mod.webp"
+    },
+    {
+     "name": "Screaming Mono",
+     "line": "Sallen-Key filters clipped by diodes.",
+     "image": "/assets/images/tesseract/inside/eng-screaming-mono.webp"
+    },
+    {
+     "name": "Semi-Modular",
+     "line": "A semi-modular voice with its patches normalled.",
+     "image": "/assets/images/tesseract/inside/eng-semi-modular.webp"
+    },
+    {
+     "name": "Stack Poly",
+     "line": "Stacked voices, each with its own trims.",
+     "image": "/assets/images/tesseract/inside/eng-stack-poly.webp"
+    },
+    {
+     "name": "State Variable",
+     "line": "A two-pole state-variable filter swept from low-pass to high-pass.",
+     "image": "/assets/images/tesseract/inside/eng-state-variable.webp"
+    },
+    {
+     "name": "Twin Poly 8",
+     "line": "Two VCOs with cross-mod and sync, a switchable four-pole.",
+     "image": "/assets/images/tesseract/inside/eng-twin-poly-8.webp"
+    },
+    {
+     "name": "Wave Scanner",
+     "line": "Stepped 8-bit wavetables into an analog filter.",
+     "image": "/assets/images/tesseract/inside/eng-wave-scanner.webp"
+    },
+    {
+     "name": "String Ensemble",
+     "line": "A divide-down string machine with its ensemble chorus.",
+     "image": "/assets/images/tesseract/inside/eng-string-ensemble.webp"
+    },
+    {
+     "name": "Tape Replay",
+     "line": "A keyboard that plays tape strips, recorded from Tesseract's own sounds.",
+     "image": "/assets/images/tesseract/inside/eng-tape-replay.webp"
+    },
+    {
+     "name": "Theremin",
+     "line": "The heterodyne instrument played by hands in the air.",
+     "image": "/assets/images/tesseract/inside/eng-theremin.webp"
+    },
+    {
+     "name": "Ondes Martenot",
+     "line": "The heterodyne instrument played by keys or a ring, with its diffusers.",
+     "image": "/assets/images/tesseract/inside/eng-ondes-martenot.webp"
+    }
+   ]
+  },
+  {
+   "kicker": "Engines",
+   "title": "Sound chips and code",
+   "count": 9,
+   "unit": "chips",
+   "text": "The Chip engine plays the SID, the 2A03, the Game Boy, the POKEY, Paula and more; Tal lets you write a layer's sound as code.",
+   "items": [
+    {
+     "name": "SID 6581",
+     "line": "The first SID: three voices of combinable waves, pulse width and its dirty, curved filter.",
+     "image": "/assets/images/tesseract/inside/eng-chip-sid-6581.webp"
+    },
+    {
+     "name": "SID 8580",
+     "line": "The later SID: cleaner, its filter straighter, the combined waves stronger.",
+     "image": "/assets/images/tesseract/inside/eng-chip-sid-8580.webp"
+    },
+    {
+     "name": "NES 2A03",
+     "line": "Two pulses with their duty cycles, the stepped triangle and the noise of the console.",
+     "image": "/assets/images/tesseract/inside/eng-chip-nes-2a03.webp"
+    },
+    {
+     "name": "Game Boy",
+     "line": "Pulses, a 32-step wave channel and noise, the handheld's sound.",
+     "image": "/assets/images/tesseract/inside/eng-chip-game-boy.webp"
+    },
+    {
+     "name": "AY-3-8910",
+     "line": "Square tones, noise and the buzzing hardware envelope.",
+     "image": "/assets/images/tesseract/inside/eng-chip-ay-3-8910.webp"
+    },
+    {
+     "name": "YM2149",
+     "line": "The AY's sibling with a finer envelope: square, noise and buzz.",
+     "image": "/assets/images/tesseract/inside/eng-chip-ym2149.webp"
+    },
+    {
+     "name": "POKEY",
+     "line": "Polynomial counters: gritty, detuned squares and its buzz and noise.",
+     "image": "/assets/images/tesseract/inside/eng-chip-pokey.webp"
+    },
+    {
+     "name": "Paula (Amiga)",
+     "line": "Four 8-bit sample channels, the Amiga's grainy samples.",
+     "image": "/assets/images/tesseract/inside/eng-chip-paula-amiga.webp"
+    },
+    {
+     "name": "YM2612 (FM)",
+     "line": "Four-operator FM in the console's algorithms.",
+     "image": "/assets/images/tesseract/inside/eng-chip-ym2612-fm.webp"
+    },
+    {
+     "name": "Tal",
+     "line": "Your own synthesis written as code, its params the knobs; the code at a glance in the display.",
+     "image": "/assets/images/tesseract/inside/eng-tal.webp"
+    }
+   ]
+  },
+  {
+   "kicker": "Effects",
+   "title": "Dynamics",
+   "count": 18,
+   "unit": "effects",
+   "text": "On every layer, two auxes and the master: Dynamics.",
+   "items": [
+    {
+     "name": "Broadcast Limiter",
+     "line": "A broadcast limiter in two characters: Tube (thick and gentle, its threshold fixed, so Input drives it) or Desk (a transistor desk's, tight and forward). Recovery and a Limit switch. Drums, room sound, vocals, or a whole mix pushed into it for colour.",
+     "image": "/assets/images/tesseract/inside/fx-broadcastlimiter.webp"
+    },
+    {
+     "name": "Bus Compressor",
+     "line": "A smooth bus compressor in a classic console's manner: ratio 2, 4 or 10, fixed attacks from 0.01 to 30 ms, releases from 0.1 to 1.2 s or Auto, a soft knee, Range limiting how far it pulls down, Makeup and a Soft Clip. For gluing a mix or a group: 2:1, a slow attack, Auto release, a few dB of reduction. Mix below 100 % for parallel compression.",
+     "image": "/assets/images/tesseract/inside/fx-buscompressor.webp"
+    },
+    {
+     "name": "Compressor",
+     "line": "A clean, fast peak compressor. Threshold and Ratio set how much, Attack and Release how it breathes, makeup gain brings the level back. A slow attack keeps transients; a fast one flattens them. For control, not colour.",
+     "image": "/assets/images/tesseract/inside/fx-compressor.webp"
+    },
+    {
+     "name": "Crossfire",
+     "line": "The suite's three-band splitter, whole: the sound split into LOW, MID and HIGH, each band through two effect slots of its own, then its width, level, mute and solo, and a Mix against the dry sound. For a clean mono sub under distorted mids, drums with only their tops crushed, or any effect per frequency range.",
+     "image": "/assets/images/tesseract/inside/fx-crossfire.webp"
+    },
+    {
+     "name": "De-esser",
+     "line": "Turns sibilance down: a detector hears the sound above Frequency and turns it down by up to Range past Threshold. Split turns down only the highs, Wide the whole sound; Listen plays only what the detector hears, to find the hiss. Breathy vocal patches, bright hats, harsh cymbals.",
+     "image": "/assets/images/tesseract/inside/fx-deesser.webp"
+    },
+    {
+     "name": "Diode Bridge Compressor",
+     "line": "A diode-bridge compressor-limiter, modelled: smooth until pushed, then gritty. Ratio 1.5–6, recovery with two automatic settings, and a fast limiter on top. Weight on drums, basses and mixes.",
+     "image": "/assets/images/tesseract/inside/fx-diodebridgecompressor.webp"
+    },
+    {
+     "name": "FET Compressor",
+     "line": "A FET limiting amplifier, modelled: very fast and bright. Ratio buttons 4, 8, 12, 20 and all buttons in (heavy squash and distortion). Input drives it into a fixed threshold, Output sets the level. Use a slow attack to keep a hit's front.",
+     "image": "/assets/images/tesseract/inside/fx-fetcompressor.webp"
+    },
+    {
+     "name": "Maximiser",
+     "line": "As loud as the ceiling allows: Gain drives the sound into a clipper (Hard, Soft, Cubic or Off; Clip how much it takes), then a true-peak limiter holds Ceiling, letting go at Release. The last insert on the master. It delays the sound by about 3 ms.",
+     "image": "/assets/images/tesseract/inside/fx-maximiser.webp"
+    },
+    {
+     "name": "Multiband Dynamics",
+     "line": "Two to four bands, each compressed, expanded or lifted on its own: per band a Threshold and Ratio above, a Below threshold and Below Ratio under (quiet detail lifted, or pushed down), and its own Gain. One Attack and Release; Amount scales every band's change. Tame one band, or squash from both sides.",
+     "image": "/assets/images/tesseract/inside/fx-multibanddynamics.webp"
+    },
+    {
+     "name": "Noise Gate",
+     "line": "Silence between notes: the sound passes while it is over Threshold and goes down by Range when it falls under (Attack, Hold, Release). Expander mode pushes it down gently by Ratio instead. Key Low Cut and Key High Cut shape what the gate listens to.",
+     "image": "/assets/images/tesseract/inside/fx-noisegate.webp"
+    },
+    {
+     "name": "Opto Compressor",
+     "line": "An opto leveller, modelled: a lit photocell grabs in about 10 ms and lets go in two stages, so it levels without pumping. Peak Reduction sets how hard, Gain makes up through Tube or Solid State stages, Limit firms the ratio. Leads and basses that should sit still.",
+     "image": "/assets/images/tesseract/inside/fx-optocompressor.webp"
+    },
+    {
+     "name": "Overkill",
+     "line": "Three-band upward and downward compression: low, mid and high bands each squashed from both sides, loud parts pushed down, quiet detail pulled up. Input moves the sound against the thresholds; each band has its own thresholds, ratios and gain; Depth and Mix set how far. Dense, bright, forward bass-music sound. It brings up tails and noise too: put it before reverbs.",
+     "image": "/assets/images/tesseract/inside/fx-overkill.webp"
+    },
+    {
+     "name": "Piston",
+     "line": "A pump with no sidechain: one of 21 drawn shapes moves the gain and the tone together in time with the song, from two bars to a sixteenth. Color sets how the tone moves, Amount how deep, Compress how hard the top is pushed, Breakup adds saturation and flutter. Trig modes wait for Trigger, for swells and ducks. Pads and basses that breathe with the beat.",
+     "image": "/assets/images/tesseract/inside/fx-piston.webp"
+    },
+    {
+     "name": "Squash",
+     "line": "Three-band upward and downward compression with a compact set of controls: Depth (how hard every band is pushed), Time (how fast it reacts), Upward and Downward, the Low, Mid and High levels after, Low Split and High Split, and Output. At low Depth it adds density and air without sounding processed.",
+     "image": "/assets/images/tesseract/inside/fx-squash.webp"
+    },
+    {
+     "name": "Transient Shaper",
+     "line": "A hit's front and its body apart: Attack makes the front louder (snap, click) or softer, Sustain the body and tail louder or tighter, each up to 12 dB. Plucks with more click, percussion layers with less ring. Keep Mix at 100 %.",
+     "image": "/assets/images/tesseract/inside/fx-transientshaper.webp"
+    },
+    {
+     "name": "Vari-Mu Compressor",
+     "line": "A variable-mu tube compressor, modelled: the ratio grows gently with level and the tubes add warmth. Vintage has six time constants; Mastering has Attack, Recovery and Limit. A dB or three of slow, thick glue on the master.",
+     "image": "/assets/images/tesseract/inside/fx-varimucompressor.webp"
+    },
+    {
+     "name": "VCA Bus Compressor",
+     "line": "A console's VCA bus compressor, modelled: ratio 2, 4 or 10, attacks 0.1–30 ms, Auto release letting peaks go fast and held levels slowly. Punch and glue on the master.",
+     "image": "/assets/images/tesseract/inside/fx-vcabuscompressor.webp"
+    },
+    {
+     "name": "VCA Compressor",
+     "line": "VCA compression in two manners: RMS (timing that follows the music, ratios past infinity to negative, a soft knee) or Peak (its own attack and release, feed-forward or feedback, Thrust keeping the bass from pumping it). Basses, percussive layers, a bus.",
+     "image": "/assets/images/tesseract/inside/fx-vcacompressor.webp"
+    }
+   ]
+  },
+  {
+   "kicker": "Effects",
+   "title": "Drive, amps and cabs",
+   "count": 19,
+   "unit": "effects",
+   "text": "On every layer, two auxes and the master: Drive and Lo-fi, Amps and Cabs.",
+   "items": [
+    {
+     "name": "Band Overdrive",
+     "line": "Only a band of the sound (Frequency and Width, in octaves) driven into a soft, slightly lopsided clip; Tone darkens or opens it after, Dynamics says how much of the playing's rise and fall survives. Narrow bands for telephone and radio sounds, wide ones for warm grit. Mix blends the dry sound back.",
+     "image": "/assets/images/tesseract/inside/fx-bandoverdrive.webp"
+    },
+    {
+     "name": "Crusher",
+     "line": "Fewer bits (grit and hiss) and a lower sample rate (metallic aliasing), gliding between settings; Tone softens it. From faint old-sampler grain to broken digital sound.",
+     "image": "/assets/images/tesseract/inside/fx-crusher.webp"
+    },
+    {
+     "name": "Distortion",
+     "line": "One waveshaper with six characters: Tube, Fold (a wavefolder, hollow and metallic), Rectify (an octave up), Crush, Downsample and Hard Clip. Tone tames the fizz, Bias makes it uneven and buzzy. For aggression; for warmth choose Drive.",
+     "image": "/assets/images/tesseract/inside/fx-distortion.webp"
+    },
+    {
+     "name": "Drive",
+     "line": "Four analogue-style stages in series (saturation, overdrive, distortion, fuzz), oversampled four times so it stays free of aliasing. Saturation alone adds warmth and weight; fuzz splatters. The musical choice for warmth and grit.",
+     "image": "/assets/images/tesseract/inside/fx-drive.webp"
+    },
+    {
+     "name": "Exciter",
+     "line": "New harmonics above Frequency: the highs driven through a shaper (Warm, Bright or Fizz) and only the new harmonics added back by Amount; Drive sets how rich. Top end an EQ cannot give. With Frequency low (around 800 Hz) it helps a bass be heard on small speakers.",
+     "image": "/assets/images/tesseract/inside/fx-exciter.webp"
+    },
+    {
+     "name": "Firing Line",
+     "line": "A channel strip for character: an input, a low shelf and a colour stage, one of fifteen drive circuits (Amount hits it harder, Blend mixes in the clean sound), one of fourteen compressors, a mid bell and a high shelf. Weight and grit on a bass, a lead or a whole patch.",
+     "image": "/assets/images/tesseract/inside/fx-firingline.webp"
+    },
+    {
+     "name": "Scorch",
+     "line": "The suite's tone chain, whole: a distortion with fifteen voicings (oversampled, level-compensated, with its own Mix), a compressor with fourteen characters, and a three-band EQ before the distortion, after it or last. A bass's or lead's whole character in one insert.",
+     "image": "/assets/images/tesseract/inside/fx-scorch.webp"
+    },
+    {
+     "name": "Tape Age",
+     "line": "Worn tape of a decade (60s reel, 70s cassette, 80s video tape, 90s personal cassette player), Age from new to worn out. Wow and Flutter wobble the pitch, Saturation drives the tape, Tone, Dropouts, Hiss and Drift (the sides wobbling apart). Lo-fi colour; at low Age a gentle glue. It delays the sound by 8 ms.",
+     "image": "/assets/images/tesseract/inside/fx-tapeage.webp"
+    },
+    {
+     "name": "Tape Electronics",
+     "line": "A tape machine's amplifiers and transformers without the tape: the warmth of running a sound through a machine's electronics. Drive, Speed, EQ and Output.",
+     "image": "/assets/images/tesseract/inside/fx-tapeelectronics.webp"
+    },
+    {
+     "name": "Tape Machine",
+     "line": "A studio reel-to-reel, modelled: tape saturation rising with Input (the highs first), bias, head bump, the equalisation standards and the transport's wow and flutter. Machine, Tape and Speed (7.5, 15, 30 ips) are real sets of values; Bias and Hiss. Warmth and glue from a single layer to the master. Keep Mix at 100 %.",
+     "image": "/assets/images/tesseract/inside/fx-tapemachine.webp"
+    },
+    {
+     "name": "Transformer",
+     "line": "A line transformer, modelled from its core: the lowest notes saturate first, with a fine grain at low levels. Cores Nickel, Mu-Metal, Amorphous and Steel; Drive (the level stays), Source and Output. A little at a time on anything.",
+     "image": "/assets/images/tesseract/inside/fx-transformer.webp"
+    },
+    {
+     "name": "Tube Stage",
+     "line": "A tube preamp stage on its load line: four tube types, Drive at the grid, Bias from hot to cold, one or two stages, an output transformer. Second harmonic first, rising softly with the drive.",
+     "image": "/assets/images/tesseract/inside/fx-tubestage.webp"
+    },
+    {
+     "name": "Amp",
+     "line": "A whole guitar rig in one slot: a drive pedal into a guitar amp (Clean, Crunch, Lead, Tweed) into a cabinet and microphone. Its display shows the chain as keys, PEDAL, AMP and CAB: click one to open that stage over the whole view with every control it has; BACK returns to the chain. Each stage can be Off.",
+     "image": "/assets/images/tesseract/inside/fx-amp.webp"
+    },
+    {
+     "name": "Bass Amp",
+     "line": "A whole bass rig in one slot: a bass pedal into a bass amp (Tube, Solid State, Overdrive, DI) into a cabinet (8x10, 4x10, 1x15, 2x12) with its DI blended under the mic. Its stages open as the Amp's do. Bass guitar, synth bass through an 8x10, a reese through an overdrive.",
+     "image": "/assets/images/tesseract/inside/fx-bassamp.webp"
+    },
+    {
+     "name": "Drive Pedal",
+     "line": "The stompboxes: Overdrive (the mid-hump that pushes an amp), Fuzz (Germanium or Silicon, sputtering as notes die), Distortion, Sustain Fuzz, Bass Overdrive (the lows kept clean) and Octave Fuzz. Drive, Tone, Level. In front of an amp, or alone on synths and drums.",
+     "image": "/assets/images/tesseract/inside/fx-drivepedal.webp"
+    },
+    {
+     "name": "Guitar Head",
+     "line": "A guitar amp's head: triode preamp stages, the tone stack (Bass, Mid, Treble moving each other as on the amp), Master into a power stage whose supply sags, Presence and a spring reverb. Clean, Crunch, Lead or Tweed. Follow it with Guitar Cab.",
+     "image": "/assets/images/tesseract/inside/fx-guitarhead.webp"
+    },
+    {
+     "name": "Bass Head",
+     "line": "A bass amp's head: an input compressor, the preamp, the EQ (Contour's scoop, Deep, Bright; the Solid State head's graphic), the power amp's sag and a clean DI blended under it. Tube, Solid State, Overdrive or DI. Follow it with Bass Cab.",
+     "image": "/assets/images/tesseract/inside/fx-basshead.webp"
+    },
+    {
+     "name": "Guitar Cab",
+     "line": "A guitar cabinet (1x12 Open, 2x12, 4x12 Closed) and the microphone in front of it (Dynamic, Ribbon, Condenser): Position from the cone's centre (bright) to its edge (dark), Distance, Room and Breakup. After any amp or drive, it takes the fizz off distortion.",
+     "image": "/assets/images/tesseract/inside/fx-guitarcab.webp"
+    },
+    {
+     "name": "Bass Cab",
+     "line": "A bass cabinet (8x10, 4x10 with its Horn, 1x15, 2x12) and its microphone (Dynamic, Ribbon, Condenser, Kick), with DI blending the line in under the mic: the lows whole, the cab's growl on top.",
+     "image": "/assets/images/tesseract/inside/fx-basscab.webp"
+    }
+   ]
+  },
+  {
+   "kicker": "Effects",
+   "title": "EQ, filters and pitch",
+   "count": 17,
+   "unit": "effects",
+   "text": "On every layer, two auxes and the master: EQ and Filter, Pitch and Tone.",
+   "items": [
+    {
+     "name": "Channel Vocoder",
+     "line": "A voice laid on a carrier, band by band: the modulator split into 8–32 Bands, each band's level laid on the same band of the Carrier (the input, a sawtooth, noise, or a chord of sawtooths in the song's scale at Note). Formant, Attack and Release, Unvoiced (noise in the top bands for consonants), Emphasis and Freeze. Robot voices, talking pads and whispered textures.",
+     "image": "/assets/images/tesseract/inside/fx-channelvocoder.webp"
+    },
+    {
+     "name": "Console Strip",
+     "line": "A console channel, modelled in three characters: British, American or Desk. A preamp to drive for colour (the level stays), High-Pass, Low and High shelves, a Mid bell, Output.",
+     "image": "/assets/images/tesseract/inside/fx-consolestrip.webp"
+    },
+    {
+     "name": "Dynamic EQ",
+     "line": "Four bands (Bell, Low Shelf or High Shelf at Frequency with Q), each with a static Gain and a Dynamic range its gain moves by when the band's own level passes Threshold. A negative Dynamic cuts a resonance only while it rings. Attack and Release for all bands.",
+     "image": "/assets/images/tesseract/inside/fx-dynamiceq.webp"
+    },
+    {
+     "name": "Envelope Filter",
+     "line": "A 1970s envelope filter, modelled: a state-variable filter (LP, BP or HP) opened (Sweep Up) or closed (Down) by each note through a lamp-lit photocell. Gain sets how hard the playing must be, Peak the resonance, Range the sweep. The quacking funk filter on basses and keys.",
+     "image": "/assets/images/tesseract/inside/fx-envelopefilter.webp"
+    },
+    {
+     "name": "EQ",
+     "line": "A clean equaliser: low and high shelves, a bell and low and high cuts. For shaping tone after other effects. Keep its Mix at 100 %.",
+     "image": "/assets/images/tesseract/inside/fx-eq.webp"
+    },
+    {
+     "name": "Filter",
+     "line": "The suite's multimode filter, after everything else: ladder low, high and band passes, a morphing state-variable and notch, diode, Scream, formant vowels, combs and a phaser, all on one cutoff. Route an LFO or a macro to its cutoff for sweeps over a whole layer or the mix.",
+     "image": "/assets/images/tesseract/inside/fx-filter.webp"
+    },
+    {
+     "name": "Inductor Wah",
+     "line": "The classic inductor wah pedal, modelled: the resonance sweeps from about 450 Hz at the heel to 2.2 kHz at the toe. Pedal is the rocker; let it rock itself from the playing's level (Envelope), an LFO or a MIDI controller. Inductor and Q shape the peak. Talking leads, funky keys.",
+     "image": "/assets/images/tesseract/inside/fx-inductorwah.webp"
+    },
+    {
+     "name": "Low Pass Gate",
+     "line": "A vactrol low-pass gate, modelled: gain and tone close together, so the sound darkens as it fades, and a short pulse becomes a woody bonk. Lit by the playing (Follower), an LFO or a Clock; Strike, Decay, Mode (Combo, VCA, Low Pass). Plucks from pads, pings from drones. Each layer also has a gate of its own: see Envelopes and the Low-Pass Gate.",
+     "image": "/assets/images/tesseract/inside/fx-lowpassgate.webp"
+    },
+    {
+     "name": "Parametric EQ",
+     "line": "A precise eight-band equaliser: each band a cut (12 or 48 dB an octave), a shelf, a bell or a notch from 20 Hz to 20 kHz with its gain and Q. Scale turns every gain up, down or over; Output sets the level. Surgical and corrective EQ. Keep Mix at 100 %.",
+     "image": "/assets/images/tesseract/inside/fx-parametriceq.webp"
+    },
+    {
+     "name": "Passive EQ",
+     "line": "A passive tube program equaliser, modelled: a low boost and a low cut on the same band (together a lift below with a dip right above), a high bell with its bandwidth, a high shelf cut, and the tube make-up. Broad, musical strokes on the master.",
+     "image": "/assets/images/tesseract/inside/fx-passiveeq.webp"
+    },
+    {
+     "name": "Speech Coder",
+     "line": "Linear prediction, the method of early speech chips: the input analysed into a vocal tract's shape and spoken again from a buzz, a saw or square, noise or its own residual. Frame Rate, Bits (4–6 the classic grit), Order, Formant, Voiced / Unvoiced; pitch from the input, a fixed note or the keys; Freeze holds, scans or loops what it caught. Robot voices and talking basses.",
+     "image": "/assets/images/tesseract/inside/fx-speechcoder.webp"
+    },
+    {
+     "name": "Talkbox",
+     "line": "A formant filter gliding through the vowels A, E, I, O, U. Manual holds the vowel, Sync sweeps it in time with the song (Rate, Amount), Follow opens it as the sound gets louder. Voice, Resonance and Drive. It works most clearly on saws, basses and growls; keep Mix at 100 %.",
+     "image": "/assets/images/tesseract/inside/fx-talkbox.webp"
+    },
+    {
+     "name": "Harmonizer",
+     "line": "Up to four voices over a single line (it tracks the input's pitch), each at an Interval in semitones or in steps of the song's scale, with its own Level, Pan and Delay. Formant Keep keeps the voice's character; Humanise lets each voice drift; Dry sets the input's level. Monophonic layers only: chords confuse it. It delays the sound by about 25 ms.",
+     "image": "/assets/images/tesseract/inside/fx-harmonizer.webp"
+    },
+    {
+     "name": "Modal Resonator",
+     "line": "A physical body rung by the input: a steel plate, a tam-tam, a bell, a spring, a pipe, a bar, marimba bars on a chord, a wine glass. Tune it to a note, the keys played or the input's pitch (Follow); Inharmonicity, Decay, Damping, Hit, Pickup and Density shape it; Drive and Nonlinear make it bloom and growl. Metallic basses, cinematic hits, bells from anything.",
+     "image": "/assets/images/tesseract/inside/fx-modalresonator.webp"
+    },
+    {
+     "name": "Pitch",
+     "line": "A granular pitch shifter, two octaves either way, with a slight shimmer; Spread detunes the sides apart. Mixed with the dry sound it makes octave layers.",
+     "image": "/assets/images/tesseract/inside/fx-pitch.webp"
+    },
+    {
+     "name": "Resonator",
+     "line": "Tuned resonators ringing along in a chord: Root, Octave and Chord pick up to six notes; Strings, Comb or Bells; Decay, Brightness and Spread. Noise and percussion turned into pitched chords. Mix 30–60 %.",
+     "image": "/assets/images/tesseract/inside/fx-resonator.webp"
+    },
+    {
+     "name": "Spectral Warp",
+     "line": "The sound taken apart into its spectrum and changed there: Freeze (on Hold or from keys), Smear, Partials and Shift (harmonics turned inharmonic; Keep Formants), Stretch, Keep and Threshold (only the loudest bins), Scramble, and Morph towards a printed spectrum. Otherworldly pads, metallic basses, frozen chords. It delays the sound by about 43 ms.",
+     "image": "/assets/images/tesseract/inside/fx-spectralwarp.webp"
+    }
+   ]
+  },
+  {
+   "kicker": "Effects",
+   "title": "Delay and reverb",
+   "count": 20,
+   "unit": "effects",
+   "text": "On every layer, two auxes and the master: Delay and Reverb.",
+   "items": [
+    {
+     "name": "Aftershock",
+     "line": "A large creative reverb with a heavy compressor in it. Style picks the algorithm (wide detuned tails, metallic, a plain delay, a long swaying delay, pitched ambiences); Color voices it; Animate moves its tone in time; Smash, with eight types, makes the tail stand flat and huge, and its routing can duck the tail so it swells after each hit. Not a natural space.",
+     "image": "/assets/images/tesseract/inside/fx-aftershock.webp"
+    },
+    {
+     "name": "Bloom",
+     "line": "A reverb (any of the suite's twelve algorithms) whose tail swells in after each hit (Swell, a note value), ducks while the sound is loud (Duck, Release) and can stop in time (Stop: a gated reverb). Space that stays out of the beat's way. On an aux, or Mix 25–50 %.",
+     "image": "/assets/images/tesseract/inside/fx-bloom.webp"
+    },
+    {
+     "name": "Bucket Brigade",
+     "line": "A 1970s analog delay pedal, modelled: longer Delay settings get slower, darker and more aliased; feedback grows into overflow; Mod Depth and Mod Rate sweep the clock for chorus and vibrato. Warm, murky repeats. Blend mixes dry and echo.",
+     "image": "/assets/images/tesseract/inside/fx-bucketbrigade.webp"
+    },
+    {
+     "name": "Cartridge Echo",
+     "line": "A 1970s cartridge tape echo, modelled: a sliding playback head (Delay, 60–650 ms or in time; moving it bends the echoes), Repeats, and the unit's warm, lopsided Preamp. Single, warm, slightly wobbly repeats and slapback.",
+     "image": "/assets/images/tesseract/inside/fx-cartridgeecho.webp"
+    },
+    {
+     "name": "Classic Reverb",
+     "line": "A studio reverb laid out as a classic DAW's: an input filter (Lo Cut, Hi Cut), Predelay, drifting early reflections (Spin, Shape), Size, Decay, Diffusion, Scale, Density, a shelf each for the highs and lows, Chorus, Freeze, Stereo and the Reflect and Diffuse levels. Rooms to halls.",
+     "image": "/assets/images/tesseract/inside/fx-classicreverb.webp"
+    },
+    {
+     "name": "Convolution Reverb",
+     "line": "Real spaces by convolution: rooms, a studio, a chamber, a hall, a cathedral, a plate, a cave, and the suite's own plate, spring, halls and a wooden body captured as responses (Space). Pre-Delay, Start, Length, Stretch, Reverse, Low and High shelves, Width. Its knob is a Send.",
+     "image": "/assets/images/tesseract/inside/fx-convolutionreverb.webp"
+    },
+    {
+     "name": "Darkwater",
+     "line": "A tape echo made to sit behind a part: repeats that wow, saturate and darken; Feedback past 80 % grows until a limiter holds it; Duck keeps the echo down while the sound plays; Spread, Taps, thirteen Colors, and a pitch shifter before, after or inside the feedback. Leads and pads that want depth without clutter.",
+     "image": "/assets/images/tesseract/inside/fx-darkwater.webp"
+    },
+    {
+     "name": "Delay",
+     "line": "Echoes in time with the song (or in ms), damped and low-cut so the repeats sit behind the sound. Feedback sets how many, Spread the stereo width, Wobble the tape drift. Aux A starts with it.",
+     "image": "/assets/images/tesseract/inside/fx-delay.webp"
+    },
+    {
+     "name": "Event Horizon",
+     "line": "The suite's flagship reverb, whole: fifteen algorithms behind one set of controls (halls, rooms, chambers, plates, cathedral, cloud, shimmer, spring, nonlinear, a physical room, ambience), early reflections, pre-delay, separate low and high decay, modulation, Freeze, ducking, its own LFOs, envelopes, matrix and effects inside its tail, its presets and its own Mix.",
+     "image": "/assets/images/tesseract/inside/fx-eventhorizon.webp"
+    },
+    {
+     "name": "Grain Delay",
+     "line": "An echo played back as grains: Time, Size, Density, Pitch (with Feedback each repeat climbs or falls again), Spread, Quantise (octaves, fifths, a chord or the song's scale), Reverse, Spray, Pan, Window, Tone and Freeze. Glitchy echoes, pitched trails, frozen textures.",
+     "image": "/assets/images/tesseract/inside/fx-graindelay.webp"
+    },
+    {
+     "name": "Pitch Delay",
+     "line": "A delay with a pitch shifter in its feedback: each repeat an Interval further, a staircase of octaves up or down, or a slow detuning spiral. Time, Feedback, Tone, Spread, Ping-Pong and First Shifted. Risers and glassy ladders on plucks.",
+     "image": "/assets/images/tesseract/inside/fx-pitchdelay.webp"
+    },
+    {
+     "name": "Plate Reverb",
+     "line": "A studio plate, modelled: a steel sheet (or a compact gold foil) whose highs arrive first, bright and splashy, with a smooth metallic wash. Decay moves the damper; Pre-Delay, Low Cut, Width. Leads and pads that should shine.",
+     "image": "/assets/images/tesseract/inside/fx-platereverb.webp"
+    },
+    {
+     "name": "Reverb",
+     "line": "A light algorithmic room to hall. Aux B starts with it. For long, smooth or dark tails choose Reverb 2.",
+     "image": "/assets/images/tesseract/inside/fx-reverb.webp"
+    },
+    {
+     "name": "Reverb 2",
+     "line": "A dense, modulated reverb from rooms to endless halls (Decay up to 20 s), with separate low and high decay (Bass Mult, High Mult) and modulation that keeps long tails smooth. Pads, ambience and cinematic space.",
+     "image": "/assets/images/tesseract/inside/fx-reverb2.webp"
+    },
+    {
+     "name": "Reverse Echo",
+     "line": "The sound cut into chunks of Time (a note value) and each played backwards, so every echo swells into the moment it was played. Swell, Feedback, Ping-Pong. On an aux, or Mix 25–50 %.",
+     "image": "/assets/images/tesseract/inside/fx-reverseecho.webp"
+    },
+    {
+     "name": "Rewind",
+     "line": "What played in the last 30 s played backwards from the moment Reverse (or Reverse 2x, an octave up) goes on. Dry says what the incoming sound does meanwhile: Duck, Keep or Off; Level and Level 2x. Route a macro or controller to the switches to rewind a phrase. Keep Mix at 100 %.",
+     "image": "/assets/images/tesseract/inside/fx-rewind.webp"
+    },
+    {
+     "name": "Shimmer Reverb",
+     "line": "A lush reverb whose tail is pitch-shifted back into itself, so it climbs into octaves: Shimmer sets how much, Interval what by (Octave Up, Fifth Up, Octave Down, Up + Down, Two Octaves); Decay, Size, Damping, Diffusion, Modulation, Pre-Delay, Freeze and Width. Its knob is a Send.",
+     "image": "/assets/images/tesseract/inside/fx-shimmerreverb.webp"
+    },
+    {
+     "name": "Spring Reverb",
+     "line": "A guitar amp's spring tank, modelled: the chirping drip, the boing and, with Dwell up, the crash. Tank (long two, short two, long three), Driver, Tone, Decay, Kick and Width.",
+     "image": "/assets/images/tesseract/inside/fx-springreverb.webp"
+    },
+    {
+     "name": "Stratus",
+     "line": "A wide, gentle reverb with clouds: Amount brings up an octave-higher shimmer that blooms out of the tail, Trails sets how long it lasts, Color voices it from Airy to Dark; Time, Tone and Mod shape the reverb. Pads and anything that should float.",
+     "image": "/assets/images/tesseract/inside/fx-stratus.webp"
+    },
+    {
+     "name": "Tape Echo",
+     "line": "A 1970s multi-head tape echo, modelled: Repeat Rate (free or in time; turning it swoops the echoes' pitch), Mode picks the heads, Intensity feeds them back (past 100 % into a dub howl), Bass and Treble, the spring tank, Wow & Flutter and Spread.",
+     "image": "/assets/images/tesseract/inside/fx-tapeecho.webp"
+    }
+   ]
+  },
+  {
+   "kicker": "Effects",
+   "title": "Modulation and stereo",
+   "count": 17,
+   "unit": "effects",
+   "text": "On every layer, two auxes and the master: Modulation, Stereo.",
+   "items": [
+    {
+     "name": "BBD Chorus",
+     "line": "The 1980s polysynth chorus, modelled: two bucket-brigade chips, one a side, with their filters and hiss. Mode I (slow and wide), II (quicker and lusher) or I + II (fast and shallow); Width brings the sides together. Pads, strings, polysynths, electric pianos.",
+     "image": "/assets/images/tesseract/inside/fx-bbdchorus.webp"
+    },
+    {
+     "name": "Chorus",
+     "line": "Slowly drifting, slightly delayed copies that widen and thicken: lush at slow rates, seasick vibrato at fast ones; feedback adds a metallic edge. Gentle (30–50 % Mix) on pads and voices.",
+     "image": "/assets/images/tesseract/inside/fx-chorus.webp"
+    },
+    {
+     "name": "Chorus Vibrato",
+     "line": "The first chorus pedal, modelled: a transistor preamp (Preamp: warm, then lopsided) and one bucket-brigade chip. Chorus (Intensity the depth) or Vibrato (Rate and Depth); Outputs A / B spreads the mix left and the direct sound right.",
+     "image": "/assets/images/tesseract/inside/fx-chorusvibrato.webp"
+    },
+    {
+     "name": "Flanger",
+     "line": "A very short modulated delay mixed with the sound: the jet whoosh, metallic with positive feedback, hollow with negative. Slow rates for sweeps, fast for warble.",
+     "image": "/assets/images/tesseract/inside/fx-flanger.webp"
+    },
+    {
+     "name": "Freq Shift",
+     "line": "Moves every frequency by the same number of Hz, breaking the harmonics apart: a few Hz for slow phasing, more for metallic, inharmonic tones; with feedback a rising or falling spiral.",
+     "image": "/assets/images/tesseract/inside/fx-freqshift.webp"
+    },
+    {
+     "name": "Matrix Chorus",
+     "line": "A 1979 studio space chorus, modelled: two bucket-brigade delays matrixed so the width lives in the difference between the sides and never shows as a wobble. Four buttons, from the subtlest widening to a slow, deep swirl.",
+     "image": "/assets/images/tesseract/inside/fx-matrixchorus.webp"
+    },
+    {
+     "name": "Phaser",
+     "line": "Moving notches that swirl through the spectrum, softer than a flanger. More stages make more notches; feedback sharpens them. Classic on pads and keys at slow rates.",
+     "image": "/assets/images/tesseract/inside/fx-phaser.webp"
+    },
+    {
+     "name": "Ring Mod",
+     "line": "The sound multiplied by a carrier: a tremolo at a few Hz, clangy, bell-like sidebands higher up. Shape from sine to square, Spread for a beating stereo carrier.",
+     "image": "/assets/images/tesseract/inside/fx-ringmod.webp"
+    },
+    {
+     "name": "Rotary",
+     "line": "A rotary speaker cabinet: a tube preamp (Drive) into a treble horn and a bass drum turning at their own speeds, heard by two microphones (Width, Depth). Speed switches Slow and Fast, the drum taking longer to get there (Ramp); Stop brakes them; Horn balances horn and drum. Made for the Organ engine; good on electric pianos and pads.",
+     "image": "/assets/images/tesseract/inside/fx-rotary.webp"
+    },
+    {
+     "name": "Suitcase",
+     "line": "The tine electric piano's own amp: Bass and Treble, the stereo Vibrato between two speakers (a Rate in Hz or in time with the song) and a power amp that breaks up as Drive pushes it. Made for the Tine Piano engine; good on mallets and organs too.",
+     "image": "/assets/images/tesseract/inside/fx-suitcase.webp"
+    },
+    {
+     "name": "Tremolo",
+     "line": "The level (Tremolo) or the place (Auto-Pan) moved by a wave (Sine, Triangle, Square, Ramp Up or Down, Random) at Rate, free or in time with the song (Sync); Depth and Stereo (the right side's wave behind the left's).",
+     "image": "/assets/images/tesseract/inside/fx-tremolo.webp"
+    },
+    {
+     "name": "Vibrato",
+     "line": "A pure pitch vibrato: the pitch swings Depth cents either way at Rate, or a note value with Sync. Sine for a singer's vibrato, Triangle, or Random for worn tape. Stereo puts the sides out of step. Keep Mix at 100 %.",
+     "image": "/assets/images/tesseract/inside/fx-vibrato.webp"
+    },
+    {
+     "name": "Haas Widener",
+     "line": "One side a few milliseconds late (Delay, Amount, Tone), the lows under Mono Below untouched. Classic is the widest; Mono Safe cancels the delay when summed to mono. Width for mono layers.",
+     "image": "/assets/images/tesseract/inside/fx-haaswidener.webp"
+    },
+    {
+     "name": "Mid-Side",
+     "line": "The middle and the sides apart, each with its own level; Side Low Cut keeps the low end mono; Output hears the middle or sides alone, or encodes them so the effects after it work on each, and decodes back.",
+     "image": "/assets/images/tesseract/inside/fx-midside.webp"
+    },
+    {
+     "name": "Pan",
+     "line": "Places the sound left to right, after narrowing it with Width. Route a looping modulator to Pan for auto-panning.",
+     "image": "/assets/images/tesseract/inside/fx-pan.webp"
+    },
+    {
+     "name": "Utility",
+     "line": "Gain, Balance, each side's polarity, left and right swapped, Channels (stereo, mono, left or right alone), Mono Below and DC Block. Gain staging and checking in mono.",
+     "image": "/assets/images/tesseract/inside/fx-utility.webp"
+    },
+    {
+     "name": "Width",
+     "line": "Narrows or widens the stereo image, keeping the low end mono below Mono Below; Haas delays one side for extra width. Use it last, at Mix 100 %.",
+     "image": "/assets/images/tesseract/inside/fx-width.webp"
+    }
+   ]
+  },
+  {
+   "kicker": "Effects",
+   "title": "Rhythm, glitch and code",
+   "count": 9,
+   "unit": "effects",
+   "text": "On every layer, two auxes and the master: Rhythm and Glitch, Tal.",
+   "items": [
+    {
+     "name": "Chaos",
+     "line": "Glitch dice: on each step of the song's grid (Step), with probability Density, one of the actions switched on (Stutter, Reverse, Halftime, Pitch, Filter, Tape Stop). Seed repeats the same chaos, Repeat makes every bar alike, Variety widens the choices, HOLD fires every step. Keep Density at 15–35 % to keep the groove.",
+     "image": "/assets/images/tesseract/inside/fx-chaos.webp"
+    },
+    {
+     "name": "CyberPump",
+     "line": "The suite's tempo-synced pump, whole: drawn shapes in time with the song, retriggered or keyed by the sound's level; every knob that moves follows one of them in its own lane, with four effect slots of its own, a lookahead compressor, its presets and its own Mix. Sidechain-style pumping and effects that breathe with the beat.",
+     "image": "/assets/images/tesseract/inside/fx-cyberpump.webp"
+    },
+    {
+     "name": "Gate",
+     "line": "Chops the sound in time: Rate the steps' note length, Length how much of each step stays open, Depth how far it closes, Smooth the edges. Pads into rhythmic pulses.",
+     "image": "/assets/images/tesseract/inside/fx-gate.webp"
+    },
+    {
+     "name": "Halftime",
+     "line": "Plays the sound from the start of every span (Restart: a beat to two bars) at half or a quarter speed, then catches up. Tape drops the pitch an octave; Stretch keeps the pitch and the attacks. Keep Mix at 100 %.",
+     "image": "/assets/images/tesseract/inside/fx-halftime.webp"
+    },
+    {
+     "name": "Looper",
+     "line": "Live looping: Record starts and closes a loop (Bar Sync waits for the next bar; Length can close it after 1–8 bars), Record again overdubs (Feedback fades older layers), Stop, Undo, Clear; Speed Half or Double, Reverse. The loop (up to 32 s) is kept with the session. Its buttons are meant to be pressed or driven from a controller.",
+     "image": "/assets/images/tesseract/inside/fx-looper.webp"
+    },
+    {
+     "name": "Riser",
+     "line": "A whole build-up on one knob: as Build rises, a high-pass sweeps up, the pitch climbs, a reverb opens, a gate chops faster, the image narrows and a hiss rises; each part's knob sets how far. Ramp raises Build by itself over 1–16 bars (Curve). At Build 0 it changes nothing.",
+     "image": "/assets/images/tesseract/inside/fx-riser.webp"
+    },
+    {
+     "name": "Stutter",
+     "line": "A beat repeater: a slice of Length repeated in time while a roll is on. Pattern rolls by itself (the last beat or bar of a cycle, the offbeats, a Build Up), HOLD rolls while held; Fade, Pitch (a falling roll at −12), Gate and Reverse. Keep Mix at 100 %.",
+     "image": "/assets/images/tesseract/inside/fx-stutter.webp"
+    },
+    {
+     "name": "Tape Stop",
+     "line": "A tape slowing down: lowering Speed makes the pitch fall and the sound drag, then it catches up. Meant to be moved: route a macro or controller to Speed. At Speed 100 % it does nothing.",
+     "image": "/assets/images/tesseract/inside/fx-tapestop.webp"
+    },
+    {
+     "name": "Tal",
+     "line": "An effect you write as code, in Tal, the suite's own audio language.",
+     "image": "/assets/images/tesseract/inside/fx-tal.webp"
+    }
+   ]
+  },
+  {
+   "kicker": "Modulation",
+   "title": "Sixteen modulators, any type",
+   "count": 10,
+   "unit": "types",
+   "text": "Sixteen slots, each any of these types, per voice or global, routed by a matrix that reaches every control.",
+   "items": [
+    {
+     "name": "LFO",
+     "line": "A repeating wave, free in Hz or in time with the song, from sine to random drift.",
+     "image": "/assets/images/tesseract/inside/mod-lfo.webp"
+    },
+    {
+     "name": "ADSR",
+     "line": "The classic attack, decay, sustain and release, with three curves.",
+     "image": "/assets/images/tesseract/inside/mod-adsr.webp"
+    },
+    {
+     "name": "Drawn Envelope",
+     "line": "A shape you draw, played once, looped while held or in time with the song.",
+     "image": "/assets/images/tesseract/inside/mod-drawn-envelope.webp"
+    },
+    {
+     "name": "Pattern",
+     "line": "Ready-made movements (wobble, gate, euclid, pump, growl…) with three controls and a seed.",
+     "image": "/assets/images/tesseract/inside/mod-pattern.webp"
+    },
+    {
+     "name": "Steps",
+     "line": "A step sequence of values, up to 16, gliding or stepping.",
+     "image": "/assets/images/tesseract/inside/mod-steps.webp"
+    },
+    {
+     "name": "Random",
+     "line": "A new random value at a rate, held or smoothed.",
+     "image": "/assets/images/tesseract/inside/mod-random.webp"
+    },
+    {
+     "name": "Chaos",
+     "line": "A chaotic system, smooth and wandering or jumping.",
+     "image": "/assets/images/tesseract/inside/mod-chaos.webp"
+    },
+    {
+     "name": "Follower",
+     "line": "An envelope follower (global only); Tesseract feeds it no input yet.",
+     "image": "/assets/images/tesseract/inside/mod-follower.webp"
+    },
+    {
+     "name": "Tal Modulator",
+     "line": "A modulator written in Tal: any curve or logic as code.",
+     "image": "/assets/images/tesseract/inside/mod-tal-modulator.webp"
+    },
+    {
+     "name": "Macro Curve",
+     "line": "A macro or controller reshaped by a drawn curve.",
+     "image": "/assets/images/tesseract/inside/mod-macro-curve.webp"
+    }
+   ]
+  },
+  {
+   "kicker": "PLAY",
+   "title": "Note players",
+   "count": 16,
+   "unit": "players",
+   "text": "In front of the sound, a shared chain and one for each layer: arpeggios, chords, strums, echoes, bass lines, a tracker and an Ensemble.",
+   "items": [
+    {
+     "name": "Arpeggiator",
+     "line": "The held keys played as a pattern of steps.",
+     "image": "/assets/images/tesseract/inside/play-arpeggiator.webp"
+    },
+    {
+     "name": "Harmonia",
+     "line": "Harmonies for every note: intervals, in key, or a chord.",
+     "image": "/assets/images/tesseract/inside/play-harmonia.webp"
+    },
+    {
+     "name": "Chord",
+     "line": "A chord on every note, by name.",
+     "image": "/assets/images/tesseract/inside/play-chord.webp"
+    },
+    {
+     "name": "Scale",
+     "line": "Notes kept to a key and scale.",
+     "image": "/assets/images/tesseract/inside/play-scale.webp"
+    },
+    {
+     "name": "Note Echo",
+     "line": "Each note repeated in time, softer, climbing.",
+     "image": "/assets/images/tesseract/inside/play-note-echo.webp"
+    },
+    {
+     "name": "Strum",
+     "line": "A chord's notes spread out like a strummed guitar.",
+     "image": "/assets/images/tesseract/inside/play-strum.webp"
+    },
+    {
+     "name": "Repeat",
+     "line": "Held notes repeated: ratchets and rolls.",
+     "image": "/assets/images/tesseract/inside/play-repeat.webp"
+    },
+    {
+     "name": "Humanize",
+     "line": "A little looseness in timing and velocity.",
+     "image": "/assets/images/tesseract/inside/play-humanize.webp"
+    },
+    {
+     "name": "Velocity",
+     "line": "Velocities reshaped: curve, range, fixed, random.",
+     "image": "/assets/images/tesseract/inside/play-velocity.webp"
+    },
+    {
+     "name": "Transpose",
+     "line": "Notes moved; an octave above or below added.",
+     "image": "/assets/images/tesseract/inside/play-transpose.webp"
+    },
+    {
+     "name": "Random Gate",
+     "line": "Each note plays by chance.",
+     "image": "/assets/images/tesseract/inside/play-random-gate.webp"
+    },
+    {
+     "name": "Note Length",
+     "line": "Notes of a set length, from the key or its release.",
+     "image": "/assets/images/tesseract/inside/play-note-length.webp"
+    },
+    {
+     "name": "Bass Line",
+     "line": "A bass-line machine's sequencer: notes, accents, slides.",
+     "image": "/assets/images/tesseract/inside/play-bass-line.webp"
+    },
+    {
+     "name": "Tracker",
+     "line": "A tracker's patterns: rows of notes and effect columns.",
+     "image": "/assets/images/tesseract/inside/play-tracker.webp"
+    },
+    {
+     "name": "Tal Player",
+     "line": "A player written in Tal: algorithmic patterns, sequences, generators.",
+     "image": "/assets/images/tesseract/inside/play-tal-player.webp"
+    },
+    {
+     "name": "Ensemble",
+     "line": "Chords played as an arrangement of parts, each on its own layers. SHARED chain only.",
+     "image": "/assets/images/tesseract/inside/play-ensemble.webp"
+    }
+   ]
+  },
+  {
+   "kicker": "And more",
+   "title": "Multis, browser, morph and mixer",
+   "count": 1800,
+   "unit": "presets",
+   "count_plus": true,
+   "text": "Over 1,800 factory presets to start from, eight patches at once in a Multi, MPE.",
+   "big": true,
+   "items": [
+    {
+     "name": "Multis",
+     "line": "Up to eight patches at once, each on its own channel and key range.",
+     "image": "/assets/images/tesseract/inside/multi.webp"
+    },
+    {
+     "name": "The browser",
+     "line": "Presets, starting points, samples, effects and players, searchable by sound.",
+     "image": "/assets/images/tesseract/inside/browser.webp"
+    },
+    {
+     "name": "Morph and macros",
+     "line": "A morph pad across the four layers and eight macros.",
+     "image": "/assets/images/tesseract/inside/mod.webp"
+    },
+    {
+     "name": "The mixer",
+     "line": "Strips for the four layers, two auxes and the master.",
+     "image": "/assets/images/tesseract/inside/mix.webp"
+    }
+   ]
+  }
+ ]
+}

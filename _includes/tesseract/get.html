@@ -1,0 +1,31 @@
+{%- comment -%}
+  Get Tesseract: the buy button and the trial, the launch offer while Moonbase has one (shown by the
+  storefront script, live), and what it runs on. include.plugin: Tesseract's product.
+{%- endcomment -%}
+{%- assign t = include.plugin -%}
+{%- include shop-lookup.html plugin=t -%}
+<section class="section tx-get" id="get">
+  <div class="container tx-get__inner">
+    <div>
+      <p class="kicker">{% include status.html plugin=t %}</p>
+      <h2 class="display">Get {{ t.title }}</h2>
+      {%- if on_sale and shop_free == false %}
+      <p class="tx-get__offer" hidden data-moonbase-if="product.{{ shop_id }}.has_discount">Launch offer: <s data-moonbase-render="product.{{ shop_id }}.original_price">{{ shop_item.original_price_text }}</s> <strong data-moonbase-render="product.{{ shop_id }}.price">{{ shop_item.price_text }}</strong></p>
+      {%- endif %}
+      <p class="lead">Fifty-two engines, four on every note, 100 effects and over 1,800 presets. Try every one of them free for {{ site.shop.trial_days }} days.</p>
+      <div class="buy-row">
+        {% include buy.html plugin=t variant="large" %}
+        {%- include trial.html plugin=t %}
+      </div>
+      {%- include bundle-note.html plugin=t %}
+    </div>
+    <dl class="spec-list tx-get__specs">
+      {%- for spec in t.specs %}
+      {%- if spec.name == "Formats" or spec.name == "macOS" or spec.name == "Status" %}
+      <div><dt>{{ spec.name }}</dt><dd>{{ spec.value }}</dd></div>
+      {%- endif %}
+      {%- endfor %}
+      <div><dt>Manual</dt><dd><a href="{{ t.manual | relative_url }}">Read the {{ t.title }} manual</a></dd></div>
+    </dl>
+  </div>
+</section>

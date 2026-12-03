@@ -1,12 +1,33 @@
 ---
 title: Tesseract
 order: 0
+showcase: true  # shown with the includes in _includes/tesseract/ (hero video, films, what's inside, clips)
 category: instrument  # instrument, effect or tool: which group the shop lists it in
 kind: Synth
 search_kind: multi-engine synth plugin  # what the page's title in search results calls it: "<title>: <search_kind> (VST3, AU)"
 status_label: Out now
-hero_headline: Four engines in every note
-hero_text: Tesseract plays four layers on every note, each with an engine of its own (a wavetable, a sampler, a modelled piano, a choir, a classic analogue circuit, a sound chip, code you write), blended, modulated and played together as one instrument.
+hero_headline: The most versatile synth ever made.
+hero_tagline: Every sound. Every era. Every engine.
+hero_text: "52 engines, from wavetables, FM and a sampler to physical models of piano, strings, brass, woodwinds and choir, classic analogue circuits and sound chips. Four of them on every note."
+hero_facts:
+  - { n: "52", what: engines }
+  - { n: "4", what: layers on every note }
+  - { n: "100", what: effects }
+  - { n: "16", what: note players }
+  - { n: "1,800+", what: presets }
+  - { n: "8", what: patches in a Multi }
+  - { n: "MPE", what: "" }
+# The hero's window, a different engine every few seconds: full-window renders by the plugin repo's
+# TesseractShots (factory presets, the EDIT page where it shows the instrument), WebP 1400 px wide
+hero_shots:
+  - { file: /assets/images/tesseract/engines/piano.webp, group: Physical, engine: Piano }
+  - { file: /assets/images/tesseract/engines/wavetable.webp, group: Synthesis, engine: Wavetable }
+  - { file: /assets/images/tesseract/engines/brass.webp, group: Physical, engine: Brass }
+  - { file: /assets/images/tesseract/engines/dco.webp, group: Analog, engine: DCO Poly }
+  - { file: /assets/images/tesseract/engines/fm.webp, group: Synthesis, engine: FM }
+  - { file: /assets/images/tesseract/engines/choir.webp, group: Physical, engine: Choir }
+  - { file: /assets/images/tesseract/engines/granular.webp, group: Samples, engine: Granular }
+  - { file: /assets/images/tesseract/engines/chip.webp, group: Chip, engine: SID 6581 }
 tagline: A synthesizer of four layers, each playing an engine of its own.
 description: Tesseract is a synthesizer of four layers, each playing one of 52 engines, from wavetables, FM and a sampler to modelled pianos, strings, choirs, classic analogue circuits and sound chips. Sixteen modulators and a matrix that reaches every control, note players, a mixer with about a hundred effects, and Multis of up to eight patches. AU, VST3 and standalone.
 image: /assets/images/tesseract/tesseract.jpg
@@ -26,32 +47,73 @@ stats:
   - Matrix of 32 routes
   - 8 macros and a morph pad
   - 16 note players
-  - About 100 effects
+  - 100 effects
   - Multis of up to 8 patches
   - Over 1,800 factory presets
   - MPE
 
 features:
   - title: Four layers, any engine on each
+    clip: layers
+    kicker: Layers
     text: Every note plays four layers, A to D, and each has an engine of its own, its own two filters, amp and filter envelopes, a low-pass gate, a key and velocity range and three insert effects. Blend them, split them across the keys, or let one layer modulate another or run into it in series.
   - title: Synthesis
+    clip: synthesis
+    kicker: 12 engines
     text: Wavetable, Virtual Analog, Supersaw, FM with its own page of operators, Additive with drawn and resynthesised spectra, Phase Dist, Formant, Noise, Chaos, Spectral, Speech and a Drum Machine.
   - title: Samples
+    clip: samples
+    kicker: 2 engines
     text: A sampler with a full sample map (groups, velocity layers, round robins, slices and loops) and a granular engine that plays the map, a wavetable or what comes in at the sidechain. Any layer can be resampled into a new sample, and outside instruments sampled automatically.
   - title: Physical models
+    clip: physical
+    kicker: 17 engines
     text: Piano, Tine Piano, Electric Keys, Organ, Strings, Woodwinds, Brass, Choir, Plucked, Harp & Dulcimer, Free Reeds, Mallets, Percussion, Objects and more, each played from its own EDIT page with a drawing of the instrument and the controls that shape it.
   - title: Analog models
+    clip: analog
+    kicker: 19 engines
     text: Classic monophonic and polyphonic synthesizers, each with its own circuit and filter, a modular with patch cables, a string machine, a tape-replay keyboard, a theremin and an ondes Martenot.
   - title: Sound chips and code
+    clip: chips
+    kicker: 9 chips and Tal
     text: The Chip engine plays the SID, the NES 2A03, the Game Boy, the AY-3-8910 and YM2149, the POKEY, Paula and the YM2612, with tracker macros. Tal lets you write a layer's sound in code, with knobs of its own.
   - title: Modulation everywhere
+    clip: modulation
+    kicker: MOD
     text: Sixteen modulator slots of any type (envelopes, LFOs, drawn shapes, steps, patterns, followers, chaos and more), per voice or global, a matrix that reaches every knob, every EDIT value and every effect parameter, a morph pad across the four layers and eight macros.
   - title: Players in front of the sound
+    clip: players
+    kicker: PLAY
     text: The PLAY page puts note players before the layers, a shared chain and one for each layer, arpeggiator, chords, harmonies, strum, echoes, a bass-line sequencer, a tracker, an Ensemble that turns chords into an arrangement, and players written in Tal.
   - title: A mixer with effects
+    clip: effects
+    kicker: MIX
     text: Each layer, two auxes and the master have rows of inserts with about a hundred of the suite's effects, from compressors, amps and tape to delays and reverbs, Event Horizon among them, with sends to the auxes and faders.
   - title: Multis, browser and the AI
+    clip: browser
+    kicker: MULTI and the browser
     text: Play up to eight patches at once as a Multi, each on its own MIDI channel and key range. The browser holds presets, starting points, samples, effects and players, searchable by sound. With your own key, the AI designs and changes a sound from a description and listens to the result.
+
+# The homepage's "in use" cards (clips in assets/video/tesseract/, cut from the UI reels)
+home_features:
+  - title: Four engines on every note
+    text: A grand piano, a chip lead, a choir, a growl bass. Every note plays four layers, each with an engine of its own.
+    clip: layers
+  - title: Instruments drawn as they play
+    text: Brass, strings, woodwinds, a choir, harps and mallets, modelled and shown live on their EDIT pages.
+    clip: physical
+  - title: Classic circuits
+    text: Nineteen analogue models, each with its own circuit and filter, from a four-pole bass to a string machine.
+    clip: analog
+  - title: Modulation that reaches everything
+    text: Sixteen modulators of any type, a 32-route matrix, a morph pad and eight macros.
+    clip: modulation
+  - title: A band in one Tesseract
+    text: A Multi plays up to eight patches at once, each on its own channel, key range and mixer strip.
+    clip: multi
+  - title: 100 effects on every layer
+    text: Compressors, amps and cabinets, tape, delays and reverbs, on each layer, two auxes and the master.
+    clip: effects
 
 # Videos: films on YouTube, every sound made with the plugin; shown as privacy-enhanced embeds (youtube-nocookie.com).
 videos:

@@ -1,0 +1,44 @@
+{%- comment -%}
+  The films as one big player with the others beside it. Nothing comes from YouTube until the visitor
+  clicks play: each film shows a still of our own (assets/images/tesseract/films/<id>.webp), and the click
+  loads the privacy-enhanced embed (youtube-nocookie.com) with autoplay. Without JavaScript, the play
+  button is a plain link to the film on YouTube. include.plugin: the product with its videos:.
+{%- endcomment -%}
+{%- assign films = include.plugin.videos -%}
+{%- assign first = films | first -%}
+<section class="section tx-films" id="films">
+  <div class="container">
+    <div class="tx-films__head">
+      <div>
+        <p class="kicker">Watch</p>
+        <h2 class="display">Eight films. <span class="fire-text">Every sound is Tesseract.</span></h2>
+      </div>
+      <p class="lead">Cinematic scores, cyberpunk, space opera, an enchanted forest, Christmas, a spy theme and dark analogue: every note in every film played by Tesseract.</p>
+    </div>
+    <div class="tx-films__player" data-tx-films>
+      <figure class="tx-film">
+        <div class="tx-film__frame" data-tx-frame>
+          <img class="tx-film__still" src="{{ '/assets/images/tesseract/films/' | append: first.youtube | append: '.webp' | relative_url }}" alt="" data-tx-still>
+          <a class="tx-film__play" href="https://www.youtube.com/watch?v={{ first.youtube }}" data-tx-play data-id="{{ first.youtube }}" data-title="{{ first.title | escape }}">
+            <span class="tx-film__button" aria-hidden="true"></span>
+            <span class="visually-hidden" data-tx-play-label>Play: {{ first.title }}</span>
+          </a>
+        </div>
+        <figcaption data-tx-caption>{{ first.title }}</figcaption>
+      </figure>
+      <ol class="tx-films__list">
+        {%- for film in films %}
+        {%- assign name = film.title | split: ":" | first %}
+        {%- assign what = film.title | split: ": " | last %}
+        <li>
+          <button type="button" class="tx-films__pick" data-tx-pick data-id="{{ film.youtube }}" data-title="{{ film.title | escape }}"{% if forloop.first %} aria-current="true"{% endif %}>
+            <img src="{{ '/assets/images/tesseract/films/' | append: film.youtube | append: '-thumb.webp' | relative_url }}" alt="" loading="lazy" width="400" height="225">
+            <span><strong>{{ name }}</strong><small>{{ what }}</small></span>
+          </button>
+        </li>
+        {%- endfor %}
+      </ol>
+    </div>
+    <p class="note">Films play from YouTube once you press play. <a href="https://www.youtube.com/@roboticaudioplugins">More on our channel</a>.</p>
+  </div>
+</section>

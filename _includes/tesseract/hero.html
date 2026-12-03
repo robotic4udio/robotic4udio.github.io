@@ -1,0 +1,61 @@
+{%- comment -%}
+  Tesseract's hero, on the homepage and its own page: a muted montage from the films behind the headline,
+  the window whole beside it. include.plugin: Tesseract's product. include.home: true on the homepage (the
+  headline is the page's h1 there; on the product page the h1 is the name). The video plays only without
+  "reduced motion" and only while in view (assets/js/tesseract.js); its poster stands in otherwise.
+{%- endcomment -%}
+{%- assign t = include.plugin -%}
+<section class="tx-hero" data-tx-hero>
+  <div class="tx-hero__media" aria-hidden="true">
+    <img class="tx-hero__poster" src="{{ '/assets/video/tesseract/hero.webp' | relative_url }}" alt="" fetchpriority="high">
+    <video class="tx-hero__video" muted loop playsinline preload="none" poster="{{ '/assets/video/tesseract/hero.webp' | relative_url }}" data-tx-autoplay data-tx-eager>
+      <source src="{{ '/assets/video/tesseract/hero.webm' | relative_url }}" type="video/webm">
+      <source src="{{ '/assets/video/tesseract/hero.mp4' | relative_url }}" type="video/mp4">
+    </video>
+  </div>
+  <div class="container tx-hero__inner">
+    <div class="tx-hero__text">
+      <p class="kicker">{% include status.html plugin=t %} · {{ t.kind }} · {{ t.operating_system | default: "macOS" }}</p>
+      {%- if include.home %}
+      <p class="tx-hero__name"><a href="{{ t.url | relative_url }}">{{ t.title }}</a></p>
+      <h1 class="tx-hero__title">{{ t.hero_headline }} <span class="fire">{{ t.hero_tagline }}</span></h1>
+      {%- else %}
+      <h1 class="tx-hero__name">{{ t.title }}</h1>
+      <p class="tx-hero__title" role="doc-subtitle">{{ t.hero_headline }} <span class="fire">{{ t.hero_tagline }}</span></p>
+      {%- endif %}
+      <p class="tx-hero__lead">{{ t.hero_text }}</p>
+      <ul class="tx-hero__facts">
+        {%- for fact in t.hero_facts %}
+        <li><strong>{{ fact.n }}</strong> {{ fact.what }}</li>
+        {%- endfor %}
+      </ul>
+      <div class="buy-row">
+        {% include buy.html plugin=t variant="large" %}
+        {%- include trial.html plugin=t %}
+      </div>
+      <p class="tx-hero__links">
+        <a class="tx-play-link" href="#films"><span class="tx-play-link__icon" aria-hidden="true"></span>Watch the films</a>
+        {%- if include.home %}
+        <a class="door__go" href="{{ t.url | relative_url }}">See everything it does</a>
+        {%- else %}
+        <a class="door__go" href="#inside">See what's inside</a>
+        {%- endif %}
+      </p>
+    </div>
+    {%- comment -%}
+      The window, a different engine every few seconds (t.hero_shots: full-window renders by the plugin repo's
+      TesseractShots). The first is the page's largest picture and loads at once; the others load after the page,
+      and only when they will be shown (assets/js/tesseract.js; never with reduced motion).
+    {%- endcomment -%}
+    <figure class="tx-hero__shot">
+      <a class="tx-shots" href="{% if include.home %}{{ t.url | relative_url }}{% else %}#inside{% endif %}" data-tx-shots>
+        {%- for shot in t.hero_shots %}
+        {%- capture shot_label %}{{ shot.group }} · {{ shot.engine }}{% endcapture %}
+        <img class="tx-shots__img{% if forloop.first %} is-on{% endif %}" {% if forloop.first %}src="{{ shot.file | relative_url }}" fetchpriority="high"{% else %}data-src="{{ shot.file | relative_url }}" aria-hidden="true"{% endif %} alt="{% if forloop.first %}Tesseract's window: layer A playing the {{ shot.engine }} engine{% endif %}" width="1400" height="1016" data-label="{{ shot_label }}">
+        {%- endfor %}
+      </a>
+      {%- assign first_shot = t.hero_shots | first %}
+      <figcaption class="tx-shots__label"><span class="tx-shots__dot" aria-hidden="true"></span><span data-tx-shot-label>{{ first_shot.group }} · {{ first_shot.engine }}</span></figcaption>
+    </figure>
+  </div>
+</section>
