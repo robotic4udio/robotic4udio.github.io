@@ -64,12 +64,19 @@ collections:
   projects:
     output: true
     permalink: /studio/:name/
+  # Learn: the lessons, each at /learn/<name>/ (order: their place in the list)
+  lessons:
+    output: true
+    permalink: /learn/:name/
+    sort_by: order
 
 defaults:
   - scope: { path: "", type: products }
     values: { layout: plugin }
   - scope: { path: "", type: projects }
     values: { layout: project }
+  - scope: { path: "", type: lessons }
+    values: { layout: lesson, learn: true }
   - scope: { path: "" }
     values: { layout: default }
 

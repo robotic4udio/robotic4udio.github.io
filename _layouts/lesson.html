@@ -1,0 +1,54 @@
+---
+layout: default
+---
+{%- comment -%}
+  A Learn lesson (_lessons/<name>.md). Front matter: title, order, levels (e.g. [Beginner] or
+  [Beginner, Intermediate]), description (the lead), tesseract (the "Try it in Tesseract" tip,
+  Markdown). Tools go in with the include learn-tool.html. The next lesson follows by order.
+{%- endcomment -%}
+{%- assign lessons = site.lessons | sort: "order" %}
+{%- for item in lessons %}{% if item.url == page.url %}{% assign idx = forloop.index0 %}{% endif %}{% endfor %}
+{%- assign prev_idx = idx | minus: 1 %}
+{%- assign next_idx = idx | plus: 1 %}
+{%- if idx > 0 %}{% assign prev = lessons[prev_idx] %}{% endif %}
+{%- assign next = lessons[next_idx] %}
+{%- assign words = content | strip_html | number_of_words %}
+{%- assign minutes = words | divided_by: 200 | plus: 1 %}
+
+<section class="lesson-head">
+  <div class="container">
+    <a class="back-link" href="{{ '/learn/' | relative_url }}">← Learn</a>
+    <p class="kicker">Lesson {{ page.order }}</p>
+    <h1 class="display">{{ page.title }}</h1>
+    <div class="lesson-meta">
+      {%- for level in page.levels %}<span class="level level--{{ level | downcase }}">{{ level }}</span>{% endfor %}
+      <span class="reading">{{ minutes }} min read, and more to play</span>
+    </div>
+    {%- if page.description %}<p class="lead">{{ page.description }}</p>{% endif %}
+  </div>
+</section>
+
+<article class="lesson-body">
+  {{ content }}
+
+  {%- if page.tesseract %}
+  <aside class="lesson-try">
+    <div class="lesson-try__mark" aria-hidden="true">T</div>
+    <div>
+      <h2>Try it in Tesseract</h2>
+      {{ page.tesseract | markdownify }}
+    </div>
+  </aside>
+  {%- endif %}
+</article>
+
+<nav class="lesson-next" aria-label="More lessons">
+  {%- if prev %}
+  <a href="{{ prev.url | relative_url }}"><span class="lesson-next__label">← Lesson {{ prev.order }}</span><span class="lesson-next__title">{{ prev.title }}</span></a>
+  {%- endif %}
+  {%- if next %}
+  <a class="lesson-next--next" href="{{ next.url | relative_url }}"><span class="lesson-next__label">Next: lesson {{ next.order }} →</span><span class="lesson-next__title">{{ next.title }}</span></a>
+  {%- else %}
+  <a class="lesson-next--next" href="{{ '/learn/tools/structure/' | relative_url }}"><span class="lesson-next__label">Now make one →</span><span class="lesson-next__title">Plan a song</span></a>
+  {%- endif %}
+</nav>

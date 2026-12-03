@@ -1,0 +1,17 @@
+{%- comment -%}
+  A Learn tool inside a lesson, set up with the lesson's example (its own copy: changing it changes
+  nothing else; "Open in the full tool" carries it over).
+    tool:   chords, melody or structure
+    recipe: the example as JSON (assets/learn/song.js, fromRecipe): key ("C", "Eb"), mode, prog
+            ("I V vi IV"), bars (one number or one per chord), inv, sev, tempo, voicing, lead,
+            mel ("start:length:note ..." in sixteenths, e.g. "0:4:E4"), melBars, progs (a list of
+            several progressions), form ("part:bars:energy:progression:melody ..."), hide (parts
+            of the tool to leave out: borrowed, secondary, next, presets, progs, voicing, export,
+            rhythm, motif)
+    title, text: the caption above it
+{%- endcomment -%}
+<figure class="lesson-tool">
+  <figcaption class="lesson-tool__caption"><p class="kicker">{{ include.title | default: "Play" }}</p><span>{{ include.text }}</span></figcaption>
+  <div class="lt" data-tool="{{ include.tool }}" data-recipe="{{ include.recipe | escape }}"></div>
+  <noscript><p class="note">The examples need JavaScript.</p></noscript>
+</figure>
