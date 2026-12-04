@@ -6,7 +6,7 @@ category: instrument  # instrument, effect or tool: which group the shop lists i
 kind: Synth
 search_kind: multi-engine synth plugin  # what the page's title in search results calls it: "<title>: <search_kind> (VST3, AU)"
 status_label: Out now
-hero_headline: The most versatile synth ever made.
+hero_headline: The synth that does it all.
 hero_tagline: Every sound. Every era. Every engine.
 hero_text: "52 engines, from wavetables, FM and a sampler to physical models of piano, strings, brass, woodwinds and choir, classic analogue circuits and sound chips. Four of them on every note."
 hero_facts:
