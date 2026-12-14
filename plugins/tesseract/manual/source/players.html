@@ -17,7 +17,9 @@
   <div class="card"><a class="pic" href="#bass-line"><img src="images/play-bass-line.jpg" alt="Bass Line" loading="lazy"></a><div class="name"><a href="#bass-line">Bass Line</a></div><p>A bass-line machine's sequencer: notes, accents, slides.</p></div>
   <div class="card"><a class="pic" href="#tracker"><img src="images/play-tracker.jpg" alt="Tracker" loading="lazy"></a><div class="name"><a href="#tracker">Tracker</a></div><p>A tracker's patterns: rows of notes and effect columns.</p></div>
   <div class="card"><a class="pic" href="#tal-player"><img src="images/play-tal-player.jpg" alt="Tal Player" loading="lazy"></a><div class="name"><a href="#tal-player">Tal Player</a></div><p>A player written in Tal: algorithmic patterns, sequences, generators.</p></div>
+  <div class="card"><a class="pic" href="#peal"><img src="images/play-peal.jpg" alt="Peal" loading="lazy"></a><div class="name"><a href="#peal">Peal</a></div><p>Church bells rung in sequence: rounds, plain hunt, plain bob, call changes.</p></div>
   <div class="card"><a class="pic" href="ensemble-player.html"><img src="images/play-ensemble.jpg" alt="Ensemble" loading="lazy"></a><div class="name"><a href="ensemble-player.html">Ensemble</a></div><p>Chords played as an arrangement of parts, each on its own layers. SHARED chain only.</p></div>
+  <div class="card"><a class="pic" href="break-player.html"><img src="images/play-break.jpg" alt="Break" loading="lazy"></a><div class="name"><a href="break-player.html">Break</a></div><p>A sliced drum loop played in time and remixed by a style's rules. In front of a Sampler slicing on Keys.</p></div>
 </div>
 <p>Every control can be dragged or typed (click it, type, press Return), and hovering over one shows what it does. Players that play later than the key (Note Echo, Strum, Repeat, Humanize, Note Length) never move a note earlier than played.</p>
 
@@ -182,6 +184,24 @@
 <dt>Thru</dt><dd>The keys pass on too, beside the notes the code sends.</dd>
 <dt>Knob 1–8</dt><dd>The code's first eight params, named and ranged by the code.</dd>
 </dl>
+<p>A line <code>keys C-1 B-1</code> gives the code only those keys: every other key passes the player by untouched, so a groove can sit on the keys below a kit while the kit's own keys stay yours to play (the factory kits do this: <a href="deep-zones.html#kits">Grooves below the kit</a>). The keys it takes are lit on the keyboard strip. A param named <code>seed</code> (<code>param seed = 0 [0, 100]</code>) is the code's own Fate: another number, another take of its dice.</p>
 <p>In the SHARED chain its notes can be addressed to layers: <code>out.note (gate, note, velocity, to: "B")</code>. See <a href="play-page.html#tal-players-and-layers">Tal Players and the Layers' Keys</a>. The patch's <a href="play-page.html#fate">Fate</a> sets its random draws.</p>
-<p>Factory codes: Default, Euclidean, Arpeggio, Scale Walk, Chord Pulse, Song Sequence. Your own are saved from its preset bar and listed in the browser under Tal Player. The language: <a href="tal-engine.html">Tal</a> and the <a href="tal-reference.html">Tal Reference</a>.</p>
+<p>Factory codes: Default, Euclidean, Arpeggio, Scale Walk, Chord Pulse, Balkan Ornaments, Song Sequence. <strong>Balkan Ornaments</strong> starts each key with a figure in the song's scale (Follow Host; D Phrygian Dominant without one) before the note lands: Mordent, Lower Mordent, Turn, Grace, Slide Up, Run Down, a Trill with the step above in 32nds once the note has waited, or Random; Length sets each ornament note's length, Amount how often a note is ornamented, Soft how much softer the figure is. On a mono layer (Trigger: Legato) the figures slur into the note, as a clarinet, trumpet or violin plays them. Your own are saved from its preset bar and listed in the browser under Tal Player. The language: <a href="tal-engine.html">Tal</a> and the <a href="tal-reference.html">Tal Reference</a>.</p>
 <div class="note"><p>Older patches with a Luau Script player load it as a Tal Player that is switched off, the old code kept as comments: rewrite it in Tal to play it again.</p></div>
+
+<h2 id="peal">Peal</h2>
+<p>Change ringing: bells rung a row at a time, every bell once a row, the order changing from row to row as a band of ringers changes it. Hold one key and it is the tenor (the lowest bell), with Bells bells up its Scale over it; or hold the bells you want, the highest the treble. It plays while a key is held. Made for the Mallets engine's <a href="mallets.html#mallets-bells">bells</a>, it rings any sound.</p>
+<dl class="params">
+  <dt>Method</dt><dd><strong>Rounds</strong> (the bells in order, highest first, over and over), <strong>Plain Hunt</strong> (every bell moves a place up or down each row, hunting from the front to the back and back), <strong>Plain Bob</strong> (plain hunt, with seconds made at each lead end, so the course runs through every bell's turn before it comes round) or <strong>Call Changes</strong> (one pair of neighbours swapped at each call, walking to Call To's row and back to rounds).</dd>
+  <dt>Call To</dt><dd>The row call changes walk to: Queens (1 3 5 2 4 6), Kings (5 3 1 2 4 6), Tittums (1 4 2 5 3 6) or Backrounds (6 5 4 3 2 1).</dd>
+  <dt>Bells</dt><dd>How many bells ring when one key is held. <span class="range">3–12, default 6</span></dd>
+  <dt>Scale</dt><dd>The bells' notes up from the tenor. <span class="range">default Major</span></dd>
+  <dt>Sync, Interval</dt><dd>The time between one bell and the next, as a note value or free in milliseconds. <span class="range">default 1/8</span></dd>
+  <dt>Rounds</dt><dd>Rows of rounds before the method starts, and again whenever it comes round. <span class="range">0–16, default 2</span></dd>
+  <dt>Rows a Call</dt><dd>Call changes: rows rung between calls. <span class="range">1–8, default 2</span></dd>
+  <dt>Open Lead</dt><dd>The pause before every handstroke row: English ringers leave a blow's gap there, which gives a peal its lilt. 0 rings without it. <span class="range">0–2 blows, default 1</span></dd>
+  <dt>Looseness</dt><dd>The ringers' own timing: each blow a little late (up to a third of a blow) and its strength varied. <span class="range">0–100 %, default 20 %</span></dd>
+  <dt>Backstroke</dt><dd>The backstroke rows louder or softer than the handstrokes. <span class="range">−50 to +50 %, default −10 %</span></dd>
+  <dt>Length</dt><dd>Each blow's note, in blows. A bell rings on after its note unless a damper stops it. <span class="range">0.5–16 blows, default 4</span></dd>
+</dl>
+

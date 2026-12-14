@@ -7,12 +7,13 @@
 <p>Besides the slots, each layer has an amp and a filter envelope of its own, fixed to it (<a href="envelopes.html">Envelopes and the Low-Pass Gate</a>); they are sources in the matrix too, named A Amp Env, A Filter Env and so on.</p>
 
 <h2 id="slots">Slots</h2>
-<p>The card's top row is a tab per slot, <strong>MOD 1</strong>, <strong>MOD 2</strong> and so on, each in its type's colour with a live trace of its output. Click a tab to edit that slot; click <strong>+</strong> after the last tab to show another, up to 16.</p>
+<p>The card's top row is a tab per slot, <strong>MOD 1</strong>, <strong>MOD 2</strong> and so on, each in its type's colour with a live trace of its output. Click a tab to edit that slot; click <strong>+</strong> after the last tab to show another, up to 16. An empty slot's tab reads <strong>EMPTY</strong>, dimmed; clicking it opens its menu.</p>
+<p><strong>Right-click a tab</strong> (or an empty slot's area below the tabs) for the slot's menu, at the mouse, as the layer cards have: <strong>MOD 3</strong> and its type at the top, the types in the same groups as the TYPE menu (the current one ticked; choosing one is the same as choosing it from TYPE), <strong>Per Voice</strong> and <strong>Global</strong> (ticked; greyed for a type that has only one), and <strong>Clear</strong>.</p>
 <p>A new patch has twelve slots: Mod 1 to Mod 4 are Drawn Envelopes, Mod 5 to Mod 8 LFOs (1, 2, 3 and 4 Hz), and Mod 9 to Mod 12 Tal Modulators without code. Under the tabs:</p>
 <dl class="params">
-  <dt>TYPE menu</dt><dd>What the slot is, in groups: Envelopes (ADSR, Drawn Envelope), Oscillators (LFO), Steps (Pattern, Steps), Random (Random, Chaos), Followers (Follower), Code (Tal Modulator), Curves (Macro Curve), and Empty. The key shows the type's name. Changing a slot's type keeps its routes, so a route from Mod 3 to a cutoff carries on with whatever Mod 3 now is; switch back and the slot's earlier settings for that type return.</dd>
+  <dt>TYPE menu</dt><dd>What the slot is, in groups: Envelopes (ADSR, Drawn Envelope), Oscillators (LFO, Vibrato), Steps (Pattern, Steps), Random (Random, Chaos), Followers (Follower), Code (Tal Modulator), Curves (Macro Curve), History (History), and Empty. The key shows the type's name. Changing a slot's type keeps its routes, so a route from Mod 3 to a cutoff carries on with whatever Mod 3 now is; switch back and the slot's earlier settings for that type return.</dd>
   <dt>PER VOICE / GLOBAL</dt><dd>PER VOICE: each note runs its own copy, started with the note (an envelope per note, an LFO whose phase starts at each note). GLOBAL: one copy for the whole patch, running free. Click to switch. Not every type offers both.</dd>
-  <dt>CLEAR</dt><dd>Empties the slot. Its routes stay, giving nothing, until it gets a type again.</dd>
+  <dt>CLEAR</dt><dd>Empties the slot and takes its routes away: every route from it, every route to one of its own knobs (Mod 3's Rate), and the slot dropped from any route that went through it (the route itself stays). Its settings for every type it has had, its Tal code, drawing and steps are gone too. One step: Cmd+Z (Ctrl+Z) brings the slot and its routes back. The TYPE menu's Empty and the slot menu's Clear do the same.</dd>
 </dl>
 <p>Below them is the slot's editor, and at the foot a line of its <strong>ROUTES</strong>: each destination it moves and by how much. An unrouted slot reads <em>ROUTES: none (right-click any knob and pick Mod 3)</em>.</p>
 <p>Slot settings are saved with the preset. They are not host parameters: to automate one, route a macro to it (every continuous field of a slot is a matrix destination, e.g. Mod 5's Rate) and automate the macro.</p>
@@ -33,7 +34,9 @@
   <div class="card"><a class="pic" href="#chaos"><img src="images/mod-chaos.jpg" alt="Mod 1 as Chaos on the MOD page" loading="lazy"></a><div class="name"><a href="#chaos">Chaos</a></div><p>A chaotic system, smooth and wandering or jumping.</p></div>
   <div class="card"><a class="pic" href="#follower"><img src="images/mod-follower.jpg" alt="Mod 1 as Follower on the MOD page" loading="lazy"></a><div class="name"><a href="#follower">Follower</a></div><p>An envelope follower (global only); Tesseract feeds it no input yet.</p></div>
   <div class="card"><a class="pic" href="#tal-modulator"><img src="images/mod-tal-modulator.jpg" alt="Mod 1 as Tal Modulator on the MOD page" loading="lazy"></a><div class="name"><a href="#tal-modulator">Tal Modulator</a></div><p>A modulator written in Tal: any curve or logic as code.</p></div>
+  <div class="card"><a class="pic" href="#vibrato"><img src="images/mod-vibrato.jpg" alt="Mod 13 as Vibrato on the MOD page" loading="lazy"></a><div class="name"><a href="#vibrato">Vibrato</a></div><p>A singer's vibrato: still at first, growing in, drifting a little. Routes itself to Pitch.</p></div>
   <div class="card"><a class="pic" href="#macro-curve"><img src="images/mod-macro-curve.jpg" alt="Mod 1 as Macro Curve on the MOD page" loading="lazy"></a><div class="name"><a href="#macro-curve">Macro Curve</a></div><p>A macro or controller reshaped by a drawn curve.</p></div>
+  <div class="card"><a class="pic" href="#history"><img src="images/mod-history.jpg" alt="Mod 1 as History on the MOD page" loading="lazy"></a><div class="name"><a href="#history">History</a></div><p>What you just played as a source: how hard and fast, the leap, the phrase, the register. The sound answers your playing.</p></div>
 </div>
 
 <h3 id="lfo">LFO</h3>
@@ -133,13 +136,67 @@ out.mod (1, level * lfo ("Sine", rate))</code></pre>
   <dt>Smooth</dt><dd>Glides the output. <span class="range">0–100 %</span></dd>
 </dl>
 
+<h3 id="vibrato">Vibrato</h3>
+<p>The vibrato of the Choir's singers as a modulator for any sound. Each note starts straight; after the <strong>Delay</strong> the vibrato grows in over the <strong>Fade</strong>, and its speed and depth wander a little as a player's do. It runs per voice, so every note of a chord blooms on its own; set it to GLOBAL for one shared movement (a tape's wow).</p>
+<p>When you choose Vibrato as a slot's type, the slot routes itself to the Pitch of every layer that is on, at the amount that makes <strong>Depth</strong> exact in cents: a Depth of 25 ct swings the note 25 cents either way. You can route it anywhere else too, like any slot (its value is the wave scaled by Depth, 100 cents being full scale).</p>
+<figure><img src="images/mod-vibrato.jpg" alt="The MOD page with Mod 13 selected, a Vibrato: its curve flat through the delay, growing over the shaded fade, then full; Rate, Delay, Fade, Depth, Drift and the shape menu"><figcaption>A Vibrato slot: the curve flat through the Delay, growing over the shaded Fade, its drift visible; the dot shows the newest note's place.</figcaption></figure>
+<dl class="params">
+  <dt>Rate</dt><dd>How fast it swings while Sync is Free; singers sit around 5 to 7 Hz. <span class="range">0.5–12 Hz, default 5.5 Hz</span></dd>
+  <dt>Sync</dt><dd>Free, or locked to the tempo (Note, Straight, Dotted, Triplet), as on the LFO.</dd>
+  <dt>Delay</dt><dd>How long each note stays straight before the vibrato starts. <span class="range">0–2 s, default 0.3 s</span></dd>
+  <dt>Fade</dt><dd>How long it takes to grow to its depth. <span class="range">0–3 s, default 0.8 s</span></dd>
+  <dt>Depth</dt><dd>How far the pitch swings either way. <span class="range">0–100 cents, default 25</span></dd>
+  <dt>Drift</dt><dd>How much the rate and depth wander, and how much each note's rate is its own. 0 is a machine's vibrato. <span class="range">0–100 %, default 30 %</span></dd>
+  <dt>Shape</dt><dd>Sine, or Singer: up a little quicker than down, its top a little sharper.</dd>
+  <dt>Velocity, Pressure, Mod Wheel</dt><dd>Cents of depth added by playing harder, by pressing into the key (aftertouch, per note with MPE) and by the mod wheel. With Depth at 0 and Mod Wheel at 60, the wheel brings the vibrato in. <span class="range">0–100 cents each</span></dd>
+</dl>
+<p>Rate, Delay, Fade, Depth and Drift are targets of their own (Mod 13 Depth and so on): a macro on Depth, or aftertouch on Rate for a vibrato that quickens as you press.</p>
+
+<h3 id="history">History</h3>
+<p>A source that follows what you have just played rather than the note itself, so any engine starts to respond to the playing: a run of fast notes heats up, a leap up is attacked harder, the first note of a phrase sounds fresh, a register you hammer gets brighter and rougher, then cools. Tesseract remembers the last 64 notes of each layer.</p>
+<p>Per voice (the default), each note takes the value at the moment it starts: with <strong>Per Note</strong> on Held it keeps it, on Following it goes on following the playing while it sounds. GLOBAL follows the newest note, live, and moves every note at once.</p>
+<figure><img src="images/mod-history.jpg" alt="The MOD page with Mod 1 selected, a History measuring Energy: the notes just played as dots by pitch, larger when played harder, the measure's trace rising over them; Measure, Per Note, Window, Attack, Release, Curve, Max Rate, Phrase Gap and Width"><figcaption>A History slot measuring Energy: the notes of the last eight seconds as dots (higher notes higher, harder ones larger, held ones lit) and what the slot makes of them as the line.</figcaption></figure>
+<dl class="params">
+  <dt>Measure</dt><dd>What it follows:
+    <ul>
+      <li><strong>Energy</strong>: how hard and how fast you play, over the Window. Rises with fast, hard playing, falls as you rest.</li>
+      <li><strong>Density</strong>: notes a second over the Window, full at Max Rate.</li>
+      <li><strong>Last Interval</strong>: the interval from the note before to this one, up positive, down negative; an octave is full. A chord's notes count as one, and a note after a rest longer than the Window has none.</li>
+      <li><strong>Leap Size</strong>: the same, either way.</li>
+      <li><strong>Phrase Position</strong>: how far into the phrase you are, from 0 at its first note, full a Window later. A rest longer than Phrase Gap starts a new phrase.</li>
+      <li><strong>Phrase Start</strong>: 1 on the first note (or chord) of a phrase, 0 on the others; while Following, it fades over a quarter of the Window.</li>
+      <li><strong>Register Heat</strong>: how much the keys around this note (Width semitones either way) were played lately; this note itself doesn't count.</li>
+      <li><strong>Repetition</strong>: how often this very key was struck lately.</li>
+      <li><strong>Held Tension</strong>: how dissonant the notes still held are against this one: a minor second is full, a fifth hardly anything.</li>
+      <li><strong>Velocity Trend</strong>: whether you are playing louder (positive) or softer (negative).</li>
+    </ul></dd>
+  <dt>Per Note</dt><dd>Per voice only: Held keeps the value the note started with; Following follows the playing while the note sounds.</dd>
+  <dt>Window</dt><dd>How far back it looks; the sums fade over it. <span class="range">0.25–30 s, default 4 s</span></dd>
+  <dt>Attack</dt><dd>How fast it follows a rise. <span class="range">0–5 s, default 20 ms</span></dd>
+  <dt>Release</dt><dd>How fast it falls back. A slow Release lets a hot register cool slowly. <span class="range">0–30 s, default 1 s</span></dd>
+  <dt>Curve</dt><dd>Up: a little playing goes far; down: only a lot moves it. <span class="range">-100 to +100 %</span></dd>
+  <dt>Max Rate</dt><dd>Notes a second that read as full (Energy, Density, Register Heat). <span class="range">1–20 a second, default 8</span></dd>
+  <dt>Phrase Gap</dt><dd>A rest longer than this starts a new phrase. <span class="range">0.05–4 s, default 0.6 s</span></dd>
+  <dt>Width</dt><dd>Semitones either side counted as the note's register (Register Heat). <span class="range">0–12, default 3</span></dd>
+</dl>
+<p><strong>ALIVE</strong>, beside the type, sets the slot up and makes its routes on every layer that is on, in one step (Cmd+Z takes it back):</p>
+<ul>
+  <li><strong>Excitement</strong>: Energy (global) into Drive and Cutoff, and into the Rate of any Vibrato slot.</li>
+  <li><strong>Singer's Approach</strong>: Last Interval into the Filter Env (a leap up attacked brighter, a step down softer) and, through a short envelope it adds in the next empty slot, a small scoop of pitch into the note (a semitone for an octave).</li>
+  <li><strong>Fresh Phrase</strong>: Phrase Start into the Filter Env and Cutoff: each phrase's first note brighter.</li>
+  <li><strong>Hot Register</strong>: Register Heat (Following, a slow Release) into Cutoff and Drive: a register you hammer gets brighter and rougher, then cools.</li>
+</ul>
+<p>Where a layer's Filter 1 is off, ALIVE brightens it another way: a classic synth through its own filter (Position), a modelled instrument through its Shape (a piano's hammer hardness, a bow's pressure).</p>
+<p>Window and Release are targets of their own (Mod 13 Window, Mod 13 Release).</p>
+
 <h2 id="targets">A Slot's Own Targets</h2>
-<p>The fields a slot's type has in common are matrix destinations named after the slot: Mod 3 Rate, Mod 3 Attack, Mod 3 Decay, Mod 3 Sustain, Mod 3 Release, Mod 3 A, B and C, Mod 3 Glide, Mod 3 Smooth, Mod 3 Chaos, Mod 3 Gain, and Mod 3 Knob 1 to Knob 8. A route to a field the slot's type doesn't have sleeps until the type has one.</p>
+<p>The fields a slot's type has in common are matrix destinations named after the slot: Mod 3 Rate, Mod 3 Attack, Mod 3 Decay, Mod 3 Sustain, Mod 3 Release, Mod 3 A, B and C, Mod 3 Glide, Mod 3 Smooth, Mod 3 Chaos, Mod 3 Gain, Mod 3 Knob 1 to Knob 8, the Vibrato's Mod 3 Delay, Fade, Depth and Drift, and the History's Mod 3 Window. A route to a field the slot's type doesn't have sleeps until the type has one.</p>
 <p>Examples: the mod wheel on an LFO's Rate (vibrato that speeds up), Velocity on an ADSR's Decay (harder notes ring longer), a macro on a Tal Modulator's knob.</p>
 
 <h2 id="tips">Tips</h2>
 <ul>
-  <li>For vibrato that comes in after the note starts, use an LFO routed to a layer's Pitch, Via a Drawn Envelope or ADSR with a slow attack (<a href="matrix.html#matrix-card">The MATRIX Card</a>).</li>
+  <li>For vibrato that comes in after the note starts, choose a Vibrato slot: it routes itself and blooms by itself. For a vibrato of your own making, an LFO routed to a layer's Pitch, Via a Drawn Envelope or ADSR with a slow attack, does it too (<a href="matrix.html#matrix-card">The MATRIX Card</a>).</li>
+  <li>To make a sound answer how you play, add a History slot and choose one of its ALIVE routes; then try its Measure on other targets: Energy on a reverb's send, Last Interval on a glide, Held Tension on vibrato depth.</li>
   <li>For a wobble locked to the song, use an LFO with Sync on Straight, or a Pattern set to Wobble.</li>
   <li>For a patch that moves differently every note, route Random set to PER VOICE, or the matrix's Random source.</li>
 </ul>

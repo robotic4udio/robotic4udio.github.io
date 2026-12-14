@@ -1,4 +1,4 @@
-<p class="lead">Mallets models struck bars, tines, plates, tubes and pans, twelve instruments in all. This page covers what the engine does, its controls on the layer page, its EDIT page and its doublings once for all of them, then each instrument in a section of its own.</p>
+<p class="lead">Mallets models struck bars, tines, plates, tubes and pans, twelve instruments, a gamelan of ten more and six cast bells and handbells. This page covers what the engine does, its controls on the layer page, its EDIT page and its doublings once for all of them, then each instrument in a section of its own.</p>
 
 <h2 id="what-it-is">What It Is</h2>
 <p>Each note is a bar (or tine, plate, tube or note field) struck by a mallet. The bar rings in its own modes: up to five partials tuned as that instrument's bars are, each with its own decay. Where the mallet lands decides which modes wake, and how hard the mallet is decides how high they reach. Under the bar, a tube can add a resonance at the note; on the vibraphone, fans turning in the tubes make its tremolo.</p>
@@ -8,7 +8,7 @@
 <h2 id="controls">Its Controls</h2>
 <p>In the ENGINE card (see <a href="oscillator.html">The ENGINE Card</a>) the display becomes the instrument's drawing, and the knobs become the mallet's:</p>
 <dl class="params">
-  <dt>MALLET</dt><dd>The instrument: Marimba, Vibraphone, Xylophone, Glockenspiel, Kalimba, Celesta, Tubular Bells, Steel Pan, Handpan, Crotales, Gamelan or Music Box. Each has its own modes, its own ring and its own mallet.</dd>
+  <dt>MALLET</dt><dd>The instrument: Marimba, Vibraphone, Xylophone, Glockenspiel, Kalimba, Celesta, Tubular Bells, Steel Pan, Handpan, Crotales, Gamelan or Music Box, and in its Gamelan submenu Gender Barung, Gangsa, Saron, Demung, Peking, Bonang, Kenong, Ketuk, Kempul and Gong Ageng (see <a href="#mallets-gamelan-set">The Gamelan Set</a>), and in its Bells submenu Carillon Bell, Church Bell, Great Bell, Major-Third Bell, Old Bell and Handbell (see <a href="#mallets-bells">The Bells</a>). Each has its own modes, its own ring and its own mallet.</dd>
   <dt>Strike</dt><dd>Where the bar is struck, from its centre to its end. The centre leaves out the modes that have a node there, so it sounds purer; towards the end the upper modes come in. How much it changes depends on the instrument: a lot on the bars, little on the tubular bells and pans. The layer's Position. <span class="range">0–100 %</span></dd>
   <dt>Mallet</dt><dd>How hard the mallet is: soft yarn (a long, gentle contact, a round tone) to hard (a short contact, a bright tone). Each instrument has its own scale: a xylophone's mallets and a music box's pins are short, the handpan's hands long. A harder blow shortens the contact a little, so loud notes are brighter. The layer's Shape. <span class="range">0–100 %</span></dd>
   <dt>Decay</dt><dd>How long the bars ring, from a third of the instrument's own to three times it. The middle is the instrument's own; low notes always ring longer than high ones. <span class="range">0–100 %, default 50 %</span></dd>
@@ -71,6 +71,64 @@
 <h3 id="ensemble-card">ENSEMBLE</h3>
 <p>Players, Intonation and Seating (the layer's Unison, Detune and Spread), with Looseness, Vibrato Sync, Variation and the Seating layout: see <a href="physical-models.html#ensemble">Physical Models and EDIT Pages</a>. Looseness starts at 15 % here.</p>
 
+<h3 id="tuning">TUNING</h3>
+<p>The gamelan's scales, for any instrument of the engine. As built every instrument plays the keyboard's equal temperament; choose a scale and the keys play its tones instead. The drawing shows the scale's tones along an octave under the instrument (click it to open this section).</p>
+<dl class="params">
+  <dt>Tuning</dt><dd>Equal (the keyboard as it is), <strong>Slendro</strong> (five nearly equal tones), <strong>Pelog</strong> (seven uneven tones) or <strong>Pelog Selisir</strong> (Bali's five-tone pelog). Pelog and Pelog Selisir are measured from recordings of Javanese and Balinese instruments; Slendro follows published averages of Javanese sets. Every gamelan is tuned a little differently, so take them as one gamelan's, not the only ones. <span class="range">default Equal</span></dd>
+  <dt>Key Map</dt><dd>How the keys find the scale: <strong>Nearest Tone</strong> (each key plays the scale's tone nearest its own pitch, so several keys share a tone), <strong>White Keys</strong> (C D E F G A B step through the scale from middle C, one tone each, so a pelog line is played on the white keys alone; a black key plays the white key under it) or <strong>Every Key</strong> (every key a step). <span class="range">default Nearest Tone</span></dd>
+  <dt>Reference</dt><dd>The pitch of tone 1, on middle C's key. <span class="range">200–400 Hz, default 261.6 Hz (middle C)</span></dd>
+  <dt>Octave Stretch</dt><dd>How much wider than 2 : 1 the scale's octaves are. Gamelan makers stretch them; the recordings measured about 15 cents. <span class="range">0–30 ct, default 10 ct</span></dd>
+</dl>
+
+<h3 id="ombak">OMBAK</h3>
+<p>In Balinese gamelan the instruments come in pairs, one tuned a little under the other, so that a note played on both beats: the shimmer called ombak. Here each note can be played as such a pair. The drawing shows the second instrument behind the first and the beat beside it.</p>
+<dl class="params">
+  <dt>Pairs</dt><dd>Which instruments play each note as a pair: <strong>Paired Instruments</strong> (only those built in pairs: the Gangsa), <strong>Every Instrument</strong> (any of the engine's, a marimba too) or <strong>Off</strong>. <span class="range">default Paired Instruments</span></dd>
+  <dt>Ombak</dt><dd>How fast the pair beats: the high instrument is tuned this far over the low one, half each way round the note, so the note stays in tune. The recordings measured 3.5 to 12 beats a second, most between 5 and 10. <span class="range">0–15 Hz, default 7 Hz</span></dd>
+  <dt>Ombak Scale</dt><dd><strong>Constant Hz</strong> keeps the same beat all the way up the range, as Balinese makers tune it; <strong>Ratio</strong> keeps the same interval instead, so the beat doubles each octave up (Ombak is then the beat at middle C). <span class="range">default Constant Hz</span></dd>
+  <dt>Pair Level</dt><dd>The high instrument against the low one: lower makes the beat shallower. <span class="range">0–100 %, default 100 %</span></dd>
+  <dt>Gong Beat</dt><dd>The gongs' and kettles' own slow beating (each has modes in near-twin pairs that beat even on one instrument: the great gong's hum about 0.6 times a second, its octave 5.5). <span class="range">0–3.00 ×</span></dd>
+</dl>
+
+<h3 id="playing-card">PLAYING</h3>
+<dl class="params">
+  <dt>Beater</dt><dd>What strikes the gamelan instruments: <strong>Own</strong> (each its own: padded discs for the gender, wooden hammers for the gangsa and saron, horn for the peking, padded sticks and beaters for the kettles and gongs), <strong>Wood</strong>, <strong>Horn</strong> (harder, brighter) or <strong>Padded</strong>. <span class="range">default Own</span></dd>
+  <dt>Hardness</dt><dd>The gamelan beater harder (a shorter contact: brighter) or softer. A matrix destination. <span class="range">0.25–4.00 ×</span></dd>
+  <dt>Damp Previous</dt><dd>Each new note damps the notes struck before it, as a player's hand stops the last key while striking the next: clean melodic lines on a long-ringing instrument. How firmly, 0 off. Works on every instrument of the engine. A matrix destination. <span class="range">0–100 %, default 0</span></dd>
+  <dt>Damp Delay</dt><dd>How long after the new strike the hand lands: short for crisp lines, longer to let the notes overlap. <span class="range">0–0.30 s, default 0.03 s</span></dd>
+  <dt>Strike Glide</dt><dd>The kettles' and gongs' pitch after a hard blow: it starts a few cents sharp and falls back as the ring settles (the louder, the further). <span class="range">0–4.00 ×</span></dd>
+  <dt>Hum Swell</dt><dd>How slowly a gong's hum blooms after the strike: the great gong's fundamental peaks about a quarter of a second after the beater. <span class="range">0–4.00 ×</span></dd>
+</dl>
+<p>Ombak, Hardness and Damp Previous are matrix destinations: an LFO or aftertouch on Ombak speeds the shimmer up and down. See <a href="matrix.html">The Matrix</a>. On the bells Hardness is the clapper's, and Padded a muffled clapper.</p>
+
+<h3 id="bell-card">BELL</h3>
+<p>The bells' partials (see <a href="#mallets-bells">The Bells</a>). The other instruments ignore these.</p>
+<dl class="params">
+  <dt>Profile</dt><dd>The bells' tuning: <strong>Own</strong> (each bell's), <strong>Minor Third</strong> (the true-harmonic tuning of carillon and church bells: hum, prime, a minor-third tierce, quint, nominal), <strong>Major Third</strong> (the tierce a major third: a major sound), <strong>Flat Prime</strong> (an old, untuned bell: its prime and hum flat) or <strong>Bourdon</strong> (a cathedral's great bell). <span class="range">default Own</span></dd>
+  <dt>Size</dt><dd>The bell bigger (a longer ring, a fuller hum and prime, a heavier clapper) or smaller (brighter and shorter). A matrix destination. <span class="range">0.25–4.00 ×</span></dd>
+  <dt>Warble</dt><dd>How fast each partial's doublet beats: a bell is never quite round, so every partial is two a fraction of a hertz apart, and the ring rises and falls slowly. 0 none. A matrix destination. <span class="range">0–4.00 ×</span></dd>
+  <dt>Warble Depth</dt><dd>How deep the doublets beat. <span class="range">0–3.00 ×</span></dd>
+  <dt>Hum</dt><dd>The hum's level, the partial an octave under the note that rings longest. <span class="range">0–3.00 ×</span></dd>
+  <dt>Hum Ring</dt><dd>How long the hum rings. <span class="range">0.25–4.00 ×</span></dd>
+  <dt>Tierce</dt><dd>The tierce's level, the third over the note that gives a bell its minor (or major) colour. <span class="range">0–3.00 ×</span></dd>
+</dl>
+
+<h3 id="age-card">AGE</h3>
+<dl class="params">
+  <dt>Out of Tune</dt><dd>Each bell's partials off their tuning, each bell its own way (the same every time); the nominal stays, so the note stays. <span class="range">0–100 %, default 0</span></dd>
+  <dt>Age</dt><dd>An old, worn bell: the upper partials duller and shorter, the warble wider, the clapper worn soft. The drawing's bronze turns green. <span class="range">0–100 %, default 0</span></dd>
+  <dt>Crack</dt><dd>A cracked bell: its doublets split a few hertz apart (rough), a short ring, a buzz from the crack's faces. <span class="range">0–100 %, default 0</span></dd>
+</dl>
+
+<h3 id="tower-card">TOWER</h3>
+<p>The tower the bells are heard in, once for the layer. Any instrument of the engine can be put in it; at Distance and Space 0 it is off.</p>
+<dl class="params">
+  <dt>Distance</dt><dd>How far away the tower is: the air takes the highs, and the tower's own sound takes over from the bell's. A matrix destination. <span class="range">0–100 %, default 0</span></dd>
+  <dt>Space</dt><dd>The louvres and walls: early reflections and a tail. <span class="range">0–100 %, default 0</span></dd>
+  <dt>Tower Size</dt><dd>The reflections' spacing, from a small belfry to a great tower. <span class="range">0.40–2.50 ×</span></dd>
+  <dt>Tail</dt><dd>How long the tower's tail rings. <span class="range">0.3–8.0 s, default 2.5 s</span></dd>
+</dl>
+
 <h3 id="curves">ACROSS THE KEYS</h3>
 <p>Three curves set values bar by bar (see <a href="physical-models.html#across-the-keys">ACROSS THE KEYS</a>):</p>
 <dl class="params">
@@ -86,6 +144,12 @@
   <dt>Synthetic Bars</dt><dd>A long ring with less damping of the upper modes and more sparkle; less tube.</dd>
   <dt>Felt Mallets</dt><dd>A long contact, little knock, gentle soft notes.</dd>
   <dt>Out of Tune</dt><dd>Sharp overtones and every bar a few cents off.</dd>
+  <dt>Balinese</dt><dd>Pelog Selisir on the white keys, every instrument paired at 7 Hz, wooden beaters a little hard, the hand damping the last note.</dd>
+  <dt>Javanese</dt><dd>Pelog on the white keys with tone 1 at 294 Hz and 15-cent octaves, no pairs, padded beaters a little soft, the hand firmly damping the last note, the gongs' hum swelling slower.</dd>
+  <dt>Carillon</dt><dd>Minor-third bells a little small, a hard clapper, a belfry close by.</dd>
+  <dt>Great Tower</dt><dd>Bourdon bells twice the size, a longer hum and warble, heard from a great tower.</dd>
+  <dt>Cracked Bell</dt><dd>A crack, age and partials out of tune.</dd>
+  <dt>Distant Village</dt><dd>A tower far away with a long tail, the bells a little old.</dd>
 </dl>
 
 <h3 id="doublings">Doublings</h3>
@@ -110,6 +174,7 @@
     <tr><td><a href="#mallets-music-box">Music Box</a></td><td>A steel comb's teeth plucked by pins: hard and short.</td></tr>
   </tbody>
 </table>
+<p>The menu's <strong>Gamelan</strong> submenu holds a whole gamelan, each instrument with its own physics: see <a href="#mallets-gamelan-set">The Gamelan Set</a>. Its <strong>Bells</strong> submenu holds cast bells and a handbell: see <a href="#mallets-bells">The Bells</a>.</p>
 
 <h2 id="mallets-marimba">Marimba</h2>
 <p>The Marimba in the Mallets engine: rosewood bars over tuned tubes, warm and woody, struck with yarn mallets.</p>
@@ -516,6 +581,7 @@
 <h3 id="mallets-gamelan-starting-points">Starting Points and Presets</h3>
 <p>Starting point (Mallets › World): <strong>Gamelan</strong>.</p>
 <p>Factory preset: <strong>Gamelan</strong> (a large room).</p>
+<p>This is the engine's first, simpler gamelan. For the gamelan's own instruments, scales and pairs, see <a href="#mallets-gamelan-set">The Gamelan Set</a>.</p>
 
 <h3 id="mallets-gamelan-tips">Tips</h3>
 <ul>
@@ -561,6 +627,62 @@
   <li>A slow arpeggio or a tune quantised to a steady grid sounds most like a cylinder turning.</li>
 </ul>
 
+<h2 id="mallets-gamelan-set">The Gamelan Set</h2>
+<p>The MALLET menu's <strong>Gamelan</strong> submenu: the metallophones, kettle gongs and hanging gongs of a Javanese and Balinese gamelan, each with its own physics, fitted to recordings of the real instruments (their modes, how long they ring, how they beat). They play in the keyboard's tuning until the EDIT page's <a href="#tuning">TUNING</a> gives them a gamelan scale; the starting points do that for you, on the white keys.</p>
+<figure><img src="images/mallets-gamelan-edit.jpg" alt="The Mallets EDIT page with a Gangsa: bronze keys over tubes in a red and gold frame, the pair's second instrument behind it, the pelog selisir scale along an octave under it and the beat beside it; the TUNING section open"><figcaption>The MALLETS page for a Gangsa: the instrument and its pair behind it, the scale's tones under it (TUNING) and the pair's beat (OMBAK, top left).</figcaption></figure>
+
+<h3 id="mallets-gamelan-instruments">The Instruments</h3>
+<dl class="params">
+  <dt>Gender Barung</dt><dd>Thin bronze keys hung over tubes, struck with padded discs: a soft, long ring (about 20 s in its middle), a free bar's mode at 2.76 times the note and a cluster near 5.4 that the padded disc barely reaches. Javanese; not paired.</dd>
+  <dt>Gangsa</dt><dd>The same keys struck with hard wooden hammers, bright (the 5.4 cluster nearly as loud as the note at first), ringing about 25 s; built in pairs, so it beats at Ombak as built.</dd>
+  <dt>Saron</dt><dd>A thick bronze bar resting on a trough, a wooden mallet: the bar's second mode near 2.7 times the note about 25 dB down, the trough's faint octave, about 10 s. Its line is played with the other hand damping the last key: Damp Previous.</dd>
+  <dt>Demung</dt><dd>The saron an octave down, its second mode stronger (15 dB down) and a third near 5.05; about 12 s.</dd>
+  <dt>Peking</dt><dd>The saron an octave up, struck with horn: bright and short.</dd>
+  <dt>Bonang</dt><dd>Small kettle gongs with a raised boss, resting on cords in a frame, padded sticks: the kettle's modes (1.47, 2.4, 2.58, 3.14, 3.52 times the note), its near-twin modes' slow beat, and a few cents of pitch falling back after a hard blow.</dd>
+  <dt>Kenong</dt><dd>A large kettle gong in its box: its second mode, at 1.554 times the note, outrings the note itself, as on the recorded instrument; about 5 s.</dd>
+  <dt>Ketuk</dt><dd>A small kettle played damped: a short "tuk" with a bend.</dd>
+  <dt>Kempul</dt><dd>A hanging bossed gong: the octave strong and beating, about 10 s.</dd>
+  <dt>Gong Ageng</dt><dd>The great gong: play it low (C1 to C2). Its octave only 3 dB under the note, modes at 1.469, 1.653, 2.6, 2.806, 3.593 and 4.179 times it, the hum swelling to its peak about a quarter of a second after the beater, beating slowly (0.6 times a second at 69 Hz, its octave 5.5) and ringing about 19 s.</dd>
+</dl>
+<p>Strike moves the beater from the key's middle (or the gong's boss) towards its end, as on the other bars; Mallet hardens the beater within its kind; Resonator sets the tubes under the gender and gangsa and the saron's trough. The EDIT page's BARS curves and Ring work on them as on every instrument.</p>
+
+<h3 id="mallets-gamelan-playing">Playing the Gamelan</h3>
+<ul>
+  <li>With <strong>Key Map</strong> on White Keys, C D E F G A B from middle C play a scale's tones 1, 2, 3, 4, 5 (and in pelog 6, 7) and on up: play a melody on the white keys alone.</li>
+  <li>Javanese melodies are played with the hand stopping each key as the next is struck: raise <strong>Damp Previous</strong> (the Javanese snapshot sets it). Balinese gangsa players damp too, but let the notes overlap more: a longer <strong>Damp Delay</strong>.</li>
+  <li>Balinese interlocking parts (kotekan) split a fast figure between two players, one on the beats and one between: two layers, each with an arpeggiator on the PLAY page whose steps take turns (the factory preset Bonang Kotekan).</li>
+  <li>Leave the gongs and kettles undamped and let them ring under the melody: they mark the ends of the phrases.</li>
+</ul>
+
+<h2 id="mallets-bells">The Bells</h2>
+<p>The MALLET menu's <strong>Bells</strong> submenu: carillon and church bells and a handbell, each with its partials, rings and warble fitted to recordings of real bells. A bell sounds at the note you play: the ear takes a bell's note (its strike note) from the nominal, the partial an octave over it, so that is where the nominal sits; the hum rings an octave under the note.</p>
+<figure><img src="images/mallets-bells-edit.jpg" alt="The Mallets EDIT page with a Church Bell: a bronze bell in section with its clapper and the nodal circles of its partials, the partials as a ladder beside it with their levels, ratios and warble, a tower on the left; the BELL section open"><figcaption>The MALLETS page for a Church Bell: the bell, its clapper and its partials' circles; the partials' ladder (BELL), the tower on the left (TOWER).</figcaption></figure>
+
+<h3 id="mallets-bells-partials">The Partials</h3>
+<p>A cast bell rings in a set of named partials, each with its own level and its own ring: the <strong>hum</strong> (half the note), the <strong>prime</strong> (the note), the <strong>tierce</strong> (a minor third over it), the <strong>quint</strong> (a fifth), the <strong>nominal</strong> (the octave), then the deciem, superquint and octave nominal. The hum rings far longest (about a minute on a church bell), the nominal a few seconds, the upper ones less: a bell's sound falls from a bright clang to a long low hum. Each partial is a doublet, two a fraction of a hertz apart, so the ring rises and falls slowly: the warble.</p>
+
+<h3 id="mallets-bells-instruments">The Instruments</h3>
+<dl class="params">
+  <dt>Carillon Bell</dt><dd>A small bell in true-harmonic minor-third tuning, struck by its clapper from a carillon's keyboard: the nominal and tierce bright, the hum long.</dd>
+  <dt>Church Bell</dt><dd>The same tuning on a bigger bell rung in its tower: the tierce strongest, the hum full, about 75 s of hum in its middle.</dd>
+  <dt>Great Bell</dt><dd>A cathedral's bourdon (measured on one): its prime a little flat, the prime, tierce and nominal near equal, the hum and its warble long. Play it low, C1 to C3.</dd>
+  <dt>Major-Third Bell</dt><dd>A bell whose tierce is a major third over the prime: bright and major, for chords that sound in tune.</dd>
+  <dt>Old Bell</dt><dd>A bell cast before bells were tuned (measured on a tower clock's bell): its prime about 150 cents flat, its hum low, its warble faster.</dd>
+  <dt>Handbell</dt><dd>A handbell tuned to its note and the twelfth over it (24 dB down), a padded clapper, about 5 s high up.</dd>
+</dl>
+<p>Mallet hardens the clapper and velocity is the swing: a harder blow is louder and reaches higher partials. Strike, Resonator and Motor do nothing much on bells. Decay scales every ring; the EDIT page's BELL and AGE shape the partials and TOWER places the bells.</p>
+
+<h3 id="mallets-bells-peal">Ringing Changes</h3>
+<p>The PLAY page's <a href="players.html#peal">Peal</a> player rings bells as a band does: hold one key and it is the tenor, with five more bells up the scale over it (or hold the bells you want). It rings <strong>Rounds</strong> (every bell in turn, highest first), <strong>Plain Hunt</strong>, <strong>Plain Bob</strong> or <strong>Call Changes</strong> to Queens, Kings, Tittums or Backrounds and back, a blow every Interval (in time or free), with the open handstroke lead and the ringers' looseness. The factory presets Wedding Peal, Distant Tower at Dusk and Village Call Changes play it.</p>
+
+<h3 id="mallets-bells-tips">Tips</h3>
+<ul>
+  <li>For a toll, play a Great Bell low and slow, and let it ring: its hum needs a minute.</li>
+  <li>Warble on the matrix (a slow LFO) makes a bell pad that breathes; raise Hum and Hum Ring for a frozen hum.</li>
+  <li>Distance with Space puts the bells across the valley; keep a reverb on the layer's inserts for the landscape.</li>
+  <li>The Tubular Bells (the engine's own) and a Carillon Bell side by side show the difference between a tube's partials and a cast bell's.</li>
+</ul>
+
 <h2 id="how-it-differs">How It Differs</h2>
 <p>Mallets plays tuned, struck instruments a note a key, with a resonator and the vibraphone's motor. Other engines strike things too:</p>
 <ul>
@@ -581,7 +703,8 @@
     <tr><td>Vibraphone</td><td>Vibraphone, Vibraphone Soft, Vibraphone Hard</td></tr>
     <tr><td>Bright Bars</td><td>Xylophone, Xylophone Soft, Glockenspiel, Glockenspiel Soft, Celesta, Crotales, Music Box</td></tr>
     <tr><td>World</td><td>Kalimba, Kalimba Soft Thumb, Steel Pan, Handpan, Gamelan</td></tr>
-    <tr><td>Bells</td><td>Tubular Bells, Tubular Bells Hard</td></tr>
+    <tr><td>Bells</td><td>Tubular Bells, Tubular Bells Hard, Carillon, Church Bell, Great Bell Toll, Major-Third Bell, Old Bell, Cracked Bell, Handbell, Distant Tower (the bells also set the EDIT page's tower and age)</td></tr>
+    <tr><td>Gamelan</td><td>Gender Soft, Gangsa Shimmer, Saron, Demung, Peking, Bonang, Kenong, Ketuk, Kempul, Gong Ageng, Paired Vibraphone (these also set the EDIT page's tuning, pairs and damping)</td></tr>
   </tbody>
 </table>
 <p>The factory presets of the Mallets category: Concert Marimba, Soft Yarn Marimba, Bright Marimba, Jazz Vibes, Vibes Motor Off, Dreamy Vibes, Xylophone, Glockenspiel, Music Box Glock, Kalimba, Kalimba Lullaby, Celesta, Sugar Plum Celesta, Tubular Bells, Steel Pan, Handpan, Crotales, Gamelan, Music Box and Double Marimba. Each has a room on the layer's inserts and a long amp release so the bars ring out. Concert Marimba also plays in the Ensemble preset Cinematic Pulse and in the Multi Modelled Orchestra (see <a href="ensemble-player.html">The Ensemble Player</a> and <a href="multi.html">Multis</a>).</p>

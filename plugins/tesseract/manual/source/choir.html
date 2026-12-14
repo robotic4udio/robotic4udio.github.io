@@ -90,6 +90,22 @@
   <dt>Vib Breath</dt><dd>How much the vibrato moves the breath's strength too. <span class="range">0–30 %, 8 % as built</span></dd>
 </dl>
 
+<h3 id="edit-throat">THROAT SINGING</h3>
+<p>Throat singing is the same singer singing differently: a steady drone low in the voice, and the tongue shaping the mouth so that one harmonic of the drone rings out on its own, a whistle-like melody over it. The tongue's front cavity is a sharp resonance on the chosen harmonic; the tongue also brings the tract's second formant there, so the vowel follows the overtone, from oh on the low ones to ee on the high ones. A growl adds the false vocal folds over the true ones: they close over every other period, an octave under the note. Style Off leaves the choir as it was.</p>
+<figure><img src="images/choir-throat-edit.jpg" alt="The Choir's EDIT page singing a throat style: the tongue raised in the mouth, the voice's harmonics under the singer with the lifted overtone lit, and the THROAT SINGING section's knobs"><figcaption>The Choir's EDIT page singing Overtone Melody: the tongue raised in the mouth, the voice's harmonics with the overtone the tongue lifts lit, and the THROAT tab.</figcaption></figure>
+<dl class="params">
+  <dt>Style</dt><dd>How the voice is used. <strong>Tongue Drone</strong>: a mid-range drone with a sharpened formant picking one overtone, the melody shaped by the tongue and lips. <strong>Whistle</strong>: two formants merged into one very narrow peak, a high, piercing whistle over a thinner drone. <strong>Sub Growl</strong>: the false folds an octave under a dark vowel, a deep rattling growl with a softer overtone. <strong>Nasal Hum</strong>: the nose open and the lips nearly closed, a softer, humming overtone. <strong>Chant</strong>: a deep bass chord voice, the growl's sub-octave under a low overtone (the fifth harmonic), best with several singers. <strong>Off</strong>: the choir. <span class="range">Off as built</span></dd>
+  <dt>Overtone</dt><dd>Which harmonic of the drone the tongue lifts out. Between two whole numbers the resonance sits between them, so a slow sweep plays each harmonic in turn. A destination on the matrix: an LFO or a macro on it sweeps or plays a melody. <span class="range">4–16, 8 as built</span></dd>
+  <dt>Sharpness</dt><dd>How narrow and strong the tongue's resonance is. More: a clearer whistle, the rest of the voice held back. A destination on the matrix. <span class="range">0–100 %, 60 % as built</span></dd>
+  <dt>Growl</dt><dd>The false folds over the true ones, added to the style's own: an octave under the note, rougher as it rises. A destination on the matrix. <span class="range">0–100 %</span></dd>
+  <dt>Nasal</dt><dd>The nose opened and the lips closed towards a hum, added to the style's own. A destination on the matrix. <span class="range">0–100 %</span></dd>
+  <dt>Keys</dt><dd><strong>Play the Drone</strong>: the keys set the drone's pitch and Overtone sets the harmonic. <strong>Pick Overtones</strong>: the drone stays on Drone Key and Drone Oct, and each key played picks the harmonic nearest it (moved by octaves into the range 4–16), so a melody on the keys becomes a melody of overtones over the drone. Play legato (Voices 1 on the GLOBAL page) so the drone holds between notes.</dd>
+  <dt>Drone Key, Drone Oct</dt><dd>The drone's note while the keys pick overtones: the song's key (A without one) or a key of its own, and its octave. <span class="range">Octave 1–4, A2 (110 Hz) as built</span></dd>
+  <dt>Tongue Time</dt><dd>How long the tongue takes to move the resonance to the next overtone. <span class="range">0.005–1.000 s, 0.060 s as built</span></dd>
+  <dt>Drone Hold</dt><dd>While the keys pick overtones: how long the drone sings on after a key is let go, so detached keys move the tongue over one unbroken drone. At 0 each key starts its own breath. <span class="range">0.00–2.00 s, 0.40 s as built</span></dd>
+</dl>
+<p>Breath and Vibrato are the engine's own BREATH and VIBRATO; the vowel (VOWEL) colours what the tongue leaves. One singer and one section (Sections 1 on the ENSEMBLE card) is a solo throat singer; Chant sings well with four to eight.</p>
+
 <h3 id="edit-curves">Curves and Snapshots</h3>
 <p>The curves (see <a href="physical-models.html#across-the-keys">ACROSS THE KEYS</a>):</p>
 <dl class="params">
@@ -97,7 +113,7 @@
   <dt>CLOSURE</dt><dd>How sharply the folds close, note by note. Up: brighter. <span class="range">−1.5 to +1.5 oct</span></dd>
   <dt>TUNE</dt><dd>Each note a little sharp or flat. <span class="range">−30 to +30 ct</span></dd>
 </dl>
-<p><strong>SNAPSHOTS</strong> offers As Built, Cathedral (slower, looser, more varied), Chamber Choir (tighter, less vibrato), Close Harmony (two sections, tight, synchronised vibrato, brighter) and Whisper.</p>
+<p><strong>SNAPSHOTS</strong> offers As Built, Cathedral (slower, looser, more varied), Chamber Choir (tighter, less vibrato), Close Harmony (two sections, tight, synchronised vibrato, brighter), Whisper, and a snapshot for each throat style: Throat: Tongue Drone, Throat: Whistle, Throat: Sub Growl, Throat: Nasal Hum and Throat: Chant.</p>
 
 <h2 id="how-it-differs">How It Differs</h2>
 <p>The Choir is the engine that sings: vowels from a glottis and a vocal tract, a section of singers on each note. It sings the vowels and the onsets M, N, D and H; it does not sing words (the <a href="speech.html">Speech</a> engine speaks them).</p>
@@ -317,6 +333,7 @@
     <tr><td>Choirs</td><td>Soft Aahs, Ooh Choir, Mm Hum, Boys' Choir, Bass Drone, Men Aah, Ooh to Aah (a morph)</td></tr>
     <tr><td>Solo</td><td>Breathy Solo, Tenor Solo</td></tr>
     <tr><td>Character</td><td>Whisper Choir, Mm to Ah Swell (an M onset and a morph)</td></tr>
+    <tr><td>Throat Singing</td><td>Tongue Drone, Overtone Melody (the keys pick overtones over an A2 drone), Whistle Overtones, Sub Growl, Nasal Hum, Chant Choir</td></tr>
   </tbody>
 </table>
 <p>Each sets the voice type, vowel, breath, singers, vibrato, glide, some of the voicing and the amp envelope (off).</p>
@@ -335,4 +352,7 @@
   <li>A slow LFO or the mod wheel on VOWEL moves the singers between Ooh and Aah while the chord is held.</li>
   <li>For a soloist, set SINGERS to 1, TUNING and SEATING to 0, and Voices to 1 on the GLOBAL page for legato.</li>
   <li>Fewer Sections on the EDIT page cost less processing; one section still sings every singer, through one tract.</li>
+  <li>For throat singing, keep the drone low in the voice (a Bass on A1–A2, a Tenor on D2–A2): the overtones then fall where a singer's tongue can reach them.</li>
+  <li>For an overtone melody, start from Overtone Melody, set Voices to 1 and play slowly in the upper octaves: each key becomes the nearest harmonic of the drone (the 8th, 9th, 10th and 12th make a major scale's do, re, mi and so).</li>
+  <li>A slow LFO or a macro on Overtone sweeps up the harmonic series over a held drone.</li>
 </ul>

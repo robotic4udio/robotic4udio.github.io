@@ -1,0 +1,61 @@
+<p>A Deep zone carries a small voice of its own: a filter and its envelope, an amp envelope, a pitch envelope, drive, its own level and pan, a dry level and sends to the two auxes. It plays on every note that picks the zone. With Deep zones one Sampler layer holds a whole drum kit, each piece shaped and placed on its own, or a multisample whose tone follows the velocity.</p>
+
+<h2 id="turning-on">Turning a Zone Deep</h2>
+<figure><img src="images/deep-zones.jpg" alt="EDIT MAP with a drum kit across the keys, each zone marked D in its corner, and the inspector on the DEEP tab: Deep On, Output, Layer, the amp envelope, Drive, Level, Balance, Dry, Send A and Send B"><figcaption>A kit in EDIT MAP: every zone Deep (the D in its corner), the snare selected and the inspector on DEEP, its Send B to the reverb.</figcaption></figure>
+<p>Open EDIT MAP, select one or more zones (a lasso, <kbd>Shift</kbd>-click or <kbd>Cmd</kbd>+<kbd>A</kbd>) and open the inspector's <b>DEEP</b> tab. Set <b>Deep</b> to On. A Deep zone shows a lit <b>D</b> in its box's top right corner, on the map in EDIT and on the layer's small map.</p>
+<p>Every field on DEEP and D-FILTER sets every zone selected to the same value. With Deep off a zone plays exactly as before; its Deep settings are kept until you turn it on again.</p>
+<p>The <b>Deep</b> field's menu also copies the selected zone's settings (<b>Copy Settings</b>), pastes them onto every zone selected (<b>Paste Settings</b>) and sets them back to their defaults (<b>Reset</b>).</p>
+
+<h2 id="tab-deep">DEEP</h2>
+<dl class="params">
+  <dt>Deep</dt><dd>The zone's own voice on or off. <span class="range">On, Off</span></dd>
+  <dt>Output</dt><dd>Layer sends the zone's sound into its layer at the Dry level, as any zone. Aux Only plays it only through its sends. <span class="range">Layer, Aux Only</span></dd>
+  <dt>Attack</dt><dd>The amp envelope's rise from silence. <span class="range">0 ms – 10 s</span></dd>
+  <dt>Hold</dt><dd>How long it stays at the top before it decays. <span class="range">0 ms – 10 s</span></dd>
+  <dt>Decay</dt><dd>The fall to Sustain: 60 dB in this long. <span class="range">1 ms – 30 s</span></dd>
+  <dt>Sustain</dt><dd>The level held after the decay. At 0 the note dies away by itself, a hit's envelope. <span class="range">0–100 %</span></dd>
+  <dt>Release</dt><dd>The fall after the key is let go. Only a gated note releases: a zone in Gate mode, or the layer's ENDS set to Gate or Loop. A one-shot plays on. <span class="range">1 ms – 30 s</span></dd>
+  <dt>Vel Amt</dt><dd>How far the hit's velocity sets the zone's level, on top of the layer's own Velocity. <span class="range">0–100 %</span></dd>
+  <dt>Vel &gt; Dec</dt><dd>Velocity to decay. At +100 % the hardest hit's decay is twice as long and the softest's half; negative values turn it round. <span class="range">−100 to +100 %</span></dd>
+  <dt>Drive</dt><dd>A soft clipper after the filter: grit on a snare, weight on a kick. <span class="range">0–100 %</span></dd>
+  <dt>Level</dt><dd>The zone's level: the same value as Gain on the SOUND tab. <span class="range">−36 to +12 dB</span></dd>
+  <dt>Balance</dt><dd>Where the zone sits, left to right: the same value as Pan on the SOUND tab.</dd>
+  <dt>Dry</dt><dd>The zone's sound into its layer. Off leaves only the sends. <span class="range">Off, −60 to +12 dB</span></dd>
+  <dt>Send A, Send B</dt><dd>The zone's shaped sound into Aux A and Aux B, the patch's two auxes. A send takes the zone's sound before the layer's inserts, with the layer's level, pan and amp envelope; it fades with the layer when the layer is muted or switched off. <span class="range">Off, −60 to +12 dB</span></dd>
+</dl>
+<p>A Deep zone is part of the Sampler engine: everything after the engine on the layer shapes it as it shapes any zone, the low-pass gate, Drive, Filter 1, Filter 2 and their envelope, the amp envelope, the global filter, the inserts and the mixer. A kit switches off what it doesn't want with each card's own power switch. With the layer's <b>AMP ENVELOPE</b> off, each zone plays its own envelope alone: a one-shot rings to its end, a Gate zone fades over its Release when the key comes up. Switch it on to put one envelope over the whole kit, its Release ending every hit when its key is let go (unless ENDS is One-Shot, which plays every take to its end).</p>
+<p>The layer's own Send A and Send B still send the whole layer after its inserts. A zone's sends are its own, so a snare can go to the reverb while the kick on the same layer stays dry.</p>
+
+<h2 id="tab-filter">D-FILTER</h2>
+<dl class="params">
+  <dt>Filter</dt><dd>The zone's filter: any of the layer's filter types but the combs, the analog types in their own submenu, or None. <span class="range">None, the filter types</span></dd>
+  <dt>Cutoff</dt><dd>The filter's cutoff before its envelope, the key and the velocity move it. <span class="range">20 Hz – 20 kHz</span></dd>
+  <dt>Res</dt><dd>The filter's resonance. <span class="range">0–100 %</span></dd>
+  <dt>Key Trk</dt><dd>How far the cutoff follows the key from C3: at 100 % an octave an octave. <span class="range">0–100 %</span></dd>
+  <dt>Env Amt</dt><dd>How many octaves the filter envelope moves the cutoff. <span class="range">−8 to +8 oct</span></dd>
+  <dt>F Drive</dt><dd>How hard the sound goes into the filter. <span class="range">0–100 %</span></dd>
+  <dt>Vel &gt; Cut</dt><dd>Velocity to cutoff: how many octaves darker the softest hit is than the hardest. Negative values make soft hits brighter. <span class="range">−8 to +8 oct</span></dd>
+  <dt>F Attack, F Decay, F Sustain, F Release</dt><dd>The filter envelope. With F Sustain at 0 it is an AD envelope: a hat's quick opening, a pluck's closing filter. F Release, as the amp's, only on gated notes.</dd>
+  <dt>Pitch</dt><dd>Semitones the note starts away from its pitch, falling back over P Decay. A few semitones and 20–50 ms give a kick its punch. <span class="range">−48 to +48 st</span></dd>
+  <dt>P Decay</dt><dd>How fast the pitch falls back, as a time constant. <span class="range">1 ms – 5 s</span></dd>
+</dl>
+
+<h2 id="choke">Choke Groups</h2>
+<p>A Deep zone with a choke group (the ZONE tab's <b>Choke</b>) cuts the layer's other notes on Deep zones of the same group, in about 3 ms: put the closed, pedal and open hats in one group and a closed hat stops the open one. Zones that are not Deep keep the older rule, so maps made before Deep zones play as they did.</p>
+
+<h2 id="kits">Building a Kit</h2>
+<ol>
+  <li>Drop the kit's samples on the map with no notes in their names: they go one per key from where they land.</li>
+  <li>Select every zone (<kbd>Cmd</kbd>+<kbd>A</kbd>), set <b>Deep</b> On. On the layer page switch off the AMP ENVELOPE, the FILTER ENVELOPE and the filters, so each zone's own shaping alone is heard. Set the layer's ENDS to One-Shot so each hit plays out.</li>
+  <li>Shape each piece: the kick a Pitch of 6–12 st with a P Decay of 30 ms and Sustain 0; the snare's Send B up to the reverb; the hats a Filter with a short filter envelope and Choke 1; the toms tuned on the SOUND tab.</li>
+</ol>
+<p>The factory folder <b>Kits/Deep</b> holds kits made this way.</p>
+<p><b>Grooves below the kit.</b> Most factory kits (the Kits category) have a groove player in the PLAY page's SHARED chain. The keys of the octave C-1 to B-1, lit on the keyboard strip, play grooves in the kit's style while held, in time with the song (from the key when it is stopped): <b>C-1</b> Main, <b>D-1</b> Variation, <b>E-1</b> Fill (to the end of the bar, then back to the groove before it), <b>F-1</b> Half-Time, <b>G-1</b> Breakdown, <b>A-1</b> Build (four bars, its last bar repeating). The kit's own keys, C1 and up (some kits reach a few keys below), still play the kit by hand, on top of the groove. Its knobs: <b>Swing</b>, <b>Density</b> (50 % as written; less leaves the softest hits out first, more adds ghost snares and hats), <b>Fill Every</b> (bars; 0 only on E-1), <b>Humanise</b> (hits a little late, softer or harder) and <b>Seed</b> (another number, another take of Density's and Humanise's dice). The grooves are patterns in its Tal code: change them, or add your own on the free black keys (see <a href="players.html#tal-player">Tal Player</a>).</p>
+
+<h2 id="limits">Limits</h2>
+<ul>
+  <li>A zone's Deep values are not destinations in the modulation matrix. The layer's matrix still moves the layer's own controls (Pitch, Cutoff 1, Level...) on Deep notes.</li>
+  <li>Velocity to cutoff and velocity to decay are a zone's own amounts, set here.</li>
+  <li>Deep zones play in the Sampler engine as samples are played by key; the Slice modes and the Granular engine pass them over.</li>
+  <li>The AI's chat reaches them: it can turn zones Deep and set them by a key range or by words of their sample names.</li>
+</ul>

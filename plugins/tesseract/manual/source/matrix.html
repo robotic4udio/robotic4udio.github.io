@@ -44,23 +44,25 @@
 <table>
   <thead><tr><th>Group</th><th>Destinations</th></tr></thead>
   <tbody>
-    <tr><td>Layer A – D</td><td>Position, Shape, Pitch (100 % is 24 st), Cutoff, Resonance, Filter Env, Cutoff 2, Resonance 2, Drive, Level, Pan, X-Mod, Morph, Morph 2, Detune.</td></tr>
+    <tr><td>Layer A – D</td><td>Position, Shape, Pitch (100 % is 24 st), Cutoff, Resonance, Filter Env, Cutoff 2, Resonance 2, Drive, Level, Pan, X-Mod, Morph, Morph 2, Detune, Send A, Send B.</td></tr>
     <tr><td>Layer › FM</td><td>Op 1–4 Level, Op 1–4 Pitch, Chaos, Loop Shift (<a href="fm.html">FM and the FM Page</a>).</td></tr>
     <tr><td>Layer › Additive</td><td>Tilt, Odd/Even, Stretch, Formant, Formant Depth, Spread (<a href="additive.html">Additive and Resynthesis</a>).</td></tr>
     <tr><td>Layer › Knobs</td><td>A Tal or Modular layer's Knob 3 to Knob 8.</td></tr>
     <tr><td>Layer › engine groups</td><td>Each engine's own front-page knobs: the Sampler's Start, Speed, Pitch and Slice; Granular's Density, Spray and Pitch; the classic synths' controls; the models' own knobs (a piano's Decay, a reed's Bellows, a drum's Body...); the low-pass gate's Strike and Decay.</td></tr>
     <tr><td>Layer › instrument</td><td>Every continuous value of a modelled engine's EDIT page, e.g. A Piano Lid (<a href="physical-models.html">Physical Models and EDIT Pages</a>).</td></tr>
-    <tr><td>Global</td><td>Global Cutoff, Global Resonance (<a href="global.html">The GLOBAL Page</a>).</td></tr>
+    <tr><td>Global</td><td>Every knob of the global stage: Cutoff, Resonance, Filter Env, Key Track, Filter Morph; Amp Attack, Decay, Sustain, Release; Filter Attack, Decay, Sustain, Release (<a href="global.html">The GLOBAL Page</a>).</td></tr>
+    <tr><td>Mix</td><td>Aux A Return, Aux B Return, Aux A Pan, Aux B Pan, Aux A to B, Aux B to A, Master (<a href="mix-page.html">The MIX Page</a>).</td></tr>
     <tr><td>Morph</td><td>Morph X, Morph Y: the pad's dot.</td></tr>
     <tr><td>Play</td><td>Two knobs of each PLAY page slot: the player's first two (<a href="players.html">Players</a>).</td></tr>
     <tr><td>Effects</td><td>Every continuous control of every loaded effect, and each slot's Mix, in each layer's inserts, Aux A, Aux B and the master (<a href="effects.html">Inserts, Auxes and Effect Editors</a>).</td></tr>
     <tr><td>Mod Slots</td><td>A slot's own fields: Mod 3 Rate, Attack, Decay, Sustain, Release, A, B, C, Glide, Smooth, Chaos, Gain, Knob 1–8 (<a href="modulators.html#targets">A Slot's Own Targets</a>).</td></tr>
   </tbody>
 </table>
+<p>The mixer's own (a layer's Send A and B, the auxes' returns, pans and sends to each other, the master) move the whole bus, not a note: they follow the newest note's sources, as an effect does, once per audio block, and glide there without steps. A layer's Level and Pan are each note's own.</p>
 <p>Engine destinations are offered only on layers playing that engine; an EDIT page value only while its layer plays that model. Each moves the note's own value while it plays, so per-note sources such as Velocity, Random or Pressure give every note its own setting. A few values are read only when a note starts (a piano hammer's felt, a pluck), so a route changes the next note rather than the one sounding.</p>
 
 <h2 id="right-click">Right-Click Routing</h2>
-<p>Right-click a knob that can be modulated to route a source to it without leaving the page. That covers the layer page's Position, Shape, Cutoff, Reso, Env, Cutoff 2, Reso 2, Drive, Level, Pan and each engine's own knobs; the GLOBAL page's Cutoff and Reso; every value on an EDIT page; every control in an effect's editor; and the knobs of a modulator slot. The menu reads:</p>
+<p>Right-click a knob that can be modulated to route a source to it without leaving the page. That covers the layer page's Position, Shape, Cutoff, Reso, Env, Cutoff 2, Reso 2, Drive, Level, Pan, Send A, Send B and each engine's own knobs; every knob on the GLOBAL page but Voices and Bend; the MIX page's sends, pans and faders (the layers', the auxes' and the master's); every value on an EDIT page; every control in an effect's editor; and the knobs of a modulator slot. The menu reads:</p>
 <dl class="params">
   <dt>Modulate <em>name</em> by</dt><dd>The heading, then every source in its groups. A source already routed here is ticked with its amount; pick one to route it, or to remove its route.</dd>
   <dt>Adjust <em>source</em>...</dt><dd>For each route here: a small panel beside the knob with the route's <strong>Amount</strong>, <strong>Offset</strong> and <strong>Smooth</strong> as faders, and <strong>REMOVE</strong>. Double-click a fader for its default.</dd>
@@ -71,7 +73,7 @@
 <p>The PLAY page's player knobs have no right-click routing; route to them from the MATRIX card (the Play group).</p>
 
 <h2 id="rings">Rings</h2>
-<p>A knob that is modulated shows a ring round it: the range its routes can reach, and the value the newest note plays now. Displays follow modulation the same way: a filter graph draws the cutoff as the newest note hears it, the Granular and Wavetable views their modulated position, an instrument drawing its modulated values. When nothing sounds, they show the knobs' own values.</p>
+<p>A knob that is modulated shows a ring round it: the range its routes can reach, and the value the newest note plays now. On the MIX page a modulated bar shows its reach as a thin line along its bottom edge, a fader as a line beside its groove, each with a dot where it is now. Displays follow modulation the same way: a filter graph draws the cutoff as the newest note hears it, the Granular and Wavetable views their modulated position, an instrument drawing its modulated values. When nothing sounds, they show the knobs' own values.</p>
 
 <h2 id="examples">Examples</h2>
 <table>

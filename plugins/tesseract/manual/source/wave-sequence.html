@@ -1,0 +1,101 @@
+<p class="lead">The Wave Sequence engine plays a chain of waveforms. Each note runs through up to 32 steps, each a single cycle from the wavetable collection or a short slice of a sample, held for its own time and faded into the next: rhythmic pads, bell runs, glitching basses and slow drones that never sit still.</p>
+
+<h2 id="what-it-is">What It Is</h2>
+<p>A sequence is a row of steps. Each step names a wave, how long it lasts, how loud it is, its pitch and how much of its end crossfades into the next step. A note starts the sequence and walks through it at its own pitch; the loop then repeats some or all of the steps forward, back and forth, or not at all. Every note has its own sequence, so a chord can have each note at a different step, or all of them in step with the song.</p>
+<p>Waves are kept by name: a table of the collection, a random table by its seed, or a take of the layer's <a href="sample-map.html">sample map</a> with the slice's start and length. The steps are saved with the preset.</p>
+<h3 id="tables-in-steps">Whole Tables in Steps</h3>
+<p>A table step need not be one fixed cycle. Each step finds its place across its table's frames one of three ways, chosen per step or for the whole sequence:</p>
+<dl class="params">
+<dt>Fixed</dt><dd>The step plays its table at its own <strong>Place</strong>; the layer's Position moves every Fixed step's place together.</dd>
+<dt>Follow</dt><dd>The step plays its whole table and the layer's <strong>Position</strong> picks the frame, as on the <a href="wavetable.html">Wavetable</a> engine, its modulation included. The sequence decides which table plays; Position decides where in it. A 1/8 sequence of bass tables with a 1/4-triplet LFO on Position is a dubstep wobble whose tone changes every eighth. Switching from one Follow step to the next keeps the wave's phase, so it doesn't click.</dd>
+<dt>Sweep</dt><dd>The step scans its table from <strong>Sweep From</strong> to <strong>Sweep To</strong> over its own length: each step a little sweep of its own.</dd>
+</dl>
+<p>A new sequence (a new layer, Init) is Follow. Sequences made before steps could follow are Fixed and sound exactly as they did.</p>
+<p>A step can play a <strong>Random</strong> table by its seed (0–9999): the very table the layers' Random and Seed tables play by that number, held once in memory. And a slice of a map take can be made a table (<strong>As Table</strong>): its frames are taken across the slice a cycle at a time, as a sample imported into the Wavetable engine is, so a vocal or a growl slice gets a position too and plays in tune at the note's pitch.</p>
+<p>A Wave Sequence layer ends its notes with the layer's amp envelope. Its filters, drive, low-pass gate and effects follow as for any oscillator, and with the morph cube blending four layers each running its own sequence you have the classic combination of vector and wave sequencing.</p>
+<figure><img src="images/wave-sequence.jpg" alt="A layer playing the Wave Sequence engine: the ENGINE card with the Loop and Sync menus in its title, the step strip in the display with each step's wave, crossfade slopes and the loop bracket, and the knobs Position, Crossfade, Rate, Swing, Oct, Semi, Fine"><figcaption>A Wave Sequence layer: the steps in the display, each as wide as it lasts, the loop bracketed over them and the newest note's playhead.</figcaption></figure>
+
+<h2 id="controls">Its Controls</h2>
+<p>Choose <strong>Wave Sequence</strong> from the engine menu's <strong>Synthesis</strong> group. The ENGINE card's title holds the Loop and Sync menus and <strong>EDIT</strong>; the display shows the steps; the knobs are Position, Crossfade, Rate, Swing, Oct, Semi and Fine, with Unison, Detune, Spread and Drive under them.</p>
+<dl class="params">
+<dt>Loop</dt><dd><strong>Forward</strong>: through the steps, then round the loop. <strong>Back and Forth</strong>: the loop forward, then back. <strong>Off</strong>: once through, the last step held for as long as the note lasts.</dd>
+<dt>Sync</dt><dd><strong>Key</strong>: every note starts at the start step. <strong>Free</strong>: a clock runs for the layer all the time; a note joins the sequence where the clock is, so notes played at different times move together. <strong>Tempo</strong>: the steps are locked to the song's bars; a note starts at the step the song has reached, and stays there through tempo changes and jumps. With Loop Off, Tempo starts each note at its start step.</dd>
+<dt>POSITION</dt><dd>The layer's Position: the frame every Follow step plays, and every Fixed and Sweep step's place moved together (in the middle the places are as written). Put an LFO or an envelope on it to move the tables while the steps pick them. <span class="range">0–100 %</span></dd>
+<dt>CROSSFADE</dt><dd>The layer's Shape: every step's crossfade opened towards a full morph into the next. At 0 each step crossfades as written; at the top the whole sequence is one continuous morph. <span class="range">0–100 %</span></dd>
+<dt>RATE</dt><dd>The steps' speed. In Tempo sync it takes the nearest power of two (x0.5, x1, x2), so the steps stay on the song's grid. <span class="range">x0.25–x4</span></dd>
+<dt>SWING</dt><dd>Each second step later: 50 % is even, 75 % a long-short shuffle. <span class="range">50–75 %</span></dd>
+<dt>Start</dt><dd>The step each note starts at (on the EDIT page). <span class="range">1–32</span></dd>
+<dt>UNISON, DETUNE, SPREAD</dt><dd>Copies of the whole sequence on each note, detuned and spread as the other oscillators' are. They share the steps.</dd>
+</dl>
+<p>Each step's box is as wide as it lasts (short steps are drawn a little wider than they are, so they stay readable), with its wave drawn in it and its level as a bar at its foot. A Follow or Sweep step is drawn as a small landscape of its table's frames, the frame playing now lit. A slope across a step's right edge is its crossfade; the bracket over the steps is the loop; the bright line is where the newest note is. Double-click the strip to edit the steps.</p>
+
+<h3 id="modulation">On the Matrix</h3>
+<p>Position and Crossfade are the layer's Position and Shape. <strong>Rate</strong>, <strong>Start Step</strong> and <strong>Swing</strong> are destinations in the layer's Wave Sequence group of <a href="matrix.html">the matrix</a>: velocity on Start Step starts loud notes further along, an LFO on Rate makes the steps rush and drag. None of the engine's own settings is offered to the host for automation; route a macro to them instead.</p>
+
+<h2 id="edit-page">Its EDIT Page</h2>
+<p><strong>EDIT</strong> in the ENGINE card's title (or a double-click on the steps) opens <strong>WAVE SEQUENCE / LAYER A</strong> (or the layer shown), with <strong>STEPS: FOLLOW</strong> (how the steps without a mode of their own find their place: Fixed, Follow or Sweep), Loop and Sync in its title and <strong>DONE</strong>.</p>
+<figure><img src="images/wave-sequence-edit.jpg" alt="The Wave Sequence EDIT page: the STEPS card with the tools in its title and the large step strip with level bars, the STEP card with the selected step's fields, the SEQUENCE card's knobs and the sequence as text"><figcaption>The EDIT page: STEPS with its tools, the selected step's fields, the sequence's knobs and the sequence as text.</figcaption></figure>
+<h3 id="steps">STEPS</h3>
+<p>Click a step to select it; <kbd>Shift</kbd>-click selects a range, <kbd>Cmd</kbd>-click adds or removes one; drag across steps to select them. Drag along the bars at the strip's foot to draw the steps' levels. The tools in the card's title work on the selection:</p>
+<dl class="params">
+<dt>ADD</dt><dd>A new step after the selection, a copy of its last step (up to 32).</dd>
+<dt>DUPLICATE</dt><dd>The selected steps again, right after them.</dd>
+<dt>DELETE</dt><dd>The selected steps removed (one step always stays).</dd>
+<dt>COPY, PASTE</dt><dd>The selected steps as text to the clipboard, and steps from the clipboard after the selection: between layers, between presets, or typed yourself.</dd>
+<dt>RANDOMISE</dt><dd>New waves and places for the selected steps (all of them with none selected): from the collection, now and then a Random table by seed; some pitched by fifths and octaves, their crossfades rolled; their durations and position modes kept.</dd>
+<dt>REVERSE</dt><dd>The selected steps (all, with one or none selected) in the opposite order.</dd>
+<dt>LOOP</dt><dd>The loop set to the selected steps.</dd>
+</dl>
+<h3 id="step">STEP</h3>
+<p>The selected steps' values (an edit goes to every step selected):</p>
+<dl class="params">
+<dt>WAVE</dt><dd>A table of the collection, from a menu by category (Classic, Analog, Harmonic, Vocal, Digital, FM, Fold &amp; Shape, Sync, Bass, Texture, Evolving), <strong>Random</strong> (a random table by seed: SEED), or <strong>Slice of a Map Take</strong>: a take of the layer's sample map, looped while the step lasts at the note's pitch against the take's root key (or made a table: <em>name</em> (As Table)).</dd>
+<dt>SEED</dt><dd>A Random step's table by number; drag or type. <span class="range">0–9999</span></dd>
+<dt>POSITION</dt><dd>How the step finds its place: <strong>Sequence</strong> (the title's STEPS setting), <strong>Fixed</strong>, <strong>Follow</strong> or <strong>Sweep</strong>.</dd>
+<dt>PLACE</dt><dd>Where in the table's frames a Fixed step's cycle is. <span class="range">0–1</span></dd>
+<dt>SWEEP FROM, SWEEP TO</dt><dd>Where a Sweep step's scan starts and ends. <span class="range">0–1</span></dd>
+<dt>DURATION</dt><dd>A note value at the song's tempo, straight, dotted or triplet, from 1/64 to 8/1, or <strong>Milliseconds</strong>.</dd>
+<dt>TIME</dt><dd>The step's length when its Duration is Milliseconds. <span class="range">1–4000 ms</span></dd>
+<dt>LEVEL</dt><dd>The step's loudness. <span class="range">0–100 %</span></dd>
+<dt>PITCH, FINE</dt><dd>The step's transposition. <span class="range">±48 st, ±100 ct</span></dd>
+<dt>CROSSFADE</dt><dd>How much of the step's end morphs into the next: 0 a hard switch (still free of clicks: 3 ms), 100 % the whole step a morph. Pitch and level glide with it. <span class="range">0–100 %</span></dd>
+<dt>SLICE START, SLICE LENGTH</dt><dd>A slice's place in its take and how long it is. <span class="range">0–10 s, 5–2000 ms</span></dd>
+<dt>AS TABLE</dt><dd>On: the slice made a wavetable, a cycle a frame across it, so it has a position (Place, Follow or Sweep) and plays in tune at the note's pitch. Off: the slice looped as it is.</dd>
+</dl>
+<h3 id="sequence">SEQUENCE and AS TEXT</h3>
+<p>SEQUENCE has the knobs Rate, Start, Swing, Position and Crossfade. AS TEXT shows the whole sequence the way it is saved; edit it and press <kbd>Return</kbd>:</p>
+<pre><code>pos follow;
+loop 1-5;
+1: Saw to Square 1/16 xf20;
+2: FM Bell 1:7@0.5 1/8. +7st lv80 pos fixed;
+3: Random 42 1/8 pos sweep 0.10-0.90;
+4: Vowel Pad 300ms xf100 -5ct;
+5: sample:Vox Ah@120+80 1/4T astable</code></pre>
+<p>Each step: its number, the wave (a table's name with <code>@</code> and its place, <code>Random</code> and a seed, or <code>sample:</code>, the take's name, <code>@</code> start ms <code>+</code> length ms), the duration (a note value, <code>.</code> dotted, <code>T</code> triplet, or <code>ms</code>), then as needed <code>xf</code> crossfade %, <code>st</code> semitones, <code>ct</code> cents, <code>lv</code> level %, <code>astable</code> (a slice made a table; <code>astable@0.3</code> its place) and <code>pos fixed</code>, <code>pos follow</code> or <code>pos sweep</code> from<code>-</code>to. A <code>pos</code> line of its own sets the steps' default; without one they are Fixed.</p>
+
+<h2 id="how-it-differs">How It Differs</h2>
+<p><a href="wavetable.html">Wavetable</a> sweeps one table's frames continuously with Position; Wave Sequence steps through many tables (and samples) in time, each step its own pitch and level. <a href="granular.html">Granular</a> scatters many short grains of a sound; a Wave Sequence plays one wave at a time, in order. Choose it for movement with rhythm or a story: a pad that changes every bar, a bell that ripples through intervals, a bass whose tone jumps on sixteenths.</p>
+
+<h2 id="starting-points">Starting Points and Presets</h2>
+<p>Each sets the steps, the loop and sync, Rate, Swing, Morph, Crossfade, the unison and the amp envelope on this layer.</p>
+<table>
+<thead><tr><th>Category</th><th>Starting points</th></tr></thead>
+<tbody>
+<tr><td>Basic</td><td>Init (four tables, crossfaded, Follow: Position picks their frame), Sweep Steps (each step sweeping its table, one a Random table), One-Shot Sweep (once through, a resonant sweep)</td></tr>
+<tr><td>Rhythmic</td><td>Pulse Steps (eight sixteenths in Tempo, swung), Organ Steps (drawbar shapes in eighths)</td></tr>
+<tr><td>Evolving</td><td>Vowel Walk (back and forth through the vowels), Slow Drift (whole-note morphs, Free), Talking Pad</td></tr>
+<tr><td>Bells</td><td>Bell Run (FM bells up through fifths and octaves)</td></tr>
+<tr><td>Bass</td><td>Table Steps Bass (four bass tables in eighths, Follow: put an LFO on Position), Glitch Bass (thirty-seconds of digital tables in Tempo)</td></tr>
+</tbody>
+</table>
+<p>Factory presets made with it are among Bass (Growl &amp; Wobble, the dubstep and neuro basses whose steps are whole tables), Pads, Arps &amp; Sequences and Hits &amp; Bits: in the browser, <strong>Engines</strong> &gt; Synthesis &gt; Wave Sequence lists them all.</p>
+
+<h2 id="tips">Tips</h2>
+<ul>
+<li>Put a Wave Sequence on two or four layers with different step lengths (say 1/8 against 1/8.) and move the morph cube between them: the sequences drift against each other.</li>
+<li>Tempo sync with Loop Forward keeps a chord's notes in step with the song; Key gives each note its own run from the start.</li>
+<li>A slice of a vocal or a drum take as one step among table steps gives a sequence a human or percussive edge.</li>
+<li>Crossfade at the top turns any sequence into one slow, continuous morph: good for drones under a film cue.</li>
+<li>For a wobble bass whose tone changes on the beat: Follow steps in eighths in Tempo sync, an LFO synced to 1/4T on Position.</li>
+<li>Random tables by seed in the steps give a sequence sounds no one has heard; RANDOMISE rolls some for you.</li>
+</ul>

@@ -5,7 +5,7 @@
 <h2 id="layout">The Page</h2>
 <p>Open the <strong>PLAY</strong> tab. The page has four cards:</p>
 <ul>
-<li><strong>NOTE EFFECTS</strong> (left): the chains. A row for <strong>SHARED</strong> (marked EVERY LAYER) with three slots, then a row for each layer, <strong>LAYER A</strong> to <strong>LAYER D</strong>, with four slots, the layer's engine named beside it and dimmed while the layer is off. Under each layer's row a strip of keys from C2 to C7 lights the keys that layer is sounding now.</li>
+<li><strong>NOTE EFFECTS</strong> (left): the chains, with <strong>PLAYERS</strong> as its power switch and a DRAG MIDI handle for each chain and for the page. A row for <strong>SHARED</strong> (marked EVERY LAYER) with three slots, then a row for each layer, <strong>LAYER A</strong> to <strong>LAYER D</strong>, with four slots, the layer's engine named beside it and dimmed while the layer is off. Under each layer's row a strip of keys from C2 to C7 lights the keys that layer is sounding now.</li>
 <li><strong>PLAYER</strong> (right): the controls of the slot you picked, titled with its chain, slot number and player (for example LAYER A 2 - ARPEGGIATOR). An empty slot shows every player as a key: click one to load it.</li>
 <li><strong>MPE</strong> (under it): MPE, the bend ranges and each layer's Expression.</li>
 <li><strong>FATE</strong> (beside MPE): the chance in every Tal program the patch plays.</li>
@@ -24,6 +24,41 @@
 <p>Controllers, pitch bend and pressure pass through to every layer. Notes the players make keep the channel of the key that made them, so MPE bends, pressure and slide follow an arpeggio's steps.</p>
 <h3 id="polyphony">Polyphony</h3>
 <p>A chord player or Harmonia makes several notes from one key. Each layer's polyphony is its Voices setting times the notes its chains make for a key, up to the plugin's 32 voices. See <a href="voices.html">Voices, Trigger and Glide</a>.</p>
+
+<h2 id="players-switch">PLAYERS: Every Player Off at Once</h2>
+<p>The NOTE EFFECTS card's power switch is <strong>PLAYERS</strong>. Off, every chain is bypassed together: the keys reach the layers as they would with every chain empty. The players keep their settings, and switching back brings them back. Notes the players were sounding end when it changes, and keys held at that moment sound again through the chains as they are now, so nothing hangs.</p>
+<p>PLAYERS belongs to the session, not the sound: the DAW project keeps it, a preset never stores it, and loading a preset leaves it as it is. It can be automated. While it is off, the PLAY tab shows a red dot and the card says PLAYERS OFF.</p>
+
+<h2 id="drag-midi">Dragging Out MIDI</h2>
+<p>Every chain has a <strong>DRAG MIDI</strong> handle at the right of its row, and the page has one more, <strong>DRAG MIDI: ALL</strong>, at the bottom of the NOTE EFFECTS card. Drag a handle onto the DAW, the Finder or a Talos track to get what the players play as a MIDI file.</p>
+<ul>
+<li>A chain's handle gives that chain's notes alone. <strong>DRAG MIDI: ALL</strong> gives everything the chains send, as the layers get it.</li>
+<li>The <strong>BARS</strong> field beside each handle sets the length, from bar 1 at the song's tempo (120 BPM without a host). <span class="range">1–999 bars, 8 by default</span> Type a number, drag the field, or use <kbd>Up</kbd> and <kbd>Down</kbd>.</li>
+<li>The players run from bar 1 with the song playing, with their own seeds, so the file holds what you would hear playing the same keys from the start of the song.</li>
+<li>The work starts when the mouse comes over the handle and runs beside the plugin, so the file is usually ready by the time you drag. A long one shows its progress on the handle. A drag started before the file is ready goes as soon as it is written, while the mouse button is held.</li>
+<li>Files are kept in <code>Music/Robotic Audio/Tesseract/MIDI Export</code>, so a DAW that uses a dropped file where it lies keeps finding it.</li>
+</ul>
+<p>The arrow beside the BARS field opens the handle's menu. The choices are kept with the session and shared by every handle.</p>
+<dl class="params">
+<dt>Keys Held Now</dt><dd>The players play the keys you are holding, held for the whole length. With no key held, the last phrase is used instead.</dd>
+<dt>Last Phrase Played</dt><dd>The last phrase you played (from a key going down after a pause of 1.5 seconds with nothing held), looped at its length in whole bars.</dd>
+<dt>Trigger Key</dt><dd>One key held for the whole length: a kit's groove keys by name (C-1 Main, D-1 Variation, E-1 Fill, F-1 Half-Time, G-1 Breakdown, A-1 Build), or any key from C-1 to B-1.</dd>
+<dt>Direct + Keyswitches</dt><dd>The default. One track, every note on the direct channel, each preceded, when its layers change, by keyswitches that pick them. Played back into Tesseract it sounds as the players did, with the players skipped.</dd>
+<dt>Separate Tracks</dt><dd>A track for each layer, or set of layers, on channel 1, with no keyswitches: for other instruments.</dd>
+</dl>
+<p>Some things are not in the file: a player knob modulated by a voice's own sources plays as if no voice sounded, and a Tal Player's per-note Tal Out values are not written. A Break player's reversed and pitched hits are written as a short system-exclusive message before each note; a host that drops those plays the hits plain.</p>
+
+<h2 id="direct-channel">The Direct Channel</h2>
+<p>Notes on the direct channel skip every chain and player (Break, grooves and the Ensemble player too) and go straight to the layers. It is channel 9 unless you change it in <strong>Menu › Direct Channel</strong> (Off, or 1 to 9; the setting is yours, for every session). Every other channel goes through the players as before.</p>
+<p>On the direct channel, four keys pick the layers of the notes after them. They are swallowed and never sound:</p>
+<dl class="params">
+<dt>C-2</dt><dd>Layer A.</dd>
+<dt>C#-2</dt><dd>Layer B.</dd>
+<dt>D-2</dt><dd>Layer C.</dd>
+<dt>D#-2</dt><dd>Layer D.</dd>
+</dl>
+<p>Keyswitches played together, at the same moment with no note between them, pick a set of layers. The choice holds until the next keyswitch or an all-notes-off. With none chosen, a note plays every layer the keys reach, as it would with PLAYERS off. On any other channel these keys are ordinary notes. They sit below C-1 to B-1, the trigger keys of the kits' groove players.</p>
+<p>Players that run on the song alone, with no key (a Break player set to Transport, a Tracker set to Song), still play while a file plays on the direct channel. Switch PLAYERS off to hear the file alone.</p>
 
 <h2 id="slots">Working with Slots</h2>
 <ul>
@@ -61,7 +96,7 @@
 <h2 id="fate">Fate</h2>
 <p>Every Tal program in the patch (Tal layers, Tal Players and Tal modulators) draws its random numbers, chances and noise from a series. <strong>FATE</strong> picks the series for the whole patch at once.</p>
 <dl class="params">
-<dt>FATE</dt><dd>0 plays each code as written; any other number gives its own series of random draws, the same every time. It is saved with the patch, automatable, and an undo step like any knob. <span class="range">0–9999</span></dd>
+<dt>FATE</dt><dd>0 plays each code as written; any other number gives its own series of random draws, the same every time. It is saved with the patch and an undo step like any knob. <span class="range">0–9999</span></dd>
 <dt>ROLL</dt><dd>A new Fate at random, so every Tal program draws again. <kbd>Cmd</kbd>+<kbd>Z</kbd> takes it back; a take you like stays with the patch.</dd>
 <dt>AS WRITTEN</dt><dd>Fate 0.</dd>
 </dl>

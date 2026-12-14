@@ -9,7 +9,7 @@
 <h2 id="controls">Its Controls</h2>
 <p>The display draws the partials as bars on a logarithmic axis of ratios, with the drawn A as violet dots and B as cyan dots behind them, following Morph and the scan live. Double-click it to open the EDIT page.</p>
 <dl class="params">
-<dt>Resynth</dt><dd>Where a sound analysed into partials plays: <strong>Off</strong>, <strong>In A</strong> or <strong>In B</strong>, in place of that drawn spectrum. Load a sound with EDIT.</dd>
+<dt>Resynth</dt><dd>Where sounds analysed into partials play: <strong>Off</strong>, <strong>In A</strong> or <strong>In B</strong> (the sound in place of that drawn spectrum), or <strong>In A and B</strong> (a sound in each, morphed partial by partial). Load sounds with EDIT.</dd>
 <dt>MORPH</dt><dd>The layer's Position: from spectrum A to B, each partial's level and pitch crossfaded. Route an envelope or LFO to it for a sound that evolves. <span class="range">0–100 %</span></dd>
 <dt>SCAN</dt><dd>The layer's Shape: where in a resynthesised sound each note starts reading (with Speed at 0, where it stays). It does nothing while Resynth is Off. <span class="range">0–100 %</span></dd>
 <dt>TILT</dt><dd>Brightness, in dB per octave: down for darker, the upper partials falling away; up for brighter. <span class="range">−12 to +12 dB/oct</span></dd>
@@ -45,21 +45,26 @@
 </dl>
 
 <h3 id="resynthesis">RESYNTHESIS</h3>
-<p>Resynthesis analyses a recorded sound into partials over time, then plays those partials back at any note. The analysed sound plays in place of spectrum A or B.</p>
+<p>Resynthesis analyses a recorded sound into partials over time, then plays those partials back at any note. A layer holds two sounds, <strong>A</strong> and <strong>B</strong>, each with its own sonogram on the card. Sound A plays in place of spectrum A or B; with <strong>In A and B</strong>, sound A plays as A and sound B as B, and Morph turns one into the other partial by partial: each harmonic's level, pitch and place in the stereo field travel from A's to B's, so a voice can become a bell.</p>
+<p>The analysis keeps more than the partials. A stereo sound keeps each partial's place in the stereo field. What is left once the partials are taken out (breath, bow noise, hiss, the click of a strike) is kept as a <strong>noise part</strong>: its level in 28 bands every few milliseconds, played back as filtered noise that follows the same Scan, Speed and Freeze. A fine envelope brings the sound's own attacks back to the partials and the noise, so struck sounds keep their bite.</p>
 <dl class="params">
-<dt>Resynth</dt><dd>The same menu as on the layer page: Off, In A or In B. Morph then crossfades the resynthesis with the other, drawn spectrum.</dd>
-<dt>LOAD</dt><dd>Choose a sound to analyse. It is copied into your Samples folder. You can also drop a sound anywhere on the page.</dd>
+<dt>Resynth</dt><dd>The same menu as on the layer page: Off, In A, In B or In A and B. With In A or In B, Morph crossfades the resynthesis with the other, drawn spectrum.</dd>
+<dt>A / B</dt><dd>Which sound LOAD, SAMPLES, ROOT and REMOVE act on. Clicking a sonogram chooses it too.</dd>
+<dt>LOAD</dt><dd>Choose a sound to analyse into the chosen slot. It is copied into your Samples folder (sounds from the factory library stay where they are). You can also drop a sound on a sonogram to load it there, or anywhere else on the page to load it into the chosen slot. Loading into B sets Resynth to In A and B.</dd>
 <dt>SAMPLES</dt><dd>Analyse one of the sounds already in your Samples folder (those the Sampler plays too).</dd>
 <dt>ROOT</dt><dd>The pitch the sound is heard at. <strong>Find Its Pitch</strong> lets the analysis find it; choosing a note sets it, and the sound is analysed again.</dd>
-<dt>REMOVE</dt><dd>Takes the resynthesis out of the layer and sets Resynth to Off.</dd>
+<dt>REMOVE</dt><dd>Takes the chosen sound out of the layer. Removing A sets Resynth to Off; removing B goes back to In A.</dd>
 <dt>Scan Mode</dt><dd>From Scan on, the sound plays through to its end and holds there (<strong>Hold</strong>), loops back to Scan (<strong>Loop</strong>), or goes back and forth (<strong>Bounce</strong>).</dd>
 <dt>FREEZE</dt><dd>The scan stops where it is: every note holds that moment of the sound.</dd>
 <dt>KEEP FORMANTS</dt><dd>The sound's spectral outline stays in place whatever note you play, so a voice stays a voice. Off, the outline moves with the note and higher notes sound smaller. On by default.</dd>
 <dt>SCAN</dt><dd>Where notes start reading the sound (the layer's Shape).</dd>
 <dt>SPEED</dt><dd>How fast notes read through the sound from Scan: 1 as recorded, 0 (<strong>Held</strong>) held at Scan. <span class="range">0–4</span></dd>
+<dt>WIDTH</dt><dd>A stereo sound's partials and noise where the sound had them (100 %), drawn to the middle (0 %, mono) or spread wider. A mono sound stays mono. A matrix destination. <span class="range">0–150 %</span></dd>
+<dt>NOISE</dt><dd>The level of the noise part: 100 % as measured, 0 the partials alone. A matrix destination. <span class="range">0–200 %</span></dd>
+<dt>COLOUR</dt><dd>The noise part darker or brighter, tilted about 1 kHz, at the same loudness. A matrix destination. <span class="range">−6 to +6 dB/oct</span></dd>
 </dl>
-<p>The card shows the sound's name, root and length, and a sonogram of the analysis (time across, partials up, light where loud) with a line where the newest note is reading. Up to 30 s of a sound is analysed. When a sound is loaded with Resynth off, Resynth is set to In A and Morph to 0, so you hear it at once.</p>
-<div class="note"><p>Resynthesis follows the partials of one pitch. Single notes resynthesise well; chords and dense ensembles do not, because every partial is taken as a harmonic of the root. There is no noise part and attacks are softened, so breath and transients are lost. ROOT can analyse again only a sound that has its file; the factory presets' resynthesised sounds cannot be re-analysed.</p></div>
+<p>The card shows the chosen sound's name, root, length and whether it is stereo and has a noise part, and the two sonograms (time across, partials up, light where loud; the noise part a dimmer colour beneath), each with a line where the newest note is reading. Up to 30 s of a sound is analysed. When a sound is loaded into A with Resynth off, Resynth is set to In A and Morph to 0, so you hear it at once.</p>
+<div class="note"><p>Resynthesis follows the partials of one pitch. Single notes resynthesise well; chords and dense ensembles do not, because every partial is taken as a harmonic of the root (what doesn't fit goes into the noise part). ROOT can analyse again only a sound whose file it can find; the older factory presets' resynthesised sounds cannot be re-analysed. Presets made before the noise part and stereo play exactly as they did.</p></div>
 
 <h3 id="shape">SHAPE</h3>
 <p>The shaping knobs: <strong>Morph</strong>, <strong>Tilt</strong>, <strong>Odd/Even</strong>, <strong>Stretch</strong>, <strong>Formant</strong>, <strong>Depth</strong>, <strong>Decay</strong> and <strong>Spread</strong>, as on the layer page, and one more:</p>
@@ -68,7 +73,7 @@
 </dl>
 
 <h2 id="how-it-differs">How It Differs</h2>
-<p>Additive works on partials one by one, so it reaches what other engines cannot: a spectrum drawn by hand, partials stretched into a bell, a formant comb moved through the spectrum, partials that die by their frequency. A <a href="wavetable.html">Wavetable</a> plays ready-made waves and moves through them; <a href="spectral.html">Spectral</a> plays a recorded sound's own spectrum frame by frame, noise and all, where Additive's resynthesis keeps only the harmonics of one pitch. Choose Additive for organs, bells, glassy keys and slowly morphing pads; it costs more than the other oscillators with many notes held.</p>
+<p>Additive works on partials one by one, so it reaches what other engines cannot: a spectrum drawn by hand, partials stretched into a bell, a formant comb moved through the spectrum, partials that die by their frequency. A <a href="wavetable.html">Wavetable</a> plays ready-made waves and moves through them; <a href="spectral.html">Spectral</a> plays a recorded sound's own spectrum frame by frame, noise and all, where Additive's resynthesis keeps the harmonics of one pitch and turns the rest into a noise part you can rebalance and recolour. Choose Additive for organs, bells, glassy keys and slowly morphing pads; it costs more than the other oscillators with many notes held.</p>
 
 <h2 id="starting-points">Starting Points and Presets</h2>
 <p>Each starting point sets both spectra and the shaping on this layer, with resynthesis off; the filters, effects and other layers stay. Those marked <strong>+ AMP ENV</strong> also set the amp envelope.</p>

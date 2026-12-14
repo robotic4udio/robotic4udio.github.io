@@ -39,3 +39,12 @@
 
 <h2 id="performance">Playing with Them</h2>
 <p>Morph and macros are the controls to put under a hardware controller. In your host, map a controller's knobs to Macro 1–8 and Morph X/Y; or, within Tesseract, use the matrix's CC A and CC B, learned from your controller (<a href="matrix.html#midi-learn">MIDI LEARN</a>), as sources routed like any other.</p>
+
+<h2 id="automation">What Your DAW Automates</h2>
+<p>Tesseract offers your DAW 239 parameters to automate: the controls a mix or an arrangement moves, 127 for the patch and 112 for a Multi's eight parts. Every other control is still saved with the patch and the session, set in the editor and reached by the matrix and the AI, but it is not in the DAW's automation list. To automate one of them, route a macro to it and automate the macro.</p>
+<dl class="params">
+  <dt>Each layer (A–D)</dt><dd>On, Level, Pan, Mute, Send A, Send B, Position, Shape, Fine, Detune, Glide, Drive, Filter 1 Cutoff, Resonance, Envelope and Morph, Filter 2 Cutoff and Resonance, the amp envelope's Attack, Decay, Sustain and Release, and the Mix of its three inserts.</dd>
+  <dt>The patch</dt><dd>Macro 1–8, Morph X, Morph Y, Morph Rate and Morph Depth, the global filter's Cutoff, Resonance and Envelope, and Master.</dd>
+  <dt>Mix</dt><dd>Aux A and Aux B Return and Pan, the Mix of each aux's first insert, the Mix of the four master inserts, and Bypass.</dd>
+  <dt>Each Multi part (1–8)</dt><dd>Level, Pan, Send A, Send B, Mute, Solo, and Macro 1–8, which drive the part's patch's own eight macros (<a href="multi.html#host-parameters">The Parts' Controls</a>). While Tesseract plays a Multi, the layers' and the patch's controls above belong to the single patch it switches back to; Master and the Mix controls are the Multi's.</dd>
+</dl>

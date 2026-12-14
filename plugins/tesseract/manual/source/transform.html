@@ -1,0 +1,81 @@
+<p class="lead">The Transform engine plays a few sounds as a performance in time with the song. It finds each sound's hits, then a director, steered by a seed, plays them back bar by bar: every hit lands on the beat, and the sound between the hits is stretched or squeezed so it never stops. The same seed, key and bar always play the same.</p>
+
+<figure><img src="images/transform-layer.jpg" alt="The ENGINE card on Transform: three sounds' waveforms with their hits marked, and under them a bar of coloured events on a sixteenth grid with a playhead"><figcaption>The ENGINE card playing the Impact-Layered Transformation preset: the pool's three sounds (their hits as ticks, as tall as each one matters) and the bar the newest note is playing.</figcaption></figure>
+
+<h2 id="what-it-is">What It Is</h2>
+<p>Drop a transformation (a long mechanical sound, a riser, a field recording) on a layer playing Transform and it becomes a groove. The engine listens to the sound once when it loads: it finds where each hit starts, to the sample, and what lies between two hits (a sharp hit that dies away, a tonal stretch, a noisy sweep, a texture, or silence). Then, while a key is held, it plays the sound back as a series of <strong>events</strong>: each event starts with one of the sound's hits exactly on a grid place, and its material carries on until the next event. Where the material is too short for the gap it's stretched (the pitch and formants kept) and, if needed, frozen at its end; where it's too long it's squeezed a little and faded out before the next hit. So the sound goes on and on, but everything that matters arrives on the beat.</p>
+<p>At Chaos 0 you hear the sound in its own order, each hit moved to the nearest grid place, round and round: a forever transformation. Raise Chaos and the director starts remixing: the most important hits go to the strong beats, phrases answer each other, and moves come in (stutters, reverses, smears, tape stops, freezes, layers).</p>
+
+<h2 id="pool">The Pool</h2>
+<p>The engine plays the layer's <a href="sample-map.html">sample map</a>: its first four sounds, by key, are the <strong>pool</strong>. The first is the main sound; the others take over parts of the main line (Pool Mix) and are layered on strong beats (Layer). A transformation with a few impacts beside it is the classic pool: the transformation carries the bar, the impacts land on its hits.</p>
+<p>Drop sounds from the <a href="browser.html">browser</a> or the Finder on the layer: each joins the pool on the next key up while there's room. A full pool takes no more: it says &ldquo;Pool full: drop onto a sound to replace it&rdquo;. To swap one, drop onto its lane on the display or the EDIT page (see <a href="#edit-pool">POOL AND PERFORMANCE</a>). EDIT MAP shows the map as usual. The sounds are kept by their names (library, factory or your own samples), so a preset opens with the same sounds.</p>
+
+<h2 id="controls">Its Controls</h2>
+<dl class="params">
+  <dt>Chaos</dt><dd>The layer's Position. At 0 the sounds play in their own order, every hit on the grid. Higher, more bars are remixed and every move's chance grows. <span class="range">0–100 %</span></dd>
+  <dt>Density</dt><dd>The layer's Shape: hits a bar. At 50 % as the sound has them; lower drops the weaker places (each event lasts longer); higher hits again on the free places. <span class="range">0–100 %</span></dd>
+  <dt>Variation</dt><dd>How much a phrase changes each time it comes round. At 0 the same bars every time; at 100 % a fresh phrase each time. <span class="range">0–100 %, default 30 %</span></dd>
+  <dt>Pool Mix</dt><dd>How far the pool's other sounds take over the main line, half a bar at a time. At 0 the first sound alone (the others only as layers). <span class="range">0–100 %</span></dd>
+  <dt>Stretch, Stutter, Reverse, Smear, Tape, Layer, Build</dt><dd>The moves' weights: how likely each move is, times Chaos (see <a href="#moves">The Moves</a>).</dd>
+  <dt>Grid</dt><dd>In the card's title: the places hits land on, 1/8, 1/16 or 1/32. Groove (swing or triplets) is on the EDIT page.</dd>
+</dl>
+<p>The layer's tuning knobs and Unison are hidden: each key plays its own performance (see <a href="#keys">Keys</a>). The drive, filters, envelopes and effects work as on any layer.</p>
+
+<h3 id="keys">Keys</h3>
+<p>Every key is another performance of the same seed: hold C3 and you hear one remix, hold D3 and you hear another, all in time with the song. Hold a few keys in turn to play a set of variations; hold several at once to stack them (at most four notes a layer: a fifth takes the oldest's place). <strong>Key Follow</strong> on the EDIT page also transposes from C3: Tonal moves only the tonal parts (a hum, a whine), All moves everything.</p>
+
+<h3 id="timing">Timing</h3>
+<p>With <strong>Run</strong> on Transport (the default) the performance is the song's: a key pressed in bar 9 plays bar 9 of the performance, so the same bar always sounds the same, and an offline render is identical to what you heard. With the song stopped it runs from the key at the song's tempo. With Run on Hold every note starts the performance from its beginning.</p>
+
+<h2 id="moves">The Moves</h2>
+<p>Each event plays its material in one of these ways (the move weights set how often, Chaos scales them all):</p>
+<dl class="params">
+  <dt>Warp</dt><dd>The plain move: the hit, then the material stretched or squeezed to the next event.</dd>
+  <dt>Stretch</dt><dd>Either the event takes over the next place too (its material stretched across both), or it freezes just after the hit: a held spectrum until the next hit.</dd>
+  <dt>Stutter</dt><dd>The hit repeated two to eight times across the gap, evenly or closing in like a ratchet into the next hit (rising a little each time).</dd>
+  <dt>Reverse</dt><dd>The material played backwards so its hit arrives at the next event: a swell into the beat.</dd>
+  <dt>Smear</dt><dd>The material smeared into overlapping grains, slightly detuned, creeping forward.</dd>
+  <dt>Tape</dt><dd>A tape stop, a speed-up or a pitch drop over the gap.</dd>
+  <dt>Layer</dt><dd>Another sound's strongest hit (or another moment of the same sound) on top of a strong beat.</dd>
+  <dt>Build</dt><dd>A phrase's last bar fills its last beat with hits, rises in pitch and ratchets into the next downbeat, which drops with a layer.</dd>
+</dl>
+<p>The bar view shows each event's move: FRZ, STUT, REV, SMR, STOP, UP or DROP (nothing for a plain warp).</p>
+
+<h2 id="display">The Display</h2>
+<p>The upper rows show each pool sound: its waveform, its regions tinted by what they are (hits in the accent, tonal parts in cyan, noise in grey, textures faint), and each hit as a tick as tall as it matters. Under them is the bar the newest note is playing: the grid, each event as a block in its sound's colour with its move, layers as short marks under it, and the playhead. With no note held it shows C3's first bar. Double-click it to open EDIT.</p>
+
+<h2 id="edit-page">Its EDIT Page</h2>
+<figure><img src="images/transform-edit.jpg" alt="The Transform EDIT page: the pool's sounds large with the playing bar under them; a PLAY card with the seed, ROLL, FREEZE, the menus and PRINT; a MOVES card with eleven knobs"><figcaption>The TRANSFORM page: the pool and the bar playing, PLAY's settings and the MOVES.</figcaption></figure>
+<h3 id="edit-pool">POOL AND PERFORMANCE</h3>
+<p>The display at full size: the regions the shown bar plays are lit. Under it, each sound's name, how many hits were found and its length.</p>
+<p>The pool's four places are lanes; an empty one reads DROP A SOUND.</p>
+<ul>
+  <li><strong>Add:</strong> drop samples (from the browser or the Finder) on an empty lane or anywhere off the sounds: they join while there's room. A full pool says so instead of pushing a sound out.</li>
+  <li><strong>Replace:</strong> drop a sample onto a sound's lane (it reads REPLACE while you hover): it takes that sound's place and key.</li>
+  <li><strong>Remove:</strong> click a sound to select it (Shift or Cmd for several), then press Delete or Backspace; or click the &times; at the right of the lane under the mouse; or right-click &gt; Remove. The sound's zones leave the layer's map.</li>
+</ul>
+<p>Each change is one undo step, and the pool is listened to again. Delete only acts after you've clicked the pool, so it doesn't get in the way of other shortcuts. The ENGINE card's display takes the same drops, the &times; and right-click Remove too.</p>
+<h3 id="edit-play">PLAY</h3>
+<dl class="params">
+  <dt>Seed and ROLL</dt><dd>The performance: the same seed, key and bar always sound the same. ROLL picks a new one. <span class="range">1–9999</span></dd>
+  <dt>FREEZE</dt><dd>The bar playing when it goes on repeats until it's off.</dd>
+  <dt>Run</dt><dd>Transport (the song's place) or Hold (from the key).</dd>
+  <dt>Warp</dt><dd>Stretch (material stretched with its pitch kept) or Tape (varispeed: stretched lower, squeezed higher).</dd>
+  <dt>Key Follow</dt><dd>Off, Tonal or All (see <a href="#keys">Keys</a>).</dd>
+  <dt>Grid, Groove, Phrase</dt><dd>The grid, the swing (Straight, Light Swing at 58 %, Heavy Swing at 66 %, or Triplet), and how many bars a phrase lasts (1, 2, 4 or 8, in an A B A C form; 8 bars: A B A C A B A D).</dd>
+  <dt>Bars and PRINT</dt><dd>In the PLAY card's title: how many bars (click for 1, 2, 4, 8 or 16) and PRINT, which renders C3's performance from bar 1 at the song's tempo, the pool's sounds alone (no filters or effects), into a new sample in your Samples folder (Transform Prints). Drop it on any layer.</dd>
+</dl>
+<h3 id="edit-moves">MOVES</h3>
+<p>Chaos, Density, Variation and Pool Mix, then the seven move weights. Variation, Pool Mix and the weights are also modulation destinations (Transform in the matrix's menus), as are Chaos and Density (Position and Shape).</p>
+
+<h2 id="starting-points">Starting Points and Presets</h2>
+<p>The ENGINE card's preset bar has starting points that set the pool and the moves together: Init, Forever Transform, Impact Transform, Servo Groove, Glitch Machine, Cinematic Build, Mech Smear Pad. Each loads its sounds from the sample library.</p>
+
+<h2 id="tips">Tips</h2>
+<ul>
+  <li>For a steady groove keep Chaos under 30 % and Variation low; for a fill or a break, raise Chaos on a macro.</li>
+  <li>Put a short, hard hit second in the pool and raise Layer: the transformation gets impacts on its downbeats.</li>
+  <li>Phrase 8 with Build high gives a build every eight bars and a drop after it.</li>
+  <li>Tape warp makes long stretches sound like a slowed tape (and short events chipmunk up): good for glitch and lo-fi.</li>
+  <li>PRINT a bar you like and drop it on another layer's Sampler to slice it further.</li>
+</ul>

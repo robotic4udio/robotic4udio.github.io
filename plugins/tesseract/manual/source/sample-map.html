@@ -72,7 +72,9 @@
   <li><kbd>Shift</kbd>-drag a side, top or bottom to set the crossfade at that edge, drawn as shading.</li>
   <li>Drag over an empty spot to lasso several zones (<kbd>Shift</kbd> adds to them), <kbd>Shift</kbd>-click boxes, or press <kbd>Cmd</kbd>+<kbd>A</kbd> for all. Picked zones move and resize together, and a field set while several are picked moves each by as much as the zone shown. <kbd>Escape</kbd> lets them go; <kbd>Delete</kbd> removes them.</li>
   <li><kbd>Left</kbd> and <kbd>Right</kbd> move the selected key; <kbd>Up</kbd> and <kbd>Down</kbd> step past the selected zone to the one above or below.</li>
-  <li><kbd>Cmd</kbd>-scroll zooms round the mouse, from 12 keys to the whole keyboard; scrolling moves along the keys.</li>
+  <li>The ruler along the map's top zooms its keys, as the drawn envelopes' ruler does: drag it down to zoom in, up to zoom out, round the key you grabbed, and sideways to move along; both at once in one drag. While zoomed, a thin bar on it shows the part in view; drag the bar to move. Double-click the ruler for the mapped keys.</li>
+  <li>The ruler up the map's left side (by the velocity numbers) zooms the velocities the same way, turned on its side: drag right to zoom in, left to zoom out, up and down to move; double-click it for all 127.</li>
+  <li><kbd>Cmd</kbd>-scroll or a pinch zooms round the mouse, from 12 keys to the whole keyboard (over the velocity numbers: the velocities, down to 8); scrolling moves along.</li>
   <li>Click a key on the keyboard to select it and hear it while the mouse is held. The keys playing light up.</li>
 </ul>
 
@@ -98,11 +100,20 @@
   <li>The squares at the top left and right set the fade in and fade out.</li>
   <li>The diamond at the loop's start sets the loop's crossfade, drawn as two equal-power curves.</li>
   <li><kbd>Alt</kbd>-click adds a slice there. Drag a slice's line to move it; right-click it to take it off.</li>
-  <li>The bar under the waveform zooms: drag an end to zoom, the middle to move, double-click it for the whole take. <kbd>Cmd</kbd>-scroll or pinch zooms round the mouse; scrolling moves along.</li>
+  <li>The ruler along the waveform's top, marked in seconds, zooms it: drag down to zoom in, up to zoom out, round the moment grabbed, sideways to move along. While zoomed, a thin bar on it shows the part in view; drag the bar to move. Double-click the ruler for the whole take. <kbd>Cmd</kbd>-scroll or pinch zooms round the mouse; scrolling moves along.</li>
 </ul>
+<h3 id="slice-to-keys">Slice to Keys</h3>
+<p><strong>SLICE TO KEYS</strong>, at the right of the SAMPLE card's title, cuts the selected take at its hits and puts each slice on a key of its own, so a loop's hits play from the keyboard. It shows the cuts before it makes them: a row opens under the waveform, and each cut is drawn on the waveform as a lit line named with the key its slice will play on.</p>
+<dl class="params">
+  <dt>SENS</dt><dd>How soft a hit is still cut at. Higher finds more slices. <span class="range">0 to 100 %, default 50 %</span></dd>
+  <dt>TAKE'S SLICES</dt><dd>Shown while the take has slices of its own (Find Slices, Slice into N, or <kbd>Alt</kbd>-click): cuts at those instead of the hits SENS finds.</dd>
+  <dt>APPLY</dt><dd>Cuts the take. The slices go a key each upward from the zone's lowest key, on its velocities. Each is a one-shot rooted on its own key with no pitch tracking, so it plays at its own pitch. The row says how many slices and on which keys. One undo step.</dd>
+  <dt>CANCEL</dt><dd>Closes the row and leaves the take as it is.</dd>
+</dl>
+<p>TOOLS › Slice to Keys... opens the same row.</p>
 
 <h2 id="inspector">The Inspector</h2>
-<p>While a zone is selected, its fields show on four tabs. Fields marked "for every take on this key" set all the takes sharing the box.</p>
+<p>While a zone is selected, its fields show on four tabs, and two more for its own voice, DEEP and D-FILTER (<a href="deep-zones.html">Deep Zones</a>). Fields marked "for every take on this key" set all the takes sharing the box.</p>
 <h3 id="tab-zone">ZONE</h3>
 <dl class="params">
   <dt>Root</dt><dd>The key where the zone plays at its own pitch (with the takes sharing its box).</dd>
@@ -123,7 +134,7 @@
 </dl>
 <h3 id="tab-loop">LOOP</h3>
 <dl class="params">
-  <dt>Loop</dt><dd>Off, Forward or Ping-Pong: the take loops between the loop markers until its key is let go, then fades out.</dd>
+  <dt>Loop</dt><dd>Off, Forward or Ping-Pong: the take loops between the loop markers until its key is let go, then fades out. The layer's ENDS keys can override it: ONE-SHOT plays every zone to its end and GATE plays no loops, so a loop is only heard with ENDS on MAPPED or LOOP; and a Deep zone whose amp envelope has Sustain 0 fades its loop out over Decay. When something stops a zone's loop or Gate being heard, a note under the ZONE and LOOP tabs' fields says what and how to change it.</dd>
   <dt>Loop Fade</dt><dd>The loop's end blended into the sound before its start, so a forward loop runs round without a click. <span class="range">Off – 2000 ms</span></dd>
   <dt>Loop Detune</dt><dd>The loop played this many cents higher or lower than the rest of the take. <span class="range">−50 to +50 ct</span></dd>
   <dt>Release</dt><dd>What a looping take does once its key is let go: Keep Looping, Play to End (out of the loop to its end), Release Loop (loops the region between the REL markers) or Release Ping-Pong (that region back and forth).</dd>
@@ -163,14 +174,14 @@
     <tr><td>Slices</td><td>Find Slices</td><td>The selected take cut at its hits.</td></tr>
     <tr><td>Slices</td><td>Slice into 2 / 4 / 8 / 16 / 32 / 64</td><td>Even slices, a grid.</td></tr>
     <tr><td>Slices</td><td>Clear Slices</td><td>The take's slices taken off.</td></tr>
-    <tr><td>Slices</td><td>Slice to Keys</td><td>The take cut at its hits into zones, a key each from the selected key.</td></tr>
+    <tr><td>Slices</td><td>Slice to Keys...</td><td>Opens <a href="#slice-to-keys">Slice to Keys</a> on the SAMPLE card: the cuts shown first, then the take cut into one-shot zones a key each.</td></tr>
     <tr><td>Slices</td><td>Save Slices as MIDI...</td><td>A MIDI file playing the slices in their order and timing (Beats gives the tempo).</td></tr>
   </tbody>
 </table>
 <p>Round robins made from one take go into a folder of their own in your Samples folder, named after the take.</p>
 
 <h2 id="dropping">Dropping Samples</h2>
-<p>Drop audio files (WAV, AIFF, FLAC, Ogg, MP3) or folders on the grid, the takes list or the editor. A folder gives every audio file inside it, in name order. The files are copied into your Samples folder, a set in a folder of its own.</p>
+<p>Drop audio files (WAV, AIFF, FLAC, Ogg, MP3) or folders from the Finder, or samples from <a href="browser.html">the browser</a>, anywhere on the editor: the grid, its rulers, the empty map, the takes list or the waveform. Dropped off the grid they land on the selected key and velocity. A folder gives every audio file inside it, in name order. The files are copied into your Samples folder, a set in a folder of its own.</p>
 <ul>
   <li><strong>One file</strong> on a zone: a take of it. On empty space: a zone over the key's free velocities there.</li>
   <li><strong>Several files</strong>: mapped by their names when they name notes (<code>C3</code>, <code>F#4</code>; C3 is MIDI note 60), velocity layers (<code>v1</code> to <code>v4</code>, <code>pp</code> to <code>ff</code>, sharing the velocities out evenly) and round robins (<code>rr1</code> and so on). Files without notes go a key each from the key dropped on, as a kit.</li>

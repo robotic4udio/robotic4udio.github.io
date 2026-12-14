@@ -3,7 +3,7 @@
 <h2 id="what-it-is">What It Is</h2>
 <p>Each note is a string set ringing by a pluck: a finger, a pick, a nail or a quill, at a place along the string; or, chosen on the EDIT page's <a href="#edit-pluck">Exciter</a>, a thumb slapping it, a stick, a mallet or a brush striking it. The string rings in two directions at once, which gives the slow beat and the double decay of a real string; wound and steel strings stretch their upper partials as real ones do. Paired courses (mandolin, twelve-string, oud, lute) sound a second string a few cents apart, plucked a moment later. The string then sounds through the instrument's body, or through a magnetic pickup on the electric instruments, or buzzes on the curved bridge of a sitar or tanpura.</p>
 <p>A plucked string rings and dies by itself: the amp envelope is kept out of its way, and a layer whose strings have rung out costs nothing. Choose the engine from the Physical group of the engine menu; see <a href="physical-models.html#engine-menu">Physical Models and EDIT Pages</a>.</p>
-<figure><img src="images/plucked-edit.jpg" alt="The Plucked EDIT page: a nylon-string guitar with its strings, soundhole and the pluck's place; the STRING section's nine knobs"><figcaption>The PLUCKED page for Classical Guitar: THE INSTRUMENT (neck, body and where the string is plucked) and the STRING section, with PLUCK, BODY, PICKUP, TARAF and ENSEMBLE beside it.</figcaption></figure>
+<figure><img src="images/plucked-edit.jpg" alt="The Plucked EDIT page: a nylon-string guitar with its strings, soundhole and the pluck's place; the STRING section's nine knobs"><figcaption>The PLUCKED page for Classical Guitar: THE INSTRUMENT (neck, body and where the string is plucked) and the STRING section, with PLUCK, BODY, PICKUP, TARAF, ENSEMBLE, FEEDBACK and MAGNETIC beside it.</figcaption></figure>
 
 <h2 id="controls">Its Controls</h2>
 <p>The ENGINE card's title row holds the <strong>Plucked</strong> menu (the instrument), the <strong>Expression</strong> menu and <strong>EDIT</strong>.</p>
@@ -65,7 +65,7 @@
   <dt>Damper</dt><dd>Key up damps the string; 0 rings on. <span class="range">0–100 %</span></dd>
   <dt>Plucker (width)</dt><dd>The second Plucker, the voicing's: the plucker's width on the string; wider is rounder, with fewer highs. <span class="range">0.25–4.00 x</span></dd>
   <dt>Meend</dt><dd>How far a press from the Expression controller bends the note: the sitar's meend, the koto's and guzheng's press. <span class="range">0.00–2.40 x</span></dd>
-  <dt>Exciter</dt><dd>What sets the string going, on any of the instruments. <strong>Pick</strong> (as built) and <strong>Finger</strong> pluck it: Finger is the flesh of the fingertip, rounder and softer than the same Plucker setting with a pick. <strong>Thumb Slap</strong> drives the string down onto the frets with the thumb: played hard it rattles and snaps against them, as a slap bass does. <strong>Stick</strong> strikes it with a thin hard stick: short, bright, with a click. <strong>Soft Mallet</strong> and <strong>Hard Mallet</strong> strike it with a felt or a hard head: the soft one warm and round, the hard one clearer. <strong>Brush</strong> sweeps many bristles across it: a soft scrape that sets it ringing. A struck string still ringing rings on under the new blow.</dd>
+  <dt>Exciter</dt><dd>What sets the string going, on any of the instruments. <strong>Pick</strong> (as built) and <strong>Finger</strong> pluck it: Finger is the flesh of the fingertip, rounder and softer than the same Plucker setting with a pick. <strong>Thumb Slap</strong> drives the string down onto the frets with the thumb: played hard it rattles and snaps against them, as a slap bass does. <strong>Stick</strong> strikes it with a thin hard stick: short, bright, with a click. <strong>Soft Mallet</strong> and <strong>Hard Mallet</strong> strike it with a felt or a hard head: the soft one warm and round, the hard one clearer. <strong>Brush</strong> sweeps many bristles across it: a soft scrape that sets it ringing. A struck string still ringing rings on under the new blow. <strong>None</strong> touches nothing: the string starts silent and only <a href="#edit-feedback">Feedback</a> or <a href="#edit-magnetic">Magnetic Sustain</a> makes it sound, rising out of silence over Bloom or Swell with no attack at all (velocity still sets how loud it holds and how soon it gets there). With both off, None is silent.</dd>
   <dt>Hardness</dt><dd>How hard the pick, thumb, stick, mallet or bristles are: harder is a shorter contact and a brighter note. A struck note also brightens as it is played harder, because the felt stiffens the more it is pressed, as a real mallet's does. <span class="range">0–100 %, 50 % as built</span></dd>
   <dt>Bounce</dt><dd>For a stick or mallet: 0 is one clean hit; turned up, it is left to bounce on the string, each return quicker and softer, as a stick bounces on a drum. For a brush, the length of its sweep; for Thumb Slap, how low the string lies over the frets (more rattle). <span class="range">0–100 %</span></dd>
 </dl>
@@ -99,9 +99,32 @@
 <h3 id="edit-ensemble">ENSEMBLE</h3>
 <p><strong>Players</strong>, <strong>Intonation</strong> and <strong>Seating</strong>, then Looseness (15 % as built), Vibrato Sync, Variation (40 %) and the Seating layout. See <a href="physical-models.html#ensemble">Physical Models and EDIT Pages</a>.</p>
 
+<h3 id="edit-feedback">FEEDBACK</h3>
+<p>A guitar held near a loud amp feeds back: the speaker's sound reaches the strings through the air and drives them again, and a held note, instead of dying, blooms into a singing tone that holds for as long as it is held. Which tone blooms depends on where the player stands and how the guitar faces the amp: close, the note itself; a step away, it jumps to the octave or the fifth above it, as players do by moving towards and away from the amp. Tesseract plays this as a loop from the string's own sound back into it, through the air's delay and the loop's own amp, a little behind the string so each harmonic locks on where its phase is right; the amp holds it at a steady level, so it never runs away, and key up closes the loop at once, leaving the string to its damper. It is made for the Electric Guitar and the Bass Guitar with an <strong>Amp</strong> or <strong>Bass Amp</strong> in the layer's effects, and works on every instrument. Its tab reads FEEDBACK.</p>
+<figure><img src="images/plucked-feedback-edit.jpg" alt="The Plucked EDIT page for an electric guitar with feedback: the solid body, its pickups, an amp beside it sending its sound back to the strings, and the FEEDBACK section's knobs"><figcaption>The PLUCKED page for an electric guitar with Feedback on: the amp above the guitar with its sound coming back to the strings, and the FEEDBACK tab.</figcaption></figure>
+<dl class="params">
+  <dt>Feedback</dt><dd>How much of the amp's sound comes back: how strongly and how loud the held note blooms. 0 turns it off. A destination on the matrix: the mod wheel or aftertouch on it brings the feedback in while a note is held. <span class="range">0–100 %, 0 as built</span></dd>
+  <dt>Distance</dt><dd>Where the player stands from the amp, in six steps: the note itself, its octave, the octave and fifth (the 3rd harmonic), two octaves, the third above that (the 5th harmonic), the fifth above that (the 6th). Moving it while a note is held makes the feedback jump to the new harmonic. A destination on the matrix: aftertouch or the mod wheel on it is the player stepping away. <span class="range">0–100 %, 0 as built</span></dd>
+  <dt>Bloom</dt><dd>How long the feedback takes to rise once the note is held. Recordings of guitar feedback rise over about three seconds, the rise slowing as it nears its level. <span class="range">0.05–8.00 s, 2.00 s as built</span></dd>
+  <dt>Room</dt><dd>The sound's way from the speaker back to the guitar (1 ms is about a third of a metre). Longer, the loop is slower to lock on. <span class="range">0.5–30.0 ms, 6.0 ms as built</span></dd>
+  <dt>Amp Drive</dt><dd>How hard the loop's own amp is driven: clean, the bloom is nearly a pure tone; driven, its harmonics bloom with it. The layer's Amp after it shapes the rest. <span class="range">0–100 %, 50 % as built</span></dd>
+</dl>
+
+<h3 id="edit-magnetic">MAGNETIC SUSTAIN</h3>
+<p>A hand-held magnetic driver over one string sustains it endlessly: one coil senses the string, a small amp drives a second coil that pulls the string in step with its own swing, so a note swells up softly and holds like a bowed one, without a bow's noise. Where the driver sits along the string changes the tone: by the bridge it drives the upper harmonics as well, bright and reedy; towards the neck, the fundamental, round and flute-like. Its Harmonic mode turns the driving coil's polarity and drives the octave instead. Tesseract's driver works as a real one does, with a level control in its amp that holds the note steady; key up lets the string go. Its tab reads MAGNETIC.</p>
+<figure><img src="images/plucked-magnetic-edit.jpg" alt="The Plucked EDIT page for an electric guitar with the magnetic driver: a small black box with two coils over the strings, and the MAGNETIC SUSTAIN section's knobs"><figcaption>The PLUCKED page with the magnetic driver on: its box over the strings where Driver Position puts it, and the MAGNETIC tab.</figcaption></figure>
+<dl class="params">
+  <dt>Sustain</dt><dd>How strongly the driver sustains the string, and how loud the held note settles. 0 turns it off. <span class="range">0–100 %, 0 as built</span></dd>
+  <dt>Driver Position</dt><dd>Where the driver sits along the string: by the bridge, bright; towards the neck, the fundamental. A destination on the matrix. <span class="range">0–100 %, 60 % as built</span></dd>
+  <dt>Mode</dt><dd><strong>Fundamental</strong> drives the note; <strong>Harmonic</strong> drives its octave and holds the note itself back.</dd>
+  <dt>Swell</dt><dd>How long the driven note takes to swell up. A destination on the matrix. <span class="range">0.02–8.00 s, 0.50 s as built</span></dd>
+  <dt>Pick</dt><dd>How much of the pick is heard with the driver on. At 0 a trace of it is left to start the string, a nearly pure swell; for none at all, set the Exciter to None. <span class="range">0–100 %, 10 % as built</span></dd>
+</dl>
+<p>Feedback and Magnetic Sustain can play together. Play them with Voices 1 on the GLOBAL page and the layer's trigger at Legato for a lead line: slurred notes keep the feedback going as the string slides or hammers on to the next note.</p>
+
 <h3 id="edit-curves">Curves and Snapshots</h3>
 <p>ACROSS THE KEYS has <strong>LEVEL</strong> (each note's loudness, −12 to +12 dB), <strong>RING</strong> (how long each note rings: old strings, dead spots, −2 to +2 octaves) and <strong>TUNE</strong> (each note a little sharp or flat, the frets' and strings' own, −30 to +30 cents). See <a href="physical-models.html#across-the-keys">Across the Keys</a>.</p>
-<p><strong>SNAPSHOTS</strong>: As Built, Old Strings (dull highs, a shorter ring, a wider beat), New Strings (bright and long, a little stiffer), Soft Fingers (a wide plucker), Hot Pickups (a lower, more peaked pickup resonance), Soft Mallet (struck with a felt mallet) and Slapped (Thumb Slap, a little harder).</p>
+<p><strong>SNAPSHOTS</strong>: As Built, Old Strings (dull highs, a shorter ring, a wider beat), New Strings (bright and long, a little stiffer), Soft Fingers (a wide plucker), Hot Pickups (a lower, more peaked pickup resonance), Soft Mallet (struck with a felt mallet), Slapped (Thumb Slap, a little harder), Feedback (a held note blooming on the note itself), Feedback Octave (blooming on its octave), Magnetic Sustain (the driver, nearly no pick) and Magnetic Harmonic (the driver on the octave).</p>
 
 <h2 id="instruments">Its Instruments</h2>
 <p>The <strong>Plucked</strong> menu's instruments, each with a section of its own below. The third knob is Body unless stated.</p>
@@ -238,13 +261,15 @@
 <p>The <a href="#plucked-steel-guitar">Steel Guitar</a> is acoustic, heard through its body. The <a href="#plucked-bass-guitar">Bass Guitar</a> is the same idea an octave lower with stiffer strings. Choose the electric for clean chords, jazz lines, and any guitar to be sent through drive and amp effects.</p>
 
 <h3 id="plucked-electric-guitar-starting-points">Starting Points and Presets</h3>
-<p>Starting points (Plucked › Electric &amp; Bass): Neck Pickup, Bridge Pickup, Humbucker Jazz and Palm Mute Chug.</p>
+<p>Starting points (Plucked › Electric &amp; Bass): Neck Pickup, Bridge Pickup, Humbucker Jazz and Palm Mute Chug; (Plucked › Feedback &amp; Sustain) Feedback Bloom, Feedback Octave, Feedback Fifth Above, Magnetic Sustain, Magnetic Bright and Magnetic Harmonic.</p>
 <p>Presets (Plucked): Clean Electric, Jazz Box (neck humbucker, soft thumb) and Palm Muted.</p>
 
 <h3 id="plucked-electric-guitar-tips">Tips</h3>
 <ul>
   <li>Put a drive and a cabinet-like filter in the layer's effects for a distorted guitar; Palm Mute Chug into drive gives a rhythm chug.</li>
   <li>Pickup is a good modulation target: an LFO on it moves the tone like a slow wah.</li>
+  <li>For feedback, put an <strong>Amp</strong> (a Lead or Crunch amp into a closed cabinet) in the layer's first effect slot, start from Feedback Bloom and hold the notes. Route aftertouch to Distance (FEEDBACK) to jump to the octave by pressing into the key.</li>
+  <li>For a bowed, violin-like line, start from Magnetic Sustain with Pick at 0, a clean Amp, the neck pickup and Voices 1.</li>
 </ul>
 
 <h2 id="plucked-bass-guitar">Bass Guitar</h2>
@@ -269,7 +294,7 @@
 <p>The <a href="strings.html#strings-double-bass">Double Bass</a>'s pizzicato is acoustic and rounder, with a short bloom. The <a href="#plucked-electric-guitar">Electric Guitar</a> is an octave higher with lighter strings. Choose the bass guitar for any electric bass part, from fingered lines to picked rock and fretless.</p>
 
 <h3 id="plucked-bass-guitar-starting-points">Starting Points and Presets</h3>
-<p>Starting points (Plucked › Electric &amp; Bass): Finger Bass, Pick Bass and Muted Bass.</p>
+<p>Starting points (Plucked › Electric &amp; Bass): Finger Bass, Pick Bass and Muted Bass; (Plucked › Feedback &amp; Sustain) Bass Feedback and Bass Magnetic.</p>
 <p>Presets (Plucked): Fingered Bass, Picked Bass and Fretless Bass (one voice, aftertouch vibrato).</p>
 
 <h3 id="plucked-bass-guitar-tips">Tips</h3>
@@ -277,6 +302,7 @@
   <li>A high Damper (about 85 %, as its starting points set) stops notes cleanly at key up for tight lines.</li>
   <li>Add a compressor in the layer's effects for an even, studio bass.</li>
   <li>Velocity changes both level and brightness: vary it for a played feel.</li>
+  <li>FEEDBACK and MAGNETIC SUSTAIN work on the bass too: Bass Feedback through a driven <strong>Bass Amp</strong> holds low notes and, with the mod wheel on Distance, jumps them to the octave; Bass Magnetic is an endless, round drone.</li>
 </ul>
 
 <h2 id="plucked-harp">Harp</h2>
@@ -628,7 +654,7 @@
 <h2 id="starting-points">Starting Points and Presets</h2>
 <h3 id="engine-menu">In the Engine Menu</h3>
 <p>The engine menu's <strong>Plucked</strong> submenu starts with <strong>Plucked (as set)</strong>, which chooses the engine and keeps its settings as they are, then lists its starting points under these headings:</p>
-<p>The Plucked submenu of the engine menu lists these. Each sets the instrument, the playing and the amp envelope out of the strings' way; the World ones set EDIT page values too (the taraf, meend).</p>
+<p>The Plucked submenu of the engine menu lists these. Each sets the instrument, the playing and the amp envelope out of the strings' way; the World and Feedback &amp; Sustain ones set EDIT page values too (the taraf, meend; the feedback and the magnetic driver).</p>
 <table>
   <thead><tr><th>Category</th><th>Starting points</th></tr></thead>
   <tbody>
@@ -637,6 +663,7 @@
     <tr><td>Harp &amp; Harpsichord</td><td>Harp, Harp Near the Board, Harpsichord 8', Harpsichord Lute Stop</td></tr>
     <tr><td>Folk &amp; World</td><td>Mandolin, Banjo, Koto, Sitar, Tanpura, Oud, Lute, Ukulele</td></tr>
     <tr><td>World</td><td>Sitar Taraf, Sitar Jhala, Sitar Dry, Oud Risha, Oud Fingers, Guzheng, Guzheng Soft</td></tr>
+    <tr><td>Feedback &amp; Sustain</td><td>Feedback Bloom, Feedback Octave, Feedback Fifth Above, Magnetic Sustain, Magnetic Bright, Magnetic Harmonic, Bass Feedback, Bass Magnetic</td></tr>
   </tbody>
 </table>
 <p>The Plucked category of presets holds Classical Guitar, Steel Strings, Fingerstyle Steel, Twelve String, Clean Electric, Jazz Box, Palm Muted, Slide Guitar, Fingered Bass, Picked Bass, Fretless Bass, Concert Harp, Harpsichord, Mandolin, Banjo, Koto, Sitar, Tanpura Drone, Oud, Lute, Ukulele and Doubled Harp. Strummed Nylon is in the Play category; Sitar Raga, Oud Taqsim and Guzheng Rain in World. Each instrument's section names its own.</p>
