@@ -77,6 +77,7 @@
   <li>A Percussion keyswitch changes a roll already under way.</li>
 </ul>
 <p>The sample map's groups can have keyswitches of their own, for sampled instruments with several articulations (<a href="sample-map.html#group-fields">The GROUP Fields</a>).</p>
+<p>On the direct channel (9 by default), MIDI notes 0 to 3 (C-2 to D#-2) are keyswitches of another kind: they pick the layers of the notes after them, past every player (<a href="play-page.html#direct-channel">The Direct Channel</a>). Articulation keyswitches work on the direct channel too.</p>
 
 <h2 id="song-key">The Song's Key</h2>
 <p>A host that tells its plugins the song's key and scale (Talos does) passes it on to Tesseract, for the parts that follow the song, such as Granular's Song Scale pitch steps (<a href="granular.html#spread">SPREAD</a>). In other hosts, Song Scale allows every note.</p>

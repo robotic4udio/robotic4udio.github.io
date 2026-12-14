@@ -7,7 +7,7 @@
 <dt>MULTI</dt><dd>Eight parts, each a whole patch. The patch you had becomes part 1. The pages become <strong>MULTI</strong>, <strong>PART</strong>, <strong>MIX</strong> and <strong>ENSEMBLE</strong>, and the window grows if it is shorter than a part's editor needs.</dd>
 </dl>
 <p>Switching back to SYNTH plays the single patch again as it was; the parts are kept for when you come back to MULTI. Loading a single patch from the header's preset bar also makes the plugin a single patch again (one undo step, as every load).</p>
-<div class="note"><p>While the plugin is a Multi, the single patch's own host parameters do nothing. A part's sound is automated through its level, pan, sends and two macros (below); a macro reaches anything in that part's matrix.</p></div>
+<div class="note"><p>While the plugin is a Multi, the single patch's own controls do nothing. A part's sound is set through its level, pan, sends and two macros (below); a macro reaches anything in that part's matrix.</p></div>
 
 <h2 id="multi-page">The MULTI Page</h2>
 <h3 id="parts">PARTS</h3>
@@ -40,15 +40,20 @@
 </ul>
 <p>Within each part, its patch's own PLAY chains, layers and effects play as they would in a single patch.</p>
 
+<h2 id="direct-channels">Direct Channels and DRAG MIDI</h2>
+<p>Each part has a direct channel of its own, by its number: part 1 on channel 9, part 2 on 10, up to part 8 on 16 (the <a href="play-page.html#direct-channel">direct channel</a> set in <strong>Menu › Direct Channel</strong>, plus the part's number less one). Everything on a part's direct channel goes to that part alone, whatever its channel, keys and velocities, past the Ensemble and past the part's own players; C-2 to D#-2 there pick its layers. A muted part takes no new notes from it.</p>
+<p>A channel a part plays on by its CHANNEL setting stays that part's: the other part's direct channel is then off. The line under PARTS says which, in red (for example "PART 4 PLAYS CH 10: PART 2'S DIRECT CHANNEL OFF"). Parts on Omni don't hear the direct channels.</p>
+<p><strong>DRAG MIDI: ALL PARTS</strong>, beside that line, writes every part's players over the keys it takes (the Ensemble's notes when the Ensemble is on) into one file, each part on its own direct channel, so the file plays back into this Multi with the players skipped; with <strong>Separate Tracks</strong> it writes a track per part. Its BARS field and menu work as on the <a href="play-page.html#drag-midi">PLAY page</a>. A part's own PLAY page, on the PART page, drags out that part alone on its direct channel.</p>
+
 <h2 id="part-page">The PART Page</h2>
 <p>The parts are keys <strong>1</strong> to <strong>8</strong> along the top, lit as they play; click one to show it. Below are the part's preset bar and its whole editor, with every page a single patch has. An empty part says so, with <strong>+ ADD PART</strong>.</p>
-<p>The <strong>&gt;_</strong> in the header opens the chat of the part shown on the PART page. That chat can set up the Multi's parts too (their patches, channels, ranges, levels and sends), as well as change the part's own sound. See <a href="ai-chat.html">Talking to the AI</a>.</p>
+<p>The <strong>&gt;_</strong> in the header opens the chat of the part shown on the PART page. That chat can set up the Multi's parts too (their patches, channels, ranges, levels, sends and macros, by the names their patches give them), as well as change the part's own sound. See <a href="ai-chat.html">Talking to the AI</a>.</p>
 
 <h2 id="mix">The MIX Page</h2>
 <p>As a Multi, the MIX page has a strip for each part (no inserts: a part's effects are in its own patch), then Aux A, Aux B and Master. The auxes' and master's effects are the Multi's. See <a href="mix-page.html">The MIX Page</a>.</p>
 
-<h2 id="host-parameters">Automating the Parts</h2>
-<p>Each part has eight host parameters, sixty-four in all: Level, Pan, Send A, Send B, Mute, Solo, and <strong>Macro 1</strong> and <strong>Macro 2</strong>. The two macros are the part's own first two macros, kept in step both ways (<a href="morph-macros.html">Morph and Macros</a>).</p>
+<h2 id="host-parameters">The Parts' Controls</h2>
+<p>Each part has fourteen controls, saved with the Multi and offered to your DAW's automation: Level, Pan, Send A, Send B, Mute, Solo, and <strong>Macro 1</strong> to <strong>Macro 8</strong>. The macros are the part's patch's own eight macros, kept in step both ways: move one in the DAW and the part's patch moves everything routed to that macro, exactly as the patch's own macro knob does; turn the knob in the part's editor and the DAW's value follows (<a href="morph-macros.html">Morph and Macros</a>). Your DAW lists them as Part 1 Macro 1 and so on; the names the patch gives its macros show on the macro knobs in the part's editor on the PART page. Nothing else in a part's patch is in the DAW's list: to automate it, route one of the part's macros to it.</p>
 
 <h2 id="ensemble">The ENSEMBLE Page</h2>
 <p>The Multi has an Ensemble of its own: eight parts whose targets are the Multi's parts. Switch it on with the power key on the <strong>ENSEMBLE</strong> card. While it is on, the chords you play become its parts' phrases, and its note-ons are no longer routed by channel. The editor is the same as the Ensemble player's: variations, parts, phrases on chord steps, dynamics lanes and settings (<a href="ensemble-player.html">The Ensemble Player</a>). Two Ensemble parts may play into the same Multi part.</p>
@@ -70,7 +75,7 @@
 <thead><tr><th>Multi</th><th>Parts (channel)</th></tr></thead>
 <tbody>
 <tr><td>Modelled Orchestra</td><td>String Section 1, Pizzicato Section 2, Concert Flute 3, Brass Section 4, Orchestral Percussion 5, Concert Marimba 6</td></tr>
-<tr><td>Band</td><td>Fingered Bass 1, Neo Soul Keys 2, Full Organ 3, FM Drum Kit 10</td></tr>
+<tr><td>Band</td><td>Fingered Bass 1, Neo Soul Keys 2, Full Organ 3, FM Drum Kit 4</td></tr>
 <tr><td>Synth Stack</td><td>Evolving FM Pad, Glassy Bell, Vowel Choir, all on 1</td></tr>
 <tr><td>Split Bass and Lead</td><td>Fingered Bass (up to B2) and Tal Sync Lead (C3 up), both on 1</td></tr>
 <tr><td>Chamber Strings</td><td>Solo Violin 1, Solo Cello 2, Double Bass Arco 3, Concert Harp 4</td></tr>

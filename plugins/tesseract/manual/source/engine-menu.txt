@@ -10,10 +10,13 @@ Synthesis >
   Speech
   Supersaw
   Virtual Analog
+  Wave Sequence
   Wavetable
 Samples >
   Granular
+  Mangle
   Sampler
+  Transform
 Physical >
   Brass >
     Brass (as set)
@@ -36,6 +39,11 @@ Physical >
     [Horns]
     Warm Horn
     Brassy Horn
+    [Didgeridoo]
+    Didgeridoo
+    Didgeridoo Groove
+    Didgeridoo Growl
+    Didgeridoo Drone
   Choir >
     Choir (as set)
     [Choirs]
@@ -52,6 +60,13 @@ Physical >
     [Character]
     Whisper Choir
     Mm to Ah Swell
+    [Throat Singing]
+    Tongue Drone
+    Overtone Melody
+    Whistle Overtones
+    Sub Growl
+    Nasal Hum
+    Chant Choir
   Drum Model
   Electric Keys >
     Electric Keys (as set)
@@ -159,6 +174,49 @@ Physical >
     [Bells]
     Tubular Bells
     Tubular Bells Hard
+    Carillon
+    Church Bell
+    Great Bell Toll
+    Major-Third Bell
+    Old Bell
+    Cracked Bell
+    Handbell
+    Distant Tower
+    [Gamelan]
+    Gender Soft
+    Gangsa Shimmer
+    Saron
+    Demung
+    Peking
+    Bonang
+    Kenong
+    Ketuk
+    Kempul
+    Gong Ageng
+    Paired Vibraphone
+  Mesh >
+    Mesh (as set)
+    [Drums]
+    Frame Drum
+    Tom
+    Snare
+    Timpani
+    Brushed Skin
+    [Hand Drums]
+    Talking Drum
+    Tabla
+    [Plates & Gongs]
+    Gong
+    Thunder Sheet
+    Steel Plate
+    Ring Bell
+    [Bowed & Rubbed]
+    Bowed Plate
+    Rubbed Skin
+    [Impossible]
+    Singing Star
+    Twin Plates
+    Triangle Skin
   Objects >
     Objects (as set)
     [Rubbed]
@@ -274,6 +332,29 @@ Physical >
     Stretched Bells
     Honky Tonk
     Prepared
+  Pipe Organ >
+    Pipe Organ (as set)
+    [Great]
+    Principal 8'
+    Principal Chorus
+    Full Great
+    Great Flutes 8' 4'
+    Great Trumpet
+    [Swell]
+    Strings & Celeste
+    Swell Flute
+    Swell Oboe
+    Vox Humana
+    Full Swell
+    [Positive]
+    Baroque Flutes
+    Cornet Solo
+    Cromorne
+    Positive Plenum
+    [Pedal]
+    Pedal 16' 8'
+    Pedal 32' Rumble
+    Full Pedal
   Plucked >
     Plucked (as set)
     [Guitars]
@@ -313,6 +394,15 @@ Physical >
     Oud Fingers
     Guzheng
     Guzheng Soft
+    [Feedback & Sustain]
+    Feedback Bloom
+    Feedback Octave
+    Feedback Fifth Above
+    Magnetic Sustain
+    Magnetic Bright
+    Magnetic Harmonic
+    Bass Feedback
+    Bass Magnetic
   Tine Piano >
     Tine Piano (as set)
     [Classic]
@@ -363,6 +453,11 @@ Physical >
     Erhu Slides
     Soft Erhu
     Sarangi
+    [Hurdy-Gurdy]
+    Hurdy-Gurdy
+    Hurdy-Gurdy Dance
+    Hurdy-Gurdy Drone
+    Hurdy-Gurdy Melody
   Woodwinds >
     Woodwinds (as set)
     [Clarinets]
@@ -402,6 +497,13 @@ Physical >
     Shakuhachi Muraiki
     Ney
     Bansuri
+    [Folk & Pipes]
+    Pan Flute
+    Breathy Pan Flute
+    Ocarina
+    Highland Pipes
+    Highland Pipes Fifth
+    Bellows Pipes
 Analog >
   Acid Line >
     Acid Line (as set)

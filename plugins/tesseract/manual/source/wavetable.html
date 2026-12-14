@@ -10,8 +10,24 @@
 <h2 id="controls">Its Controls</h2>
 <h3 id="tables">The Tables</h3>
 <p>The <strong>Table</strong> menu in the ENGINE card's title picks the table. It holds 113 factory tables of 32 frames each, grouped by category:</p>
-<p>Classic, Analog, Harmonic, Vocal, Digital, FM, Fold &amp; Shape, Sync, Bass, Texture and Evolving, then <strong>Random</strong> in a group of its own.</p>
+<p>Classic, Analog, Harmonic, Vocal, Digital, FM, Fold &amp; Shape, Sync, Bass, Texture and Evolving, then <strong>Random</strong> and <strong>Seed</strong> in a group of their own.</p>
 <p><strong>RND</strong> makes a new random table and switches the Table menu to <strong>Random</strong>. Each press gives a different one. The table is kept with the preset, so a random table you like comes back with the sound.</p>
+
+<h3 id="seed">Seed</h3>
+<p><strong>Seed</strong> is Random with its number in view. The random tables are numbered, and the same number always gives the same table: Seed 42 is the table Random made from seed 42. Neighbouring numbers are unrelated tables, so stepping through them is a quick way to audition many sounds. With Seed chosen, three controls join the ENGINE card's title:</p>
+<dl class="params">
+<dt>SEED</dt><dd>The table's number, 0 to 9999. Click it and type a number, or drag it up and down. RND picks a new SEED and stays on Seed. A held note moves to the new table with a short crossfade, so there is no click.</dd>
+<dt>RANGE</dt><dd>How many seeds, counting up from SEED, the matrix can choose between: Off (every note plays SEED), or 2, 4, 8, 16 or 32. Their tables are made in the background as soon as you choose a range. Each takes about 2.9 MB, so 32 seeds take about 92 MB; Off frees them again.</dd>
+<dt>GLIDE</dt><dd>Off: each note keeps the seed it started on. On: the table follows the modulation while the note plays, crossfading smoothly from one seed to the next.</dd>
+</dl>
+<p><strong>Seed</strong> is a matrix destination, in the layer's <strong>Wavetable</strong> group. With a RANGE set, the route's amount times its source chooses each note's seed. At 0 the note plays SEED; as the value rises towards 1 it moves up through the range, and 1 itself picks the last seed. Some ways to use it:</p>
+<ul>
+<li><strong>Velocity</strong> at 100 %: soft notes play one table and hard notes another, like velocity layers.</li>
+<li><strong>Random (per note)</strong> at 100 %: every note plays a different table from the range, so a pluck never repeats exactly.</li>
+<li><strong>Note</strong> (the key): each part of the keyboard gets a table of its own.</li>
+<li>An <strong>LFO</strong> with GLIDE on sweeps the held note through the seeds: a wobble that changes timbre rather than filter. A bipolar source wraps round, so below 0 it continues down from the last seed.</li>
+</ul>
+<p>The display and the layer's tab show the table the newest note picked. SEED shows that seed beside its own number, for example <em>SEED 300 &gt; 304</em>.</p>
 <p>The display shows the table as a stack of frames, front to back, with the frame being played lit. The same Table menu feeds the <a href="granular.html">Granular</a> engine while its sample map is empty, and the <a href="fm.html">FM</a> engine's operators that play the Table wave.</p>
 
 <h3 id="position">Position</h3>

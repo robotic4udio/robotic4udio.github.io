@@ -1,0 +1,130 @@
+<p class="lead">Mesh simulates a surface itself, a drum's skin or a metal plate, as the wave crosses it. Where the other drums and plates in Tesseract are built from lists of modes, here the shape, the place it is struck, the edges, a hand pressing the skin and the tension glided after a hit all come out of the simulation. This page covers what the engine computes, its controls, its EDIT page and its starting points.</p>
+
+<h2 id="what-it-is">What It Is</h2>
+<p>The surface is a grid of points, each pulled by its neighbours (a skin's tension) and, as <strong>STIFFNESS</strong> rises, bent like a plate. A strike pushes the points under the stick, mallet or hand, and the wave runs out, reflects from the edges and settles into the surface's own modes: a round skin rings at Bessel's ratios (1, 1.59, 2.14, 2.30...), a square one at others, a star or two joined plates at ratios no real instrument has. Because the wave itself is simulated, striking the centre wakes only the round modes, pressing part of the skin raises the pitch and damps it there, and a plate struck hard spreads its energy upward into a shimmer.</p>
+<p>The note is in tune: each surface's lowest mode is found and the simulation is run at the rate that puts it on the key, for any shape and stiffness. The grid's fineness follows the pitch so every note costs about the same: a low drum on a fine grid, a high or stiff one on a coarse grid at up to four times the sample rate. The highs above the grid's own band are restored from its energy (<strong>Sheen</strong>).</p>
+<p>The surface rings on after the key and stops by itself: every starting point switches the layer's amp envelope off. Choose Mesh from the <strong>Physical</strong> group of the engine menu (see <a href="physical-models.html#engine-menu">Physical Models and EDIT Pages</a>), then the shape from the <strong>SHAPE</strong> menu and what plays it from the <strong>EXCITER</strong> menu.</p>
+<figure><img src="images/mesh-edit.jpg" alt="The Mesh EDIT page: a round plate seen from above, its wave drawn as a heat map, the strike, the two mics and the pressing hand marked; the parts in a column beside it"><figcaption>The MESH page for the Gong Swell preset while it rings: THE SURFACE (the wave crossing the plate, crests in the accent and troughs cool; the strike, the mics, the hand that presses) and the parts beside it.</figcaption></figure>
+
+<h2 id="controls">Its Controls</h2>
+<p>The <strong>SHAPE</strong> and <strong>EXCITER</strong> menus sit in the ENGINE card's title row, with <strong>EDIT</strong> at its right end. The display shows the surface as it rings.</p>
+<dl class="params">
+  <dt>SHAPE</dt><dd>The surface: Circle (a drum's skin), Square, Rectangle (its length on the EDIT page's Aspect), Triangle, Star (its Points and depth), Ring (a skin with a hole) or Twin Plates (two square plates joined by a neck, its width the Bridge). Each rings its own modes.</dd>
+  <dt>EXCITER</dt><dd>What plays it: a Stick (short, bright, a click), a felt Mallet, a Hand (broad and soft), a Brush (swept across), a Bow (friction while the key is held) or Noise (a rubbing or rumble while the key is held).</dd>
+  <dt>STRIKE</dt><dd>Where it is struck, the centre to the edge. At the centre only the round modes sound (a boom); towards the edge every mode, brighter. Harder hits can land further out (Velocity Edge on the EDIT page). The layer's Position. <span class="range">0–100 %</span></dd>
+  <dt>STIFFNESS</dt><dd>A skin (0: its modes a membrane's) to a plate (100 %: stiff, its upper modes spread wide, a gong's or a bell plate's). Read as each note starts. The layer's Shape. <span class="range">0–100 %</span></dd>
+  <dt>SIZE</dt><dd>The surface's size, 15 cm to 2.5 m: larger is lower. With Key Track at 100 % (as built) every key is in tune and SIZE and TENSION transpose it; with Key Track lower they set the pitch themselves (a gong, a thunder sheet). <span class="range">15 cm – 2.5 m, 61 cm as built</span></dd>
+  <dt>OCT, SEMI, FINE</dt><dd>The layer's tuning. See <a href="oscillator.html">The ENGINE Card</a>.</dd>
+  <dt>TENSION</dt><dd>The skin's tension, an octave either way. <span class="range">0–100 %, 50 % as built</span></dd>
+  <dt>DAMPING</dt><dd>How quickly it dies: 30 s (a gong) to a short thud; its highs die faster still (High Damping on the EDIT page). <span class="range">30 s – 60 ms</span></dd>
+  <dt>PRESS</dt><dd>A hand pressing the skin: tighter where it presses, so the pitch rises, and damped there, as on a tabla or a talking drum. The mod wheel or the key's pressure presses too (Press Source on the EDIT page), so a hand drum bends as you push. <span class="range">0–100 %</span></dd>
+  <dt>BEND</dt><dd>Tension Bend: the tension glided after each strike, up to 12 semitones either way over Bend Time: a timpani's pedal, a talking drum squeezed, a tom's drop. <span class="range">−12 – +12 st</span></dd>
+</dl>
+
+<h3 id="playing">Playing It</h3>
+<ul>
+  <li><strong>Velocity</strong> sets how hard it is struck: louder, a shorter contact (brighter) and, with Hit Bend, a pitch that starts sharp and settles.</li>
+  <li>The <strong>mod wheel</strong> or <strong>aftertouch</strong> presses the skin (Press Source, Wheel or Pressure as built): strike, then push to bend the note up.</li>
+  <li>A key played again while its note still rings strikes the same surface where it is, so rolls and repeated notes build up as on a real drum.</li>
+  <li>A layer rings up to <strong>Voices</strong> notes at once (EDIT, MICS; 8 as built); past it the oldest stops quickly.</li>
+  <li>PRESS, BEND, DAMPING and STRIKE are matrix destinations: an envelope on BEND is a glide of its own; an LFO on PRESS a talking drum's wobble. See <a href="matrix.html">The Matrix and Right-Click Routing</a>.</li>
+</ul>
+
+<h2 id="edit-page">Its EDIT Page</h2>
+<p><strong>EDIT</strong> opens the MESH page (the frame: <a href="physical-models.html#edit-page">Physical Models and EDIT Pages</a>). THE SURFACE shows the shape from above with its grid, where it is struck, the two mics and the hand that presses. While it rings the wave is drawn on it as a heat map, crests in the accent and troughs cool, and the grid's size and rate are written under it. Click the strike, the mics, the hand or the surface to open their section; the column beside it opens the rest. Values marked × multiply the mesh's own.</p>
+
+<h3 id="surface">SURFACE</h3>
+<dl class="params">
+  <dt>Stiffness, Size</dt><dd>The layer page's STIFFNESS and SIZE.</dd>
+  <dt>Aspect</dt><dd>A rectangle's length against its width. <span class="range">1.00–4.00 ×, 1.60 as built</span></dd>
+  <dt>Hole</dt><dd>A ring's hole against its outer edge. <span class="range">10–80 %, 40 % as built</span></dd>
+  <dt>Points, Star Depth</dt><dd>A star's points and how deep they are cut. <span class="range">3–9, 5; 10–80 %, 45 %</span></dd>
+  <dt>Bridge</dt><dd>How wide the neck joining twin plates is (narrow: two surfaces barely coupled, beating against each other). <span class="range">10–80 %, 30 % as built</span></dd>
+  <dt>Edge</dt><dd>Clamped (a skin on its hoop, a plate held at its rim) or Free (a hanging plate or gong).</dd>
+  <dt>Detail</dt><dd>The grid's fineness against its cost: more is truer in its upper modes and dearer. <span class="range">0.25–4.00 ×</span></dd>
+</dl>
+
+<h3 id="tuning">TUNING</h3>
+<dl class="params">
+  <dt>Tension, Bend</dt><dd>The layer page's TENSION and BEND.</dd>
+  <dt>Key Track</dt><dd>How far the keys move the pitch: 100 % in tune on every key, 0 Size and Tension alone. <span class="range">0–100 %</span></dd>
+  <dt>Hit Bend</dt><dd>A hard hit's tension raised for a moment: the note starts sharp and settles as it dies (a timpani's, a tom's). Negative: it starts flat. <span class="range">−2 – +3 st at full velocity, 0.3 as built</span></dd>
+  <dt>Bend Time</dt><dd>How long Tension Bend takes to glide after each strike. <span class="range">0.02–4 s, 0.5 s as built</span></dd>
+</dl>
+
+<h3 id="damping">DAMPING</h3>
+<dl class="params">
+  <dt>Damping</dt><dd>The layer page's DAMPING.</dd>
+  <dt>Ring</dt><dd>How long it rings, on top of Damping. <span class="range">0.25–4.00 ×</span></dd>
+  <dt>High Damping</dt><dd>How much faster its upper modes die: a skin's air and felt; a gong's very little. <span class="range">0–4.00 ×</span></dd>
+  <dt>Damper</dt><dd>A hand on the skin at key up (0: it rings on, as a drum does). <span class="range">0–100 %</span></dd>
+</dl>
+
+<h3 id="exciter">EXCITER</h3>
+<dl class="params">
+  <dt>Strike</dt><dd>The layer page's STRIKE.</dd>
+  <dt>Hardness</dt><dd>How short the contact is (harder: brighter). <span class="range">0.25–4.00 ×</span></dd>
+  <dt>Contact</dt><dd>How large the stick, mallet or hand is on the surface (larger: its upper modes less). <span class="range">0.25–3.00 ×</span></dd>
+  <dt>Strike Angle</dt><dd>Which way from the centre it is struck, a turn round. <span class="range">0–1 turn</span></dd>
+  <dt>Velocity Edge</dt><dd>How far a harder hit lands towards the edge (negative: towards the centre). <span class="range">−0.5 – +0.5</span></dd>
+  <dt>Scatter</dt><dd>How far each hit strays from the place: a player's hand. <span class="range">0–0.3</span></dd>
+  <dt>Click</dt><dd>The stick's or hand's own click on the surface. <span class="range">0–2.00 ×</span></dd>
+  <dt>Bow Force, Bow Speed</dt><dd>How hard the bow or rubbing finger presses and how fast it moves (Bow: the friction). <span class="range">0.2–3.00 ×</span></dd>
+  <dt>Brush Time</dt><dd>How long a brush's stroke sweeps. <span class="range">0.02–0.5 s</span></dd>
+  <dt>Noise Colour</dt><dd>The Noise exciter's colour, dark (a rumble) to bright (a hiss). <span class="range">0–100 %</span></dd>
+</dl>
+
+<h3 id="press">PRESS</h3>
+<dl class="params">
+  <dt>Press</dt><dd>The layer page's PRESS.</dd>
+  <dt>Press Source</dt><dd>What presses besides the knob: Wheel or Pressure (as built: whichever is further), Mod Wheel, Pressure (aftertouch), or Off.</dd>
+  <dt>Press Range</dt><dd>How far a full press raises the pitch, spread over the whole skin. <span class="range">0–12 st, 4 as built</span></dd>
+  <dt>Press Place, Press Angle</dt><dd>Where the hand presses: centre to edge, and which way. <span class="range">0–100 %; 0–1 turn</span></dd>
+  <dt>Press Size</dt><dd>How large the pressing hand is against the surface. <span class="range">10–100 %</span></dd>
+  <dt>Press Spread</dt><dd>How much of the press tightens the whole skin (a talking drum squeezed by its cords) rather than where the hand is (a tabla's heel). <span class="range">0–100 %, 30 % as built</span></dd>
+  <dt>Press Damp</dt><dd>How much the hand damps where it presses. <span class="range">0–3.00 ×</span></dd>
+</dl>
+
+<h3 id="body">BODY</h3>
+<dl class="params">
+  <dt>Body</dt><dd>The air shut in under the skin, a kettle or a shell: it stiffens the round modes (the lowest rises, as a timpani's does) and adds a boom. <span class="range">0–100 %</span></dd>
+  <dt>Body Tune</dt><dd>The body's port against the note: its air's own resonance. <span class="range">0.4–2.00 ×</span></dd>
+  <dt>Port</dt><dd>How much of the port's air is heard. <span class="range">0–100 %</span></dd>
+</dl>
+
+<h3 id="buzz">BUZZ</h3>
+<dl class="params">
+  <dt>Buzz</dt><dd>Snare wires rattling against the surface: they sound when the skin hits them. <span class="range">0–100 %</span></dd>
+  <dt>Buzz Tone</dt><dd>The wires' rattle, dark to bright. <span class="range">800 Hz – 12 kHz</span></dd>
+  <dt>Buzz Gap</dt><dd>How loose the wires are: looser, only hard hits rattle them. <span class="range">0–100 %</span></dd>
+</dl>
+
+<h3 id="bloom">BLOOM</h3>
+<dl class="params">
+  <dt>Bloom</dt><dd>The surface stiffening as it swings: a hard hit's energy spreads upward, so a gong swells and a sheet roars. Harder hits bloom more. <span class="range">0–3.00 ×</span></dd>
+  <dt>Sheen</dt><dd>The highs above the grid's own band, following its energy. <span class="range">0–2.00 ×</span></dd>
+</dl>
+
+<h3 id="mics">MICS</h3>
+<dl class="params">
+  <dt>Mic Place</dt><dd>Where the two mics listen, centre to edge. <span class="range">0–95 %</span></dd>
+  <dt>Mic Spread</dt><dd>How far apart round the surface they are (0: one place, mono). <span class="range">0–0.5 turn</span></dd>
+  <dt>Air</dt><dd>The whole surface's air against the mics' places: more is rounder, the fundamental forward. <span class="range">0–100 %</span></dd>
+  <dt>Voices</dt><dd>How many notes a layer rings at once; past it the oldest stops quickly. <span class="range">1–16, 8 as built</span></dd>
+</dl>
+<p>Snapshots: <strong>As Built</strong>, <strong>Hand Drum</strong> (a wide press range, the whole skin squeezed), <strong>Kettle</strong> (a body under the skin), <strong>Gong</strong> (a free edge, long rings, Bloom and Sheen), <strong>Snare</strong> (wires) and <strong>Wide Mics</strong>. Curves over the keys: Level, Ring and Tuning.</p>
+
+<h2 id="starting-points">Starting Points and Presets</h2>
+<h3 id="engine-menu">In the Engine Menu</h3>
+<p>The engine menu's <strong>Mesh</strong> submenu starts with <strong>Mesh (as set)</strong>, which chooses the engine and keeps its settings as they are, then lists its starting points under these headings. Each switches the amp envelope and Filter 1 off.</p>
+<table>
+  <thead><tr><th>Category</th><th>Starting points</th></tr></thead>
+  <tbody>
+    <tr><td>Drums</td><td>Frame Drum, Tom, Snare, Timpani, Brushed Skin</td></tr>
+    <tr><td>Hand Drums</td><td>Talking Drum (press with the mod wheel), Tabla</td></tr>
+    <tr><td>Plates &amp; Gongs</td><td>Gong, Thunder Sheet, Steel Plate, Ring Bell</td></tr>
+    <tr><td>Bowed &amp; Rubbed</td><td>Bowed Plate, Rubbed Skin</td></tr>
+    <tr><td>Impossible</td><td>Singing Star, Twin Plates, Triangle Skin</td></tr>
+  </tbody>
+</table>
+<p>Tips: for a talking drum, strike with velocity and push the mod wheel while it rings. For a gong that swells, set Stiffness to 100 %, Edge to Free, High Damping low and Bloom up, and play hard. Bowed plates sing best near the edge (Strike high) with a free edge.</p>

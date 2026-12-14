@@ -1,4 +1,4 @@
-<p class="lead">The Brass engine is a lip-blown instrument modelled as lips, tube and bell: trumpets, cornet, flugelhorn, trombones, French horn, euphonium and tuba, with five mutes. This page covers what the engine shares across its instruments: the layer page's controls, how to play it, its EDIT page, sections, its starting points and presets, then each instrument in a section of its own.</p>
+<p class="lead">The Brass engine is a lip-blown instrument modelled as lips, tube and bell: trumpets, cornet, flugelhorn, trombones, French horn, euphonium and tuba, with five mutes, and the didgeridoo. This page covers what the engine shares across its instruments: the layer page's controls, how to play it, its EDIT page, sections, its starting points and presets, then each instrument in a section of its own.</p>
 
 <h2 id="what-it-is">What It Is</h2>
 <p>Each note is a player buzzing their lips into a mouthpiece. The lips open and close against the pressure in the mouthpiece, the tube answers with its series of resonances (the partials), and the bell lets the sound out. Nothing is a recording: the tone, the attack and the way one note joins the next come from the model, so the sound changes with how hard you blow.</p>
@@ -116,7 +116,20 @@
   <dt>Bloom</dt><dd>How long the vibrato takes to bloom after its delay. <span class="range">0.05–1.50 s, 0.35 s as built</span></dd>
   <dt>Lipping</dt><dd>How quickly the player lips each note into tune. <span class="range">0–100 %, 50 % as built</span></dd>
 </dl>
-<p>Noise and the vibrato's Rate and Delay are host parameters, so they can be automated and modulated like the knobs on the front.</p>
+<p>Noise and the vibrato's Rate and Delay are matrix destinations, so they can be modulated like the knobs on the front, and automated through a macro (<a href="morph-macros.html#automation">What Your DAW Automates</a>).</p>
+
+<h3 id="edit-ornaments">ORNAMENTS</h3>
+<p>What a Balkan brass player does with the lips, tongue, valves and breath, each made where it happens in the model (none of them a pitch wobble put on the sound): each is off at 0.</p>
+<dl class="params">
+  <dt>Shake</dt><dd>A lip trill: on one fingering the lips tighten onto the tube's next partial up and back, again and again, each change breaking the old resonance as a slur does (on the trumpet's A4 the note and the C#5 a major third up). <span class="range">0–100 %</span></dd>
+  <dt>Shake Rate, Shake Delay</dt><dd>How many times a second the lips go up and back, and how long into each note before they start. <span class="range">3–14 Hz, 7.5 Hz; 0–1.5 s, 0.12 s</span></dd>
+  <dt>Rip, Rip Time</dt><dd>Each tongued note starts this far below and rips up into it: a valve half pressed (the tube longer and leaking) and the lips dragged up with it. <span class="range">0–12 st; 0.02–0.5 s</span></dd>
+  <dt>Fall / Doit, Fall Time</dt><dd>At key up the note falls off (below 0) or doits up (above 0), the valve half pressed and the lips letting go while the breath lasts it out. <span class="range">−12 to +12 st; 0.05–1 s</span></dd>
+  <dt>Flutter, Flutter Rate</dt><dd>Flutter-tonguing: the tongue's tip rattling against the palate cuts the air to the lips many times a second, a growl. <span class="range">0–100 %; 12–45 Hz, 26 Hz</span></dd>
+  <dt>Swell, Swell Time</dt><dd>Each note starts softer and the breath swells after the attack: a held note growing, the band's terraced crescendo. <span class="range">0–100 %; 0.1–3 s</span></dd>
+  <dt>Double Tongue</dt><dd>Fast repeated notes double-tongued: a note tongued again within 180 ms of the last is every second time a "k" from the back of the tongue, softer and slower to let go. <span class="range">0–100 %</span></dd>
+</dl>
+<p>The <a href="players.html#tal-player">Tal Player</a>'s <strong>Balkan Ornaments</strong> code adds the figures played between notes (mordents, turns, grace notes, runs, trills) in the song's scale.</p>
 
 <h3 id="edit-ensemble">ENSEMBLE</h3>
 <p>Players, Intonation and Seating (the layer's Unison, Detune and Spread), then Looseness (25 % as built), Vibrato Sync, Variation (40 %) and the Seating layout. See <a href="physical-models.html#ensemble">Physical Models and EDIT Pages</a>.</p>
@@ -128,10 +141,10 @@
   <dt>BELL</dt><dd>The bell's turnover note by note. <span class="range">−1 to +1 oct</span></dd>
   <dt>TUNE</dt><dd>Each note a little sharp or flat, as its valve combination's own intonation. <span class="range">−30 to +30 ct</span></dd>
 </dl>
-<p><strong>SNAPSHOTS</strong> offers As Built, Big Mouthpiece, Lead Player, Dark Section and Breathy.</p>
+<p><strong>SNAPSHOTS</strong> offers As Built, Big Mouthpiece, Lead Player, Dark Section, Breathy, Balkan Lead (rips, falls, double tonguing, a wide vibrato, a bright lead embouchure) and Balkan Shake.</p>
 
 <h2 id="instruments">Its Instruments</h2>
-<p>The <strong>BRASS</strong> menu lists nine instruments. Each has its own tube, range, bell, blare and lips; its section below says what the controls do on it.</p>
+<p>The <strong>BRASS</strong> menu lists ten instruments. Each has its own tube, range, bell, blare and lips; its section below says what the controls do on it.</p>
 <table>
   <thead><tr><th>Instrument</th><th>Character</th></tr></thead>
   <tbody>
@@ -144,6 +157,7 @@
     <tr><td><a href="#brass-tuba">Tuba</a></td><td>The bass of the section: dark, little blare.</td></tr>
     <tr><td><a href="#brass-euphonium">Euphonium</a></td><td>A tenor tuba: mellow and singing.</td></tr>
     <tr><td><a href="#brass-muted-trumpet">Muted Trumpet</a></td><td>A trumpet with a harmon mute in its bell.</td></tr>
+    <tr><td><a href="#brass-didgeridoo">Didgeridoo</a></td><td>A long wooden tube buzzed at its lowest resonance: a drone shaped by vowels, growls, toots and the breath's rhythm.</td></tr>
   </tbody>
 </table>
 
@@ -452,6 +466,53 @@
   <li>The mute takes a few decibels off; the Harmon Trumpet preset raises the layer's level to make up for it.</li>
 </ul>
 
+<h2 id="brass-didgeridoo">Didgeridoo</h2>
+<p>The Didgeridoo is a long wooden tube buzzed by loose lips at its lowest resonance: a drone shaped by the player's mouth and throat, pushed in rhythm by the breath, with toots on its second resonance and circular breathing that never stops it.</p>
+
+<h3 id="brass-didgeridoo-what-it-is">What It Is</h3>
+<p>The didgeridoo comes from northern Australia: a eucalyptus branch hollowed by termites, about 1.2 to 1.8 m long, its mouth end rimmed with beeswax. The player's lips buzz loosely at its lowest note, the drone; the sound is shaped by the vocal tract behind the lips (vowels move bands of overtones up and down), by the voice sung into it (a growl), by the tongue and diaphragm pushing the air in rhythm, and by circular breathing: the cheeks keep the air flowing while the nose breathes in, so the drone never stops. Tightened lips jump to the tube's second resonance, a toot.</p>
+<p>Tesseract plays it as a model of its own inside the Brass engine, fitted to recordings of real players: the lips a valve buzzing at the drone (the key you play: measured A#1 to G2 within 0.4 cents), opening slowly and slapping shut, pushed wider the harder they're blown; the air through them by Bernoulli's law, against two loads at once: the tube, a long bore widening to its bell in twelve steps whose resonances fall near the odd harmonics (so the 2nd and 4th are weak and the 3rd and 5th strong, as on the recordings), and the player's mouth and throat, whose resonances take the air away at their own frequencies. That leaves bright bands and dark gaps over the buzz that the tongue moves about: the sound of the instrument. The tongue and breath play a rhythm in time with the song, the breaths come round with circular breathing, and a toot is the lips on the tube's second resonance, found from the tube itself.</p>
+<figure><img src="images/brass-didgeridoo-edit.jpg" alt="The Brass EDIT page for the Didgeridoo: the long tube widening to its end, the beeswax rim and the player's mouth shaped by the vowel; the DIDGERIDOO section's knobs"><figcaption>The BRASS page for Didgeridoo Groove: THE INSTRUMENT (the tube, its rim, the mouth beside it) and DIDGERIDOO.</figcaption></figure>
+
+<h3 id="brass-didgeridoo-controls">Its Controls</h3>
+<p>Every control works as described under <a href="#controls">Its Controls</a> above. On the didgeridoo:</p>
+<dl class="params">
+  <dt>BREATH</dt><dd>How hard it's blown: much louder (about 13 dB from none to full) and brighter.</dd>
+  <dt>LIPS</dt><dd>The buzz: loose and round to tight and brassy (a shorter puff each cycle).</dd>
+  <dt>BLARE, MUTE</dt><dd>Nothing.</dd>
+  <dt>TONGUE</dt><dd>How sharply each drone starts.</dd>
+</dl>
+<p>Its own section on the EDIT page, <strong>DIDGERIDOO</strong> (its tab reads DIDGE), acts only on it:</p>
+<dl class="params">
+  <dt>Vowel</dt><dd>The player's mouth and throat: oo, oh, ah, ee from 0 to 1, the bright bands and dark gaps moving through the drone: oo dark, ee a bright band near 2 kHz over a dark gap near 1.2 kHz (measured: about 20 dB between them). The Pattern moves it in rhythm; on the matrix, a slow LFO or the mod wheel gives a free "wah". <span class="range">0.00–1.00, 0.40 as built</span></dd>
+  <dt>Growl</dt><dd>The voice sung into it over the drone: a rough growl, with sum and difference tones. <span class="range">0–100 %</span></dd>
+  <dt>Growl Note</dt><dd>How far over the drone the voice sings. <span class="range">3–24 semitones, 10 as built</span></dd>
+  <dt>Toot</dt><dd>Over half, the lips jump onto the tube's second resonance, about a twelfth up (2.94 times the drone at Flare 50 %, from 3.0 narrow to 2.5 flared; measured on it within 0.1 cent). Put it on the matrix (a stepped LFO or a sequencer) for toots in rhythm, or choose the Toot Call pattern. <span class="range">0–100 %</span></dd>
+  <dt>Toot Accent</dt><dd>How long a hard note (velocity over 100) toots at its start. <span class="range">0–100 %, 50 % as built</span></dd>
+  <dt>Pattern</dt><dd>The rhythm the tongue and breath play, a step each Pulse Rate, in time with the song: <strong>Pulse</strong> (a push each step, the beat's harder, the mouth opening with it), <strong>Dugga</strong> ("dug" low with a push, "ga" bright), <strong>Diddly</strong> (the tongue's tip up and down each step), <strong>Wah</strong> (the mouth opening and closing over two steps), <strong>Gallop</strong> (long, short, short), <strong>Toot Call</strong> (a toot every eighth step, dugga between).</dd>
+  <dt>Pulse</dt><dd>How hard the Pattern plays: the breath's pushes, the tongue's vowels and its stops. 0: a plain drone. <span class="range">0–100 %, 40 % as built</span></dd>
+  <dt>Pulse Rate</dt><dd>The Pattern's step: 1/4, 1/8, 1/8T, 1/16, 1/16T or 1/32 of the song's tempo (120 BPM without a host).</dd>
+  <dt>Circular</dt><dd>Circular breathing: in the last quarter beat of each breath the drone dips, the nose is heard breathing in, then the lungs push again. It never stops. <span class="range">0–100 %, 50 % as built</span></dd>
+  <dt>Breath Cycle</dt><dd>How many beats a breath lasts. <span class="range">2–16 beats, 8 as built</span></dd>
+  <dt>Flare</dt><dd>The bore's widening to its bell: narrow and even (darker, rounder, the odd harmonics strongest, the toot a twelfth up) to widely flared (brighter, the toot lower). <span class="range">0–100 %, 50 % as built</span></dd>
+</dl>
+
+<h3 id="brass-didgeridoo-how-it-differs">How It Differs</h3>
+<p>The other brass instruments play a melody on their partials; the didgeridoo plays one drone a note, its colour and rhythm made by the mouth and breath. Choose it for grooves, drones and earthy textures under other instruments.</p>
+
+<h3 id="brass-didgeridoo-starting-points">Starting Points and Presets</h3>
+<ul>
+  <li>Starting points (Brass › Didgeridoo): <strong>Didgeridoo</strong> (Dugga in eighths), <strong>Didgeridoo Groove</strong> (Diddly in sixteenths, toots on hard notes), <strong>Didgeridoo Growl</strong> (a Gallop with the voice over it), <strong>Didgeridoo Drone</strong> (a slow Wah, dark, a breath every four bars).</li>
+  <li>Factory presets: Didgeridoo Groove, Didgeridoo Ritual Drone; Cinematic World Drone puts one under a hurdy-gurdy and a pan flute.</li>
+</ul>
+
+<h3 id="brass-didgeridoo-tips">Tips</h3>
+<ul>
+  <li>Hold one low note (C2 to E2 for a typical instrument) for the whole phrase: the groove is in the breath, not the keys.</li>
+  <li>Hard notes toot: play an accent with full velocity, or route a stepped LFO to Toot.</li>
+  <li>For a real player's feel, keep Pulse between 40 and 70 % and let the Pattern do the work; Breath and Vowel on the mod wheel add the long swells.</li>
+</ul>
+
 <h2 id="how-it-differs">How It Differs</h2>
 <p>The Brass engine and the <a href="woodwinds.html">Woodwinds</a> engine are played the same way: breath, tongue, vibrato, slurs and the same EXPRESSION choices. The difference is the exciter. A woodwind's reed closes as the pressure rises; a brass player's lips are pushed open by it, and the tube's partials, not tone holes, choose the note. So brass notes jump between partials, lip slurs break and land, and loud notes blare.</p>
 <p>Choose Brass for a lead line that should respond to the breath, a section on <strong>PLAYERS</strong>, or a fanfare stacked on layers. For a held, smooth brass pad without a player's attack, a synth layer from the <a href="virtual-analog.html">Virtual Analog</a> engine is lighter.</p>
@@ -467,6 +528,7 @@
     <tr><td>Muted</td><td>Harmon Jazz, Straight Mute, Cup Trombone, Bucket Trombone</td></tr>
     <tr><td>Low Brass</td><td>Smooth Trombone, Blaring Trombone, Bass Trombone, Euphonium, Tuba</td></tr>
     <tr><td>Horns</td><td>Warm Horn, Brassy Horn</td></tr>
+    <tr><td>Didgeridoo</td><td>Didgeridoo, Didgeridoo Groove, Didgeridoo Growl, Didgeridoo Drone</td></tr>
   </tbody>
 </table>
 <p>Factory presets in the Brass category, each with a room on its layer's inserts:</p>

@@ -76,15 +76,15 @@ def main():
 
     engine_count = sum(len(v) for k, v in engines.items() if k not in ("Chip", "Tal")) + 2  # Chip and Tal are one engine each
     effect_count = sum(len(v) for v in effects.values())
-    if engine_count != 52:
-        sys.exit(f"expected 52 engines in the manual, found {engine_count}: check the slide texts")
+    if engine_count != 57:
+        sys.exit(f"expected 57 engines in the manual, found {engine_count}: check the slide texts")
 
     slides = [
         {"kicker": "Engines", "title": "Synthesis and samples", "count": len(engines["Synthesis"]) + len(engines["Samples"]),
-         "unit": "engines", "text": "Wavetables, FM, additive, spectral and speech synthesis, a sampler with a full sample map and a granular cloud.",
+         "unit": "engines", "text": "Wavetables, wave sequences, FM, additive, spectral and speech synthesis, a sampler with a full sample map, a granular cloud, Transform's performances and Mangle's trailer takes.",
          "items": items(engines["Synthesis"], engines["Samples"])},
         {"kicker": "Engines", "title": "Physical models", "count": len(engines["Physical"]), "unit": "engines",
-         "text": "Grand piano, tine and reed pianos, organ, strings, brass, woodwinds, a choir, harps, mallets and percussion, each drawn as it plays.",
+         "text": "Grand piano, tine and reed pianos, organ and pipe organ, strings, brass, woodwinds, a choir, harps, mallets, percussion and a mesh of any shape, each drawn as it plays.",
          "items": items(engines["Physical"])},
         {"kicker": "Engines", "title": "Analogue circuits", "count": len(engines["Analog"]), "unit": "engines",
          "text": "Classic monophonic and polyphonic synthesizers modelled as circuits, a modular with patch cables, a string machine, tape replay, a theremin.",
@@ -116,8 +116,8 @@ def main():
            ("browser.jpg", "The browser", "Presets, starting points, samples, effects and players, searchable by sound."),
            ("mod.jpg", "Morph and macros", "A morph pad across the four layers and eight macros."),
            ("mix.jpg", "The mixer", "Strips for the four layers, two auxes and the master.")]
-    slides.append({"kicker": "And more", "title": "Multis, browser, morph and mixer", "count": 1800, "unit": "presets", "count_plus": True,
-                   "text": "Over 1,800 factory presets to start from, eight patches at once in a Multi, MPE.",
+    slides.append({"kicker": "And more", "title": "Multis, browser, morph and mixer", "count": 2500, "unit": "presets", "count_plus": True,
+                   "text": "Over 2,500 factory presets to start from, eight patches at once in a Multi, MPE.",
                    "big": True,
                    "items": [{"name": n, "line": l, "image": webp(p, width=720, quality=70)} for p, n, l in big]})
 

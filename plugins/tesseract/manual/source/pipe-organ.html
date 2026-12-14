@@ -1,0 +1,149 @@
+<p class="lead">The Pipe Organ engine is a church and concert organ made from its pipes: flue and reed ranks drawn by named stops in four divisions, with its wind, tremulant and swell box. This page covers what the engine computes, its controls, its EDIT page and its starting points, then each division in a section of its own.</p>
+
+<h2 id="what-it-is">What It Is</h2>
+<p>An organ is ranks of pipes, one pipe a key in each rank. A stop draws a rank (or, for a mixture, several), and the stops drawn together make the registration. The footage says how a rank sounds against the key: an 8' rank at the pitch played, a 16' an octave below, a 4' an octave above, a 32' two octaves below, the mutations 2 2/3' and 1 3/5' a twelfth and a seventeenth above. Every rank sounds in tune with the harmonic series of its key, so many ranks fuse into one sound.</p>
+<p>Two families of pipes sound differently. A flue pipe speaks by an air sheet across its mouth: principals bright and singing, flutes round, stopped flutes hollow with a strong twelfth, strings thin and keen. A reed pipe speaks by a brass tongue beating on its shallot, its resonator shaping the tone: trumpets bright, the oboe narrow, the vox humana vocal, the bombarde heavy, the cromorne nasal. Each pipe here has its own spectrum by the pitch it sounds, its own speech (flues slower down the keys, strings slowest, reeds quick with a snap), the flue's chiff (its octave, or a stopped pipe's twelfth, overblown for a moment, with a puff of air at the mouth), a little settling of pitch as it speaks, and each pipe sits a hair off its neighbours as real ranks do. Mixtures break back an octave up the keys, as a voicer sets them.</p>
+<p>The wind is modelled for the whole layer: a reservoir that sags a little under a big chord and swings back, the slight wandering of an old bellows, the tremulant beating in it. Flues and reeds answer it each their way: flues louder and a little sharper with more wind, reeds louder and steadier in pitch. An enclosed division stands in its swell box, whose shutters make it quieter and duller as they close. One pipe sounds for each key and stop: a key played again while it still sounds is the same pipe speaking again.</p>
+<p>Choose the engine from the <strong>Physical</strong> group of the engine menu (see <a href="physical-models.html#engine-menu">Physical Models and EDIT Pages</a>), then the division from the menu beside it. The hall is left to the effects: the presets put a cathedral or hall on the layer or the master rack (see <a href="effect-list.html">Effect List</a>).</p>
+<figure><img src="images/pipe-organ-edit.jpg" alt="The Pipe Organ EDIT page: the organ's case with two towers of pipes and a middle flat lit by the keys, the Great's stop jamb with the drawn stops lit, a flue and a reed pipe cut open, the reservoir; the PIPES section's knobs"><figcaption>The PIPE ORGAN page for Wedding Processional: THE ORGAN (the case's front pipes lit by the keys played, the Great's stop jamb, a flue and a reed cut open, the reservoir) and the PIPES section.</figcaption></figure>
+
+<h2 id="controls">Its Controls</h2>
+<p>The division menu and the <strong>EXPRESSION</strong> menu sit in the ENGINE card's title row, with <strong>EDIT</strong> at its right end. The display shows the division's stop jamb.</p>
+<figure><img src="images/pipe-organ.jpg" alt="The layer page on the Pipe Organ: the Great's twelve stop knobs in two rows, Principal, Octave, Fifteenth, Mixture IV and Trumpet drawn; CHIFF, STYLE, SWELL, OCT, SEMI, FINE, TREMULANT and WIND"><figcaption>Layer A on the Pipe Organ (Wedding Processional): the Great's stops, those drawn lit.</figcaption></figure>
+<dl class="params">
+  <dt>Stops</dt><dd>The division's twelve stops as round stop knobs, in two rows, each named under its knob and its footage (or its ranks, for a mixture) on its face. Ivory knobs are flue stops, red ones reeds, black ones mixtures. Click a stop to draw it, click again to put it in. Drag up or down on a stop to draw it part way, as a drawbar: its ring shows how far. Double-click the jamb to put every stop in.</dd>
+  <dt>CHIFF</dt><dd>The flue pipes' chiff and the key action's bite (the layer's Position): 0 smooth, 50 % as voiced, higher a spitting Baroque attack. <span class="range">0–100 %</span></dd>
+  <dt>STYLE</dt><dd>The voicing's style (the layer's Shape): Baroque at 0 (bright, open, chiffy, the mixtures forward, quicker speech) to Romantic at 100 % (warm and broad, the foundations and the reeds forward, the mixtures back, slower speech). <span class="range">0–100 %, 50 % as built</span></dd>
+  <dt>SWELL</dt><dd>The swell box's shutters, shut (about −20 dB and dull) to open. Only an enclosed division (the Swell, or any division set to Enclosed on the EDIT page) has a box. <span class="range">0–100 %</span></dd>
+  <dt>OCT, SEMI, FINE</dt><dd>The layer's tuning. See <a href="oscillator.html">The ENGINE Card</a>.</dd>
+  <dt>TREMULANT</dt><dd>The tremulant's depth: a valve beating in the wind, so the pipes waver in loudness and pitch together. 0 is off. <span class="range">0–100 %</span></dd>
+  <dt>WIND</dt><dd>The wind's character: 0 a steady modern wind, 25 % a well-regulated organ's, 100 % an old flexible wind that sags under big chords, swings back and wanders a little. <span class="range">0–100 %, 25 % as built</span></dd>
+</dl>
+<p>SWELL, TREMULANT and WIND are modulation destinations under <strong>Pipe Organ</strong> in the matrix's menus. The amp envelope is off in the starting points and presets: the pipes start and stop with their keys, and a note rests about half a second after its key comes up. Filter 1 is off in them too. The organ ignores velocity in the starting points (the layer's VELOCITY at 0), as an organ does.</p>
+
+<h3 id="divisions">Divisions</h3>
+<p>The division menu chooses which of the organ's keyboards the layer plays. Each has its own twelve stops:</p>
+<table>
+  <thead><tr><th>Division</th><th>Its stops</th></tr></thead>
+  <tbody>
+    <tr><td>Great</td><td>Bourdon 16', Principal 8', Chimney Flute 8', Gamba 8', Octave 4', Open Flute 4', Twelfth 2 2/3', Fifteenth 2', Tierce 1 3/5', Mixture IV, Trumpet 8', Clarion 4'</td></tr>
+    <tr><td>Swell</td><td>Bourdon 16', Diapason 8', Stopped Flute 8', Salicional 8', Voix Celeste 8', Principal 4', Harmonic Flute 4', Nazard 2 2/3', Plein Jeu IV, Trumpet 8', Oboe 8', Vox Humana 8'</td></tr>
+    <tr><td>Positive</td><td>Stopped Diapason 8', Quintadena 8', Principal 4', Chimney Flute 4', Nazard 2 2/3', Doublet 2', Tierce 1 3/5', Larigot 1 1/3', Fife 1', Sesquialtera II, Cymbel III, Cromorne 8'</td></tr>
+    <tr><td>Pedal</td><td>Contra Bourdon 32', Principal 16', Subbass 16', Violone 16', Octave 8', Bass Flute 8', Choral Bass 4', Mixture III, Contra Bombarde 32', Bombarde 16', Trumpet 8', Clarion 4'</td></tr>
+  </tbody>
+</table>
+<p>A whole organ is several layers: a manual division on one layer, the Pedal on another under a split (its <strong>KEY HI</strong> below the manual's <strong>KEY LO</strong>; see <a href="layer-mix.html">MIX, RANGE and OUTPUT</a>), a second manual on a third. Each layer has its own wind, tremulant and box, as each division of an organ has.</p>
+
+<h3 id="expression">Expression as the Swell Shoe</h3>
+<p>The <strong>EXPRESSION</strong> menu works the swell shoe. With <strong>Velocity</strong> there is no shoe: the box stays where SWELL has it. With a controller (Mod Wheel, Aftertouch, CC A or Dynamics) the shutters open as far as SWELL times the controller, so 0 shuts the box. See <a href="mpe.html#expression">MIDI, MPE and Keyswitches</a> for the list and for learning a controller.</p>
+
+<h2 id="edit-page">Its EDIT Page</h2>
+<p><strong>EDIT</strong> opens the organ's voicing. The drawing shows the organ's case: two towers of the largest pipes (the C side's on the left, the C# side's on the right) and a middle flat of trebles, each lit while its key (or a key of its pitch class above it) sounds; the swell box's shutters across the middle on an enclosed division, open as far as the box is; the division's stop jamb with its drawn stops lit; a flue pipe and a reed pipe cut open; and the reservoir, rising and falling with the wind. Click a part to open its section. The frame is described on <a href="physical-models.html#edit-page">Physical Models and EDIT Pages</a>.</p>
+<figure><img src="images/pipe-organ-swell.jpg" alt="The Pipe Organ EDIT page on the Swell: the swell box's shutters across the middle flat at 80 %, Stopped Flute 8' and Vox Humana 8' drawn on the jamb"><figcaption>The Swell division (Vox Humana Tremulant): the shutters across the case, the box at 80 %.</figcaption></figure>
+
+<h3 id="edit-pipes">PIPES</h3>
+<dl class="params">
+  <dt>CHIFF</dt><dd>The front's CHIFF knob.</dd>
+  <dt>Flue Speech</dt><dd>How long the flue pipes take to speak (longer down the keys; strings slowest). <span class="range">0.25–4.00 x</span></dd>
+  <dt>Reed Speech</dt><dd>How long the reeds take to speak. <span class="range">0.25–4.00 x</span></dd>
+  <dt>Chiff Level</dt><dd>The flues' chiff: their octave (a stopped pipe's twelfth) overblown for a moment and the puff of air at the mouth. <span class="range">0–3.00 x</span></dd>
+  <dt>Chiff Time</dt><dd>How long the chiff lasts at middle C (longer down the keys). <span class="range">5–100 ms, 25 ms as built</span></dd>
+  <dt>Settle</dt><dd>How far flat a flue pipe starts as its foot fills (a reed a little sharp), settling to pitch. <span class="range">0–40 ct, 12 ct as built</span></dd>
+  <dt>Release</dt><dd>How quickly a pipe stops as its pallet shuts. <span class="range">0.25–4.00 x</span></dd>
+</dl>
+
+<h3 id="edit-tuning">TUNING</h3>
+<dl class="params">
+  <dt>Rank Tuning</dt><dd>How far each pipe sits off true, each its own and the same every time: the chorus of many ranks. <span class="range">0–8 ct, 1.2 ct as built</span></dd>
+  <dt>Celeste</dt><dd>How sharp the Voix Celeste is tuned against its partner, and so how fast they beat (7 cents at 1.00 x, about 1 Hz at middle C). <span class="range">0–3.00 x</span></dd>
+  <dt>Temperament</dt><dd>The tuning: Equal, Werckmeister III, Meantone (quarter-comma), Kirnberger III or Vallotti. A stays where A4 puts it; the other notes move by the temperament's cents, so some keys sound sweeter and others wilder.</dd>
+  <dt>A4</dt><dd>The organ's pitch: 415 Hz for Baroque pitch, 440 Hz, 466 Hz for an old high pitch. <span class="range">415–466 Hz</span></dd>
+</dl>
+
+<h3 id="edit-wind">WIND</h3>
+<dl class="params">
+  <dt>TREMULANT, WIND</dt><dd>The front's knobs.</dd>
+  <dt>Sag</dt><dd>How far the wind sags under a full chord at WIND 100 % (and a little even when steady). <span class="range">0–30 %, 12 % as built</span></dd>
+  <dt>Reservoir</dt><dd>The reservoir's swing as the wind sags and recovers. <span class="range">1–10 Hz, 4 Hz as built</span></dd>
+  <dt>Unsteady</dt><dd>The old bellows' wandering at WIND 100 %. <span class="range">0–6 %</span></dd>
+  <dt>Trem Rate</dt><dd>The tremulant's beat. <span class="range">3–9 Hz, 5.8 Hz as built</span></dd>
+  <dt>Trem Depth</dt><dd>The tremulant's swing in the wind at TREMULANT 100 %. <span class="range">0–20 %, 8 % as built</span></dd>
+  <dt>Wind Noise</dt><dd>The air at the flue pipes' mouths. <span class="range">−80 to −20 dB, −46 dB as built</span></dd>
+</dl>
+
+<h3 id="edit-voicing">VOICING</h3>
+<dl class="params">
+  <dt>STYLE</dt><dd>The front's STYLE knob.</dd>
+  <dt>Flues, Reeds, Mixtures</dt><dd>Each family of stops against the rest. <span class="range">−12 to +12 dB</span></dd>
+  <dt>Brightness</dt><dd>The whole division's top, on top of Style's. <span class="range">−12 to +12 dB</span></dd>
+  <dt>Chest Spread</dt><dd>How far apart the C and C# chests stand across the stereo, the bass pipes furthest out. <span class="range">0–100 %, 60 % as built</span></dd>
+  <dt>Key Delay</dt><dd>The key action's travel to the pallet: a few ms for a tracker action, more for a long one. <span class="range">0–60 ms, 4 ms as built</span></dd>
+</dl>
+
+<h3 id="edit-swell">SWELL BOX</h3>
+<dl class="params">
+  <dt>SWELL</dt><dd>The front's SWELL knob.</dd>
+  <dt>Closed Level</dt><dd>How much quieter the box is with its shutters shut. <span class="range">−40 to 0 dB, −20 dB as built</span></dd>
+  <dt>Closed Top</dt><dd>Where the shut box's top falls away. <span class="range">300–4000 Hz, 900 Hz as built</span></dd>
+  <dt>Shutters</dt><dd>How quickly the shutters follow the swell shoe. <span class="range">0.02–1.00 s</span></dd>
+  <dt>Enclosure</dt><dd>Whether the division stands in a swell box: As Built (the Swell does, the others don't), Enclosed or Open.</dd>
+</dl>
+
+<h3 id="edit-curves">Curves and Snapshots</h3>
+<p>The curves (see <a href="physical-models.html#across-the-keys">ACROSS THE KEYS</a>):</p>
+<dl class="params">
+  <dt>LEVEL</dt><dd>Each key's loudness: the pipes' scaling. <span class="range">−12 to +12 dB</span></dd>
+  <dt>TUNE</dt><dd>Each key a little sharp or flat. <span class="range">−30 to +30 ct</span></dd>
+  <dt>CHIFF</dt><dd>Each key's chiff. <span class="range">−12 to +12 dB</span></dd>
+</dl>
+<p><strong>SNAPSHOTS</strong> offers As Built, North German (more chiff, Werckmeister III, a flexible wind, the mixtures forward), French Romantic (the reeds forward, the mixtures back, little chiff), Cathedral, Village Organ (meantone, an unsteady wind, the pipes further out of tune), Steady Wind and Deep Tremulant.</p>
+
+<h2 id="how-it-differs">How It Differs</h2>
+<p>The Pipe Organ is the engine for church and concert organ: ranks by name, the chiff and speech of each pipe, the wind and the swell box. For the electric tonewheel organ with drawbars, percussion and the scanner vibrato, see <a href="organ.html">Organ</a>; for a reed organ or harmonium, <a href="free-reeds.html">Free Reeds</a>.</p>
+<p>The hall is not part of the engine: put a reverb on the layer or the master rack. The pedalboard, couplers between divisions and combination pistons are not modelled; stack layers for several divisions at once.</p>
+
+<h2 id="instruments">Its Divisions</h2>
+<table>
+  <thead><tr><th>Division</th><th>Character</th></tr></thead>
+  <tbody>
+    <tr><td><a href="#pipe-organ-great">Great</a></td><td>The principal chorus from 16' to the mixture, flutes, a gamba and the chorus reeds.</td></tr>
+    <tr><td><a href="#pipe-organ-swell">Swell</a></td><td>Behind its swell box: strings and celeste, flutes, a plein jeu and the French reeds with the vox humana.</td></tr>
+    <tr><td><a href="#pipe-organ-positive">Positive</a></td><td>A small Baroque division: flutes, mutations and their combinations, a cymbel, the cromorne.</td></tr>
+    <tr><td><a href="#pipe-organ-pedal">Pedal</a></td><td>The 32' and 16' foundations, the octaves above, a mixture and the bombardes.</td></tr>
+  </tbody>
+</table>
+
+<h2 id="pipe-organ-great">Great</h2>
+<p>The Great is the organ's main division. Its <strong>principal chorus</strong> (Principal 8', Octave 4', Fifteenth 2' and Mixture IV, with the Bourdon 16' under it) is the classic organ sound. Twelfth and Tierce add the mutations; the Chimney Flute and Open Flute give a softer foundation; Trumpet 8' and Clarion 4' crown the full organ. The Great stands out of the box: SWELL does nothing on it unless its Enclosure is set to Enclosed.</p>
+
+<h2 id="pipe-organ-swell">Swell</h2>
+<p>The Swell stands in its swell box. Salicional 8' and Voix Celeste 8' drawn together beat gently: the celeste. Stopped Flute and Harmonic Flute are its soft solo voices; Plein Jeu IV is its mixture. Its reeds are a trumpet, an oboe and the Vox Humana, which is usually played with the TREMULANT. Set EXPRESSION to a controller to play the box as a swell shoe.</p>
+
+<h2 id="pipe-organ-positive">Positive</h2>
+<p>The Positive is a small Baroque division. Its flutes and mutations combine into the classic solo colours: Stopped Diapason 8' with Chimney Flute 4', Nazard 2 2/3' and Tierce 1 3/5' (or the Sesquialtera II, which holds both) make a cornet; Quintadena 8' has a strong twelfth of its own. Principal 4', Doublet 2', Larigot, Fife and Cymbel III make a bright plenum; the Cromorne is its reed.</p>
+
+<h2 id="pipe-organ-pedal">Pedal</h2>
+<p>The Pedal holds the organ's foundation: Contra Bourdon 32' and Contra Bombarde 32' two octaves under the key, Principal 16', Subbass 16' and Violone 16' an octave under, Octave 8', Bass Flute 8' and Choral Bass 4' above them, Mixture III, and the reeds Bombarde 16', Trumpet 8' and Clarion 4'. The 32' stops speak slowly and are felt as much as heard; put the Pedal on its own layer under a split.</p>
+
+<h2 id="starting-points">Starting Points and Presets</h2>
+<h3 id="engine-menu">In the Engine Menu</h3>
+<p>The engine menu's <strong>Pipe Organ</strong> submenu starts with <strong>Pipe Organ (as set)</strong>, which chooses the engine and keeps its settings as they are, then lists its starting points under these headings:</p>
+<table>
+  <thead><tr><th>Category</th><th>Starting points</th></tr></thead>
+  <tbody>
+    <tr><td>Great</td><td>Principal 8', Principal Chorus, Full Great, Great Flutes 8' 4', Great Trumpet</td></tr>
+    <tr><td>Swell</td><td>Strings &amp; Celeste, Swell Flute, Swell Oboe, Vox Humana (with the tremulant), Full Swell</td></tr>
+    <tr><td>Positive</td><td>Baroque Flutes, Cornet Solo, Cromorne, Positive Plenum</td></tr>
+    <tr><td>Pedal</td><td>Pedal 16' 8', Pedal 32' Rumble, Full Pedal</td></tr>
+  </tbody>
+</table>
+<p>Each sets the division, its stops, the front knobs, Expression to Velocity, the layer's velocity to 0, Filter 1 off and the amp envelope (off).</p>
+
+<h2 id="tips">Tips</h2>
+<ul>
+  <li>Build a plenum from the bottom: Principal 8', then Octave 4', Fifteenth 2', then the mixture. Add the 16' and the reeds for full organ.</li>
+  <li>Hold a big chord with WIND at 100 % to hear the reservoir sag and swing back; keep WIND low for a modern, steady organ.</li>
+  <li>For a Baroque sound, turn STYLE down and CHIFF up, and choose Werckmeister III or Meantone on the EDIT page's TUNING section. For a Romantic one, turn STYLE up.</li>
+  <li>On the Swell, set EXPRESSION to Mod Wheel and play crescendos on the box; route an LFO to SWELL or TREMULANT for slower effects.</li>
+  <li>A cathedral needs its space: a convolution reverb on a Cathedral with a long tail, on the master rack so every division shares one room.</li>
+</ul>

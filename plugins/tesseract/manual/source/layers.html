@@ -16,9 +16,11 @@
 
 <h2 id="working-with-layers">Working with Layers</h2>
 <ul>
-<li><strong>Switching on.</strong> Only layer A is on in a new patch. The cube on a tab switches its layer on; a layer that is off costs nothing.</li>
+<li><strong>Switching on.</strong> Only layer A is on in a new patch; B, C and D start Empty (their tabs read EMPTY: click one to choose its engine). The cube on a tab switches its layer on; a layer that is off costs nothing.</li>
 <li><strong>Selecting.</strong> A click on a tab shows its layer's cards. The layer shown is the one the browser's double-click, the AI's "this layer" and <strong>Open Tektonic Preset › Into Layer</strong> act on.</li>
 <li><strong>Balancing.</strong> Each tab's level bar, M (mute) and S (solo). While any layer is soloed, only soloed layers are heard.</li>
+<li><strong>Changing the engine from the tab.</strong> Right-click a tab for its layer's menu: the same engines, grouped and with their starting points, as the engine box on the ENGINE card, then Mute and Solo, then <strong>Clear</strong>. Choosing an engine there is the same as choosing it in the engine box, and Cmd+Z (Ctrl+Z) takes it back.</li>
+<li><strong>Clearing a layer.</strong> <strong>Clear</strong>, at the bottom of the tab's menu and of the engine box's menu, empties the layer: it has no engine, makes no sound and costs nothing, and the samples it held (its sample map, a dropped Spectral or Additive sample) are let go of, so their memory is freed unless another layer uses the same files. Its sound's settings go back to their defaults, so the next engine you choose starts afresh; its power, level, pan, sends, output and insert effects stay. The tab reads EMPTY, dimmed; click it or right-click it to choose an engine. Clear is one undo step: Cmd+Z brings the engine and everything it had back (its samples are read again from disk). A patch saved with an empty layer opens with it empty.</li>
 <li><strong>Splitting.</strong> RANGE puts layers on parts of the keyboard or velocity range, with fades between them.</li>
 <li><strong>Blending.</strong> The morph pad on the MOD page blends the four layers by a dot moved between four corners, one layer in each. See <a href="morph-macros.html">Morph and Macros</a>.</li>
 <li><strong>Copying a layer from a preset.</strong> Open a preset in the browser and drag one of its layers onto a tab. See <a href="browser.html#using-and-dropping">Using and Dropping</a>.</li>

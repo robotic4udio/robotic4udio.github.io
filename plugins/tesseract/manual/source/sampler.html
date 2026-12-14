@@ -12,8 +12,8 @@
 <p>Samples you drop or choose are copied into your Samples folder (beside your user presets), so a patch keeps finding them when the originals move. A set of samples gets a folder of its own there.</p>
 
 <h2 id="display">The Display</h2>
-<p>While the layer plays the Sampler, the ENGINE card's display shows the take the newest note plays:</p>
-<figure><img src="images/sampler.jpg" alt="A Sampler layer: the display showing Cello Haze's waveform with its start and play head, the PLAY keys, the knobs and the ENDS keys"><figcaption>A Sampler layer playing Cello Haze: its take in the display, PLAYBACK's PLAY keys, knobs and ENDS keys.</figcaption></figure>
+<p>While the layer plays the Sampler, the ENGINE card's display shows one take of its map, as soon as the map has one: the take the newest note played, or the one you chose. The layer's tab at the top shows the same take's waveform in small.</p>
+<figure><img src="images/sampler.jpg" alt="A Sampler layer: the display showing Cello Haze's waveform with its start and play head, the PLAY keys, the knobs and the ENDS keys"><figcaption>A Sampler layer playing Cello Haze, the second of its map's three takes: its take in the display (and in small on the layer's tab), MACHINE under it, PLAYBACK's PLAY keys, knobs and ENDS keys.</figcaption></figure>
 <ul>
   <li>Its whole sample as a waveform, with the part that plays (Start to End) lit.</li>
   <li>Its fades, and its loop shaded. <em>LOOP (WHOLE)</em> marks a take that has no loop of its own but loops whole because ENDS is set to LOOP.</li>
@@ -21,8 +21,9 @@
   <li>A triangle under the waveform at Start, and a dashed line at Position as the newest voice scrubs it.</li>
   <li>The play head as a lit scanline while the take sounds.</li>
   <li>The take's root key and name in its title, and at the right how it ends (ONE-SHOT, GATE or LOOP) in NORMAL.</li>
+  <li>With several takes in the map, arrows either side of the name and where the take is among them (e.g. <em>2/3</em>). Click the arrows to step through the takes by key, or click the name for a menu of them all with their keys.</li>
 </ul>
-<p>The display follows the newest note. Before any note has played, while the map is empty, or after the map has changed (unless the same place still holds the same sample), it shows the compact map instead: the zones over the keys. Double-click the display, or click <strong>EDIT MAP</strong> in the card's title, to open <a href="sample-map.html">the sample map editor</a>.</p>
+<p>Before any note has played, the display shows the take you last selected in the sample map editor, else the one in the middle of the mapped keys. A note played switches it to the take that note plays. Only an empty map shows the compact map instead, ready for samples to be dropped on it. Double-click the display, or click <strong>EDIT MAP</strong> in the card's title, to open <a href="sample-map.html">the sample map editor</a>.</p>
 
 <h2 id="playback">PLAYBACK</h2>
 <p>In the Sampler, the knobs beside the display are a PLAYBACK section: the PLAY keys along the top, two rows of knobs, and the ENDS keys along the bottom. Controls that NORMAL does not use are dimmed; they stay editable and are heard once a slice mode is on.</p>
@@ -59,6 +60,42 @@
   <dt>LOOP</dt><dd>Every take is held while its key is: its own loop where it has one, else its whole part looped with a short crossfade.</dd>
   <dt>HQ</dt><dd>At the right of the row, shown in SCRUB: Stretch Quality High, for smoother scrubbing and far stretches at about half as much CPU again. Off is Fast.</dd>
 </dl>
+
+<h3 id="fill-keys">The FILL Keys</h3>
+<p>In SLICES the ENDS keys give their place to the FILL keys: what a slice does while its key is held past the slice's end. A short slice otherwise stops and leaves silence until the key is let go.</p>
+<dl class="params">
+  <dt>OFF</dt><dd>Each slice as long as it is.</dd>
+  <dt>HOLD</dt><dd>While its key is held, the slice's second half is stretched, so the slice lasts as long as the key, up to the Max Stretch at the right times its length. Let the key go and it carries on at its own speed. The pitch is kept; with TAPE on it is varispeed and drops as the slice slows.</dd>
+  <dt>NEXT NOTE</dt><dd>As HOLD, but the slice keeps playing after its key is let go, until the next note starts (one slice at a time, as a mono instrument).</dd>
+  <dt>x4</dt><dd>At the right of the row: Max Stretch, the longest FILL makes a slice, x1.5 to x8. Click for the next.</dd>
+</dl>
+<p>A <a href="break-player.html#gap-fill">Break player</a> in the layer's chain fills its own hits to the next one with Gap Fill.</p>
+
+<h2 id="machine">MACHINE</h2>
+<p>Under the display, MACHINE plays the takes through an early sampler's converter: the sample rate and word size it stored sounds at, how it changed their pitch, its filters and the hiss of its input. It is how drums and keys sounded on the samplers and drum machines of the 1980s: gritty, dark, crunchy or broken, depending on the machine. <strong>Clean</strong>, the default, is the Sampler as recorded.</p>
+<figure><img src="images/sampler-machine.jpg" alt="A Sampler layer's ENGINE card: the display, and under it MACHINE set to Drums 12-Bit 26k with Rate, Bits, Crush and Noise"><figcaption>A drum loop through Drums 12-Bit 26k: MACHINE's menu under the display, with Rate, Bits, Crush and Noise beside it.</figcaption></figure>
+<p>Picking a machine sets Rate and Bits to its own; turn them further from there. The models differ in more than their numbers:</p>
+<table>
+  <thead><tr><th>Machine</th><th>Rate, bits</th><th>Character</th></tr></thead>
+  <tbody>
+    <tr><td>Drums 8-Bit 36k</td><td>35.7 kHz, 8 bits companded</td><td>The first sampled drum machines: companded 8-bit words (fine near silence, coarse when loud), tuned by speeding the machine's clock, so the aliasing moves with the pitch. A soft output filter.</td></tr>
+    <tr><td>Drums 8-Bit 24k</td><td>24 kHz, 8 bits companded</td><td>The same, darker, with more hiss.</td></tr>
+    <tr><td>Drums 12-Bit 27k</td><td>27.5 kHz, 12 bits</td><td>A 12-bit sampling drum machine with a fixed clock: it pitches a sound by skipping and repeating stored samples, so the crunch grows as you tune away. No output filter.</td></tr>
+    <tr><td>Drums 12-Bit 26k</td><td>26.04 kHz, 12 bits</td><td>Its famous successor as it was often used: nothing filtering its input, so everything above 13 kHz folds back down into the sound. The gritty sound of sampled breaks.</td></tr>
+    <tr><td>Beats 12-Bit 40k</td><td>40 kHz, 12 bits</td><td>The late-80s beat sampler: cleaner and punchier, its output filter high.</td></tr>
+    <tr><td>Keys 8-Bit 28k</td><td>27.8 kHz, 8 bits companded</td><td>The first keyboard samplers: a clock a voice, so each note's aliasing is its own. For vintage keys, choirs and strings.</td></tr>
+    <tr><td>Tracker 8-Bit 16k</td><td>16.6 kHz, 8 bits</td><td>A home computer's sound chip as trackers played it: 8-bit linear words, a clock a voice, a low output filter.</td></tr>
+    <tr><td>Lo-Fi 8-Bit 22k</td><td>22.05 kHz, 8 bits</td><td>A bare crusher: a fixed clock, no filters.</td></tr>
+    <tr><td>Custom</td><td>Rate, Bits</td><td>Rate and Bits alone: linear words, a fixed clock, no filters, no hiss. Picking it keeps the Rate and Bits you have.</td></tr>
+  </tbody>
+</table>
+<dl class="params">
+  <dt>Rate</dt><dd>The machine's sample rate at the take's own pitch. Lower is darker and more aliased; on the varispeed machines (the 8-bit drums, keys and tracker) it rises and falls with each note's pitch. <span class="range">2–48 kHz</span></dd>
+  <dt>Bits</dt><dd>The machine's word size: 12 is the classic crunch, 8 puts grit on the tails, 4 to 6 break the sound up. Between whole numbers it moves smoothly. <span class="range">2–16</span></dd>
+  <dt>Crush</dt><dd>The input driven into the converter: quiet parts come up and peaks round off before they are sampled. <span class="range">0–100 %</span></dd>
+  <dt>Noise</dt><dd>Hiss recorded with the sample, sampled and held with it, so it is part of each note and stops with it. <span class="range">0–100 %</span></dd>
+</dl>
+<p>Rate, Bits, Crush and Noise are on the matrix: right-click one to route a source. The mod wheel on Rate sweeps a sound from broken to clean; Velocity on Bits makes soft notes cleaner than hard ones. MACHINE also works in SLICES, LOOP and SCRUB, where the machine samples what the stretcher plays at a fixed clock, and on <a href="granular.html#machine">Granular</a> layers. The machine's settings are part of the patch, not host parameters.</p>
 
 <h2 id="one-take">One Take a Note</h2>
 <p>The Sampler has no unison: one take a note. Unison, Detune and Spread are hidden while a layer plays it. Velocity picks the takes (each zone has a velocity range); how loud a note plays is the layer's <strong>Velocity</strong> knob in the MIX card (<a href="layer-mix.html">MIX, RANGE and OUTPUT</a>).</p>

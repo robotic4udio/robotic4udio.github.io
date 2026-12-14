@@ -25,6 +25,7 @@
       { "id": "engines", "title": "Choosing an Engine" },
       { "id": "oscillator", "title": "The ENGINE Card" },
       { "id": "sample-map", "title": "The Sample Map Editor" },
+      { "id": "deep-zones", "title": "Deep Zones" },
       { "id": "sampler-playback", "title": "Slices, Loops and Scrub" },
       { "id": "auto-sampler", "title": "Auto-Sampling and One-Shot Instruments" },
       { "id": "filters", "title": "Filters" },
@@ -46,11 +47,14 @@
       { "id": "speech", "title": "Speech" },
       { "id": "supersaw", "title": "Supersaw" },
       { "id": "virtual-analog", "title": "Virtual Analog" },
+      { "id": "wave-sequence", "title": "Wave Sequence" },
       { "id": "wavetable", "title": "Wavetable" }
     ] },
     { "id": "samples", "title": "Samples", "menu": true, "pages": [
       { "id": "granular", "title": "Granular" },
-      { "id": "sampler", "title": "Sampler" }
+      { "id": "mangle", "title": "Mangle" },
+      { "id": "sampler", "title": "Sampler" },
+      { "id": "transform", "title": "Transform" }
     ] },
     { "id": "physical", "title": "Physical", "menu": true, "pages": [
       { "id": "physical-models", "title": "Physical Models and EDIT Pages", "intro": true },
@@ -62,11 +66,13 @@
       { "id": "free-reeds", "title": "Free Reeds" },
       { "id": "harp", "title": "Harp & Dulcimer" },
       { "id": "mallets", "title": "Mallets" },
+      { "id": "mesh", "title": "Mesh" },
       { "id": "objects", "title": "Objects" },
       { "id": "organ", "title": "Organ" },
       { "id": "percussion", "title": "Percussion" },
       { "id": "physical-string", "title": "Physical String" },
       { "id": "piano", "title": "Piano" },
+      { "id": "pipe-organ", "title": "Pipe Organ" },
       { "id": "plucked", "title": "Plucked" },
       { "id": "tine-piano", "title": "Tine Piano" },
       { "id": "strings", "title": "Strings" },
@@ -127,6 +133,7 @@
       { "id": "play-page", "title": "The PLAY Page" },
       { "id": "players", "title": "Players" },
       { "id": "ensemble-player", "title": "The Ensemble Player" },
+      { "id": "break-player", "title": "The Break Player" },
       { "id": "mpe", "title": "MIDI, MPE and Keyswitches" }
     ] },
     { "id": "multi", "title": "MULTI", "pages": [

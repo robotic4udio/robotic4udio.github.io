@@ -8,7 +8,7 @@
 
 <h2 id="global-amp">GLOBAL AMP ENVELOPE</h2>
 <p>An attack-decay-sustain-release envelope over every layer of a note together. The note ends when it does: let go of a key and every layer fades over the global Release, however long the layers' own releases are. The layers' own amp envelopes still shape each layer underneath it.</p>
-<p>Use it to give a stack of layers one shape: a pad whose four layers swell and fade together, or a patch that cuts off cleanly however its layers end. Its graph shows the shape; drag its points, or turn the knobs under it. A dot follows the newest note.</p>
+<p>Use it to give a stack of layers one shape: a pad whose four layers swell and fade together, or a patch that cuts off cleanly however its layers end. Its graph shows the shape; drag its points, or turn the knobs under it. A dot follows the newest note. Right-click a knob to modulate it (Global Amp Attack ... Global Amp Release in the matrix), per note: velocity on Attack, say, softens the soft notes' onsets.</p>
 <dl class="params">
   <dt>Cube</dt><dd>The Global Amp Envelope on or off. Off by default.</dd>
   <dt>Attack</dt><dd>The rise from silence. <span class="range">0.5 ms – 20 s, default 3 ms</span></dd>
@@ -28,7 +28,7 @@
   <dt>Env</dt><dd>How far the global filter envelope moves the cutoff, either way. <span class="range">−8 to +8 oct</span></dd>
   <dt>Key</dt><dd>How far the cutoff follows the key played: higher notes open the filter further. <span class="range">0–100 %</span></dd>
 </dl>
-<p>Right-click Cutoff or Reso to route a modulation source to it; the matrix lists them as Global Cutoff and Global Resonance (<a href="matrix.html">The Matrix and Right-Click Routing</a>). With the cutoff at 20 kHz and a low-pass type, the filter is open: lower it, or give Env a negative amount, to hear it.</p>
+<p>Right-click any of its knobs to route a modulation source to it; the matrix lists them as Global Cutoff, Global Resonance, Global Filter Morph, Global Filter Env and Global Key Track (<a href="matrix.html">The Matrix and Right-Click Routing</a>). Each note hears its own: velocity on Env gives harder notes a wider sweep. With the cutoff at 20 kHz and a low-pass type, the filter is open: lower it, or give Env a negative amount, to hear it.</p>
 
 <h2 id="global-filter-envelope">GLOBAL FILTER ENVELOPE</h2>
 <p>The global filter's own envelope, per note, moving the cutoff by Env. Its cube is the global filter's: the envelope is on whenever the filter is.</p>
@@ -38,7 +38,7 @@
   <dt>Sustain</dt><dd><span class="range">0–100 %, default 0 %</span></dd>
   <dt>Release</dt><dd><span class="range">0.5 ms – 20 s, default 300 ms</span></dd>
 </dl>
-<p>With the defaults, a positive Env gives each note a pluck of brightness that falls away over half a second.</p>
+<p>With the defaults, a positive Env gives each note a pluck of brightness that falls away over half a second. Its knobs can be modulated too, per note (Global Filter Attack ... Global Filter Release).</p>
 
 <h2 id="voice">VOICE</h2>
 <dl class="params">
@@ -46,7 +46,7 @@
   <dt>Bend</dt><dd>The pitch wheel's range, up and down. With MPE on, this is channel 1's range; each note's own is Note Bend on the PLAY page (<a href="mpe.html">MIDI, MPE and Keyswitches</a>). <span class="range">0–24 st, default 2</span></dd>
   <dt>Master</dt><dd>The output level. <span class="range">−60 to +6 dB</span></dd>
 </dl>
-<p>Voices, Bend and Master are also on the MIX page's master strip (<a href="mix-page.html">The MIX Page</a>).</p>
+<p>Voices, Bend and Master are also on the MIX page's master strip (<a href="mix-page.html">The MIX Page</a>). Master can be modulated (right-click it): the whole output, once per audio block, gliding without steps.</p>
 <p>Voices counts notes, not layers: a note playing all four layers takes one voice. Many engines are polyphonic inside a note too (a section of players, a unison stack), so a low Voices setting does not make every layer mono. For a mono layer, see the layer's Trigger and Glide in <a href="voices.html">Voices, Trigger and Glide</a>.</p>
 
 <h2 id="tips">Tips</h2>

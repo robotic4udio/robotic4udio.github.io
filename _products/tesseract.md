@@ -8,13 +8,13 @@ search_kind: multi-engine synth plugin  # what the page's title in search result
 status_label: Out now
 hero_headline: The synth that does it all.
 hero_tagline: Every sound. Every era. Every engine.
-hero_text: "52 engines, from wavetables, FM and a sampler to physical models of piano, strings, brass, woodwinds and choir, classic analogue circuits and sound chips. Four of them on every note."
+hero_text: "57 engines, from wavetables, FM and a sampler to physical models of piano, strings, brass, woodwinds and choir, classic analogue circuits and sound chips. Four of them on every note."
 hero_facts:
-  - { n: "52", what: engines }
+  - { n: "57", what: engines }
   - { n: "4", what: layers on every note }
   - { n: "100", what: effects }
   - { n: "16", what: note players }
-  - { n: "1,800+", what: presets }
+  - { n: "2,500+", what: presets }
   - { n: "8", what: patches in a Multi }
   - { n: "MPE", what: "" }
 # The hero's window, a different engine every few seconds: full-window renders by the plugin repo's
@@ -29,7 +29,7 @@ hero_shots:
   - { file: /assets/images/tesseract/engines/granular.webp, group: Samples, engine: Granular }
   - { file: /assets/images/tesseract/engines/chip.webp, group: Chip, engine: SID 6581 }
 tagline: A synthesizer of four layers, each playing an engine of its own.
-description: Tesseract is a synthesizer of four layers, each playing one of 52 engines, from wavetables, FM and a sampler to modelled pianos, strings, choirs, classic analogue circuits and sound chips. Sixteen modulators and a matrix that reaches every control, note players, a mixer with about a hundred effects, and Multis of up to eight patches. AU, VST3 and standalone.
+description: Tesseract is a synthesizer of four layers, each playing one of 57 engines, from wavetables, FM and a sampler to modelled pianos, strings, choirs, classic analogue circuits and sound chips. Sixteen modulators and a matrix that reaches every control, note players, a mixer with about a hundred effects, and Multis of up to eight patches. AU, VST3 and standalone.
 image: /assets/images/tesseract/tesseract.jpg
 image_alt: "Tesseract's window in its Singularity Ember look: the RA logo, the tesseract's wireframe and the preset bar in the header, the SYNTH page with layers A to D along the top, layer A's Virtual Analog engine with its waveform, the filter curve, the amp and filter envelopes, the layer's mix, range, cross-modulation and output scope"
 manual: /plugins/tesseract/manual/
@@ -40,16 +40,16 @@ manual: /plugins/tesseract/manual/
 
 stats:
   - 4 layers, each its own engine
-  - 52 engines in five groups
+  - 57 engines in five groups
   - Polyphony up to 32 voices
-  - 2 filters per layer, 43 types
+  - 2 filters per layer, 46 types
   - 16 modulators, any type
   - Matrix of 32 routes
   - 8 macros and a morph pad
   - 16 note players
   - 100 effects
   - Multis of up to 8 patches
-  - Over 1,800 factory presets
+  - Over 2,500 factory presets
   - MPE
 
 features:
@@ -59,16 +59,16 @@ features:
     text: Every note plays four layers, A to D, and each has an engine of its own, its own two filters, amp and filter envelopes, a low-pass gate, a key and velocity range and three insert effects. Blend them, split them across the keys, or let one layer modulate another or run into it in series.
   - title: Synthesis
     clip: synthesis
-    kicker: 12 engines
-    text: Wavetable, Virtual Analog, Supersaw, FM with its own page of operators, Additive with drawn and resynthesised spectra, Phase Dist, Formant, Noise, Chaos, Spectral, Speech and a Drum Machine.
+    kicker: 13 engines
+    text: Wavetable, Wave Sequence, Virtual Analog, Supersaw, FM with its own page of operators, Additive with drawn and resynthesised spectra, Phase Dist, Formant, Noise, Chaos, Spectral, Speech and a Drum Machine.
   - title: Samples
     clip: samples
-    kicker: 2 engines
-    text: A sampler with a full sample map (groups, velocity layers, round robins, slices and loops) and a granular engine that plays the map, a wavetable or what comes in at the sidechain. Any layer can be resampled into a new sample, and outside instruments sampled automatically.
+    kicker: 4 engines
+    text: A sampler with a full sample map (groups, velocity layers, round robins, slices, loops and Deep zones with their own filters and envelopes), a granular engine that plays the map, a wavetable or what comes in at the sidechain, Transform, which performs a pool of sounds in time with the song, and Mangle, which pushes recordings to extremes into trailer hits, risers and drones, one take a key. Any layer can be resampled into a new sample, and outside instruments sampled automatically.
   - title: Physical models
     clip: physical
-    kicker: 17 engines
-    text: Piano, Tine Piano, Electric Keys, Organ, Strings, Woodwinds, Brass, Choir, Plucked, Harp & Dulcimer, Free Reeds, Mallets, Percussion, Objects and more, each played from its own EDIT page with a drawing of the instrument and the controls that shape it.
+    kicker: 19 engines
+    text: Piano, Tine Piano, Electric Keys, Organ, Pipe Organ, Strings, Woodwinds, Brass, Choir, Plucked, Harp & Dulcimer, Free Reeds, Mallets, Percussion, Objects, a Mesh of any shape and more, each played from its own EDIT page with a drawing of the instrument and the controls that shape it.
   - title: Analog models
     clip: analog
     kicker: 19 engines
@@ -167,9 +167,9 @@ specs:
   - name: Type
     value: Synthesizer of four layers, up to 32 voices (instrument plugin)
   - name: Engines
-    value: "52: Synthesis, Samples, Physical, Analog, Chip and Tal"
+    value: "57: Synthesis, Samples, Physical, Analog, Chip and Tal"
   - name: Factory content
-    value: Over 1,800 presets and 63 samples
+    value: Over 2,500 presets, their samples and the Mangle presets' takes
   - name: Formats
     value: AU, VST3 and Standalone (macOS; Windows to follow)
   - name: macOS
@@ -177,8 +177,10 @@ specs:
   - name: Sound design with Claude
     value: "Optional, with your own Anthropic key: describe a sound and Claude sets Tesseract to make it and listens to the result"
   - name: Status
-    value: Released, version 1.0.0
+    value: Released, version 1.1.0
   - name: Price
     value: To be announced
 ---
-Tesseract is a synthesizer of four layers. Each layer plays an engine of its own, and the four are blended, modulated and played together as one instrument: a wavetable over a modelled piano, a choir under a classic analogue bass, a sound chip beside a granular cloud. Fifty-two engines in five groups, a modulation matrix that reaches every control, note players in front of the sound and a mixer of the suite's effects behind it.
+Tesseract is a synthesizer of four layers. Each layer plays an engine of its own, and the four are blended, modulated and played together as one instrument: a wavetable over a modelled piano, a choir under a classic analogue bass, a sound chip beside a granular cloud. Fifty-seven engines in five groups, a modulation matrix that reaches every control, note players in front of the sound and a mixer of the suite's effects behind it.
+
+**New in 1.1.0:** five engines (Mangle, Transform, Mesh, Wave Sequence and Pipe Organ) and Seed tables; Balkan playing in the Brass and Woodwinds (shakes, rips, falls, trills); bells, a gamelan, folk drones and flutes, throat singing and guitar feedback; Deep zones in the sampler, the Break player, MIDI export from the players and a direct MIDI channel; about 670 new presets, among them over a hundred drum kits with groove players and the Balkan, Dark Pop, Trip-Hop and Mangle packs; and every preset sounding the same however it is reached, renders identical every time.

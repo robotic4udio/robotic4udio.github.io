@@ -101,9 +101,10 @@
   <li>Solo Aux B and Layer A together to hear Layer A dry with the whole reverb under it.</li>
 </ul>
 
-<h2 id="matrix-on-mix">Modulating the Mix's Effects</h2>
+<h2 id="matrix-on-mix">Modulating the Mix</h2>
+<p>Right-click a strip's send, pan or fader to route a modulation source to it (the menu of <a href="matrix.html#right-click">Right-Click Routing</a>): each layer's Send A, Send B, Pan and Level, Aux A's and Aux B's To B / To A, Pan and Return, and the master's fader. A modulated bar shows its reach as a thin line along its bottom edge, a fader as a line beside its groove, with a dot where it is now. A layer's Level and Pan move each note on its own; the sends, the auxes and the master move the whole bus, following the newest note's sources (its envelopes and LFOs, the macros, the controllers) once per audio block, gliding without steps. The Multi's strips have none (a part's patch has its own matrix).</p>
 <p>Every continuous setting of every effect on the MIX page, and each insert's Mix, can be moved by the matrix. Right-click a control in an effect's editor to route a source to it. See <a href="effects.html#effects-on-the-matrix">Effects on the Matrix</a>.</p>
-<p>The faders, sends, pans and mute and solo keys are host parameters, so your DAW can automate them. For the matrix's own destinations, see <a href="matrix.html">The Matrix and Right-Click Routing</a>.</p>
+<p>The layers' faders, pans, sends and mute keys, and the auxes' returns and pans, are host parameters, so your DAW can automate them; a Multi's parts' strips are too (their level, pan, sends, mute and solo); the layers' solo keys and the aux-to-aux sends are not (<a href="morph-macros.html#automation">What Your DAW Automates</a>). For the matrix's own destinations, see <a href="matrix.html">The Matrix and Right-Click Routing</a>.</p>
 
 <h2 id="multi-mix">The MIX Page in a Multi</h2>
 <p>While Tesseract plays a Multi, the MIX page shows the Multi's eight parts instead of the four layers, then the auxes and the master. A part's strip has Send A, Send B, Pan, its level, a meter, M and S, but no inserts: a part's own effects are its patch's. See <a href="multi.html">Multis</a>.</p>

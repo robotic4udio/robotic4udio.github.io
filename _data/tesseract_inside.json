@@ -1,15 +1,15 @@
 {
- "engines": 52,
+ "engines": 57,
  "effects": 100,
- "modulator_types": 10,
- "players": 16,
+ "modulator_types": 12,
+ "players": 18,
  "slides": [
   {
    "kicker": "Engines",
    "title": "Synthesis and samples",
-   "count": 14,
+   "count": 17,
    "unit": "engines",
-   "text": "Wavetables, FM, additive, spectral and speech synthesis, a sampler with a full sample map and a granular cloud.",
+   "text": "Wavetables, wave sequences, FM, additive, spectral and speech synthesis, a sampler with a full sample map, a granular cloud, Transform's performances and Mangle's trailer takes.",
    "items": [
     {
      "name": "Additive",
@@ -67,6 +67,11 @@
      "image": "/assets/images/tesseract/inside/eng-virtual-analog.webp"
     },
     {
+     "name": "Wave Sequence",
+     "line": "Up to 32 steps a note, each a table's cycle or a sample's slice, with its own time, level, pitch and crossfade.",
+     "image": "/assets/images/tesseract/inside/eng-wave-sequence.webp"
+    },
+    {
      "name": "Wavetable",
      "line": "Single cycles in a table, scanned by Position.",
      "image": "/assets/images/tesseract/inside/eng-wavetable.webp"
@@ -77,22 +82,32 @@
      "image": "/assets/images/tesseract/inside/eng-granular.webp"
     },
     {
+     "name": "Mangle",
+     "line": "Recordings pushed to extremes into trailer takes, one a key, in time and in key, generated and refined.",
+     "image": "/assets/images/tesseract/inside/eng-mangle.webp"
+    },
+    {
      "name": "Sampler",
      "line": "The layer's sample map: multisamples, round robins, slices, loops and scrubbing.",
      "image": "/assets/images/tesseract/inside/eng-sampler.webp"
+    },
+    {
+     "name": "Transform",
+     "line": "A few sounds played in time: their hits on the beat, the rest stretched, a seed for each performance.",
+     "image": "/assets/images/tesseract/inside/eng-transform.webp"
     }
    ]
   },
   {
    "kicker": "Engines",
    "title": "Physical models",
-   "count": 17,
+   "count": 19,
    "unit": "engines",
-   "text": "Grand piano, tine and reed pianos, organ, strings, brass, woodwinds, a choir, harps, mallets and percussion, each drawn as it plays.",
+   "text": "Grand piano, tine and reed pianos, organ and pipe organ, strings, brass, woodwinds, a choir, harps, mallets, percussion and a mesh of any shape, each drawn as it plays.",
    "items": [
     {
      "name": "Brass",
-     "line": "Lips, tube and bell: trumpets, trombones, horns, tubas, with mutes.",
+     "line": "Lips, tube and bell: trumpets, trombones, horns, tubas, with mutes, and the didgeridoo.",
      "image": "/assets/images/tesseract/inside/eng-brass.webp"
     },
     {
@@ -131,6 +146,11 @@
      "image": "/assets/images/tesseract/inside/eng-mallets.webp"
     },
     {
+     "name": "Mesh",
+     "line": "A skin or plate simulated as the wave crossing it, any shape, struck, pressed, bent or bowed.",
+     "image": "/assets/images/tesseract/inside/eng-mesh.webp"
+    },
+    {
      "name": "Objects",
      "line": "Bowed and rubbed glasses, bowls, plates, saws, the waterphone.",
      "image": "/assets/images/tesseract/inside/eng-objects.webp"
@@ -156,6 +176,11 @@
      "image": "/assets/images/tesseract/inside/eng-piano.webp"
     },
     {
+     "name": "Pipe Organ",
+     "line": "A church and concert organ: named stops in four divisions, chiff, wind, tremulant and a swell box.",
+     "image": "/assets/images/tesseract/inside/eng-pipe-organ.webp"
+    },
+    {
      "name": "Plucked",
      "line": "Guitars, basses, harp, harpsichord, mandolin, banjo, sitar, oud, koto and more.",
      "image": "/assets/images/tesseract/inside/eng-plucked.webp"
@@ -167,12 +192,12 @@
     },
     {
      "name": "Strings",
-     "line": "Bowed violin, viola, cello, double bass, erhu and sarangi, arco and pizzicato.",
+     "line": "Bowed violin, viola, cello, double bass, erhu, sarangi and hurdy-gurdy, arco and pizzicato.",
      "image": "/assets/images/tesseract/inside/eng-strings.webp"
     },
     {
      "name": "Woodwinds",
-     "line": "Clarinets, saxophones, oboe, flutes, recorder, duduk, shakuhachi, ney and bansuri.",
+     "line": "Clarinets, saxophones, oboe, flutes, recorder, duduk, shakuhachi, ney, bansuri, pan flute, ocarina and bagpipes.",
      "image": "/assets/images/tesseract/inside/eng-woodwinds.webp"
     }
    ]
@@ -897,7 +922,7 @@
   {
    "kicker": "Modulation",
    "title": "Sixteen modulators, any type",
-   "count": 10,
+   "count": 12,
    "unit": "types",
    "text": "Sixteen slots, each any of these types, per voice or global, routed by a matrix that reaches every control.",
    "items": [
@@ -947,16 +972,26 @@
      "image": "/assets/images/tesseract/inside/mod-tal-modulator.webp"
     },
     {
+     "name": "Vibrato",
+     "line": "A singer's vibrato: still at first, growing in, drifting a little. Routes itself to Pitch.",
+     "image": "/assets/images/tesseract/inside/mod-vibrato.webp"
+    },
+    {
      "name": "Macro Curve",
      "line": "A macro or controller reshaped by a drawn curve.",
      "image": "/assets/images/tesseract/inside/mod-macro-curve.webp"
+    },
+    {
+     "name": "History",
+     "line": "What you just played as a source: how hard and fast, the leap, the phrase, the register. The sound answers your playing.",
+     "image": "/assets/images/tesseract/inside/mod-history.webp"
     }
    ]
   },
   {
    "kicker": "PLAY",
    "title": "Note players",
-   "count": 16,
+   "count": 18,
    "unit": "players",
    "text": "In front of the sound, a shared chain and one for each layer: arpeggios, chords, strums, echoes, bass lines, a tracker and an Ensemble.",
    "items": [
@@ -1036,19 +1071,29 @@
      "image": "/assets/images/tesseract/inside/play-tal-player.webp"
     },
     {
+     "name": "Peal",
+     "line": "Church bells rung in sequence: rounds, plain hunt, plain bob, call changes.",
+     "image": "/assets/images/tesseract/inside/play-peal.webp"
+    },
+    {
      "name": "Ensemble",
      "line": "Chords played as an arrangement of parts, each on its own layers. SHARED chain only.",
      "image": "/assets/images/tesseract/inside/play-ensemble.webp"
+    },
+    {
+     "name": "Break",
+     "line": "A sliced drum loop played in time and remixed by a style's rules. In front of a Sampler slicing on Keys.",
+     "image": "/assets/images/tesseract/inside/play-break.webp"
     }
    ]
   },
   {
    "kicker": "And more",
    "title": "Multis, browser, morph and mixer",
-   "count": 1800,
+   "count": 2500,
    "unit": "presets",
    "count_plus": true,
-   "text": "Over 1,800 factory presets to start from, eight patches at once in a Multi, MPE.",
+   "text": "Over 2,500 factory presets to start from, eight patches at once in a Multi, MPE.",
    "big": true,
    "items": [
     {
