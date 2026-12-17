@@ -1,0 +1,43 @@
+<p class="modelled-on">Modelled on Korg Mini Pops and KR-55</p>
+<p class="modelled">Korg, Mini Pops and KR-55 are trademarks of their respective owners. They are used only to identify the instruments studied; Robotic Audio is not affiliated with, sponsored or endorsed by them.</p>
+<p class="lead">The Pops engine plays a small 1970s rhythm box on one layer: eleven thin, dry, charming instruments, a soft kick, a hissing snare, hats and a cymbal of noise, claves, bongos, a conga, maracas and a guiro. What the machines share (layouts, accent, choke, the EDIT page) is on <a href="drum-machines.html">The Drum Machines</a>.</p>
+
+<figure><img src="images/drum-machine-pops-edit.jpg" alt="The Pops EDIT page: the panel in wooden cheeks with eleven columns and rocker tabs, the kick's picked, and the KICK section's Level, Tune, Decay and Pan"><figcaption>Pops' panel on EDIT with the kick picked.</figcaption></figure>
+
+<h2 id="what-it-is">What It Is</h2>
+<p>The originals are the small rhythm boxes of the late 1960s and 1970s, made to sit on a home organ and later in the corner of many electronic records: a handful of simple circuits, each a resonator rung by a pulse or a burst of filtered noise, through a modest output. Their charm is how little they are.</p>
+<p>Tesseract computes those circuits and keeps them small. The kick is a short resonator near 74 Hz, its low end thinned as a small box's coupling thins it; the snare is mostly noise over a brief 265 Hz body; the hats and cymbal are noise alone; the guiro four scrapes 36 ms apart. The whole machine plays through a gentle low-pass at 7.5 kHz, its dull top.</p>
+
+<h2 id="keys">The Instruments and Their Keys</h2>
+<table>
+<thead><tr><th>Label</th><th>Instrument</th><th>GM layout</th><th>Machine layout</th><th>Its knobs</th></tr></thead>
+<tbody>
+<tr><td>BD</td><td>Kick</td><td>C1</td><td>C1</td><td>Tune, Decay</td></tr>
+<tr><td>SD</td><td>Snare</td><td>D1</td><td>C#1</td><td>Tune, Decay</td></tr>
+<tr><td>CH</td><td>Closed Hat</td><td>F#1</td><td>D1</td><td>Decay</td></tr>
+<tr><td>OH</td><td>Open Hat</td><td>A#1</td><td>D#1</td><td>Decay</td></tr>
+<tr><td>CY</td><td>Cymbal</td><td>C#2</td><td>E1</td><td>Decay</td></tr>
+<tr><td>CL</td><td>Claves</td><td>D#4</td><td>F1</td><td>-</td></tr>
+<tr><td>HB</td><td>High Bongo</td><td>C3</td><td>F#1</td><td>Tuning</td></tr>
+<tr><td>LB</td><td>Low Bongo</td><td>C#3</td><td>G1</td><td>Tuning</td></tr>
+<tr><td>CG</td><td>Conga</td><td>E3</td><td>G#1</td><td>Tuning</td></tr>
+<tr><td>MA</td><td>Maracas</td><td>A#3</td><td>A1</td><td>-</td></tr>
+<tr><td>GU</td><td>Guiro</td><td>C#4</td><td>A#1</td><td>-</td></tr>
+</tbody>
+</table>
+<p>Every instrument also has Level and Pan. The closed hat cuts the open hat.</p>
+
+<h2 id="controls">The Instruments' Knobs</h2>
+<p>The originals had no knobs for their instruments; every knob below is Tesseract's.</p>
+<dl class="params">
+<dt>BD Tune, SD Tune</dt><dd>The kick's or the snare's pitch (about 74 and 265 Hz in the middle; the snare's noise band moves with it). <span class="range">±6 st</span></dd>
+<dt>BD Decay, SD Decay</dt><dd>How long it rings or hisses. <span class="range">x0.5–x2</span></dd>
+<dt>CH, OH, CY Decay</dt><dd>How long the noise hisses. <span class="range">0.025–0.1 s, 0.12–0.6 s, 0.4–1.8 s</span></dd>
+<dt>HB, LB, CG Tuning</dt><dd>The bongo's or conga's pitch (about 640, 440 and 290 Hz in the middle). <span class="range">±4 st</span></dd>
+</dl>
+
+<h2 id="matrix">The Matrix</h2>
+<p>Every knob above, each instrument's Level and Pan, and the machine's Accent, Accent At, Velocity, Tune and Decay are matrix destinations and can be MIDI-learned. A slow modulator on the bongos' <strong>Tuning</strong> makes a loop wander like an old box's drifting oscillators.</p>
+
+<h2 id="presets">Presets</h2>
+<p>In <strong>Kits › Drum Machines</strong>: Pops Retro Electronica Kit, Pops Bossa Kit (an organ-top box's bossa nova), Pops Ear Candy Kit (through a 10-bit converter) and Pops Minimal Kit.</p>

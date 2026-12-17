@@ -1,0 +1,53 @@
+<p class="modelled-on">Modelled on Roland TR-808</p>
+<p class="modelled">Roland and TR-808 are trademarks of Roland Corporation. They are used only to identify the instrument studied; Robotic Audio is not affiliated with, sponsored or endorsed by Roland.</p>
+<p class="lead">The 808 engine plays the whole analog drum machine on one layer: sixteen instruments from its bridged-T resonators, its noise and its six square oscillators, each with the knobs of its panel. What the three machines share (layouts, accent, choke, the EDIT page) is on <a href="drum-machines.html">The Drum Machines</a>.</p>
+
+<figure><img src="images/drum-machine-808-edit.jpg" alt="The 808's EDIT page: the panel with sixteen columns, the snare's picked, and the SNARE section's Level, Tone, Snappy, Tune and Pan"><figcaption>The 808's panel on EDIT with the snare picked.</figcaption></figure>
+
+<h2 id="what-it-is">What It Is</h2>
+<p>The original is an early-1980s analog drum machine. Its kick, snare, toms, congas, rim shot and claves are resonant filters (bridged-T networks) rung by a short trigger pulse; its clap and maracas are shaped noise; its cowbell, cymbal and hats share six square-wave oscillators through band-pass filters.</p>
+<p>Tesseract computes those circuits. Each resonator rings at its own pitch and decay, its pitch a little higher at the hit as the trigger loads it, then settling. The kick's <strong>Decay</strong> goes past the original's top into the long boom, a kick that rings for seconds. The clap is four bursts of noise about 10 ms apart through a band-pass, then its reverb-like tail. The metal is the six oscillators at 205.3, 304.4, 369.6, 522.7, 540 and 800 Hz, into the cymbal's two bands (about 3.4 and 7.1 kHz) and the hats' high band.</p>
+
+<h2 id="keys">The Instruments and Their Keys</h2>
+<table>
+<thead><tr><th>Label</th><th>Instrument</th><th>GM layout</th><th>Machine layout</th><th>Its knobs</th></tr></thead>
+<tbody>
+<tr><td>BD</td><td>Kick</td><td>C1</td><td>C1</td><td>Tone, Decay, Tune</td></tr>
+<tr><td>SD</td><td>Snare</td><td>D1</td><td>C#1</td><td>Tone, Snappy, Tune</td></tr>
+<tr><td>LT</td><td>Low Tom</td><td>F1</td><td>D1</td><td>Tuning</td></tr>
+<tr><td>MT</td><td>Mid Tom</td><td>A1</td><td>D#1</td><td>Tuning</td></tr>
+<tr><td>HT</td><td>High Tom</td><td>C2</td><td>E1</td><td>Tuning</td></tr>
+<tr><td>RS</td><td>Rim Shot</td><td>C#1</td><td>F1</td><td>-</td></tr>
+<tr><td>CP</td><td>Clap</td><td>D#1</td><td>F#1</td><td>-</td></tr>
+<tr><td>CB</td><td>Cowbell</td><td>G#2</td><td>G1</td><td>-</td></tr>
+<tr><td>CY</td><td>Cymbal</td><td>C#2</td><td>G#1</td><td>Tone, Decay</td></tr>
+<tr><td>OH</td><td>Open Hat</td><td>A#1</td><td>A1</td><td>Decay</td></tr>
+<tr><td>CH</td><td>Closed Hat</td><td>F#1</td><td>A#1</td><td>-</td></tr>
+<tr><td>LC</td><td>Low Conga</td><td>E3</td><td>B1</td><td>Tuning</td></tr>
+<tr><td>MC</td><td>Mid Conga</td><td>D#3</td><td>C2</td><td>Tuning</td></tr>
+<tr><td>HC</td><td>High Conga</td><td>D3</td><td>C#2</td><td>Tuning</td></tr>
+<tr><td>CL</td><td>Claves</td><td>D#4</td><td>D2</td><td>-</td></tr>
+<tr><td>MA</td><td>Maracas</td><td>A#3</td><td>D#2</td><td>-</td></tr>
+</tbody>
+</table>
+<p>Every instrument also has Level and Pan. The closed hat cuts the open hat.</p>
+
+<h2 id="controls">The Instruments' Knobs</h2>
+<dl class="params">
+<dt>BD Tone</dt><dd>The click: the low-pass on the trigger's pulse, dull to bright. <span class="range">0–10</span></dd>
+<dt>BD Decay</dt><dd>How long the kick rings, from a short thud to the long boom. <span class="range">0.08–4 s (60 dB)</span></dd>
+<dt>BD Tune</dt><dd>The kick's pitch, about 54 Hz in the middle. Not on the original panel. <span class="range">±6 st</span></dd>
+<dt>SD Tone</dt><dd>The balance of the snare's two resonators (about 238 and 476 Hz), low to high. <span class="range">0–10</span></dd>
+<dt>SD Snappy</dt><dd>The noise: the snare wires. <span class="range">0–10</span></dd>
+<dt>SD Tune</dt><dd>Both resonators' pitch. Not on the original panel. <span class="range">±6 st</span></dd>
+<dt>LT, MT, HT, LC, MC, HC Tuning</dt><dd>The tom's or conga's pitch. The toms bend down a little as they settle and carry a short burst of filtered noise; the congas are shorter and pure. <span class="range">±4 st</span></dd>
+<dt>CY Tone</dt><dd>The cymbal's low band against its high band. <span class="range">0–10</span></dd>
+<dt>CY Decay</dt><dd>How long the cymbal rings. <span class="range">0.5–3 s</span></dd>
+<dt>OH Decay</dt><dd>How long the open hat rings. <span class="range">0.12–0.85 s</span></dd>
+</dl>
+
+<h2 id="matrix">The Matrix</h2>
+<p>Every knob above, each instrument's Level and Pan, and the machine's Accent, Accent At, Velocity, Tune and Decay are matrix destinations and can be MIDI-learned. A macro on <strong>BD Decay</strong> sweeps the kick from a tight thud into the boom; a modulator slot on <strong>OH Decay</strong> opens the hats over a phrase.</p>
+
+<h2 id="presets">Presets</h2>
+<p>In <strong>Kits › Drum Machines</strong>: 808 Clean Kit, 808 Boom Bap Kit, 808 Electro Kit, 808 Trap Boom Kit (the long boom played along C2 to C4 by a Drum Machine layer on B), 808 Lo-Fi Kit.</p>

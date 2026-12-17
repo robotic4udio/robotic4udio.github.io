@@ -1,0 +1,99 @@
+<p class="lead">Punch is a kick designer. Every note plays one kick: a body swept down by a pitch curve you draw, a click on top, dirt and textures above a clean sub, and a tail. C1 plays a kick in C, so every key is the same kick in another key, and a line played on the keys is a bass line made of kicks.</p>
+
+<figure><img src="images/punch-edit.jpg" alt="Punch's EDIT page: the kick's waveform with its pitch curve drawn over it, the drawn dirt envelope and the amp envelope under it, a phase and sub meter, the click sample strip, and the DIRT section's knobs on the right"><figcaption>Punch on EDIT: the pitch curve over the kick, the dirt and amp envelopes under it, the section's knobs on the right.</figcaption></figure>
+
+<h2 id="what-it-is">What It Is</h2>
+<p>Choose <strong>Punch</strong> from the engine menu's <strong>Drum Machines</strong> group. A new layer starts with the Classic sweep: a sine falling four octaves into the key in 45 ms, a short click, no dirt. The layer's amp envelope is not needed: each kick plays its own hold and decay and ends by itself.</p>
+<p>A new hit takes over from the kick before it on the layer: the old one fades in 4 ms (its rumble keeps ringing, lowered by Rumble Duck). Punch is mono, so the low end stays in one place.</p>
+
+<h2 id="pitch">The Pitch Curve</h2>
+<p>The large display draws the kick's waveform as C1 plays it, with the pitch curve over it. The curve is in semitones above the key: its last point is the key itself (0), its first the pitch the body starts at, up to 96 semitones above.</p>
+<dl class="params">
+<dt>Drag a point</dt><dd>Moves it in time and pitch (Shift: whole semitones). The first point stays at the hit.</dd>
+<dt>Drag a ring</dt><dd>Each segment has a ring at its middle: drag it up or down to bend the segment, from a fall that drops fast and then slows, through a straight line, to one that holds and then drops. Double-click a ring to straighten it.</dd>
+<dt>Double-click</dt><dd>Adds a point (up to 16).</dd>
+<dt>Alt-click</dt><dd>Removes a point (or right-click it).</dd>
+<dt>Zoom</dt><dd>The mouse wheel or a pinch zooms the time round the mouse, down to a millisecond across, the ruler in tenths of a millisecond; Shift-wheel moves along. Double-click the ruler to see the whole curve.</dd>
+</dl>
+<p><strong>SNAP</strong> replaces the curve with a ready-made sweep: <strong>Classic</strong>, <strong>Hard Snap</strong> (a very fast first drop, then a short glide), <strong>Rubber Band</strong> (a slow, rubbery fall), <strong>Two-Stage</strong> (a snap, then a second, slower fall), <strong>Zap</strong> (eight octaves in a few milliseconds) and <strong>Boing</strong> (it falls past the key and bounces back).</p>
+<p>Beside the display, the meter shows the body's <strong>PHASE</strong> at the hit, the <strong>SUB</strong>'s share (the energy under 120 Hz in the kick's first 400 ms), its <strong>PEAK</strong> and MONO; its frame lights while the layer plays.</p>
+
+<h2 id="amp">The Amp Envelope</h2>
+<p>Under the display, the body's level: drag the corner sideways for <strong>Hold</strong>, the end for <strong>Decay</strong>, the ring up or down for <strong>Curve</strong>. They are the TAIL section's knobs, so the matrix and MIDI Learn reach them too.</p>
+
+<h2 id="body">BODY</h2>
+<dl class="params">
+<dt>Wave</dt><dd>Sine, Triangle, or Sine to Saw (a sine turned towards a saw by Morph). The triangle and saw are smoothed while they sweep high, so they never alias.</dd>
+<dt>Morph</dt><dd>How far Sine to Saw turns into a saw: more harmonics, more bite. <span class="range">0–100 %</span></dd>
+<dt>Sweep Depth</dt><dd>How far the drawn curve reaches: 100 % as drawn, 0 no sweep. <span class="range">0–200 %</span></dd>
+<dt>Sweep Time</dt><dd>The drawn curve played faster (under 1) or slower. <span class="range">x0.25–x4</span></dd>
+<dt>Tune</dt><dd>The end pitch up or down from the key. <span class="range">±24 st</span></dd>
+<dt>Tune to Song</dt><dd>On: C1 plays the song's key, where the host says one (Talos does); other keys move with it. Without a key from the host the kick plays as the keys say.</dd>
+<dt>Start Phase</dt><dd>Where the body's wave starts: 0 degrees is soft, 90 a hard edge of its own, a click without a click.</dd>
+<dt>Retrigger</dt><dd><strong>Reset</strong>: every hit starts at the start phase. <strong>Smooth</strong>: a hit carries on from the last kick's phase and fades in over the 4 ms the last one fades out in, so fast hits join without a click.</dd>
+</dl>
+
+<h2 id="click">CLICK</h2>
+<dl class="params">
+<dt>Click</dt><dd><strong>Synth Click</strong> (an edge and a short ring), <strong>Noise Burst</strong>, <strong>FM Blip</strong>, or <strong>Sample</strong>: the sound dropped on the CLICK SAMPLE strip under the display (its first 0.35 s, kept in the patch; X takes it away).</dd>
+<dt>Click Level</dt><dd>The click's loudness. -48 dB: none. <span class="range">-48 to +6 dB</span></dd>
+<dt>Click Tone</dt><dd>A low-pass on the click: lower for a softer knock. <span class="range">500 Hz–20 kHz</span></dd>
+<dt>Click Decay</dt><dd>How long the click rings (a sample plays through). <span class="range">0.5–60 ms</span></dd>
+<dt>Click Pitch</dt><dd>The click's pitch, or a sample's speed. <span class="range">±24 st</span></dd>
+<dt>Click Offset</dt><dd>The click's time against the body: negative and it leads the body, positive and it comes after. <span class="range">±5 ms</span></dd>
+</dl>
+
+<h2 id="dirt">DIRT</h2>
+<p>Two settings of the same two-shaper chain, <strong>CLEAN</strong> and <strong>DIRTY</strong>, each shaper one of Soft Clip, Hard Clip, Fold, Rectify, Bits &amp; Rate or Tube (or Off), run at twice the rate so the highs don't fold back. <strong>Clean &gt; Dirty</strong> morphs from one to the other: a matrix destination and MIDI-learnable, so a macro or a controller can drive a kick from clean to wrecked.</p>
+<dl class="params">
+<dt>Clean 1, Clean 2</dt><dd>The CLEAN setting's shapers, with their drives.</dd>
+<dt>Dirty 1, Dirty 2</dt><dd>The DIRTY setting's shapers, with their drives.</dd>
+<dt>Clean &gt; Dirty</dt><dd>From CLEAN (0) to DIRTY (100 %). <span class="range">0–100 %</span></dd>
+<dt>Dirt Mix</dt><dd>How much of the shaped sound replaces the clean one. <span class="range">0–100 %</span></dd>
+<dt>Dirt On</dt><dd>Where the dirt sits: the <strong>Punch</strong> (the start, to Punch Time), the <strong>Tail</strong> (after it), the <strong>Whole</strong> kick, or <strong>Drawn</strong>: the DIRT ENV curve that appears under the display (0 clean, 1 the dirt in full), drawn as the pitch curve is.</dd>
+<dt>Punch Time</dt><dd>Where the punch ends and the tail begins, for the dirt and the textures. <span class="range">5–500 ms</span></dd>
+<dt>Clean Sub</dt><dd>A crossover: the dirt and the textures only above it, the sub under it kept pure. 0 is off. With the heaviest dirt above 120 Hz, the sub's distortion under it stays below -48 dB. <span class="range">0–400 Hz</span></dd>
+<dt>Dirt Tone</dt><dd>A low-pass on the dirt alone. <span class="range">1–20 kHz</span></dd>
+</dl>
+
+<h2 id="texture">TEXTURE</h2>
+<p>Six textures, each placed on the Punch, the Tail, the Whole kick or its <strong>Own</strong> envelope (Own Env), following the kick's level, above the Clean Sub crossover.</p>
+<dl class="params">
+<dt>Noise</dt><dd>Band-passed noise, White, Pink or Brown (Noise Colour), its band at Noise Band.</dd>
+<dt>Crackle</dt><dd>Sparse crackles, an old record's; Crackle Density from a few to a dense fizz of them.</dd>
+<dt>Rattle</dt><dd>A loose speaker: noise gated by the kick's own waveform, rattling as the cone swings out.</dd>
+<dt>Fizz</dt><dd>Distortion of the highs alone: a fizzing edge.</dd>
+<dt>Grit</dt><dd>Timing jitter: the wave sampled unevenly.</dd>
+<dt>Hiss</dt><dd>Tape hiss, with a slight wow on the body's pitch.</dd>
+<dt>Own Env</dt><dd>The decay of the textures set to Own. <span class="range">10 ms–2 s</span></dd>
+<dt>Variation</dt><dd>Each hit a little different: pitch, decay, the click, the textures. At 0 every hit is the same; above it each hit is moved by its own seed, and a render still plays the same every time. <span class="range">0–100 %</span></dd>
+<dt>Seed</dt><dd>The textures' and the variation's seed: another number, another take. <span class="range">1–99</span></dd>
+</dl>
+
+<h2 id="tail">TAIL</h2>
+<dl class="params">
+<dt>Hold</dt><dd>How long the body stays at full level. <span class="range">0–500 ms</span></dd>
+<dt>Decay</dt><dd>The body's decay after the hold. <span class="range">30 ms–4 s</span></dd>
+<dt>Curve</dt><dd>The decay's shape: + falls fast then lingers, - holds on then drops. <span class="range">±100 %</span></dd>
+<dt>Sub Tail</dt><dd>A pure sine on the key (or an octave under it: Sub Octave) that comes in where the sweep ends, in phase with the body there, and rings on. <span class="range">0–100 %</span></dd>
+<dt>Sub Decay</dt><dd>The sub tail's decay. <span class="range">50 ms–4 s</span></dd>
+<dt>Rumble</dt><dd>A rumbling tail: the kick through a short reverb, a drive (Rumble Drive) and a low-pass (Rumble Tone), Rumble Time long. <span class="range">0–100 %</span></dd>
+<dt>Rumble Duck</dt><dd>How far the rumble ducks under its own kick and under the next hit. <span class="range">0–100 %</span></dd>
+<dt>Level</dt><dd>The kick's loudness. <span class="range">-24 to +6 dB</span></dd>
+<dt>Vel &gt; Punch</dt><dd>How far a softer hit softens the click and the dirt. The layer's own Velocity sets the loudness. <span class="range">0–100 %</span></dd>
+</dl>
+
+<h2 id="match">MATCH</h2>
+<p>Drop a kick on the waveform (or click <strong>MATCH</strong> and choose one) and Punch fits itself to it: the body's pitch is tracked through the sweep and drawn as the curve, the end pitch, decay and noise are read with the same analysis Strike uses, the amp's hold, decay and curve are fitted, and the click and dirt are read from the start and the steady part. Tune takes the recording's pitch, so C1 plays it as recorded. The line above the display gives the result a score from 0 to 100 (how close the match sounds) and says what was found. A match is a starting point: a kick built from layers or long samples matches less well than a synthesised one.</p>
+
+<h2 id="engine-card">On the Layer's Page</h2>
+<p>The ENGINE card draws the kick and its pitch curve, lit as it plays; double-click it for EDIT. Position and Shape do nothing on Punch: its knobs are on EDIT.</p>
+
+<h2 id="matrix">The Matrix and MIDI Learn</h2>
+<p>Every knob on the EDIT page is a matrix destination (a/punch/dirt_morph...) and can be MIDI-learned: right-click it.</p>
+
+<h2 id="ai">The AI</h2>
+<p>The AI designs kicks from words ("a hardstyle kick with a distorted tail", "make it rumble more"): it draws the pitch curve and the dirt envelope as lines of points, picks a SNAP, and sets the knobs.</p>
+
+<h2 id="presets">Presets</h2>
+<p>In <strong>Drums &amp; Percussion › Kicks</strong>, each playable across the keys, with macros Dirt (Clean &gt; Dirty), Decay, Sweep and Click: Clean House Kick, Techno Punch Kick, Hardstyle Distorted Tail, Trap Boom, Industrial Rumble, DnB Snap Kick, Psy Kick, Lo-Fi Crackle Tail, Broken Speaker Rattle, Tape House Hiss, Minimal Click Kick, Dubstep Kick, Hip-Hop Thump, Gabber Kick, Ambient Sub Kick and Cinematic Impact Kick.</p>

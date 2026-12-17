@@ -16,6 +16,7 @@
       { "id": "header-menu", "title": "The Header and Its Menu" },
       { "id": "looks", "title": "Looks and Zoom" },
       { "id": "controls", "title": "Controls, Typed Values and Tooltips" },
+      { "id": "midi-learn", "title": "MIDI Learn" },
       { "id": "browser", "title": "The Browser" },
       { "id": "presets", "title": "Presets and Searching" },
       { "id": "undo", "title": "Undo" }
@@ -55,6 +56,17 @@
       { "id": "mangle", "title": "Mangle" },
       { "id": "sampler", "title": "Sampler" },
       { "id": "transform", "title": "Transform" }
+    ] },
+    { "id": "machines", "title": "Drum Machines", "menu": true, "pages": [
+      { "id": "drum-machines", "title": "The Drum Machines", "intro": true },
+      { "id": "machine-78", "title": "78" },
+      { "id": "machine-606", "title": "606" },
+      { "id": "machine-808", "title": "808" },
+      { "id": "machine-909", "title": "909" },
+      { "id": "machine-hex", "title": "Hex Kit" },
+      { "id": "machine-pops", "title": "Pops" },
+      { "id": "punch", "title": "Punch" },
+      { "id": "synth-kit", "title": "Synth Kit" }
     ] },
     { "id": "physical", "title": "Physical", "menu": true, "pages": [
       { "id": "physical-models", "title": "Physical Models and EDIT Pages", "intro": true },

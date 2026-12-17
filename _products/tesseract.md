@@ -8,9 +8,9 @@ search_kind: multi-engine synth plugin  # what the page's title in search result
 status_label: Out now
 hero_headline: The synth that does it all.
 hero_tagline: Every sound. Every era. Every engine.
-hero_text: "57 engines, from wavetables, FM and a sampler to physical models of piano, strings, brass, woodwinds and choir, classic analogue circuits and sound chips. Four of them on every note."
+hero_text: "65 engines, from wavetables, FM and a sampler to physical models of piano, strings, brass, woodwinds and choir, classic analogue circuits, drum machines and sound chips. Four of them on every note."
 hero_facts:
-  - { n: "57", what: engines }
+  - { n: "65", what: engines }
   - { n: "4", what: layers on every note }
   - { n: "100", what: effects }
   - { n: "16", what: note players }
@@ -29,7 +29,7 @@ hero_shots:
   - { file: /assets/images/tesseract/engines/granular.webp, group: Samples, engine: Granular }
   - { file: /assets/images/tesseract/engines/chip.webp, group: Chip, engine: SID 6581 }
 tagline: A synthesizer of four layers, each playing an engine of its own.
-description: Tesseract is a synthesizer of four layers, each playing one of 57 engines, from wavetables, FM and a sampler to modelled pianos, strings, choirs, classic analogue circuits and sound chips. Sixteen modulators and a matrix that reaches every control, note players, a mixer with about a hundred effects, and Multis of up to eight patches. AU, VST3 and standalone.
+description: Tesseract is a synthesizer of four layers, each playing one of 65 engines, from wavetables, FM and a sampler to modelled pianos, strings, choirs, classic analogue circuits, drum machines and sound chips. Sixteen modulators and a matrix that reaches every control, note players, a mixer with about a hundred effects, and Multis of up to eight patches. AU, VST3 and standalone.
 image: /assets/images/tesseract/tesseract.jpg
 image_alt: "Tesseract's window in its Singularity Ember look: the RA logo, the tesseract's wireframe and the preset bar in the header, the SYNTH page with layers A to D along the top, layer A's Virtual Analog engine with its waveform, the filter curve, the amp and filter envelopes, the layer's mix, range, cross-modulation and output scope"
 manual: /plugins/tesseract/manual/
@@ -40,7 +40,7 @@ manual: /plugins/tesseract/manual/
 
 stats:
   - 4 layers, each its own engine
-  - 57 engines in five groups
+  - 65 engines in six groups
   - Polyphony up to 32 voices
   - 2 filters per layer, 46 types
   - 16 modulators, any type
@@ -65,6 +65,10 @@ features:
     clip: samples
     kicker: 4 engines
     text: A sampler with a full sample map (groups, velocity layers, round robins, slices, loops and Deep zones with their own filters and envelopes), a granular engine that plays the map, a wavetable or what comes in at the sidechain, Transform, which performs a pool of sounds in time with the song, and Mangle, which pushes recordings to extremes into trailer hits, risers and drones, one take a key. Any layer can be resampled into a new sample, and outside instruments sampled automatically.
+  - title: Drum machines
+    image: /plugins/tesseract/manual/images/drum-machine-808-edit.jpg
+    kicker: 8 engines
+    text: The 808, 909 and 606 as they were built, every instrument's knobs on a front panel, beside the 78, the Hex Kit and Pops. The Synth Kit makes every key its own synthesised drum, and Punch designs kicks from a drawn pitch curve, a click, dirt and a sub tail, or matches one you drop on it. Every knob is a matrix destination and can be MIDI-learned.
   - title: Physical models
     clip: physical
     kicker: 19 engines
@@ -167,7 +171,7 @@ specs:
   - name: Type
     value: Synthesizer of four layers, up to 32 voices (instrument plugin)
   - name: Engines
-    value: "57: Synthesis, Samples, Physical, Analog, Chip and Tal"
+    value: "65: Synthesis, Samples, Drum Machines, Physical, Analog, Chip and Tal"
   - name: Factory content
     value: Over 2,500 presets, their samples and the Mangle presets' takes
   - name: Formats
@@ -177,10 +181,12 @@ specs:
   - name: Sound design with Claude
     value: "Optional, with your own Anthropic key: describe a sound and Claude sets Tesseract to make it and listens to the result"
   - name: Status
-    value: Released, version 1.1.0
+    value: Released, version 1.2.0
   - name: Price
     value: To be announced
 ---
-Tesseract is a synthesizer of four layers. Each layer plays an engine of its own, and the four are blended, modulated and played together as one instrument: a wavetable over a modelled piano, a choir under a classic analogue bass, a sound chip beside a granular cloud. Fifty-seven engines in five groups, a modulation matrix that reaches every control, note players in front of the sound and a mixer of the suite's effects behind it.
+Tesseract is a synthesizer of four layers. Each layer plays an engine of its own, and the four are blended, modulated and played together as one instrument: a wavetable over a modelled piano, a choir under a classic analogue bass, a sound chip beside a granular cloud. Sixty-five engines in six groups, a modulation matrix that reaches every control, note players in front of the sound and a mixer of the suite's effects behind it.
+
+**New in 1.2.0:** a Drum Machines group of eight engines: the 808, 909 and 606 as built, the 78, the Hex Kit and Pops, the Synth Kit (a kit of synthesised drums, each key its own sound) and Punch, a kick designer that matches a kick you drop on it; 49 new drum presets; MIDI Learn for any control, with 14-bit controllers, NRPN and encoders; key maps on the keyboard strip; Tal and Modular layers that ring out in full and start every note clean; and lighter on CPU.
 
 **New in 1.1.0:** five engines (Mangle, Transform, Mesh, Wave Sequence and Pipe Organ) and Seed tables; Balkan playing in the Brass and Woodwinds (shakes, rips, falls, trills); bells, a gamelan, folk drones and flutes, throat singing and guitar feedback; Deep zones in the sampler, the Break player, MIDI export from the players and a direct MIDI channel; about 670 new presets, among them over a hundred drum kits with groove players and the Balkan, Dark Pop, Trip-Hop and Mangle packs; and every preset sounding the same however it is reached, renders identical every time.

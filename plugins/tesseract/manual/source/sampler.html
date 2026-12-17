@@ -17,7 +17,7 @@
 <ul>
   <li>Its whole sample as a waveform, with the part that plays (Start to End) lit.</li>
   <li>Its fades, and its loop shaded. <em>LOOP (WHOLE)</em> marks a take that has no loop of its own but loops whole because ENDS is set to LOOP.</li>
-  <li>Its slices, fainter where they crowd. In SLICES and LOOP the slice playing is lit, and the top right reads e.g. <em>SLICES 3/8</em>.</li>
+  <li>Its slices, fainter where they crowd, numbered from 0: slice 0 always starts at the take's start, whether a slice line sits there or not, so a loop's first hit is a slice too. In SLICES and LOOP the slice playing is lit, and the top right reads e.g. <em>SLICE 3 OF 0-7</em>.</li>
   <li>A triangle under the waveform at Start, and a dashed line at Position as the newest voice scrubs it.</li>
   <li>The play head as a lit scanline while the take sounds.</li>
   <li>The take's root key and name in its title, and at the right how it ends (ONE-SHOT, GATE or LOOP) in NORMAL.</li>
@@ -32,7 +32,7 @@
 <p>The PLAY keys choose how the Sampler plays its takes (the host parameter Slice Mode). <a href="sampler-playback.html">Slices, Loops and Scrub</a> describes each mode in depth.</p>
 <dl class="params">
   <dt>NORMAL</dt><dd>The takes played as samples, each from its Start at the key's pitch, ending as ENDS says.</dd>
-  <dt>SLICES</dt><dd>A slice a key from C1 (MIDI note 36), each at its own pitch, its speed and pitch apart through the stretcher.</dd>
+  <dt>SLICES</dt><dd>A slice a key from C1 (MIDI note 36): slice 0 on C1, slice 1 on C#1 and so on, each at its own pitch, its speed and pitch apart through the stretcher.</dd>
   <dt>LOOP</dt><dd>The take round and round in time with the song, from the slice that <strong>Slice</strong> sets, its speed and pitch apart.</dd>
   <dt>SCRUB</dt><dd>The whole take at the note's pitch, its head where <strong>Position</strong> puts it. <strong>Smooth</strong> glides it there; Speed 0 holds it.</dd>
   <dt>STRETCH / TAPE</dt><dd>At the right of the row. It is lit while SLICES, LOOP or SCRUB plays through the stretcher, which keeps speed and pitch apart. Click it for tape: the pitch follows the speed, and the key reads TAPE. Click again for the stretcher. Dimmed in NORMAL.</dd>
@@ -44,7 +44,7 @@
   <dt>Position</dt><dd>SCRUB's place in the take (the dashed line), from its start to its end. In SLICES and LOOP it offsets the head. <span class="range">0–100 %</span></dd>
   <dt>Speed</dt><dd>How fast SLICES, LOOP and SCRUB read the take: 1 is its own speed (or the song's, with SYNC), 0 freezes it, below 0 plays backwards. <span class="range">−2 to 2</span></dd>
   <dt>Pitch</dt><dd>Semitones on top of the key's, the speed kept (the stretcher's Stretch Pitch). <span class="range">−24 to +24 st</span></dd>
-  <dt>Slice</dt><dd>The slice LOOP starts from. Moved while it plays, the loop jumps there in time. Dimmed outside LOOP. <span class="range">1–64</span></dd>
+  <dt>Slice</dt><dd>The slice LOOP starts from, numbered as the display numbers them (0 is the one at the take's start). Moved while it plays, the loop jumps there in time. Dimmed outside LOOP. <span class="range">0–63</span></dd>
   <dt>Smooth</dt><dd>Shown in Slice's place in SCRUB: how long the head takes to follow Position, so a jump glides there without a click. <span class="range">1 ms – 2 s, default 50 ms</span></dd>
   <dt>Release</dt><dd>How long gate takes and loops fade after their key is let go, under the layer's amp envelope. <span class="range">20 ms – 4 s</span></dd>
   <dt>Oct, Semi, Fine</dt><dd>The layer's tuning, as on every engine.</dd>

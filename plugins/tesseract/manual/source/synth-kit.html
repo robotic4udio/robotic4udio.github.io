@@ -1,0 +1,107 @@
+<p class="lead">The Synth Kit engine is a drum kit made by synthesis alone. Each key you give a voice plays one drum, and each voice picks one of six algorithms with a few controls of its own. There are no samples and no sample map: every hit is computed as it plays, and a voice costs nothing once it has rung out.</p>
+
+<figure><img src="images/synth-kit-edit.jpg" alt="The Synth Kit's EDIT page: pads for the kit's keys over a keyboard, then the key shown with its name, algorithm and knobs, ROLL, FILL, COPY, PASTE and CLEAR; the KIT card on the right"><figcaption>The Synth Kit on EDIT: the kit's pads and keyboard, the key being edited below, the kit-wide values on the right.</figcaption></figure>
+
+<h2 id="what-it-is">What It Is</h2>
+<p>Choose <strong>Synth Kit</strong> from the engine menu's <strong>Drum Machines</strong> group. A new layer starts with the starter kit on General MIDI's drum keys (kick on C1, snare on D1, hats on F#1, G#1 and A#1, toms, cymbals, a cowbell, bongos, a zap, a glitch and claves). Keys with no voice play nothing.</p>
+<p>The drum machine engines (78, 606, 808, 909...) play one machine's fixed instruments. The Synth Kit is built key by key: any key can hold any algorithm, and a key's <strong>Circuit</strong> algorithm plays any instrument of the machines, so one kit can mix them with synthesised sounds.</p>
+
+<h2 id="algorithms">The Algorithms</h2>
+<p>Each key's <strong>ALGORITHM</strong> says how it makes its sound. A key switched to another algorithm starts from that algorithm as built and keeps its Level, Pan, Tune, Vel &gt; Tone and Choke.</p>
+<h3 id="fm">FM</h3>
+<p>A body (a sine) bent by a modulator. Low ratios give kicks and toms, with the pitch dropping in from above as hard as FM Amount; whole-number ratios ring in tune, others clang like metal; Feedback turns the modulator to noise for snares and hats.</p>
+<dl class="params">
+<dt>Pitch</dt><dd>The body's pitch. <span class="range">20 Hz–4 kHz</span></dd>
+<dt>Decay</dt><dd>How long it rings (to 60 dB down). <span class="range">10 ms–4 s</span></dd>
+<dt>Ratio</dt><dd>The modulator's pitch against the body's. <span class="range">0.25–16</span></dd>
+<dt>FM Amount</dt><dd>How hard the modulator bends the body: brighter and harder. Below a ratio of 3 it also sets the drop in pitch at the hit. <span class="range">0–12</span></dd>
+<dt>FM Decay</dt><dd>How fast the modulation and the drop die away: short is a click, long a ringing metal. <span class="range">2 ms–2 s</span></dd>
+<dt>Feedback</dt><dd>The modulator fed back into itself, from pure to noisy; some of it lasts the whole decay. <span class="range">0–100 %</span></dd>
+</dl>
+<h3 id="noise">Noise</h3>
+<p>Noise through a band-pass: hats, snares, rims, crashes and, with bursts, claps.</p>
+<dl class="params">
+<dt>Filter</dt><dd>Where the band sits. <span class="range">60 Hz–14 kHz</span></dd>
+<dt>Decay</dt><dd>How long it sounds. <span class="range">5 ms–3 s</span></dd>
+<dt>Colour</dt><dd>Dark rumble (0) through white (50) to thin hiss (100). <span class="range">0–100 %</span></dd>
+<dt>Resonance</dt><dd>The band's width, from wide noise to a ringing whistle. <span class="range">0–100 %</span></dd>
+<dt>Snap</dt><dd>The crack at the front. <span class="range">0–100 %</span></dd>
+<dt>Bursts</dt><dd>The noise struck again in quick bursts, about 10 ms apart, before its tail. 3 or 4 is a clap. <span class="range">Off, 1–6</span></dd>
+</dl>
+<h3 id="feedback">Feedback</h3>
+<p>A resonance struck and fed back into itself through a soft clip. Below about 65 % Resonance it rings and dies like a wood block or bongo; above it, it sings until Decay ends it: zaps, drones and feedback tones.</p>
+<dl class="params">
+<dt>Pitch</dt><dd>The loop's resonance. <span class="range">30 Hz–3 kHz</span></dd>
+<dt>Decay</dt><dd>How long it sounds. <span class="range">20 ms–6 s</span></dd>
+<dt>Resonance</dt><dd>How much of the loop comes back. <span class="range">0–100 %</span></dd>
+<dt>Chaos</dt><dd>A second resonance in the loop and the loop bending its own pitch: growl, then chaos. Each hit differs a little. <span class="range">0–100 %</span></dd>
+<dt>Damp</dt><dd>The loop's top rolled off, from bright and ringing to soft and woody. <span class="range">0–100 %</span></dd>
+</dl>
+<h3 id="fold">Fold</h3>
+<p>A sine or triangle through a wavefolder whose folding falls away after the hit, with a pitch drop: round kicks, toms and snappy tones.</p>
+<dl class="params">
+<dt>Pitch</dt><dd>The oscillator's pitch. <span class="range">20 Hz–4 kHz</span></dd>
+<dt>Decay</dt><dd>How long it rings. <span class="range">10 ms–4 s</span></dd>
+<dt>Fold</dt><dd>How far the wave folds back on itself: harmonics, then growl. High notes fold less. <span class="range">0–100 %</span></dd>
+<dt>Fold Decay</dt><dd>How fast the folding falls away. <span class="range">3 ms–2 s</span></dd>
+<dt>Shape</dt><dd>Sine (0) to triangle (100) into the folder. <span class="range">0–100 %</span></dd>
+<dt>Drop</dt><dd>The pitch falling in from above at the hit, up to four octaves. <span class="range">0–100 %</span></dd>
+</dl>
+<h3 id="glitch">Glitch</h3>
+<p>A bytebeat: a line of bit tricks on a counter, cut into micro-grains. Each hit has its own grains, and a render plays the same every time.</p>
+<dl class="params">
+<dt>Rate</dt><dd>The counter's clock: its pitch and grit. <span class="range">500 Hz–44.1 kHz</span></dd>
+<dt>Decay</dt><dd>How long it plays. <span class="range">10 ms–4 s</span></dd>
+<dt>Bits</dt><dd>How many levels the output keeps: fewer is harsher. <span class="range">1–12</span></dd>
+<dt>Formula</dt><dd>The bytebeat: Saw Steps, Sierpinski, Crowd, Melody, Shift, Xor, Pulse, Modulo, Glide, Hash, Fractal, Chord.</dd>
+<dt>Grain</dt><dd>From a steady stream (0) to grains that stutter, jump and drop out. <span class="range">0–100 %</span></dd>
+</dl>
+<h3 id="circuit">Circuit</h3>
+<p>Any instrument of the drum machines (the 606, 808, 909 and 78...), computed from its circuit as on those engines' pages, with its own panel knobs.</p>
+<dl class="params">
+<dt>Sound</dt><dd>The instrument, named by machine and label (808 BD, 909 CH, 606 CY, 78 MB, Hex Kit T1, Pops GU...).</dd>
+<dt>Decay</dt><dd>Its decays scaled. <span class="range">x0.25–x4</span></dd>
+<dt>A–D</dt><dd>The instrument's panel knobs, named as its panel names them (an 808 BD's Tone, Decay and Tune). Knobs the instrument doesn't have are hidden. <span class="range">0–10</span></dd>
+</dl>
+
+<h2 id="every-key">What Every Key Has</h2>
+<dl class="params">
+<dt>Level</dt><dd>The key's loudness. <span class="range">-40 to +6 dB</span></dd>
+<dt>Pan</dt><dd>The key placed left or right.</dd>
+<dt>Tune</dt><dd>The key up or down, on top of its own pitch and the kit's Tune. <span class="range">±24 st</span></dd>
+<dt>Vel &gt; Tone</dt><dd>How far a harder hit brightens the key: FM's amount, the noise's band, the folds, the bits, the loop's chaos, a circuit's accent. <span class="range">0–100 %</span></dd>
+<dt>Choke</dt><dd>The key's choke group. A hit cuts every other key sounding in its group, and the same key's earlier hit, in 3 ms. The starter kit's hats share group 1. <span class="range">Off, 1–8</span></dd>
+<dt>Name</dt><dd>Shown on its pad, on the ENGINE card and in the key map. Double-click the name on EDIT to rename the key.</dd>
+</dl>
+<p>The layer's own Velocity applies: how much the velocity sets each key's loudness.</p>
+
+<h2 id="edit">The EDIT Page</h2>
+<p>The pads at the top are the keys with a voice, each with its name, note, its algorithm's mark and its Level as a line along its foot; they light as they sound. The keyboard below runs from C0 to C6, keys with a voice tinted. Click a pad or a key to edit it; an empty key gets a voice as soon as you set its algorithm or turn a knob.</p>
+<p>The page follows the key you play: strike a key and its voice comes up. <strong>LOCK</strong> keeps the page on one key while you play the rest.</p>
+<dl class="params">
+<dt>ROLL</dt><dd>A new voice for the key within its algorithm. Shift-click or Alt-click: any algorithm. Its Level, Pan, Tune and Choke stay; an unnamed key, or one still named as rolled, takes a name for what it is (Kick, Hat, Zap...).</dd>
+<dt>FILL</dt><dd>The starter kit into the keys with no voice. Shift-click or Alt-click: the whole kit replaced by the starter.</dd>
+<dt>COPY</dt><dd>The key's voice, for PASTE, and its line of text onto the clipboard.</dd>
+<dt>PASTE</dt><dd>The voice copied onto the key shown.</dd>
+<dt>CLEAR</dt><dd>The key's voice taken away: it plays nothing.</dd>
+</dl>
+<p>The <strong>KIT</strong> card on the right holds the values for the whole kit.</p>
+<dl class="params">
+<dt>Tune</dt><dd>Every key tuned. <span class="range">±24 st</span></dd>
+<dt>Decay</dt><dd>Every key's decays scaled. <span class="range">x0.25–x4</span></dd>
+<dt>Tone</dt><dd>Every key darker or brighter, the same way Vel &gt; Tone moves it. <span class="range">-100 to +100 %</span></dd>
+<dt>Drive</dt><dd>Every key driven into a soft clip. <span class="range">0–100 %</span></dd>
+<dt>Variation</dt><dd>Each hit a little different in pitch, decay and tone, the same in every render. <span class="range">0–100 %</span></dd>
+</dl>
+
+<h2 id="engine-card">On the Layer's Page</h2>
+<p>The ENGINE card shows the kit as a pad per key, lit as it plays; double-click it for EDIT. The keyboard strip lights only the keys with a voice and names them, as Talos's note editor does through the plugin's key map.</p>
+
+<h2 id="matrix">The Matrix and MIDI Learn</h2>
+<p>The KIT card's Tune, Decay, Tone, Drive and Variation are matrix destinations and can be MIDI-learned. A key's own knobs on EDIT can be MIDI-learned too: the controller moves the key the page shows.</p>
+
+<h2 id="ai">The AI</h2>
+<p>The AI builds and edits Synth Kits: say what kit you want, or what to change on a key ("a darker clap on D#1", "add a glitch hat on G#1"). It writes the keys as lines of text, one a key, and sets the KIT values.</p>
+
+<h2 id="presets">Presets</h2>
+<p>In <strong>Kits › Synth Kits</strong>, each with grooves on C-1 to B-1 and macros Tune, Decay, Tone and Drive: IDM, Minimal Techno, Synthwave, Hyperpop Glitch, Cinematic Hits, Electro, Industrial and Ambient Percussion.</p>

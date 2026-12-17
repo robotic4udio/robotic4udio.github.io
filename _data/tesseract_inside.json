@@ -1,5 +1,5 @@
 {
- "engines": 57,
+ "engines": 65,
  "effects": 100,
  "modulator_types": 12,
  "players": 18,
@@ -95,6 +95,55 @@
      "name": "Transform",
      "line": "A few sounds played in time: their hits on the beat, the rest stretched, a seed for each performance.",
      "image": "/assets/images/tesseract/inside/eng-transform.webp"
+    }
+   ]
+  },
+  {
+   "kicker": "Engines",
+   "title": "Drum machines",
+   "count": 8,
+   "unit": "engines",
+   "text": "The 808, 909 and 606 as they were built, the 78, the Hex Kit and Pops, a Synth Kit of synthesised drums and Punch, a kick designer.",
+   "items": [
+    {
+     "name": "78",
+     "line": "A warm, soft rhythm box: round kick, papery snare, noise hats, the ringing metal beat and hand percussion.",
+     "image": "/assets/images/tesseract/inside/eng-78.webp"
+    },
+    {
+     "name": "606",
+     "line": "The small analog drum machine: seven instruments, light and tight, each with a Tune and a Decay.",
+     "image": "/assets/images/tesseract/inside/eng-606.webp"
+    },
+    {
+     "name": "808",
+     "line": "The whole analog drum machine: sixteen instruments, each with the knobs of its panel.",
+     "image": "/assets/images/tesseract/inside/eng-808.webp"
+    },
+    {
+     "name": "909",
+     "line": "Analog kick, snare, toms and clap with hats and cymbals from short 6-bit memories.",
+     "image": "/assets/images/tesseract/inside/eng-909.webp"
+    },
+    {
+     "name": "Hex Kit",
+     "line": "80s electronic drums: a synthetic kick, the big noisy snare and four toms that sweep down.",
+     "image": "/assets/images/tesseract/inside/eng-hex-kit.webp"
+    },
+    {
+     "name": "Pops",
+     "line": "A small 1970s rhythm box: eleven thin, dry instruments.",
+     "image": "/assets/images/tesseract/inside/eng-pops.webp"
+    },
+    {
+     "name": "Punch",
+     "line": "A kick designer: a drawn pitch curve, a click, dirt, textures, a sub tail and a rumble.",
+     "image": "/assets/images/tesseract/inside/eng-punch.webp"
+    },
+    {
+     "name": "Synth Kit",
+     "line": "A kit by synthesis alone: each key its own drum from six methods.",
+     "image": "/assets/images/tesseract/inside/eng-synth-kit.webp"
     }
    ]
   },

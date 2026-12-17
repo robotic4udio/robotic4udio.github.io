@@ -26,5 +26,14 @@
 <h2 id="the-keyboard-strip">The Keyboard Strip</h2>
 <p>In the standalone application a keyboard with pitch bend and modulation wheels runs under the window. <strong>Menu › Show Keyboard</strong> shows and hides it. Notes are played on it with the mouse; Tesseract never plays notes from the computer's keyboard.</p>
 
+<h3 id="key-map">What each key does</h3>
+<p>The keyboard shows what every key does in the patch now, and changes as soon as a preset, a layer's range, its sample map or its slices change:</p>
+<ul>
+<li><strong>Layer bands.</strong> A thin coloured line runs along the top of the keys for each layer that plays them, A at the top, then B, C and D, each in its own colour. Where layers overlap, a key carries several lines. A layer is only shown where it really makes a sound: a layer open on the whole keyboard whose samples sit on C3 to C4 lights C3 to C4 alone.</li>
+<li><strong>Tinted keys.</strong> Slices are tinted alternately light and dark in their layer's colour, one slice a key from C1 (slice 0 on C1, marked with a dot). The zones of a sample map alternate faintly the same way, each zone's root key dotted. The keys a player takes, such as a kit's grooves on C-1 to B-1 (Main, Variation, Fill, Half-Time, Breakdown, Build), are in the look's accent. Keyswitches, such as the Strings' Arco and Pizzicato or the Percussion's articulations, are red.</li>
+<li><strong>Dimmed keys</strong> play nothing in this patch.</li>
+</ul>
+<p>Hover over a key to read its name in the strip along the bottom: "C1: A: Slice 0", "C-1: Groove: Main", "C#-1: Keyswitch: Pizzicato". In a Multi the lines are the parts' instead of the layers'. Talos shows the same names and colours in its note editor, and hosts that read CLAP note names (Bitwig, Reaper) show the names on their piano roll.</p>
+
 <h2 id="size">Size</h2>
 <p>The window opens at 1180 × 780 pixels and can be resized by dragging its corner in the host, from 1080 × 700 up to 2400 × 1600; the cards follow. <strong>Menu › Zoom</strong> scales everything instead. See <a href="looks.html">Looks and Zoom</a>.</p>

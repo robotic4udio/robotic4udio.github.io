@@ -1,0 +1,42 @@
+<p class="modelled-on">Modelled on Simmons SDS-V</p>
+<p class="modelled">Simmons and SDS-V are trademarks of their respective owners. They are used only to identify the instrument studied; Robotic Audio is not affiliated with, sponsored or endorsed by them.</p>
+<p class="lead">The Hex Kit engine plays 80s electronic drums on one layer: a synthetic kick, the big noisy snare, four toms that sweep down from above, and hats and a cymbal of our own. What the machines share (layouts, accent, choke, the EDIT page) is on <a href="drum-machines.html">The Drum Machines</a>.</p>
+
+<figure><img src="images/drum-machine-hex-edit.jpg" alt="The Hex Kit's EDIT page: the panel with nine columns and hexagonal pads, the snare's picked, and the SNARE section's Level, Pitch, Bend, Decay, Noise and Pan"><figcaption>The Hex Kit's panel on EDIT with the snare picked.</figcaption></figure>
+
+<h2 id="what-it-is">What It Is</h2>
+<p>The original is an early-1980s electronic drum kit, a rack of channel cards played from hexagonal pads. Each card is the same small synthesizer: an oscillator whose pitch is bent down from above when the pad is struck, a noise generator through a filter, a click, and their mix. Its sound, the pitched "pew" of its toms and its cannon of a snare, is the sound of 80s pop and film.</p>
+<p>Tesseract computes that channel for every drum. The oscillator is a triangle shaped towards a sine, starting up to four times its pitch and falling back as the drum dies (<strong>Bend</strong>); the noise runs through a low-pass that closes as it fades, so the snare starts as a burst of white and ends as a rumble; the click is a pulse through a high-pass. The original's hats and cymbal were recordings; here they are Tesseract's own, six squares and noise through a band.</p>
+
+<h2 id="keys">The Instruments and Their Keys</h2>
+<table>
+<thead><tr><th>Label</th><th>Instrument</th><th>GM layout</th><th>Machine layout</th><th>Its knobs</th></tr></thead>
+<tbody>
+<tr><td>BD</td><td>Kick</td><td>C1</td><td>C1</td><td>Pitch, Bend, Decay, Click</td></tr>
+<tr><td>SD</td><td>Snare</td><td>D1</td><td>C#1</td><td>Pitch, Bend, Decay, Noise</td></tr>
+<tr><td>T1</td><td>High Tom</td><td>C2</td><td>D1</td><td>Pitch, Bend, Decay, Noise</td></tr>
+<tr><td>T2</td><td>Mid Tom</td><td>A1</td><td>D#1</td><td>Pitch, Bend, Decay, Noise</td></tr>
+<tr><td>T3</td><td>Low Tom</td><td>F1</td><td>E1</td><td>Pitch, Bend, Decay, Noise</td></tr>
+<tr><td>T4</td><td>Floor Tom</td><td>G1</td><td>F1</td><td>Pitch, Bend, Decay, Noise</td></tr>
+<tr><td>HH</td><td>Closed Hat</td><td>F#1</td><td>F#1</td><td>Tune, Decay</td></tr>
+<tr><td>OH</td><td>Open Hat</td><td>A#1</td><td>G1</td><td>Tune, Decay</td></tr>
+<tr><td>CY</td><td>Cymbal</td><td>C#2</td><td>G#1</td><td>Tune, Decay</td></tr>
+</tbody>
+</table>
+<p>Every instrument also has Level and Pan. The closed hat cuts the open hat.</p>
+
+<h2 id="controls">The Instruments' Knobs</h2>
+<dl class="params">
+<dt>Pitch</dt><dd>The oscillator's pitch: the kick 34–110 Hz (about 62 in the middle), the snare 120–420 Hz, each tom an octave either way of its own (about 250, 180, 128 and 92 Hz). <span class="range">0–10</span></dd>
+<dt>Bend</dt><dd>How far above its pitch the drum starts and sweeps down: 0 none, 10 the long "pew" from up to four times the pitch. <span class="range">0–10</span></dd>
+<dt>Decay</dt><dd>How long the drum sounds; the bend and the noise's sweep follow it. <span class="range">0–10</span></dd>
+<dt>BD Click</dt><dd>The click at the kick's front. <span class="range">0–10</span></dd>
+<dt>Noise</dt><dd>The noise against the tone: high on the snare for the big noisy crack, low on the toms for a clean sweep. <span class="range">0–10</span></dd>
+<dt>HH, OH, CY Tune and Decay</dt><dd>The metal's pitch and how long it rings. Not on the original. <span class="range">±6 st; 0.03–3.2 s</span></dd>
+</dl>
+
+<h2 id="matrix">The Matrix</h2>
+<p>Every knob above, each instrument's Level and Pan, and the machine's Accent, Accent At, Velocity, Tune and Decay are matrix destinations and can be MIDI-learned. A macro on the toms' <strong>Bend</strong> turns a fill from a knock into a sweep; velocity on <strong>SD Noise</strong> makes the hard hits the noisy ones. <strong>SNAPSHOTS</strong> adds <strong>Big Toms</strong>: every tom's bend and decay up.</p>
+
+<h2 id="presets">Presets</h2>
+<p>In <strong>Kits › Drum Machines</strong>: Hex Kit Synthwave Kit, Hex Kit Action Kit (80s film action), Hex Kit Electro-Pop Kit and Hex Kit Big Toms Kit (fills rolling down the four toms), each with the snare in a room.</p>
