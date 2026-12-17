@@ -17,6 +17,15 @@ Samples >
   Mangle
   Sampler
   Transform
+Drum Machines >
+  78
+  606
+  808
+  909
+  Hex Kit
+  Pops
+  Punch
+  Synth Kit
 Physical >
   Brass >
     Brass (as set)

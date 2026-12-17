@@ -1,0 +1,64 @@
+<p class="lead">How a hardware controller's knobs, faders and encoders are mapped to Tesseract's controls with MIDI Learn: learning, the kinds of controller it reads, each mapping's settings, where mappings are kept, and the list of every mapping.</p>
+
+<h2 id="learning">Learning a Control</h2>
+<p>Any control that sets a value can be mapped: the knobs and faders on every page, the EDIT pages' values, every effect's controls in the racks, the mixer's faders and bars, the macros and the MULTI page's parts.</p>
+<ol class="steps">
+<li>Right-click the control and choose <strong>MIDI Learn</strong>. An outline pulses round it while it waits.</li>
+<li>Move a knob, fader or encoder on your controller. Tesseract listens for a moment to tell what kind of controller it is, then maps it. A small mark appears at the control's top right.</li>
+</ol>
+<p>To stop waiting, press <kbd>Escape</kbd>, click the control, or right-click it and choose <strong>Cancel MIDI Learn</strong>. A controller moves one control: learning a controller already in use moves it to the new control. A control has one mapping: learning it again replaces the old one.</p>
+<p>Right-click a mapped control and choose <strong>Forget MIDI</strong> to remove its mapping. Learning, forgetting and every change to a mapping are steps of <strong>Menu › Undo</strong>.</p>
+
+<h2 id="controllers">What It Reads</h2>
+<p>Learning tells these apart from the first messages the controller sends. The mode can be changed afterwards if it guessed wrong.</p>
+<table><thead><tr><th>Controller</th><th>Sends</th><th>Learned as</th></tr></thead><tbody>
+<tr><td>Knob or fader</td><td>A control change (CC) with its position, 0 to 127</td><td>CC, <strong>Absolute</strong></td></tr>
+<tr><td>High-resolution knob</td><td>A CC 0–31 with its fine half 32 higher (CC 7 and 39)</td><td>CC pair (14-bit), 16,384 steps</td></tr>
+<tr><td>Endless encoder</td><td>A step up or down each detent</td><td>CC, one of the relative modes below</td></tr>
+<tr><td>NRPN controller</td><td>CC 99 and 98 (the number), then data entry CC 6 (and 38)</td><td>NRPN, 7-bit or 14-bit</td></tr>
+<tr><td>NRPN encoder</td><td>CC 99 and 98, then increment CC 96 or decrement CC 97</td><td>NRPN, <strong>Increment / Decrement</strong></td></tr>
+</tbody></table>
+<p>Encoders send one of three formats. Check your controller's manual if the mapping moves the wrong way or jumps.</p>
+<table><thead><tr><th>Mode</th><th>One step up</th><th>One step down</th></tr></thead><tbody>
+<tr><td>Relative (2's Complement)</td><td>1</td><td>127</td></tr>
+<tr><td>Relative (Binary Offset)</td><td>65</td><td>63</td></tr>
+<tr><td>Relative (Signed Bit)</td><td>1</td><td>65</td></tr>
+</tbody></table>
+<p>A mapping learns the MIDI channel the controller sent on, so two controllers on different channels can use the same CC numbers.</p>
+
+<h2 id="settings">A Mapping's Settings</h2>
+<p>Right-click a mapped control: the submenu <strong>MIDI CC 74, Ch 1</strong> (its controller and channel) holds its settings. <strong>Edit Mapping...</strong> opens them all beside the control, with the range as two sliders in the control's own values.</p>
+<ul>
+<li><strong>Channel</strong>: <strong>Any</strong>, or 1 to 16.</li>
+<li><strong>Mode</strong>: <strong>Absolute</strong>, one of the three relative modes, or (for an NRPN) <strong>Increment / Decrement</strong>.</li>
+<li><strong>Takeover</strong> (absolute controllers): what happens when the controller and the control disagree, after a preset load or a move with the mouse.
+<ul>
+<li><strong>Pickup</strong> (the default): nothing moves until the controller passes the control's value; then it follows.</li>
+<li><strong>Jump</strong>: the control jumps to the controller at once. Switches and short menus learn this way.</li>
+<li><strong>Scale</strong>: the control moves the rest of its way in proportion to the controller until they meet, then follows.</li>
+</ul></li>
+<li><strong>Range</strong>: the part of the control's range the controller covers (<strong>FROM</strong> and <strong>TO</strong> in the editor). <strong>Invert Range</strong> swaps them, so turning the controller up turns the control down.</li>
+<li><strong>Sensitivity</strong> (encoders): how far one step moves the control. At x1 a step is 1/128 of the range.</li>
+<li><strong>Acceleration</strong> (encoders): how much further fast turns go. At 0 % every step moves the same distance; higher, quick turns cover more of the range.</li>
+<li><strong>Save with Patch</strong>: see below.</li>
+</ul>
+<p>The editor's <strong>LEARN AGAIN</strong> listens for a new controller for the same control; <strong>FORGET</strong> removes the mapping.</p>
+
+<h2 id="where-kept">Where Mappings Are Kept</h2>
+<p>A mapping belongs to the controller map unless <strong>Save with Patch</strong> is on.</p>
+<ul>
+<li>The <strong>controller map</strong> holds your hardware's mappings for every patch. It is kept on this computer, shared by every Tesseract in a session and loaded the next time Tesseract opens.</li>
+<li>A mapping with <strong>Save with Patch</strong> belongs to the patch: it is saved in its preset and goes when another preset loads. Turning it on marks the preset changed. Where a patch's mapping and the controller map's use the same control or controller, the patch's wins.</li>
+</ul>
+<p>A DAW project keeps both. Opened on another computer, the project's controller map joins that computer's, except where a control or controller is already mapped there.</p>
+
+<h2 id="list">MIDI Mappings</h2>
+<p><strong>Menu › MIDI Mappings...</strong> lists every mapping: the control, its controller and channel, how it moves (its takeover, or Relative) and whether it belongs to the patch or to all patches. <strong>EDIT</strong> opens a mapping's settings and <strong>BACK</strong> returns to the list; <strong>X</strong> forgets one mapping and <strong>CLEAR ALL</strong> forgets every one.</p>
+
+<h2 id="notes">Notes</h2>
+<ul>
+<li>A mapping to an effect's control waits while its slot plays another effect, and works again when the effect is back.</li>
+<li>A mapped control still answers the mouse, automation and the matrix. Moving a host parameter from a controller is recorded by the host like a move with the mouse.</li>
+<li>Controllers that also drive a modulation source (the mod wheel, CC A and CC B on the MOD page) do both.</li>
+<li>MIDI Learn works in Tesseract in a DAW and as a standalone application. Inside Talos, Talos's own MIDI mappings are used instead.</li>
+</ul>

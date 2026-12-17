@@ -1,0 +1,49 @@
+<p class="modelled-on">Modelled on Roland TR-909</p>
+<p class="modelled">Roland and TR-909 are trademarks of Roland Corporation. They are used only to identify the instrument studied; Robotic Audio is not affiliated with, sponsored or endorsed by Roland.</p>
+<p class="lead">The 909 engine plays the whole drum machine on one layer: its analog kick, snare, toms, rim shot and clap, and its hats and cymbals played from short 6-bit memories, each with the knobs of its panel. What the three machines share is on <a href="drum-machines.html">The Drum Machines</a>.</p>
+
+<figure><img src="images/drum-machine-909-edit.jpg" alt="The 909's EDIT page: the panel with eleven columns, the kick's picked, and the KICK section's Level, Tune, Attack, Decay and Pan"><figcaption>The 909's panel on EDIT with the kick picked.</figcaption></figure>
+
+<h2 id="what-it-is">What It Is</h2>
+<p>The original is a mid-1980s drum machine, half analog, half digital. Its kick and toms are triangle oscillators swept down in pitch at the hit and shaped towards a sine; its snare is two such oscillators with filtered noise. Its hats, crash and ride were short 6-bit recordings played from memory at a fixed clock, with an analog decay after them.</p>
+<p>Tesseract computes the analog voices from their circuits. For the hats and cymbals it builds short memories of its own at the original's 31.25 kHz and 6 bits: metal synthesized from ring-modulated square waves and noise, never recorded from anything. They play back held between the memory's ticks, as the converter did, with the decay after the converter. Tune on the crash and ride moves the memory's clock, so their pitch and length move together.</p>
+
+<h2 id="keys">The Instruments and Their Keys</h2>
+<table>
+<thead><tr><th>Label</th><th>Instrument</th><th>GM layout</th><th>Machine layout</th><th>Its knobs</th></tr></thead>
+<tbody>
+<tr><td>BD</td><td>Kick</td><td>C1</td><td>C1</td><td>Tune, Attack, Decay</td></tr>
+<tr><td>SD</td><td>Snare</td><td>D1</td><td>C#1</td><td>Tune, Tone, Snappy</td></tr>
+<tr><td>LT</td><td>Low Tom</td><td>F1</td><td>D1</td><td>Tune, Decay</td></tr>
+<tr><td>MT</td><td>Mid Tom</td><td>A1</td><td>D#1</td><td>Tune, Decay</td></tr>
+<tr><td>HT</td><td>High Tom</td><td>C2</td><td>E1</td><td>Tune, Decay</td></tr>
+<tr><td>RS</td><td>Rim Shot</td><td>C#1</td><td>F1</td><td>-</td></tr>
+<tr><td>CP</td><td>Clap</td><td>D#1</td><td>F#1</td><td>-</td></tr>
+<tr><td>CH</td><td>Closed Hat</td><td>F#1</td><td>G1</td><td>Decay</td></tr>
+<tr><td>OH</td><td>Open Hat</td><td>A#1</td><td>G#1</td><td>Decay</td></tr>
+<tr><td>CR</td><td>Crash</td><td>C#2</td><td>A1</td><td>Tune</td></tr>
+<tr><td>RD</td><td>Ride</td><td>D#2</td><td>A#1</td><td>Tune</td></tr>
+</tbody>
+</table>
+<p>Every instrument also has Level and Pan. The closed hat cuts the open hat.</p>
+
+<h2 id="controls">The Instruments' Knobs</h2>
+<dl class="params">
+<dt>BD Tune</dt><dd>How far the kick's pitch sweeps down at the hit, from a soft thump to a long laser-like drop onto about 51 Hz. <span class="range">0–10</span></dd>
+<dt>BD Attack</dt><dd>The click at the front: the trigger's pulse and a short burst of noise. <span class="range">0–10</span></dd>
+<dt>BD Decay</dt><dd>How long the kick rings. <span class="range">0.15–1.2 s</span></dd>
+<dt>SD Tune</dt><dd>The two oscillators' pitch. <span class="range">±6 st</span></dd>
+<dt>SD Tone</dt><dd>The noise's brightness and length: its low-pass from 3 to 12 kHz. <span class="range">0–10</span></dd>
+<dt>SD Snappy</dt><dd>The noise's level: the snare wires. <span class="range">0–10</span></dd>
+<dt>LT, MT, HT Tune</dt><dd>The tom's pitch. <span class="range">±6 st</span></dd>
+<dt>LT, MT, HT Decay</dt><dd>How long the tom rings. <span class="range">0.2–1 s</span></dd>
+<dt>CH Decay</dt><dd>How long the closed hat rings. <span class="range">30–130 ms</span></dd>
+<dt>OH Decay</dt><dd>How long the open hat rings. <span class="range">0.15–0.9 s</span></dd>
+<dt>CR, RD Tune</dt><dd>The memory's clock: the cymbal's pitch and length together. <span class="range">±5 st</span></dd>
+</dl>
+
+<h2 id="matrix">The Matrix</h2>
+<p>Every knob, each instrument's Level and Pan, and the machine's Accent, Accent At, Velocity, Tune and Decay are matrix destinations and can be MIDI-learned. A macro on <strong>BD Decay</strong> and <strong>BD Tune</strong> turns a tight kick into a long rumbling one.</p>
+
+<h2 id="presets">Presets</h2>
+<p>In <strong>Kits › Drum Machines</strong>: 909 Clean Kit, 909 House Kit, 909 Techno Kit, 909 Boom Bap Kit.</p>

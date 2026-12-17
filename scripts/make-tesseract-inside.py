@@ -76,13 +76,16 @@ def main():
 
     engine_count = sum(len(v) for k, v in engines.items() if k not in ("Chip", "Tal")) + 2  # Chip and Tal are one engine each
     effect_count = sum(len(v) for v in effects.values())
-    if engine_count != 57:
-        sys.exit(f"expected 57 engines in the manual, found {engine_count}: check the slide texts")
+    if engine_count != 65:
+        sys.exit(f"expected 65 engines in the manual, found {engine_count}: check the slide texts")
 
     slides = [
         {"kicker": "Engines", "title": "Synthesis and samples", "count": len(engines["Synthesis"]) + len(engines["Samples"]),
          "unit": "engines", "text": "Wavetables, wave sequences, FM, additive, spectral and speech synthesis, a sampler with a full sample map, a granular cloud, Transform's performances and Mangle's trailer takes.",
          "items": items(engines["Synthesis"], engines["Samples"])},
+        {"kicker": "Engines", "title": "Drum machines", "count": len(engines["Drum Machines"]), "unit": "engines",
+         "text": "The 808, 909 and 606 as they were built, the 78, the Hex Kit and Pops, a Synth Kit of synthesised drums and Punch, a kick designer.",
+         "items": items(engines["Drum Machines"])},
         {"kicker": "Engines", "title": "Physical models", "count": len(engines["Physical"]), "unit": "engines",
          "text": "Grand piano, tine and reed pianos, organ and pipe organ, strings, brass, woodwinds, a choir, harps, mallets, percussion and a mesh of any shape, each drawn as it plays.",
          "items": items(engines["Physical"])},

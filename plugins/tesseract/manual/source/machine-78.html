@@ -1,0 +1,50 @@
+<p class="modelled-on">Modelled on Roland CR-78</p>
+<p class="modelled">Roland and CR-78 are trademarks of Roland Corporation. They are used only to identify the instrument studied; Robotic Audio is not affiliated with, sponsored or endorsed by Roland.</p>
+<p class="lead">The 78 engine plays a warm, soft analog rhythm box on one layer: fourteen instruments, from its round kick and papery snare to its noise hats, the ringing metal beat, tambourine, guiro, maracas, bongos, conga, claves and cowbell. What the machines share (layouts, accent, choke, the EDIT page) is on <a href="drum-machines.html">The Drum Machines</a>.</p>
+
+<figure><img src="images/drum-machine-78-edit.jpg" alt="The 78's EDIT page: the panel in wooden cheeks with fourteen columns and round pads, the snare's picked, and the SNARE section's Level, Tone, Snappy and Pan"><figcaption>The 78's panel on EDIT with the snare picked.</figcaption></figure>
+
+<h2 id="what-it-is">What It Is</h2>
+<p>The original is a late-1970s preset rhythm machine, one of the first to store its own rhythms, heard on many records of its day for its gentle, swinging sound. Its drums are resonant filters rung softly by the trigger, its hats, cymbal, maracas and tambourine are filtered noise, its guiro is noise gated into a run of quick scrapes, and its metal beat is a few square waves through a band-pass.</p>
+<p>Tesseract computes those circuits. The kick is a soft thump near 56 Hz with almost no click; the snare two resonators (about 196 and 351 Hz) under noise kept out of the top octave, so it stays papery. The hats are noise, not metal; the metal beat is three squares (about 1.25, 1.68 and 2.38 kHz) through a 4.6 kHz band. The tambourine is three quick shakes and a ring of jingles; the guiro six scrapes 31 ms apart, each louder than the last. The swing is in the grooves: the kits' players swing their sixteenths.</p>
+
+<h2 id="keys">The Instruments and Their Keys</h2>
+<table>
+<thead><tr><th>Label</th><th>Instrument</th><th>GM layout</th><th>Machine layout</th><th>Its knobs</th></tr></thead>
+<tbody>
+<tr><td>BD</td><td>Kick</td><td>C1</td><td>C1</td><td>Tune, Decay</td></tr>
+<tr><td>SD</td><td>Snare</td><td>D1</td><td>C#1</td><td>Tone, Snappy</td></tr>
+<tr><td>RS</td><td>Rim Shot</td><td>C#1</td><td>D1</td><td>-</td></tr>
+<tr><td>HH</td><td>Closed Hat</td><td>F#1</td><td>D#1</td><td>Decay</td></tr>
+<tr><td>MB</td><td>Metal Beat</td><td>A#1</td><td>E1</td><td>Decay</td></tr>
+<tr><td>CY</td><td>Cymbal</td><td>C#2</td><td>F1</td><td>Decay</td></tr>
+<tr><td>TB</td><td>Tambourine</td><td>F#2</td><td>F#1</td><td>-</td></tr>
+<tr><td>GU</td><td>Guiro</td><td>C#4</td><td>G1</td><td>-</td></tr>
+<tr><td>MA</td><td>Maracas</td><td>A#3</td><td>G#1</td><td>-</td></tr>
+<tr><td>HB</td><td>High Bongo</td><td>C3</td><td>A1</td><td>Tuning</td></tr>
+<tr><td>LB</td><td>Low Bongo</td><td>C#3</td><td>A#1</td><td>Tuning</td></tr>
+<tr><td>LC</td><td>Low Conga</td><td>E3</td><td>B1</td><td>Tuning</td></tr>
+<tr><td>CL</td><td>Claves</td><td>D#4</td><td>C2</td><td>-</td></tr>
+<tr><td>CB</td><td>Cowbell</td><td>G#2</td><td>C#2</td><td>-</td></tr>
+</tbody>
+</table>
+<p>Every instrument also has Level and Pan. The closed hat cuts the metal beat, which sits on the open hat's key in the GM layout.</p>
+
+<h2 id="controls">The Instruments' Knobs</h2>
+<p>The original had no knobs for its instruments, only a balance and the accent; every knob below is Tesseract's.</p>
+<dl class="params">
+<dt>BD Tune</dt><dd>The kick's pitch, about 56 Hz in the middle. <span class="range">±6 st</span></dd>
+<dt>BD Decay</dt><dd>How long the kick rings. <span class="range">0.14–1 s (60 dB)</span></dd>
+<dt>SD Tone</dt><dd>The balance of the snare's two resonators, low to high. <span class="range">0–10</span></dd>
+<dt>SD Snappy</dt><dd>The noise: the snare wires, and how long they hiss. <span class="range">0–10</span></dd>
+<dt>HH Decay</dt><dd>How long the closed hat hisses. <span class="range">0.03–0.15 s</span></dd>
+<dt>MB Decay</dt><dd>How long the metal beat rings. <span class="range">0.1–0.65 s</span></dd>
+<dt>CY Decay</dt><dd>How long the cymbal rings. <span class="range">0.5–2.6 s</span></dd>
+<dt>HB, LB, LC Tuning</dt><dd>The bongo's or conga's pitch (about 520, 385 and 255 Hz in the middle), each with a short slap of noise. <span class="range">±4 st</span></dd>
+</dl>
+
+<h2 id="matrix">The Matrix</h2>
+<p>Every knob above, each instrument's Level and Pan, and the machine's Accent, Accent At, Velocity, Tune and Decay are matrix destinations and can be MIDI-learned. A modulator slot on <strong>MB Decay</strong> opens the metal beat over a phrase; a macro on the machine's <strong>Tune</strong> moves the whole box down for a slower, darker feel.</p>
+
+<h2 id="presets">Presets</h2>
+<p>In <strong>Kits › Drum Machines</strong>: 78 Trip-Hop Kit (through a 12-bit converter), 78 Lo-Fi Kit (11 bits, 18 kHz), 78 Film Kit (bongos, guiro and claves ticking under a scene) and 78 Soft Pop Kit (tambourine and maracas over the hats).</p>

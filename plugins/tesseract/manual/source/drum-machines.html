@@ -1,0 +1,45 @@
+<p class="lead">The Drum Machines group holds the machines <strong>78</strong>, <strong>606</strong>, <strong>808</strong>, <strong>909</strong>, <strong>Hex Kit</strong> and <strong>Pops</strong>, the kick designer <a href="punch.html">Punch</a> and the <a href="synth-kit.html">Synth Kit</a>. Each machine is a whole drum machine on one layer: every instrument of the machine on its own key, computed the way its circuit makes it, with the machine's own front panel, accent and choke. This page covers what the machines share; each has a page of its own.</p>
+
+<figure><img src="images/drum-machine-808-edit.jpg" alt="The 808's EDIT page: the panel with the machine's number, Accent, Tune and Decay on its plate, a column of knobs per instrument and a pad with its key under each; the SNARE section's knobs on the right"><figcaption>The 808 on EDIT: the panel, the snare's column picked, its knobs on the right and its key named under the panel.</figcaption></figure>
+
+<h2 id="what-it-is">What It Is</h2>
+<p>Choose <strong>78</strong>, <strong>606</strong>, <strong>808</strong>, <strong>909</strong>, <strong>Hex Kit</strong> or <strong>Pops</strong> from the engine menu's <strong>Drum Machines</strong> group. The layer then plays the whole machine: its kick on one key, its snare on another, its hats, toms, claps and cymbals on theirs. Nothing is sampled. Each instrument is computed from its circuit, as the machine's own electronics make it.</p>
+<p>The older <a href="drum-machine.html">Drum Machine</a> engine in the Synthesis group plays one circuit a layer, pitched by the keys. The machines here play a full kit on one layer, with each instrument's own panel controls. Use the Drum Machine engine for a single pitched voice, a kick played as a melody; use these for a kit.</p>
+
+<h2 id="playing">Playing a Machine</h2>
+<ul>
+<li>Each key plays one instrument. Which key plays which is set by the <strong>Layout</strong>: <strong>GM</strong> puts each instrument on its General MIDI drum key (kick C1, snare D1, closed hat F#1, open hat A#1), <strong>Machine</strong> lays the instruments out from C1 upward in the order of the machine's panel. Keys with no instrument are silent. Middle C is C3.</li>
+<li>Every hit rings out by itself, however short the key. There is no damper. The voice ends when the instrument has fallen silent.</li>
+<li>The keyboard strip and the key map name each key after its instrument ("Kick", "Snare", "Closed Hat"), and follow the Layout.</li>
+<li>The layer's own <strong>Velocity</strong> does not apply: the machine's accent and its own Velocity control say how hard each hit is (below).</li>
+</ul>
+
+<h2 id="accent">Accent and Velocity</h2>
+<p>The machines have no velocity. A step is either plain or accented, and the <strong>Accent</strong> knob sets how much harder an accented step hits. Tesseract plays them the same way:</p>
+<ul>
+<li>A note at or above <strong>Accent At</strong> (velocity 100 as set) is an accented step. It is louder by up to about 7 dB at Accent 10, and on the instruments whose circuit reacts to a harder trigger, the 808's and 606's kicks and toms, the 909's kick and snare, it bends harder and drives further into saturation.</li>
+<li>Below Accent At, every step plays at the same level, as on the machine, unless <strong>Velocity</strong> is above 0: then the level follows the velocity by that much.</li>
+</ul>
+
+<h2 id="choke">The Hats' Choke</h2>
+<p>On every machine the closed hat cuts the open hat (on the 78, its metal beat): a closed hat struck while an open hat rings fades it out in 3 ms, as the machines' shared hat circuit does. Nothing else chokes.</p>
+
+<h2 id="panel">The Front Panel on EDIT</h2>
+<p>Press <strong>EDIT</strong> in the ENGINE card's title (or double-click the layer's display). The left card draws the machine's panel: its number on the plate with <strong>Accent</strong>, <strong>Tune</strong>, <strong>Decay</strong> and the Layout, then a column for each instrument with its label, its <strong>Level</strong> knob on top, its own knobs under it and a pad at the foot with the key it plays on. A pad lights while its key sounds.</p>
+<p>Click the plate for the machine's own values, or a column for that instrument's: the section card on the right shows them as knobs, and its tabs pick them too. Under the panel the picked instrument's key is named.</p>
+<p>The machine's values on the <strong>MACHINE</strong> section:</p>
+<dl class="params">
+<dt>Layout</dt><dd>Which key plays which instrument: GM's drum keys, or the machine's panel order from C1. Saved by name. <span class="range">GM, Machine</span></dd>
+<dt>Accent</dt><dd>How much harder an accented step hits, as the machine's Accent knob. <span class="range">0–10, 5 as set</span></dd>
+<dt>Accent At</dt><dd>The velocity at and above which a note is an accented step. <span class="range">1–127, 100 as set</span></dd>
+<dt>Velocity</dt><dd>How far the steps below the accent follow the velocity. At 0 every plain step is the same, as on the machine. <span class="range">0–100 %, 25 % as set</span></dd>
+<dt>Tune</dt><dd>The whole machine tuned up or down. <span class="range">−12 to +12 st</span></dd>
+<dt>Decay</dt><dd>Every instrument's decays scaled. <span class="range">x0.25–x4</span></dd>
+</dl>
+<p>Every instrument has <strong>Level</strong> (0–10, 7.5 as set) and <strong>Pan</strong> (left to right; the machines themselves are mono and every instrument starts in the centre), and the knobs of its own panel, listed on each machine's page. The 78's pads are drawn round and its panel sits in wooden cheeks, as the rhythm boxes of its day; the Hex Kit's pads are hexagons; Pops sits in wooden cheeks too, its pads rocker tabs. <strong>SNAPSHOTS</strong> holds starting settings (Hard Accents, Played, Machine Order, Tight, Long; the 808 also Long Boom) and <strong>RESET</strong> sets the machine back as built.</p>
+
+<h2 id="matrix">The Matrix and MIDI Learn</h2>
+<p>Every knob on the panel is a matrix destination: right-click it to route a source to it, and its ring shows the newest note's reach. In the matrix they are listed under the layer and the machine ("A 808 BD Decay"). They can be MIDI-learned like any EDIT value (<a href="midi-learn.html">MIDI Learn</a>).</p>
+
+<h2 id="presets">Presets</h2>
+<p>The kits made for these engines are factory presets in <strong>Kits › Drum Machines</strong>: a clean kit for each machine as built, and style kits (trip-hop, film, soft pop and lo-fi on the 78, synthwave, 80s action, electro-pop and big tom fills on the Hex Kit, retro electronica, bossa, ear candy and minimal on Pops, boom bap, electro, trap with the 808's long boom played along the keys by a <a href="drum-machine.html">Drum Machine</a> layer on B, lo-fi, house, techno, acid with an acid line on layer B). Each holds a groove player on the keys C-1 to A-1 (Main, Variation, Fill, Half-Time, Breakdown, Build; see <a href="players.html">Players</a>) and the macros Tune, Decay, Snap and Drive. They use the GM layout.</p>

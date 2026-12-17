@@ -1,7 +1,7 @@
 {%- comment -%}
   The plugin in use: short muted loops of Tesseract's window (cut from the UI reels; assets/video/tesseract/<clip>.mp4,
   .webm and a .webp poster), each beside what it shows. They load and play only while on screen and never with
-  "reduced motion" (assets/js/tesseract.js). include.features: a list of {title, text, clip}.
+  "reduced motion" (assets/js/tesseract.js). include.features: a list of {title, text, clip} (or image: a still picture instead of a clip).
   include.style: "rows" (the product page: the picture beside the text, alternating) or "grid" (the homepage: tall cards).
 {%- endcomment -%}
 {%- assign style = include.style | default: "rows" -%}
@@ -14,6 +14,10 @@
         <source src="{{ '/assets/video/tesseract/' | append: feature.clip | append: '.mp4' | relative_url }}" type="video/mp4">
         <source src="{{ '/assets/video/tesseract/' | append: feature.clip | append: '.webm' | relative_url }}" type="video/webm">
       </video>
+    </div>
+    {%- elsif feature.image %}
+    <div class="tx-use__media">
+      <img src="{{ feature.image | relative_url }}" alt="{{ feature.title | escape }}: Tesseract in use" loading="lazy">
     </div>
     {%- endif %}
     <div class="tx-use__text">
