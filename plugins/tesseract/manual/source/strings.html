@@ -361,14 +361,18 @@
   <dt>Mouche</dt><dd>The higher drone, on the fifth an octave and a half over the bourdon. <span class="range">0–100 %</span></dd>
   <dt>Trompette</dt><dd>The buzzing drone two octaves over the bourdon, on its dog. <span class="range">0–100 %</span></dd>
   <dt>Buzz</dt><dd>How hard the crank's strokes push the trompette: the buzz's strength. 0: the wheel turns evenly, no buzz. <span class="range">0–100 %, 50 % as built</span></dd>
-  <dt>Buzz Rate</dt><dd>The strokes' spacing: 1/4, 1/8, 1/8T, 1/16 or 1/16T of the song's tempo (120 BPM without a host).</dd>
+  <dt>Buzz Rate</dt><dd>The strokes' spacing: 1/4, 1/8, 1/8T, 1/16 or 1/16T of the song's tempo (120 BPM without a host), or <strong>Crank</strong>: no rhythm of the song's; each stroke is a push of the crank itself (Push CC), as hard as it was pushed.</dd>
   <dt>Tirant</dt><dd>The tension peg: how hard a stroke must be to lift the dog. More: only the strongest strokes buzz. <span class="range">0–100 %, 50 % as built</span></dd>
   <dt>Drone Key</dt><dd>The drones' tonic: Song (the song's key from Talos; G without one), or C to B.</dd>
   <dt>Drone Oct</dt><dd>The bourdon's octave (2: C2–B2). <span class="range">1–4</span></dd>
   <dt>Drones</dt><dd>The bourdon, mouche and trompette switched on or off together, their levels kept, so a melody can be played without its drones and they come back as they were. Off, the drones cost nothing. <span class="range">Off, On (as built)</span></dd>
   <dt>Drone Amount</dt><dd>All three drones' levels scaled together, gliding over about 10 ms. A modulation target (Layer › Strings › Drone Amount): route the mod wheel to it, its amount at −100 % with the knob at 100 %, and the wheel fades the drones out; at 0 they rest and cost nothing. <span class="range">0–100 %, 100 % as built</span></dd>
+  <dt>Wheel Drive</dt><dd>What turns the wheel. <strong>Keys</strong>: it turns at full speed while a key is held, the layer's Expression its speed (as built). <strong>Crank</strong>: a crank turns it (Crank CC: Tromleorkestret's TurnHandle, or any controller) through its weight: the wheel's speed is the bow's for the melody and the drones, so with no crank there is no sound, the keys alone choose the notes; the drones sound whenever the wheel turns, keys or not. <span class="range">Keys (as built), Crank</span></dd>
+  <dt>Inertia</dt><dd>With Wheel Drive Crank: how long the wheel coasts on once the crank stops, to about 5 % of its speed (it follows the crank up at once, in about 40 ms). <span class="range">0.1–2 s, 0.6 s as built</span></dd>
+  <dt>Crank CC</dt><dd>With Wheel Drive Crank: the controller whose value is the crank's speed (21: the TurnHandle's wheel); 0 takes the layer's Expression (the mod wheel, aftertouch, CC A...) instead. <span class="range">0–127, 21 as built</span></dd>
+  <dt>Push CC</dt><dd>With Buzz Rate Crank: the controller of the crank's pushes, the jerks of the wrist that buzz the dog (22: the TurnHandle's); 0 finds them in the crank's own jumps in speed. <span class="range">0–127, 22 as built</span></dd>
 </dl>
-<p>The drones sound while a note is held and for a moment after, then rest; they and the dog are drawn lit while they sound.</p>
+<p>The drones sound while a note is held and for a moment after, then rest (with Wheel Drive Crank: while the wheel turns); they and the dog are drawn lit while they sound.</p>
 
 <h3 id="strings-hurdy-gurdy-how-it-differs">How It Differs</h3>
 <p>Steadier than the <a href="#strings-violin">Violin</a>: no bow changes, no dynamics from velocity, notes that change without a gap, with drones and a buzz under them. Choose it for dances, drones and medieval or folk colours.</p>
@@ -376,14 +380,15 @@
 <h3 id="strings-hurdy-gurdy-starting-points">Starting Points and Presets</h3>
 <ul>
   <li>Starting points (Strings › Hurdy-Gurdy): <strong>Hurdy-Gurdy</strong>, <strong>Hurdy-Gurdy Dance</strong> (a strong buzz in eighths), <strong>Hurdy-Gurdy Drone</strong> (bourdon and mouche, no trompette), <strong>Hurdy-Gurdy Melody</strong> (no drones).</li>
-  <li>Factory presets: Hurdy-Gurdy Dance, Hurdy-Gurdy Dark Drone; Cinematic World Drone uses its drones.</li>
+  <li>Factory presets: Hurdy-Gurdy Dance, Hurdy-Gurdy Dark Drone, <strong>TurnHandle Hurdy-Gurdy</strong> (Wheel Drive Crank, Buzz Rate Crank, Drone Key Song: played by Tromleorkestret's TurnHandle in Talos, its crank on CC 21 and its pushes on CC 22, the drones on the song's root and fifth); Cinematic World Drone uses its drones.</li>
 </ul>
 
 <h3 id="strings-hurdy-gurdy-tips">Tips</h3>
 <ul>
   <li>Its melody strings sit from G4 up: play its tunes there, in the drones' key.</li>
   <li>For the buzz on the beat only, set Buzz Rate to 1/4; for a fast rattle, 1/16 with a low Tirant.</li>
-  <li>Inside Talos, Drone Key Song follows the song's key.</li>
+  <li>Inside Talos, Drone Key Song follows the song's key, a key change too: the drones glide to the new root and fifth.</li>
+  <li>To play it as a real hurdy-gurdy from any keyboard: Wheel Drive Crank, Crank CC 0 and the layer's Expression on the mod wheel: the wheel is the crank, Push CC 0 finds the buzz in its quick pushes.</li>
 </ul>
 
 <h2 id="how-it-differs">How It Differs</h2>
