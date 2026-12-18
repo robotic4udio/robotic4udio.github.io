@@ -186,9 +186,3 @@ specs:
     value: To be announced
 ---
 Tesseract is a synthesizer of four layers. Each layer plays an engine of its own, and the four are blended, modulated and played together as one instrument: a wavetable over a modelled piano, a choir under a classic analogue bass, a sound chip beside a granular cloud. Sixty-five engines in six groups, a modulation matrix that reaches every control, note players in front of the sound and a mixer of the suite's effects behind it.
-
-**New in 1.2.1:** the Hurdy-Gurdy can be played by a crank: a wheel with weight, turned by any controller (or the mod wheel), its buzz from the crank's pushes, and a TurnHandle Hurdy-Gurdy preset; long convolution reverbs about six times lighter on CPU, Spectral and Speech presets resting when silent, and a lighter window.
-
-**New in 1.2.0:** a Drum Machines group of eight engines: the 808, 909 and 606 as built, the 78, the Hex Kit and Pops, the Synth Kit (a kit of synthesised drums, each key its own sound) and Punch, a kick designer that matches a kick you drop on it; 49 new drum presets; MIDI Learn for any control, with 14-bit controllers, NRPN and encoders; key maps on the keyboard strip; Tal and Modular layers that ring out in full and start every note clean; and lighter on CPU.
-
-**New in 1.1.0:** five engines (Mangle, Transform, Mesh, Wave Sequence and Pipe Organ) and Seed tables; Balkan playing in the Brass and Woodwinds (shakes, rips, falls, trills); bells, a gamelan, folk drones and flutes, throat singing and guitar feedback; Deep zones in the sampler, the Break player, MIDI export from the players and a direct MIDI channel; about 670 new presets, among them over a hundred drum kits with groove players and the Balkan, Dark Pop, Trip-Hop and Mangle packs; and every preset sounding the same however it is reached, renders identical every time.
