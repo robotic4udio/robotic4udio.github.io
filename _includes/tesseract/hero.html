@@ -36,7 +36,7 @@
       <p class="tx-hero__links">
         <a class="tx-play-link" href="#films"><span class="tx-play-link__icon" aria-hidden="true"></span>Watch the films</a>
         {%- if include.home %}
-        <a class="door__go" href="{{ t.url | relative_url }}">See everything it does</a>
+        <a class="door__go" href="{{ t.url | relative_url }}">More about {{ t.title }}</a>
         {%- else %}
         <a class="door__go" href="#inside">See what's inside</a>
         {%- endif %}
