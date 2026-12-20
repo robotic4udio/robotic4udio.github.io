@@ -1,5 +1,5 @@
 {%- comment -%}
-  "What's inside": counters that tick up as they come into view, then a slideshow of everything Tesseract
+  "What's inside": a slideshow of everything Tesseract
   holds, a slide per group with every item's picture from the real editor. Built from the manual's cards by
   scripts/make-tesseract-inside.py (_data/tesseract_inside.json, assets/images/tesseract/inside/).
   The slides scroll sideways (swipe on phones, arrows and keys on desktop) and move on by themselves while
@@ -8,16 +8,8 @@
 {%- assign inside = site.data.tesseract_inside -%}
 <section class="section section--line tx-inside" id="inside">
   <div class="container">
-    <p class="kicker">What's inside</p>
-    <h2 class="display">So much synth, <span class="fire-text">it needed a fourth dimension.</span></h2>
-    <ul class="tx-counters">
-      <li><strong data-tx-count="{{ inside.engines }}">{{ inside.engines }}</strong><span>engines</span></li>
-      <li><strong data-tx-count="4">4</strong><span>layers on every note</span></li>
-      <li><strong data-tx-count="{{ inside.effects }}">{{ inside.effects }}</strong><span>effects</span></li>
-      <li><strong data-tx-count="16">16</strong><span>modulators</span></li>
-      <li><strong data-tx-count="{{ inside.players }}">{{ inside.players }}</strong><span>note players</span></li>
-      <li><strong data-tx-count="2500" data-tx-plus>2,500+</strong><span>presets</span></li>
-    </ul>
+    <p class="kicker">Tesseract</p>
+    <h2 class="display">What's inside</h2>
 
     <div class="tx-show" data-tx-show role="region" aria-roledescription="carousel" aria-label="Everything in Tesseract">
       <div class="tx-show__bar">
@@ -52,6 +44,6 @@
         {%- endfor %}
       </div>
     </div>
-    <p class="note">Every picture is the real plugin. <a href="{{ '/plugins/tesseract/manual/engines.html' | relative_url }}">Every engine</a>, <a href="{{ '/plugins/tesseract/manual/effect-list.html' | relative_url }}">every effect</a> and <a href="{{ '/plugins/tesseract/manual/players.html' | relative_url }}">every player</a> is described in the manual.</p>
+    <p class="note">The pictures are taken from the plugin. The manual describes the <a href="{{ '/plugins/tesseract/manual/engines.html' | relative_url }}">engines</a>, <a href="{{ '/plugins/tesseract/manual/effect-list.html' | relative_url }}">effects</a> and <a href="{{ '/plugins/tesseract/manual/players.html' | relative_url }}">note players</a> one by one.</p>
   </div>
 </section>

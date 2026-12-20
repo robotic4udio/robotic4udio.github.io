@@ -6,17 +6,13 @@ category: instrument  # instrument, effect or tool: which group the shop lists i
 kind: Synth
 search_kind: multi-engine synth plugin  # what the page's title in search results calls it: "<title>: <search_kind> (VST3, AU)"
 status_label: Out now
-hero_headline: The synth that does it all.
-hero_tagline: Every sound. Every era. Every engine.
-hero_text: "65 engines, from wavetables, FM and a sampler to physical models of piano, strings, brass, woodwinds and choir, classic analogue circuits, drum machines and sound chips. Four of them on every note."
+hero_headline: A synth with four layers,
+hero_tagline: each its own instrument.
+hero_text: "Put a wavetable over a modelled piano, or a choir under an old analogue bass. Tesseract has samplers, FM, drum machines, sound chips and modelled acoustic instruments, and you can play four of them together."
 hero_facts:
   - { n: "65", what: engines }
-  - { n: "4", what: layers on every note }
-  - { n: "100", what: effects }
-  - { n: "16", what: note players }
+  - { n: "4", what: layers }
   - { n: "2,500+", what: presets }
-  - { n: "8", what: patches in a Multi }
-  - { n: "MPE", what: "" }
 # The hero's window, a different engine every few seconds: full-window renders by the plugin repo's
 # TesseractShots (factory presets, the EDIT page where it shows the instrument), WebP 1400 px wide
 hero_shots:
@@ -81,11 +77,11 @@ features:
     clip: chips
     kicker: 9 chips and Tal
     text: The Chip engine plays the SID, the NES 2A03, the Game Boy, the AY-3-8910 and YM2149, the POKEY, Paula and the YM2612, with tracker macros. Tal lets you write a layer's sound in code, with knobs of its own.
-  - title: Modulation everywhere
+  - title: Modulation
     clip: modulation
     kicker: MOD
     text: Sixteen modulator slots of any type (envelopes, LFOs, drawn shapes, steps, patterns, followers, chaos and more), per voice or global, a matrix that reaches every knob, every EDIT value and every effect parameter, a morph pad across the four layers and eight macros.
-  - title: Players in front of the sound
+  - title: Note players
     clip: players
     kicker: PLAY
     text: The PLAY page puts note players before the layers, a shared chain and one for each layer, arpeggiator, chords, harmonies, strum, echoes, a bass-line sequencer, a tracker, an Ensemble that turns chords into an arrangement, and players written in Tal.
@@ -100,23 +96,23 @@ features:
 
 # The homepage's "in use" cards (clips in assets/video/tesseract/, cut from the UI reels)
 home_features:
-  - title: Four engines on every note
-    text: A grand piano, a chip lead, a choir, a growl bass. Every note plays four layers, each with an engine of its own.
+  - title: Four layers
+    text: A grand piano, a chip lead, a choir and a growling bass can share one key, or be split across the keyboard.
     clip: layers
-  - title: Instruments drawn as they play
-    text: Brass, strings, woodwinds, a choir, harps and mallets, modelled and shown live on their EDIT pages.
+  - title: Modelled instruments
+    text: Brass, strings, woodwinds, choir, harps and mallets. Open the EDIT page to see the instrument move as you play it.
     clip: physical
-  - title: Classic circuits
-    text: Nineteen analogue models, each with its own circuit and filter, from a four-pole bass to a string machine.
+  - title: Analogue models
+    text: Nineteen of them, modelled on older monosynths, polysynths and a string machine, each with its own filter.
     clip: analog
-  - title: Modulation that reaches everything
-    text: Sixteen modulators of any type, a 32-route matrix, a morph pad and eight macros.
+  - title: Modulation
+    text: Sixteen modulators of any type, a matrix with 32 routes, a morph pad and eight macros.
     clip: modulation
-  - title: A band in one Tesseract
-    text: A Multi plays up to eight patches at once, each on its own channel, key range and mixer strip.
+  - title: Several patches at once
+    text: A Multi holds up to eight patches, each with its own MIDI channel, key range and mixer strip.
     clip: multi
-  - title: 100 effects on every layer
-    text: Compressors, amps and cabinets, tape, delays and reverbs, on each layer, two auxes and the master.
+  - title: Effects
+    text: Compressors, amps and cabinets, tape, delays and reverbs. Use them on a layer, an aux or the master.
     clip: effects
 
 # Videos: films on YouTube, every sound made with the plugin; shown as privacy-enhanced embeds (youtube-nocookie.com).
@@ -185,4 +181,4 @@ specs:
   - name: Price
     value: To be announced
 ---
-Tesseract is a synthesizer of four layers. Each layer plays an engine of its own, and the four are blended, modulated and played together as one instrument: a wavetable over a modelled piano, a choir under a classic analogue bass, a sound chip beside a granular cloud. Sixty-five engines in six groups, a modulation matrix that reaches every control, note players in front of the sound and a mixer of the suite's effects behind it.
+Tesseract is a synthesizer of four layers. Each layer plays an engine of its own, and the four are blended, modulated and played together as one instrument: a wavetable over a modelled piano, a choir under a classic analogue bass, a sound chip beside a granular cloud. There are 65 engines to choose from, a modulation matrix, note players such as an arpeggiator and a chord player, and a mixer with effects.
