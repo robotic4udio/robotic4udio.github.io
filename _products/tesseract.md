@@ -169,7 +169,7 @@ specs:
   - name: Engines
     value: "65: Synthesis, Samples, Drum Machines, Physical, Analog, Chip and Tal"
   - name: Factory content
-    value: Over 2,500 presets, their samples and the Mangle presets' takes
+    value: Over 2,500 presets, their samples, the Mangle presets' takes and the tape tracks
   - name: Formats
     value: AU, VST3 and Standalone (macOS; Windows to follow)
   - name: macOS
@@ -177,7 +177,7 @@ specs:
   - name: Sound design with Claude
     value: "Optional, with your own Anthropic key: describe a sound and Claude sets Tesseract to make it and listens to the result"
   - name: Status
-    value: Released, version 1.2.1
+    value: Released, version 1.2.2
   - name: Price
     value: To be announced
 ---
