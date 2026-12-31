@@ -27,7 +27,7 @@ hero_shots:
 tagline: A synthesizer of four layers, each playing an engine of its own.
 description: Tesseract is a synthesizer of four layers, each playing one of 65 engines, from wavetables, FM and a sampler to modelled pianos, strings, choirs, classic analogue circuits, drum machines and sound chips. Sixteen modulators and a matrix that reaches every control, note players, a mixer with about a hundred effects, and Multis of up to eight patches. AU, VST3 and standalone.
 image: /assets/images/tesseract/tesseract.jpg
-image_alt: "Tesseract's window in its Singularity Ember look: the RA logo, the tesseract's wireframe and the preset bar in the header, the SYNTH page with layers A to D along the top, layer A's Virtual Analog engine with its waveform, the filter curve, the amp and filter envelopes, the layer's mix, range, cross-modulation and output scope"
+image_alt: "Tesseract's window in its Singularity Amber look: the RA logo, the tesseract's wireframe and the preset bar in the header, the SYNTH page with layers A to D along the top (a cello, a violin, a clarinet and a harp), layer A's Strings engine with the cello, the filter curve, the amp and filter envelopes, the layer's mix, range, cross-modulation and output scope"
 manual: /plugins/tesseract/manual/
 
 # Price and sale come from Moonbase (_data/shop.json, scripts/sync-shop.py): it is on sale once its
@@ -62,9 +62,9 @@ features:
     kicker: 4 engines
     text: A sampler with a full sample map (groups, velocity layers, round robins, slices, loops and Deep zones with their own filters and envelopes), a granular engine that plays the map, a wavetable or what comes in at the sidechain, Transform, which performs a pool of sounds in time with the song, and Mangle, which pushes recordings to extremes into trailer hits, risers and drones, one take a key. Any layer can be resampled into a new sample, and outside instruments sampled automatically.
   - title: Drum machines
-    image: /plugins/tesseract/manual/images/drum-machine-808-edit.jpg
+    clip: drums
     kicker: 8 engines
-    text: The 808, 909 and 606 as they were built, every instrument's knobs on a front panel, beside the 78, the Hex Kit and Pops. The Synth Kit makes every key its own synthesised drum, and Punch designs kicks from a drawn pitch curve, a click, dirt and a sub tail, or matches one you drop on it. Every knob is a matrix destination and can be MIDI-learned.
+    text: The 808, 909 and 606 as they were built, every instrument's knobs on a front panel, beside the 78, the Hex Kit and Pops. The Synth Kit makes every key its own synthesised drum, and Punch designs kicks from a drawn pitch curve, a click, dirt and a sub tail, or matches one you drop on it. Every knob is a matrix destination and can be MIDI-learned. EDIT opens the 808, 909, 606 and the other machines on their own front, with a column of knobs for every instrument and pads to strike.
   - title: Physical models
     clip: physical
     kicker: 19 engines
@@ -72,7 +72,7 @@ features:
   - title: Analog models
     clip: analog
     kicker: 19 engines
-    text: Classic monophonic and polyphonic synthesizers, each with its own circuit and filter, a modular with patch cables, a string machine, a tape-replay keyboard, a theremin and an ondes Martenot.
+    text: Classic monophonic and polyphonic synthesizers, each with its own circuit and filter, a modular with patch cables, a string machine, a tape-replay keyboard, a theremin and an ondes Martenot. Seven of the synths open on their own front panel, where the knobs, sliders, buttons, keys and wheels work. Two of them have patch cables, and the bass-line machine has its sixteen steps.
   - title: Sound chips and code
     clip: chips
     kicker: 9 chips and Tal
@@ -103,7 +103,7 @@ home_features:
     text: Brass, strings, woodwinds, choir, harps and mallets. Open the EDIT page to see the instrument move as you play it.
     clip: physical
   - title: Analogue models
-    text: Nineteen of them, modelled on older monosynths, polysynths and a string machine, each with its own filter.
+    text: Nineteen of them, modelled on older monosynths, polysynths and a string machine, each with its own filter. On seven of them you turn the knobs on the synth's own panel.
     clip: analog
   - title: Modulation
     text: Sixteen modulators of any type, a matrix with 32 routes, a morph pad and eight macros.
@@ -177,7 +177,7 @@ specs:
   - name: Sound design with Claude
     value: "Optional, with your own Anthropic key: describe a sound and Claude sets Tesseract to make it and listens to the result"
   - name: Status
-    value: Released, version 1.2.2
+    value: Released, version 1.2.3
   - name: Price
     value: To be announced
 ---

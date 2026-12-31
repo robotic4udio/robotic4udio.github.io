@@ -6,7 +6,7 @@
 <p>The original is a late-1970s programmable polysynth: two oscillators a voice, a four-pole filter and two envelopes, with every setting stored in memory. Its Poly-Mod section, sending the filter envelope and the second oscillator into the first, gave its sync sweeps and metallic tones; its voices, never quite alike, gave its warmth.</p>
 <p>Tesseract computes two oscillators, A and B, as sawtooth cores into a four-pole filter. Oscillator A can be hard-synced to B, so Poly-Mod into A's pitch gives the sync sweep. Oscillator B can drop to sub-audio and leave the keys, a modulation source of its own. <strong>Vintage</strong> gives every voice its own detune, cutoff and envelope times, fixed by the voice's place, and the oscillators' phases run free.</p>
 <p>The layer's filter envelope is the filter contour and the Poly-Mod envelope; the amp envelope is the VCA. What every classic synth shares is on <a href="analog-models.html">The Analog Models</a>.</p>
-<figure><img src="images/polymod-edit.jpg" alt="Poly Mod's EDIT page: the knob panel and keyboard, the signal path of two oscillators, poly-mod, filter and vintage below; the OSC A section's menus and knobs"><figcaption>Poly Mod's page for Sync Sweep: THE PANEL and its path (OSC A, OSC B, POLY-MOD, FILTER, VINTAGE), the OSC A section with SYNC on.</figcaption></figure>
+<figure><img src="images/polymod-edit.jpg" alt="Poly Mod's panel: framed groups of knobs and buttons with lit lenses, over the keyboard and two wheels"><figcaption>Poly Mod's EDIT page for Sync Sweep: the panel to play.</figcaption></figure>
 
 <h2 id="controls">Its Controls</h2>
 <dl class="params">
@@ -26,10 +26,13 @@
 </dl>
 
 <h2 id="edit-page">Its EDIT Page</h2>
-<p>The frame is described on <a href="analog-models.html#edit-page">The Analog Models</a>. Poly Mod has five sections.</p>
+<p>The frame is described on <a href="analog-models.html#edit-page">The Analog Models</a>. Poly Mod has six sections.</p>
+<h3 id="edit-panel">The Panel</h3>
+<p>EDIT opens the synth's panel (<a href="analog-models.html#panel">The Panel to Play</a>): 39 knobs and sixteen buttons, lit while on. <strong>CONTROLS</strong> shows the sections below.</p>
 <h3 id="edit-osc-a">OSC A</h3>
 <dl class="params">
 <dt>A Octave</dt><dd>Oscillator A's footage: 16', 8', 4', 2'. <span class="range">8' by default</span></dd>
+<dt>A Tune</dt><dd>Oscillator A against the keys. Synced, it sweeps the sound. <span class="range">−24 to +24 st</span></dd>
 <dt>A Saw</dt><dd>Oscillator A's sawtooth. <span class="range">Off, On; On by default</span></dd>
 <dt>A Pulse</dt><dd>Oscillator A's pulse, its width the front's Width. <span class="range">Off, On</span></dd>
 <dt>Sync</dt><dd>Oscillator A hard-synced to B: each cycle of B starts A again. <span class="range">Off, On</span></dd>
@@ -40,6 +43,8 @@
 <h3 id="edit-osc-b">OSC B</h3>
 <dl class="params">
 <dt>B Octave</dt><dd>Oscillator B's footage: 16', 8', 4', 2'.</dd>
+<dt>B Tune</dt><dd>Oscillator B against the keys; the front's Beat is its fine tuning. <span class="range">−24 to +24 st</span></dd>
+<dt>B Width</dt><dd>Oscillator B's pulse width against the front's Width. <span class="range">−100 to +100 %</span></dd>
 <dt>B Saw, B Triangle, B Pulse</dt><dd>Oscillator B's waves, any number together. <span class="range">Saw on by default</span></dd>
 <dt>B Low Freq</dt><dd>Oscillator B down to sub-audio, as a modulation source. <span class="range">Off, On</span></dd>
 <dt>B Keyboard</dt><dd>Oscillator B following the keys. <span class="range">Off, On; On by default</span></dd>
@@ -64,8 +69,20 @@
 <dt>Temperature</dt><dd>The case's temperature off its tuning (<a href="analog-models.html#drift-and-slop">Drift, Temperature and Trims</a>). <span class="range">−10–30 C</span></dd>
 <dt>Vintage</dt><dd>How far each voice strays from the others: its detune (up to ±6 ct), cutoff (up to a quarter octave) and envelope times (up to ±20 %), fixed by the voice's place. <span class="range">0–100 %, 30 % by default</span></dd>
 </dl>
+<h3 id="edit-lfo-wheel">LFO &amp; WHEEL</h3>
+<p>An LFO for vibrato and slow movement, brought in by the mod wheel. Nothing happens until one of the five destinations is on.</p>
+<dl class="params">
+<dt>LFO Rate</dt><dd>The LFO's rate. It runs freely, the same for every note. <span class="range">0.04–30 Hz, 5 Hz by default</span></dd>
+<dt>LFO Wave</dt><dd>0 is a saw, 1 a triangle, 2 a square, with blends between. <span class="range">0–2, 1 by default</span></dd>
+<dt>LFO / Noise</dt><dd>What is sent: the LFO at 0 %, noise at 100 %, any mix between. <span class="range">0–100 %</span></dd>
+<dt>Amount</dt><dd>The modulation with the wheel down. <span class="range">0–100 %</span></dd>
+<dt>Wheel</dt><dd>How much the mod wheel adds. <span class="range">0–100 %, 100 % by default</span></dd>
+<dt>To Freq A, To Freq B</dt><dd>Into the oscillators' frequency. Both together give vibrato. <span class="range">Off, On</span></dd>
+<dt>To PW A, To PW B</dt><dd>Into the oscillators' pulse width. <span class="range">Off, On</span></dd>
+<dt>To Filter</dt><dd>Into the cutoff. <span class="range">Off, On</span></dd>
+</dl>
 <h3 id="edit-snapshots">Snapshots</h3>
-<p><strong>SNAPSHOTS</strong>: As Built, Sync Sweep, Metallic FM, Filter FM, Pulse Pair, Factory Fresh (Vintage 0, little drift), Tired Voices (Vintage 80 %, more drift), B as LFO.</p>
+<p><strong>SNAPSHOTS</strong>: As Built, Sync Sweep, Metallic FM, Filter FM, Pulse Pair, Factory Fresh (Vintage 0, little drift), Tired Voices (Vintage 80 %, more drift), B as LFO, Wheel Vibrato, Slow Widths.</p>
 
 <h2 id="how-it-differs">How It Differs</h2>
 <p>Poly Mod is the classic synth for sync sweeps and envelope FM played polyphonically. <a href="twin-poly-8.html">Twin Poly 8</a> and <a href="stack-poly.html">Stack Poly</a> also sync and cross-modulate, but with an LFO of their own and other filters; Poly Mod's modulation comes from the filter envelope and oscillator B alone. Its Vintage makes chords less uniform than <a href="dco-poly.html">DCO Poly</a>'s. Choose it for sync leads, brass, soft pads and bell tones.</p>

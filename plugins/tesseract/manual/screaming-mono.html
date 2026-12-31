@@ -25,7 +25,7 @@
 <p>The original is a compact late-1970s semi-modular mono synth with two filters in series, a high-pass then a low-pass, whose resonance screams rather than sings. A patch panel beside the keys lets its modulation generator, envelopes and sample and hold be routed by hand.</p>
 <p>Tesseract computes two VCOs and their ring modulator into a Sallen-Key high-pass then a Sallen-Key low-pass. Both filters' feedback is clipped by diodes, so past three quarters of its resonance the low-pass screams, and at the top it sings, held in check by the diodes. The MG (the modulation generator) wobbles the pitch, and <strong>Patch</strong> offers four routings from the panel.</p>
 <p>The original's external signal processor (following an input's pitch and level) is not modelled: a layer has no audio input to follow. The layer's filter envelope is the filter contour and the amp envelope the VCA. What every classic synth shares is on <a href="analog-models.html">The Analog Models</a>.</p>
-<figure><img src="images/scream-edit.jpg" alt="Screaming Mono's EDIT page: the knob panel and keyboard, the path of two VCOs, high- and low-pass filters, MG and patch, drift; the OSCILLATORS section"><figcaption>Screaming Mono's page for Screamer: THE PANEL and its path (VCO 1 / 2, HP + LP, MG / PATCH, DRIFT), the OSCILLATORS section.</figcaption></figure>
+<figure><img src="images/scream-edit.jpg" alt="Screaming Mono's panel: rows of knobs at the left, a patch bay of jacks at the right with a cable plugged in, the keyboard and its wheel below"><figcaption>Screaming Mono's EDIT page for Wind Tunnel: the panel to play and its patch bay.</figcaption></figure>
 
 <h2 id="controls">Its Controls</h2>
 <dl class="params">
@@ -45,9 +45,12 @@
 </dl>
 
 <h2 id="edit-page">Its EDIT Page</h2>
-<p>The frame is described on <a href="analog-models.html#edit-page">The Analog Models</a>. Screaming Mono has four sections.</p>
+<p>The frame is described on <a href="analog-models.html#edit-page">The Analog Models</a>. Screaming Mono has five sections.</p>
+<h3 id="edit-panel">The Panel</h3>
+<p>EDIT opens the synth's panel (<a href="analog-models.html#panel">The Panel to Play</a>): its knobs, keys and wheel, and a patch bay of ten outputs and fifteen inputs. The plug in an input is itself a knob: drag it up or down for the cable's level. <strong>CONTROLS</strong> shows the sections below.</p>
 <h3 id="edit-oscillators">OSCILLATORS</h3>
 <dl class="params">
+<dt>VCO 1 Octave, VCO 2 Octave</dt><dd>Each VCO's footage: 32', 16', 8' or 4' for VCO 1, 16', 8', 4' or 2' for VCO 2. 8' is the key's own pitch. <span class="range">8' by default</span></dd>
 <dt>VCO 1 Wave</dt><dd>Triangle, Saw, Pulse (its width below) or Noise. <span class="range">Saw by default</span></dd>
 <dt>VCO 1 Width</dt><dd>VCO 1's pulse width. <span class="range">5–50 %</span></dd>
 <dt>VCO 2 Wave</dt><dd>Saw, Square or Narrow Pulse.</dd>
@@ -58,6 +61,8 @@
 <dl class="params">
 <dt>HP Cutoff</dt><dd>The Sallen-Key high-pass before the low-pass. <span class="range">20 Hz–4 kHz</span></dd>
 <dt>HP Peak</dt><dd>The high-pass's peak; it screams too. <span class="range">0–100 %</span></dd>
+<dt>HP MG, LP MG</dt><dd>The MG into each filter's cutoff: 3 octaves at 100 %. <span class="range">0–100 %</span></dd>
+<dt>HP EG 2</dt><dd>EG 2, the layer's filter envelope, into the high-pass's cutoff: 6 octaves at 100 %. <span class="range">0–100 %</span></dd>
 <dt>Diodes</dt><dd>The feedback's clipping diodes' knee: lower is harder and grittier. <span class="range">0.3–2 x, 0.8 by default</span></dd>
 </dl>
 <p>The section also holds LP Cutoff, LP Peak, Env and Drive.</p>
@@ -65,7 +70,9 @@
 <dl class="params">
 <dt>MG Shape</dt><dd>The MG's wave: a falling saw at 0, a triangle at 50 %, a rising saw at 100 %. <span class="range">0–100 %, 50 % by default</span></dd>
 <dt>MG Rate</dt><dd>The MG's rate. <span class="range">0.1–40 Hz, 4.5 Hz by default</span></dd>
-<dt>Patch</dt><dd>A cable on the patch panel: None, MG to Cutoff, EG to Pitch, S&amp;H to Cutoff.</dd>
+<dt>EG 1 Pitch</dt><dd>EG 1 into both VCOs' pitch: 12 st at 100 %. <span class="range">0–100 %</span></dd>
+<dt>EG 1 Delay, EG 1 Attack, EG 1 Release</dt><dd>How long after the key EG 1 starts, its rise to its top (where it stays while the key is held) and its fall after the key. <span class="range">0–5 s, 1 ms–5 s, 1 ms–10 s</span></dd>
+<dt>Patch</dt><dd>One cable as a choice: None, MG to Cutoff, EG to Pitch, S&amp;H to Cutoff. The patch bay does the same and more.</dd>
 <dt>Patch Amount</dt><dd>The patched signal's level: up to 3 octaves into the cutoff, 12 st into the pitch. <span class="range">0–100 %, 50 % by default</span></dd>
 </dl>
 <p>The section also holds MG and Glide.</p>
@@ -75,6 +82,23 @@
 <dt>Reset</dt><dd>The sawtooth core's reset time (<a href="analog-models.html#drift-and-slop">Drift, Temperature and Trims</a>). <span class="range">0–10 µs, 4 µs by default</span></dd>
 <dt>HF Trim</dt><dd>How much of the reset's flattening is made up. <span class="range">0–100 %, 85 % by default</span></dd>
 </dl>
+<h3 id="edit-patch-bay">PATCH BAY</h3>
+<p>Each input takes one cable; an output can feed any number of inputs. The outputs are Key CV, Gate, Velocity, Wheel, Noise, MG, MG Pulse, EG 1, EG 2 and S&amp;H. On the CONTROLS page each input is a menu of sources, with its level beside it.</p>
+<table>
+<thead><tr><th>Input</th><th>What a cable does, at full level</th></tr></thead>
+<tbody>
+<tr><td>VCO 1+2, VCO 1, VCO 2</td><td>Moves the pitch of both VCOs or of one, 12 st</td></tr>
+<tr><td>Width</td><td>Moves VCO 1's pulse width</td></tr>
+<tr><td>Ring, Drive</td><td>Moves the ring's level, the drive into the filters</td></tr>
+<tr><td>HP Cutoff, LP Cutoff</td><td>Moves the filter's cutoff, 3 octaves</td></tr>
+<tr><td>HP Peak, LP Peak</td><td>Moves the filter's peak</td></tr>
+<tr><td>VCA</td><td>Moves the level; at 100 % the source alone opens it</td></tr>
+<tr><td>MG Rate</td><td>Moves the MG's rate, 3 octaves</td></tr>
+<tr><td>EG 1 Trigger</td><td>Starts EG 1 again each time the source rises</td></tr>
+<tr><td>S&amp;H In</td><td>What the sample and hold samples; noise without a cable</td></tr>
+<tr><td>S&amp;H Clock</td><td>Takes a step each time the source rises; without a cable, each cycle of the MG</td></tr>
+</tbody>
+</table>
 <h3 id="edit-snapshots">Snapshots</h3>
 <p><strong>SNAPSHOTS</strong>: As Built, Screaming HP, Hard Diodes, Wobble (MG to Cutoff), Random Cutoff (S&amp;H to Cutoff).</p>
 
@@ -104,9 +128,9 @@
 
 <nav class="pager"><a class="prev" href="poly-mod.html"><span>Previous</span>Poly Mod</a><a class="next" href="semi-modular.html"><span>Next</span>Semi-Modular</a></nav>
 </article>
-<footer>Tesseract 1.2.2 User Manual · Robotic Audio</footer>
+<footer>Tesseract 1.2.3 User Manual · Robotic Audio</footer>
 </main>
-<aside class="onpage"><div class="label">On this page</div><ol><li class="l2"><a href="#what-it-is">What It Is</a></li><li class="l2"><a href="#controls">Its Controls</a></li><li class="l2"><a href="#edit-page">Its EDIT Page</a></li><li class="l3"><a href="#edit-oscillators">OSCILLATORS</a></li><li class="l3"><a href="#edit-filters">FILTERS</a></li><li class="l3"><a href="#edit-modulation">MODULATION</a></li><li class="l3"><a href="#edit-drift">DRIFT</a></li><li class="l3"><a href="#edit-snapshots">Snapshots</a></li><li class="l2"><a href="#how-it-differs">How It Differs</a></li><li class="l2"><a href="#starting-points">Starting Points and Presets</a></li><li class="l3"><a href="#engine-menu">In the Engine Menu</a></li><li class="l2"><a href="#tips">Tips</a></li></ol></aside>
+<aside class="onpage"><div class="label">On this page</div><ol><li class="l2"><a href="#what-it-is">What It Is</a></li><li class="l2"><a href="#controls">Its Controls</a></li><li class="l2"><a href="#edit-page">Its EDIT Page</a></li><li class="l3"><a href="#edit-panel">The Panel</a></li><li class="l3"><a href="#edit-oscillators">OSCILLATORS</a></li><li class="l3"><a href="#edit-filters">FILTERS</a></li><li class="l3"><a href="#edit-modulation">MODULATION</a></li><li class="l3"><a href="#edit-drift">DRIFT</a></li><li class="l3"><a href="#edit-patch-bay">PATCH BAY</a></li><li class="l3"><a href="#edit-snapshots">Snapshots</a></li><li class="l2"><a href="#how-it-differs">How It Differs</a></li><li class="l2"><a href="#starting-points">Starting Points and Presets</a></li><li class="l3"><a href="#engine-menu">In the Engine Menu</a></li><li class="l2"><a href="#tips">Tips</a></li></ol></aside>
 </div>
 <script src="search-index.js"></script>
 <script src="manual.js"></script>

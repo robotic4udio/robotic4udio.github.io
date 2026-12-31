@@ -6,7 +6,7 @@
 <p>The original is a portable 1970s mono synth: three oscillators, a mixer with noise and an external input, a four-pole transistor ladder filter and two contour generators, all on one panel above the keys. Its fat, overdriven bass and leads became a reference sound for the analog mono synth.</p>
 <p>Tesseract computes each oscillator as a sawtooth core whose reset and temperature move its tuning, with six waveshapers. The ladder loses bass as its resonance rises and overdrives when the mixer is turned up. <strong>Feedback</strong> patches the output back into the mixer, as players did with a cable into the external input. Oscillator 3 can leave the keyboard and become the modulation wheel's LFO.</p>
 <p>The layer's filter envelope is the filter contour and its amp envelope the VCA. What every classic synth shares is described on <a href="analog-models.html">The Analog Models</a>.</p>
-<figure><img src="images/classic.jpg" alt="Ladder Mono's EDIT page: the instrument's panel drawn with its keyboard, the signal path below, and the OSCILLATORS section's menus"><figcaption>Ladder Mono's EDIT page for Thick Lead: THE PANEL drawn, its signal path (oscillators, mixer, ladder, drift) below, the OSCILLATORS section at the right.</figcaption></figure>
+<figure><img src="images/classic.jpg" alt="Ladder Mono's panel: five groups of knobs and rocker switches over a keyboard with two wheels"><figcaption>Ladder Mono's EDIT page for Thick Lead: the panel to play.</figcaption></figure>
 
 <h2 id="controls">Its Controls</h2>
 <p>The layer's front panel, in two rows (<a href="analog-models.html#front-panel">the classic front panel</a>):</p>
@@ -27,10 +27,12 @@
 
 <h2 id="edit-page">Its EDIT Page</h2>
 <p>Press <strong>EDIT</strong> on the layer. The frame (curves, <strong>SNAPSHOTS</strong>, <strong>RESET</strong>, <strong>DONE</strong>) is described on <a href="analog-models.html#edit-page">The Analog Models</a>. Ladder Mono has four sections.</p>
+<h3 id="edit-panel">The Panel</h3>
+<p>EDIT opens the synth's panel (<a href="analog-models.html#panel">The Panel to Play</a>): every knob, ten rocker switches, both wheels and the keys. <strong>CONTROLS</strong> shows the sections below. <strong>MOD MIX</strong> blends what the mod wheel brings in, from oscillator 3 to noise. <strong>LOOP</strong> is Feedback, <strong>KEYS</strong> how far the filter follows the keys.</p>
 <h3 id="edit-oscillators">OSCILLATORS</h3>
 <dl class="params">
 <dt>Osc 1 Range, Osc 2 Range, Osc 3 Range</dt><dd>Each oscillator's footage: LO (a sub-audio range), 32', 16', 8', 4', 2'. <span class="range">8' by default</span></dd>
-<dt>Osc 1 Wave, Osc 2 Wave, Osc 3 Wave</dt><dd>Each oscillator's waveshaper: Triangle, Shark, Saw, Square, Wide Pulse, Narrow Pulse. Oscillator 3's wave is also the modulation's shape. <span class="range">Saw by default</span></dd>
+<dt>Osc 1 Wave, Osc 2 Wave, Osc 3 Wave</dt><dd>Each oscillator's waveshaper: Triangle, Shark, Saw, Square, Wide Pulse, Narrow Pulse. Oscillator 3's wave is also the modulation's shape, and it has a seventh: the saw turned round. <span class="range">Saw by default</span></dd>
 <dt>Osc 2 Tune, Osc 3 Tune</dt><dd>Oscillators 2 and 3 against oscillator 1. Beat spreads them further. <span class="range">−7 to +7 st</span></dd>
 <dt>Osc 3 Control</dt><dd><strong>Keyboard</strong>: oscillator 3 follows the keys. <strong>Free</strong>: it keeps its own pitch from middle C (C3), and in LO it is the modulation's LFO.</dd>
 <dt>Rounding</dt><dd>How round the triangle shaper's transistors make its peaks. <span class="range">0–100 %, 35 % by default</span></dd>
@@ -42,7 +44,10 @@
 <dl class="params">
 <dt>Feedback</dt><dd>The output patched back into the mixer's external input: grit and bite, then growl. <span class="range">0–100 %</span></dd>
 <dt>Noise</dt><dd>The noise generator's colour: White or Pink.</dd>
-<dt>Mod Source</dt><dd>What the front's Mod mixes in: Osc 3, Noise or Both.</dd>
+<dt>Mod Mix</dt><dd>What the front's Mod mixes in: oscillator 3 at 0 %, noise at 100 %, both between. <span class="range">0–100 %</span></dd>
+<dt>Osc 1 On, Osc 2 On, Osc 3 On</dt><dd>Each oscillator into the mixer. Oscillator 3 still modulates while it is off. <span class="range">Off, On; On by default</span></dd>
+<dt>Feedback On, Noise On</dt><dd>The feedback and the noise into the mixer. The noise still modulates while it is off. <span class="range">Off, On; On by default</span></dd>
+<dt>Glide On</dt><dd>The glide between notes. <span class="range">Off, On; On by default</span></dd>
 <dt>Osc Mod</dt><dd>The modulation into the oscillators' pitch (vibrato, trills). <span class="range">Off, On; On by default</span></dd>
 <dt>Filter Mod</dt><dd>The modulation into the cutoff (growls, wah). <span class="range">Off, On</span></dd>
 </dl>
