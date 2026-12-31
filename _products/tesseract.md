@@ -27,7 +27,7 @@ hero_shots:
 tagline: A synthesizer of four layers, each playing an engine of its own.
 description: Tesseract is a synthesizer of four layers, each playing one of 65 engines, from wavetables, FM and a sampler to modelled pianos, strings, choirs, classic analogue circuits, drum machines and sound chips. Sixteen modulators and a matrix that reaches every control, note players, a mixer with about a hundred effects, and Multis of up to eight patches. AU, VST3 and standalone.
 image: /assets/images/tesseract/tesseract.jpg
-image_alt: "Tesseract's window in its Singularity Ember look: the RA logo, the tesseract's wireframe and the preset bar in the header, the SYNTH page with layers A to D along the top, layer A's Virtual Analog engine with its waveform, the filter curve, the amp and filter envelopes, the layer's mix, range, cross-modulation and output scope"
+image_alt: "Tesseract's window in its Singularity Amber look: the RA logo, the tesseract's wireframe and the preset bar in the header, the SYNTH page with layers A to D along the top (a cello, a violin, a clarinet and a harp), layer A's Strings engine with the cello, the filter curve, the amp and filter envelopes, the layer's mix, range, cross-modulation and output scope"
 manual: /plugins/tesseract/manual/
 
 # Price and sale come from Moonbase (_data/shop.json, scripts/sync-shop.py): it is on sale once its

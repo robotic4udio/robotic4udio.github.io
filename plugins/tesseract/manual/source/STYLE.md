@@ -42,7 +42,7 @@ page is generated from Tal's own table (Talos's `source/tal-reference.json`).
   included. Plain instrument names (piano, theremin, harp, tonewheel organ) and the bare numbers 808, 909, 606 are fine.
   `scripts/check-trademarks.py` checks the sources and the built pages, allowing exactly these forms. Never "forge".
 - Name things exactly as the screen shows them. Labels shown in capitals on screen are written in capitals and bold on
-  first use in a passage: **OSCILLATOR**, **EDIT MAP**, **PER VOICE**. Menu paths: **Menu › Look › Singularity Ember**
+  first use in a passage: **OSCILLATOR**, **EDIT MAP**, **PER VOICE**. Menu paths: **Menu › Look › Singularity Amber**
   (the › character). Keys: `<kbd>Cmd</kbd>+<kbd>Z</kbd>` (macOS names; the About This Manual page gives Windows').
 - Units as the plugin writes them: ms, dB, Hz, %, st, BPM; a space between number and unit (30 ms, −6 dB); minus as −.
 - Explain internals only where they change how the reader works ("a layer that is silent costs nothing").
