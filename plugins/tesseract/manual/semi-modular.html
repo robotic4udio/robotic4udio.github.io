@@ -25,7 +25,7 @@
 <p>The original is an early-1970s semi-modular synth: its modules are wired together inside, and patch cords override those connections. Three oscillators, a ring modulator, a sample and hold and a ladder filter on one panel made it a teaching instrument and a source of bleeps, bells and effects as much as basses and leads.</p>
 <p>Tesseract models the voice with four of its normalled routings, chosen by <strong>Patch</strong>: the sample and hold into the filter or the pitch, VCO 3 into the VCOs' frequency, or the ring modulator past the filter. VCO 3 can run as an LFO off the keyboard or as a third keyed oscillator. The filter is the early four-pole ladder or the later revision with more headroom and less bass lost.</p>
 <p>The layer's filter envelope is the filter contour and the amp envelope the VCA. What every classic synth shares is on <a href="analog-models.html">The Analog Models</a>.</p>
-<figure><img src="images/semimod-edit.jpg" alt="Semi-Modular's EDIT page: the slider panel and keyboard, the signal path of three VCOs, patch, VCF and drift; the VCOS section's menus and knobs"><figcaption>Semi-Modular's page for S&amp;H Burble: THE PANEL and its path (VCO x3, PATCH set to S&amp;H FILTER, VCF, DRIFT), the VCOS section.</figcaption></figure>
+<figure><img src="images/semimod-edit.jpg" alt="Semi-Modular's panel: two rows of sliders with a strip of jacks between them, over a keyboard with two wheels"><figcaption>Semi-Modular's EDIT page for S&amp;H Burble: the panel to play and its patch strip.</figcaption></figure>
 
 <h2 id="controls">Its Controls</h2>
 <dl class="params">
@@ -45,14 +45,17 @@
 </dl>
 
 <h2 id="edit-page">Its EDIT Page</h2>
-<p>The frame is described on <a href="analog-models.html#edit-page">The Analog Models</a>. Semi-Modular has four sections.</p>
+<p>The frame is described on <a href="analog-models.html#edit-page">The Analog Models</a>. Semi-Modular has five sections.</p>
+<h3 id="edit-panel">The Panel</h3>
+<p>EDIT opens the synth's panel (<a href="analog-models.html#panel">The Panel to Play</a>): 44 sliders, the switches, twelve outputs and thirteen inputs. The orange slider over an input sets how much of it goes in. With no cable in, the input takes the source printed under it. <strong>CONTROLS</strong> shows the sections below.</p>
+<p><strong>GOES TO</strong> is Patch and <strong>AMOUNT</strong> is the front's S&amp;H. <strong>ON KEYS</strong> puts VCO 3 on the keyboard. <strong>CLEAN</strong> chooses the 4072 filter.</p>
 <h3 id="edit-vcos">VCOS</h3>
 <dl class="params">
-<dt>VCO 1 Wave</dt><dd>VCO 1's output into the mixer: Saw or Square.</dd>
-<dt>VCO 2 Wave</dt><dd>VCO 2's output: Triangle, Saw, Sine (shaped from its triangle) or Pulse. <span class="range">Saw by default</span></dd>
+<dt>VCO 1 Wave</dt><dd>VCO 1's output into the mixer: its saw at 0 %, its square at 100 %, any blend between. <span class="range">0–100 %</span></dd>
+<dt>VCO 2 Wave</dt><dd>VCO 2's output: 0 is a triangle, 1 a saw, 2 a sine (shaped from the triangle), 3 a pulse, with blends between. <span class="range">0–3, 1 by default</span></dd>
 <dt>VCO 2 Width</dt><dd>VCO 2's pulse width. <span class="range">5–95 %</span></dd>
 <dt>VCO 2 Tune</dt><dd>VCO 2's coarse tuning against VCO 1: a fifth or a ninth away gives bells with the ring modulator. <span class="range">−24 to +24 st</span></dd>
-<dt>VCO 3 Wave</dt><dd>VCO 3's output: Saw or Pulse.</dd>
+<dt>VCO 3 Wave</dt><dd>VCO 3's output: its saw at 0 %, its pulse at 100 %, any blend between. <span class="range">0–100 %</span></dd>
 <dt>VCO 3 Level</dt><dd>VCO 3 into the filter's mixer, as a keyed oscillator. <span class="range">0–100 %</span></dd>
 <dt>VCO 3 LFO</dt><dd>VCO 3 off the keyboard at its own low rate, the modulator. <span class="range">Off, On; On by default</span></dd>
 <dt>VCO 3 Rate</dt><dd>VCO 3's rate off the keyboard. <span class="range">0.1–20 Hz, 5 Hz by default</span></dd>
@@ -80,8 +83,25 @@
 <dt>Drift</dt><dd>Each VCO's slow wander. <span class="range">0–20 ct, 4 ct by default</span></dd>
 <dt>Temperature</dt><dd>The case's temperature off its tuning (<a href="analog-models.html#drift-and-slop">Drift, Temperature and Trims</a>). <span class="range">−10–30 C</span></dd>
 </dl>
+<h3 id="edit-patch-panel">PATCH PANEL</h3>
+<p>Each input is a menu, <strong>Normal</strong> by default: the source wired behind it. The first nine inputs have a level, at 0 % by default.</p>
+<table>
+<thead><tr><th>Input</th><th>Normal</th><th>What it moves, at full level</th></tr></thead>
+<tbody>
+<tr><td>VCO 1 FM 1, VCO 2 FM 1</td><td>S&amp;H</td><td>The VCO's pitch, 2 octaves</td></tr>
+<tr><td>VCO 1 FM 2, VCO 2 FM 2</td><td>The filter envelope</td><td>The VCO's pitch, 2 octaves</td></tr>
+<tr><td>VCO 2 PWM</td><td>VCO 3</td><td>VCO 2's pulse width</td></tr>
+<tr><td>VCO 3 FM</td><td>The filter envelope</td><td>VCO 3's rate, 4 octaves</td></tr>
+<tr><td>VCF FM 1</td><td>VCO 2</td><td>The cutoff, 4 octaves</td></tr>
+<tr><td>VCF FM 2</td><td>VCO 3</td><td>The cutoff, 4 octaves</td></tr>
+<tr><td>VCA Mod</td><td>VCO 3</td><td>The level</td></tr>
+<tr><td>Ring 1, Ring 2</td><td>VCO 1, VCO 2</td><td>The ring modulator's two inputs</td></tr>
+<tr><td>S&amp;H In</td><td>The S&amp;H Source</td><td>What the sample and hold samples</td></tr>
+<tr><td>S&amp;H Clock</td><td>Its own clock</td><td>A step each time the source rises</td></tr>
+</tbody>
+</table>
 <h3 id="edit-snapshots">Snapshots</h3>
-<p><strong>SNAPSHOTS</strong>: As Built, Random Bleeps, Ring Bells, VCO 3 Vibrato, Audio FM (VCO 3 on the keys a fifth up into the VCOs), 4072 Filter, Slow S&amp;H, Cold.</p>
+<p><strong>SNAPSHOTS</strong>: As Built, Random Bleeps, Ring Bells, VCO 3 Vibrato, Audio FM (VCO 3 on the keys a fifth up into the VCOs), 4072 Filter, Slow S&amp;H, Cold, Filter FM, Envelope Bends.</p>
 
 <h2 id="how-it-differs">How It Differs</h2>
 <p>Semi-Modular is the classic synth for random patterns, ring-modulated bells and audio FM: only it combines a ring modulator, a sample and hold with its own clock and a third VCO as modulator. <a href="duo-mono.html">Duo Mono</a> has ring and sample and hold too, but plays two keys at once and clocks its sample and hold from its LFO. For a patch beyond the four routings, use <a href="modular.html">Modular</a>. Spring reverb, part of the original, is the layer's rack's Spring Reverb in its presets.</p>
@@ -109,9 +129,9 @@
 
 <nav class="pager"><a class="prev" href="screaming-mono.html"><span>Previous</span>Screaming Mono</a><a class="next" href="stack-poly.html"><span>Next</span>Stack Poly</a></nav>
 </article>
-<footer>Tesseract 1.2.2 User Manual · Robotic Audio</footer>
+<footer>Tesseract 1.2.3 User Manual · Robotic Audio</footer>
 </main>
-<aside class="onpage"><div class="label">On this page</div><ol><li class="l2"><a href="#what-it-is">What It Is</a></li><li class="l2"><a href="#controls">Its Controls</a></li><li class="l2"><a href="#edit-page">Its EDIT Page</a></li><li class="l3"><a href="#edit-vcos">VCOS</a></li><li class="l3"><a href="#edit-modulation">MODULATION</a></li><li class="l3"><a href="#edit-filter">FILTER</a></li><li class="l3"><a href="#edit-drift">DRIFT</a></li><li class="l3"><a href="#edit-snapshots">Snapshots</a></li><li class="l2"><a href="#how-it-differs">How It Differs</a></li><li class="l2"><a href="#starting-points">Starting Points and Presets</a></li><li class="l3"><a href="#engine-menu">In the Engine Menu</a></li><li class="l2"><a href="#tips">Tips</a></li></ol></aside>
+<aside class="onpage"><div class="label">On this page</div><ol><li class="l2"><a href="#what-it-is">What It Is</a></li><li class="l2"><a href="#controls">Its Controls</a></li><li class="l2"><a href="#edit-page">Its EDIT Page</a></li><li class="l3"><a href="#edit-panel">The Panel</a></li><li class="l3"><a href="#edit-vcos">VCOS</a></li><li class="l3"><a href="#edit-modulation">MODULATION</a></li><li class="l3"><a href="#edit-filter">FILTER</a></li><li class="l3"><a href="#edit-drift">DRIFT</a></li><li class="l3"><a href="#edit-patch-panel">PATCH PANEL</a></li><li class="l3"><a href="#edit-snapshots">Snapshots</a></li><li class="l2"><a href="#how-it-differs">How It Differs</a></li><li class="l2"><a href="#starting-points">Starting Points and Presets</a></li><li class="l3"><a href="#engine-menu">In the Engine Menu</a></li><li class="l2"><a href="#tips">Tips</a></li></ol></aside>
 </div>
 <script src="search-index.js"></script>
 <script src="manual.js"></script>

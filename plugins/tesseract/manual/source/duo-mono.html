@@ -6,7 +6,7 @@
 <p>The original is an early-1970s portable synth with two oscillators that could follow two keys at once, a ring modulator, a sample and hold and a high-pass after its filter. Its filter changed across revisions, from a two-pole to two four-pole designs, and each gives the instrument a different edge.</p>
 <p>In Tesseract, with <strong>Duophonic</strong> on (the default) and the layer set to Voices 1, VCO 1 plays the lowest key held and VCO 2 the highest; one key plays both. Bend, glide and the layer's tuning apply to both. A layer with its own PLAY chain plays its newest key on both VCOs instead. The sample and hold samples VCO 1's saw and noise at the LFO's rate, into the cutoff. The filter is one of three revisions, followed by a non-resonant high-pass.</p>
 <p>The layer's filter envelope is the filter contour and the amp envelope the VCA. What every classic synth shares is on <a href="analog-models.html">The Analog Models</a>.</p>
-<figure><img src="images/duo-edit.jpg" alt="Duo Mono's EDIT page: the slider panel and keyboard, the path of two VCOs, sample and hold with LFO, VCF and HPF, voices; the OSCILLATORS section"><figcaption>Duo Mono's page for Duophonic Lead: THE PANEL and its path (VCO 1 / 2, S&amp;H / LFO, VCF + HPF, VOICES), the OSCILLATORS section.</figcaption></figure>
+<figure><img src="images/duo-edit.jpg" alt="Duo Mono's panel: two rows of sliders with coloured caps in framed groups, the Sync and Duo buttons, over the keyboard and two wheels"><figcaption>Duo Mono's EDIT page for Duophonic Lead: the panel to play.</figcaption></figure>
 
 <h2 id="controls">Its Controls</h2>
 <dl class="params">
@@ -27,14 +27,18 @@
 
 <h2 id="edit-page">Its EDIT Page</h2>
 <p>The frame is described on <a href="analog-models.html#edit-page">The Analog Models</a>. Duo Mono has four sections.</p>
+<h3 id="edit-panel">The Panel</h3>
+<p>EDIT opens the synth's panel (<a href="analog-models.html#panel">The Panel to Play</a>): 45 sliders in two rows, <strong>SYNC</strong> and <strong>DUO</strong> (Duophonic). The caps' colours follow what a slider does: blue for VCO 1 and the LFO, green for VCO 2, yellow for the sample and hold, orange for the filter, red for the envelopes. <strong>RANGE</strong> is Headroom. <strong>CONTROLS</strong> shows the sections below.</p>
 <h3 id="edit-oscillators">OSCILLATORS</h3>
 <dl class="params">
-<dt>VCO 1 Wave, VCO 2 Wave</dt><dd>Saw or Pulse.</dd>
+<dt>VCO 1 Wave, VCO 2 Wave</dt><dd>Each VCO from its saw at 0 % to its pulse at 100 %, any blend between. <span class="range">0–100 %</span></dd>
 <dt>VCO 2 Tune</dt><dd>VCO 2's coarse tuning against VCO 1. <span class="range">−24 to +24 st</span></dd>
 <dt>Sync</dt><dd>VCO 2 synced to VCO 1. <span class="range">Off, On</span></dd>
 <dt>Pulse Width</dt><dd>Both pulses' width. <span class="range">5–50 %</span></dd>
-<dt>PWM Source</dt><dd>What moves the width: LFO or Envelope (the filter envelope).</dd>
+<dt>VCO 2 Width</dt><dd>VCO 2's pulse width against VCO 1's. <span class="range">−45 to +45 %</span></dd>
+<dt>PWM From</dt><dd>What moves the width: the LFO at 0 %, the filter envelope at 100 %, any mix between. <span class="range">0–100 %</span></dd>
 <dt>PWM</dt><dd>How far it moves. <span class="range">0–100 %</span></dd>
+<dt>Env Pitch</dt><dd>The filter envelope into VCO 2's pitch. With Sync on, this is the sync sweep. <span class="range">−24 to +24 st</span></dd>
 </dl>
 <p>The section also holds VCO 1, VCO 2, Ring, Detune and Noise.</p>
 <h3 id="edit-sh-lfo">S&amp;H / LFO</h3>
@@ -43,6 +47,10 @@
 <dt>S&amp;H Lag</dt><dd>Smoothing of its steps. <span class="range">0–0.3 s</span></dd>
 <dt>LFO Rate</dt><dd>The LFO: the vibrato and the sample and hold's clock. <span class="range">0.2–20 Hz, 5 Hz by default</span></dd>
 <dt>LFO Pitch</dt><dd>The LFO's vibrato. <span class="range">0–100 ct</span></dd>
+<dt>S&amp;H Pitch 1, S&amp;H Pitch 2</dt><dd>The sample and hold into each VCO's pitch: random notes at the LFO's rate. <span class="range">0–24 st</span></dd>
+<dt>LFO Wave</dt><dd>The LFO from a triangle at 0 % to a square at 100 % (a trill). <span class="range">0–100 %</span></dd>
+<dt>LFO Filter</dt><dd>The LFO into the cutoff. <span class="range">0–4 oct</span></dd>
+<dt>Wheel Vibrato</dt><dd>The vibrato the mod wheel adds, all the way up. <span class="range">0–100 ct</span></dd>
 </dl>
 <p>The section also holds S&amp;H.</p>
 <h3 id="edit-filter">FILTER</h3>
@@ -61,7 +69,7 @@
 </dl>
 <p>The section also holds Glide.</p>
 <h3 id="edit-snapshots">Snapshots</h3>
-<p><strong>SNAPSHOTS</strong>: As Built, Ladder Revision, Late Revision, Sync Lead, Thin Bass.</p>
+<p><strong>SNAPSHOTS</strong>: As Built, Ladder Revision, Late Revision, Sync Lead, Thin Bass, Sync Sweep, Random Notes.</p>
 
 <h2 id="how-it-differs">How It Differs</h2>
 <p>Duo Mono is the only classic synth that plays two keys on one voice. It shares ring modulation and sample and hold with <a href="semi-modular.html">Semi-Modular</a>, but clocks the sample and hold from its LFO and adds sync and a high-pass after the filter. Its three filter revisions give three characters in one engine. Choose it for sync and duophonic leads, ring-modulated bells, random bubbles and thin, bright basses.</p>

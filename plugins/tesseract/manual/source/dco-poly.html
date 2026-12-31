@@ -6,7 +6,7 @@
 <p>The original is an early-1980s polysynth whose oscillators are set by counters on a clock, so it stays in tune where earlier polysynths drifted. One oscillator a voice, a sub oscillator, a resonant four-pole filter and a two-button chorus give its bright, steady pads, strings and basses.</p>
 <p>In Tesseract a counter divides an 8 MHz clock to set each period, so the pitch is exact and never drifts. The ramp, the pulse taken from it by a comparator and a sub oscillator an octave down (a square) feed a four-pole OTA filter, which makes up some of the bass it loses to resonance. A high-pass switch sits before the filter, and a stereo chorus of two bucket-brigade lines follows on the layer. One free-running LFO serves the whole layer, each note fading it in after its own delay.</p>
 <p>The layer's filter envelope is the filter contour and its amp envelope the VCA. What every classic synth shares is on <a href="analog-models.html">The Analog Models</a>.</p>
-<figure><img src="images/dco-edit.jpg" alt="DCO Poly's EDIT page: the instrument's slider panel and keyboard, the signal path of DCO, LFO, filter and chorus below; the DCO section's menus and knobs"><figcaption>DCO Poly's page for DCO Sub Bass: THE PANEL and its signal path (DCO, LFO, HPF + VCF, CHORUS), the DCO section with RANGE and PWM SOURCE.</figcaption></figure>
+<figure><img src="images/dco-edit.jpg" alt="DCO Poly's panel: a row of sliders in named groups, a row of knobs and two chorus buttons, over the keyboard"><figcaption>DCO Poly's EDIT page for DCO Sub Bass: the panel to play.</figcaption></figure>
 
 <h2 id="controls">Its Controls</h2>
 <dl class="params">
@@ -27,12 +27,14 @@
 
 <h2 id="edit-page">Its EDIT Page</h2>
 <p>The frame is described on <a href="analog-models.html#edit-page">The Analog Models</a>. DCO Poly has four sections.</p>
+<h3 id="edit-panel">The Panel</h3>
+<p>EDIT opens the synth's panel (<a href="analog-models.html#panel">The Panel to Play</a>): sliders above, knobs below, and the two chorus buttons. Both buttons in give a fast, narrow chorus (I + II). <strong>CONTROLS</strong> shows the sections below.</p>
 <h3 id="edit-dco">DCO</h3>
 <dl class="params">
 <dt>Clock</dt><dd>The master clock the counters divide: every pitch is it over a whole number. <span class="range">4–12 MHz, 8 MHz by default</span></dd>
 <dt>Range</dt><dd>The DCO's footage: 16', 8', 4'. <span class="range">8' by default</span></dd>
 <dt>Pulse Width</dt><dd>The comparator's threshold: 0 is a square, up to a narrow pulse. <span class="range">0–100 %</span></dd>
-<dt>PWM Source</dt><dd>What the front's PWM moves the width by: LFO, Manual or Envelope.</dd>
+<dt>PWM From</dt><dd>What the front's PWM moves the width by: 0 is the LFO, 1 by hand, 2 the envelope, with blends between. <span class="range">0–2, 0 by default</span></dd>
 <dt>Slope Steps</dt><dd>The resolution of the DAC setting each ramp's height: at low values each note's level is a little off. <span class="range">4–10 bits, 7 by default</span></dd>
 </dl>
 <p>The section also holds PWM and Sub.</p>
@@ -45,7 +47,7 @@
 </dl>
 <h3 id="edit-filter">FILTER</h3>
 <dl class="params">
-<dt>HPF</dt><dd>The high-pass switch before the filter: <strong>0 (Boost)</strong> lifts the bass under 120 Hz, <strong>1 (Flat)</strong>, <strong>2</strong> and <strong>3</strong> are high-passes at 240 and 720 Hz. <span class="range">1 (Flat) by default</span></dd>
+<dt>HPF</dt><dd>The high-pass before the filter: 0 lifts the bass under 120 Hz, 1 is flat, 2 and 3 are high-passes at 240 and 720 Hz. Between them it moves gradually. <span class="range">0–3, 1 by default</span></dd>
 <dt>Headroom</dt><dd>The OTAs' input range: below 1 they saturate sooner. <span class="range">0.5–2 x</span></dd>
 <dt>Bass Makeup</dt><dd>The input fed round the resonance loop: how much of the bass the resonance takes is made up. <span class="range">0–100 %, 30 % by default</span></dd>
 </dl>

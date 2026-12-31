@@ -6,7 +6,7 @@
 <p>The original is an early-1980s bass-line machine: one oscillator, a resonant filter, a short envelope and a step sequencer with accent and slide, meant to accompany a guitarist. Its squelching resonance, swept by hand, became the sound of acid house.</p>
 <p>Tesseract computes one VCO, its saw or a square shaped from it, into a diode ladder of about 18 dB an octave whose resonance passes through a coupling capacitor, so low notes don't sing. Its envelopes are its own: a main envelope with an instant attack sweeps the cutoff, and the VCA has its own decay while the key is held. The layer's amp envelope is switched off in its starting points and presets.</p>
 <p>The step sequencer is the <a href="players.html#bass-line">Bass Line</a> player, a sixteen-step sequencer with notes, accents and slides on the PLAY page. What the classic synths share is on <a href="analog-models.html">The Analog Models</a>.</p>
-<figure><img src="images/acid-edit.jpg" alt="Acid Line's EDIT page: the knob panel and keyboard, the path of VCO, diode ladder, MEG and VCA, accent and drift; the OSCILLATOR section's knobs"><figcaption>Acid Line's page for Acid Squelch Line: THE PANEL and its path (VCO, DIODE LADDER, MEG / VCA, ACCENT, DRIFT), the OSCILLATOR section.</figcaption></figure>
+<figure><img src="images/acid-edit.jpg" alt="Acid Line's panel: two rows of knobs, sixteen steps with their notes, accents and slides, an octave of keys and eight pattern buttons"><figcaption>Acid Line's EDIT page for Acid Squelch Line: the panel to play, with its sixteen steps.</figcaption></figure>
 
 <h2 id="controls">Its Controls</h2>
 <dl class="params">
@@ -29,6 +29,19 @@
 
 <h2 id="edit-page">Its EDIT Page</h2>
 <p>The frame is described on <a href="analog-models.html#edit-page">The Analog Models</a>. Acid Line has five sections.</p>
+<h3 id="edit-panel">The Panel</h3>
+<p>EDIT opens the synth's panel (<a href="analog-models.html#panel">The Panel to Play</a>). Under the knobs are sixteen steps: the same pattern as the PLAY page's <a href="players.html">Bass Line</a> player, so an edit in one place shows in the other. <strong>CONTROLS</strong> shows the sections below.</p>
+<dl class="params">
+<dt>PATTERN</dt><dd>Switches the Bass Line player on. A layer without one gets one in its own chain.</dd>
+<dt>RUN</dt><dd>Holds a key down so the pattern plays until you press it again. Other keys move the pattern up and down.</dd>
+<dt>NOTE</dt><dd>Drag a step's window up or down for its note.</dd>
+<dt>STEP</dt><dd>Click a step's button to pick it. Double-click for a rest or a note. Right-click for the pattern's menu: its length, Clear, a line to start from, and whether it plays while a key is held or with the song.</dd>
+<dt>ACCENT, SLIDE</dt><dd>Click, or drag along the row to paint.</dd>
+<dt>WRITE</dt><dd>While it is lit, the panel's keys write their note into the picked step and move to the next. </dd>
+<dt>REST, TIE, UP, DOWN</dt><dd>The picked step silent, holding the note before it, or an octave higher or lower. Press again to undo it.</dd>
+<dt>1–8</dt><dd>The player's eight patterns.</dd>
+<dt>RATE, GATE, SWING, STEPS</dt><dd>The player's speed, note length, swing and number of steps.</dd>
+</dl>
 <h3 id="edit-oscillator">OSCILLATOR</h3>
 <dl class="params">
 <dt>Square Width</dt><dd>The square's duty: the transistor shaping it from the saw switches a little before half way. <span class="range">30–60 %, 45 % by default</span></dd>
