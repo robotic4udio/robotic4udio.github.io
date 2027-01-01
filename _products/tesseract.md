@@ -72,7 +72,7 @@ features:
   - title: Analog models
     clip: analog
     kicker: 19 engines
-    text: Classic monophonic and polyphonic synthesizers, each with its own circuit and filter, a modular with patch cables, a string machine, a tape-replay keyboard, a theremin and an ondes Martenot. Seven of the synths open on their own front panel, where the knobs, sliders, buttons, keys and wheels work. Two of them have patch cables, and the bass-line machine has its sixteen steps.
+    text: Classic monophonic and polyphonic synthesizers, each with its own circuit and filter, a modular with patch cables, a string machine, a tape-replay keyboard, a theremin and an ondes Martenot. The fourteen synthesizers and the string machine open on their own front panel, where the knobs, sliders, buttons, keys and wheels work. Two of them have patch cables, and the bass-line machine has its sixteen steps.
   - title: Sound chips and code
     clip: chips
     kicker: 9 chips and Tal
@@ -103,7 +103,7 @@ home_features:
     text: Brass, strings, woodwinds, choir, harps and mallets. Open the EDIT page to see the instrument move as you play it.
     clip: physical
   - title: Analogue models
-    text: Nineteen of them, modelled on older monosynths, polysynths and a string machine, each with its own filter. On seven of them you turn the knobs on the synth's own panel.
+    text: Nineteen of them, modelled on older monosynths, polysynths and a string machine, each with its own filter. On fifteen of them you turn the knobs on the synth's own panel.
     clip: analog
   - title: Modulation
     text: Sixteen modulators of any type, a matrix with 32 routes, a morph pad and eight macros.
@@ -155,6 +155,8 @@ thumbnails:
   - { file: /plugins/tesseract/manual/images/organ-edit.jpg, caption: Organ }
   - { file: /plugins/tesseract/manual/images/choir.jpg, caption: Choir }
   - { file: /plugins/tesseract/manual/images/modular-patch.jpg, caption: Modular }
+  - { file: /plugins/tesseract/manual/images/scanner-edit.jpg, caption: Wave Scanner }
+  - { file: /plugins/tesseract/manual/images/dual-edit.jpg, caption: Dual Layer Poly }
   - { file: /plugins/tesseract/manual/images/chip-page.jpg, caption: Chip }
   - { file: /plugins/tesseract/manual/images/tal-page.jpg, caption: Tal }
   - { file: /plugins/tesseract/manual/images/play.jpg, caption: PLAY }
@@ -177,7 +179,7 @@ specs:
   - name: Sound design with Claude
     value: "Optional, with your own Anthropic key: describe a sound and Claude sets Tesseract to make it and listens to the result"
   - name: Status
-    value: Released, version 1.2.3
+    value: Released, version 1.2.4
   - name: Price
     value: To be announced
 ---

@@ -25,7 +25,7 @@
 <p>The original is an early-1980s hybrid synth: digital wavetable oscillators of coarse resolution, read without smoothing, feeding analog filters and amplifiers. Scanning through a table gives its stepped, glassy, vocal timbres.</p>
 <p>Tesseract computes two wavetable oscillators a voice, each reading 8-bit waves on its own sample clock with no smoothing between samples, through a DAC of 8 or 12 bits, into a four-pole analog filter. Oscillator A scans its table a whole wave at a time, so a sweep steps rather than glides. Oscillator B plays one wave at its own interval. The pitch is crystal-exact: no drift.</p>
 <p>The eight tables are Tesseract's own: Harmonic Sweep, Pulse Sweep, Formant Vox, Organ Bars, Sync Sweep, Bell Partials, Digital Bits and Resonant Sweep. Each has 64 waves; the last four of every table are triangle, pulse, square and saw. A third envelope (attack and decay) scans the waves and can bend the pitch. The layer's filter envelope is the filter's contour and its amp envelope the VCA. What the classic synths share is on <a href="analog-models.html">The Analog Models</a>.</p>
-<figure><img src="images/scanner-edit.jpg" alt="Wave Scanner's EDIT page: the knob panel and keyboard, the path of wavetable, envelope 3 and LFO, four-pole filter; the WAVES section with its wavetable and DAC menus"><figcaption>Wave Scanner's page for Glass Wave Bells: THE PANEL and its path (WAVETABLE Bell Partials, ENV 3 / LFO, 4-POLE), the WAVES section with WAVETABLE and DAC.</figcaption></figure>
+<figure><img src="images/scanner-edit.jpg" alt="Wave Scanner's panel: three rows of blue knobs beside a screen that draws the wavetable, over the keyboard and two wheels"><figcaption>Wave Scanner's EDIT page for Glass Wave Bells: the panel to play.</figcaption></figure>
 
 <h2 id="controls">Its Controls</h2>
 <dl class="params">
@@ -47,6 +47,8 @@
 
 <h2 id="edit-page">Its EDIT Page</h2>
 <p>The frame is described on <a href="analog-models.html#edit-page">The Analog Models</a>. Wave Scanner has three sections.</p>
+<h3 id="edit-panel">The Panel</h3>
+<p>EDIT opens the synth's panel (<a href="analog-models.html#panel">The Panel to Play</a>): 34 knobs, the <strong>12 BIT</strong> button and a screen. The screen shows the table's waves one behind the other with its name and the two oscillators' places in it; the wave playing now is drawn bright and moves as the envelope and the LFO scan. <strong>CONTROLS</strong> shows the sections below.</p>
 <h3 id="edit-waves">WAVES</h3>
 <dl class="params">
 <dt>Wavetable</dt><dd>The table both oscillators read: one of the eight above. <span class="range">Harmonic Sweep by default</span></dd>
@@ -102,9 +104,9 @@
 
 <nav class="pager"><a class="prev" href="twin-poly-8.html"><span>Previous</span>Twin Poly 8</a><a class="next" href="string-ensemble.html"><span>Next</span>String Ensemble</a></nav>
 </article>
-<footer>Tesseract 1.2.3 User Manual · Robotic Audio</footer>
+<footer>Tesseract 1.2.4 User Manual · Robotic Audio</footer>
 </main>
-<aside class="onpage"><div class="label">On this page</div><ol><li class="l2"><a href="#what-it-is">What It Is</a></li><li class="l2"><a href="#controls">Its Controls</a></li><li class="l2"><a href="#edit-page">Its EDIT Page</a></li><li class="l3"><a href="#edit-waves">WAVES</a></li><li class="l3"><a href="#edit-modulation">MODULATION</a></li><li class="l3"><a href="#edit-filter">FILTER</a></li><li class="l3"><a href="#edit-snapshots">Snapshots</a></li><li class="l2"><a href="#how-it-differs">How It Differs</a></li><li class="l2"><a href="#starting-points">Starting Points and Presets</a></li><li class="l3"><a href="#engine-menu">In the Engine Menu</a></li><li class="l2"><a href="#tips">Tips</a></li></ol></aside>
+<aside class="onpage"><div class="label">On this page</div><ol><li class="l2"><a href="#what-it-is">What It Is</a></li><li class="l2"><a href="#controls">Its Controls</a></li><li class="l2"><a href="#edit-page">Its EDIT Page</a></li><li class="l3"><a href="#edit-panel">The Panel</a></li><li class="l3"><a href="#edit-waves">WAVES</a></li><li class="l3"><a href="#edit-modulation">MODULATION</a></li><li class="l3"><a href="#edit-filter">FILTER</a></li><li class="l3"><a href="#edit-snapshots">Snapshots</a></li><li class="l2"><a href="#how-it-differs">How It Differs</a></li><li class="l2"><a href="#starting-points">Starting Points and Presets</a></li><li class="l3"><a href="#engine-menu">In the Engine Menu</a></li><li class="l2"><a href="#tips">Tips</a></li></ol></aside>
 </div>
 <script src="search-index.js"></script>
 <script src="manual.js"></script>
