@@ -4,9 +4,9 @@
 
 <h2 id="what-it-is">What It Is</h2>
 <p>The original is a 1970s synth module: two oscillators and a two-pole state-variable filter in a small box, first sold as an expander and later stacked into early polysynths. Its filter's gentle slope and its sweep from low-pass to high-pass give a round, open tone, used for brass, pads and basses.</p>
-<p>Tesseract computes the two VCOs as sawtooth cores (saw or pulse) into a two-pole filter whose band integrator saturates softly. The filter stops short of oscillating, by design. <strong>Mode</strong> crossfades its low-pass and high-pass outputs, passing through a notch in the middle; <strong>Band Pass</strong> takes its band-pass output instead.</p>
+<p>Tesseract computes the two VCOs as sawtooth cores (saw, pulse or a blend) into a two-pole filter whose band integrator saturates softly. The filter stops short of oscillating, by design. <strong>Mode</strong> crossfades its low-pass and high-pass outputs, passing through a notch in the middle; <strong>Band Pass</strong> takes its band-pass output instead.</p>
 <p>The layer's filter envelope is the filter contour and the amp envelope the VCA. What every classic synth shares is on <a href="analog-models.html">The Analog Models</a>.</p>
-<figure><img src="images/svf-edit.jpg" alt="State Variable's EDIT page: the knob panel and keyboard, the signal path of two VCOs, the state-variable filter and drift; the VCOS section"><figcaption>State Variable's page for Notch Pad: THE PANEL and its path (VCO x2, SVF, DRIFT), the VCOS section.</figcaption></figure>
+<figure><img src="images/svf-edit.jpg" alt="State Variable's panel: framed groups of knobs, the Sync and Band Pass buttons, over the keyboard and two wheels"><figcaption>State Variable's EDIT page for Notch Pad: the panel to play.</figcaption></figure>
 
 <h2 id="controls">Its Controls</h2>
 <dl class="params">
@@ -26,12 +26,16 @@
 <p>There is no Mod knob.</p>
 
 <h2 id="edit-page">Its EDIT Page</h2>
-<p>The frame is described on <a href="analog-models.html#edit-page">The Analog Models</a>. State Variable has three sections.</p>
+<p>The frame is described on <a href="analog-models.html#edit-page">The Analog Models</a>. State Variable has four sections.</p>
+<h3 id="edit-panel">The Panel</h3>
+<p>EDIT opens the synth's panel (<a href="analog-models.html#panel">The Panel to Play</a>): 37 knobs, <strong>SYNC</strong> and the band-pass button. <strong>CONTROLS</strong> shows the sections below.</p>
 <h3 id="edit-vcos">VCOS</h3>
 <dl class="params">
-<dt>VCO 1 Wave, VCO 2 Wave</dt><dd>Each VCO's output: Saw or Pulse.</dd>
+<dt>VCO 1 Wave, VCO 2 Wave</dt><dd>Each VCO's output, from its saw (0 %) to its pulse (100 %), any blend between. <span class="range">0–100 %</span></dd>
 <dt>Pulse Width</dt><dd>Both pulses' width. <span class="range">5–95 %</span></dd>
 <dt>VCO 2 Tune</dt><dd>VCO 2 against VCO 1. <span class="range">−12 to +12 st</span></dd>
+<dt>Sync</dt><dd>VCO 2 synced to VCO 1: its wave restarts with VCO 1's. <span class="range">Off, On</span></dd>
+<dt>VCO 1 Env, VCO 2 Env</dt><dd>The filter envelope into each VCO's pitch. With Sync on, VCO 2 Env is the sync sweep. <span class="range">−24 to +24 st</span></dd>
 <dt>Reset</dt><dd>The VCOs' reset time. <span class="range">0–10 µs, 3 µs by default</span></dd>
 <dt>HF Trim</dt><dd>Their high-frequency trim. <span class="range">0–100 %, 80 % by default</span></dd>
 </dl>
@@ -46,8 +50,17 @@
 <dt>Drift</dt><dd>Each VCO's slow wander. <span class="range">0–20 ct, 3 ct by default</span></dd>
 <dt>Temperature</dt><dd>The case's temperature off its tuning (<a href="analog-models.html#drift-and-slop">Drift, Temperature and Trims</a>). <span class="range">−10–30 C</span></dd>
 </dl>
+<h3 id="edit-lfo">LFO</h3>
+<dl class="params">
+<dt>LFO Rate</dt><dd>The LFO's rate, free-running for every note together. <span class="range">0.05–30 Hz, 4 Hz by default</span></dd>
+<dt>LFO Wave</dt><dd>From a triangle (0 %) to a square (100 %, a trill). <span class="range">0–100 %</span></dd>
+<dt>VCO 1 LFO, VCO 2 LFO</dt><dd>The LFO into each VCO's pitch. <span class="range">0–12 st</span></dd>
+<dt>PWM</dt><dd>The LFO into both pulses' width. <span class="range">0–100 %</span></dd>
+<dt>LFO Filter</dt><dd>The LFO into the cutoff. <span class="range">0–4 oct</span></dd>
+</dl>
+<p>All of them are at zero as built, so nothing moves until you raise one.</p>
 <h3 id="edit-snapshots">Snapshots</h3>
-<p><strong>SNAPSHOTS</strong>: As Built, Band Pass, Pulses, Fifth.</p>
+<p><strong>SNAPSHOTS</strong>: As Built, Band Pass, Pulses, Fifth, Sync Sweep, Slow Notch, Moving Pulses.</p>
 
 <h2 id="how-it-differs">How It Differs</h2>
 <p>State Variable is the only classic synth with a two-pole filter whose mode moves, and the only one whose filter will not oscillate. It is softer and more open than the four-poles of <a href="ladder-mono.html">Ladder Mono</a> or <a href="poly-mod.html">Poly Mod</a>. <a href="stack-poly.html">Stack Poly</a> offers a related two-pole as one of its filter choices, with sync and per-voice slop. Choose State Variable for swelling brass, notched pads and thin, vocal leads.</p>
@@ -68,6 +81,7 @@
 
 <h2 id="tips">Tips</h2>
 <ul>
+<li>Sync Sweep and Moving Pulses are snapshots to start from for leads and pads.</li>
 <li>Route an LFO or a macro to Mode in the <a href="matrix.html">matrix</a> to sweep between low-pass, notch and high-pass.</li>
 <li>With Band Pass on, raise RES for a narrow, vocal lead.</li>
 <li>The Fifth snapshot tunes VCO 2 a fifth up for brass.</li>
